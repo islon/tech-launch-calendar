@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>科技发布会日历 · 手机 / 数码 / AI / 汽车 / 互联网</title>
+<meta name="description" content="中文科技发布会日历，覆盖手机、数码、AI、汽车、互联网。可订阅到飞书 / Google / Apple / Outlook 日历。">
+<meta property="og:title" content="科技发布会日历">
+<meta property="og:description" content="收录中文科技发布会与上市节点，一键订阅到你的日历。">
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --ink:#111827; --ink-2:#4b5563; --ink-3:#8b95a5;
+    --line:#e6e8ec; --accent:#2563eb; --accent-soft:#eff4ff;
+    --phone:#2563eb; --gadget:#7c3aed; --ai:#059669; --auto:#dc2626; --internet:#d97706; --event:#0f766e;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:920px;margin:0 auto;padding:0 16px}
+
+  header{background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 60%,#1d4ed8 100%);color:#fff;padding:40px 0 32px}
+  header h1{margin:0 0 8px;font-size:26px;letter-spacing:-.02em}
+  header p{margin:0;color:#c7d2fe;font-size:14px}
+  .stats{display:flex;gap:20px;margin-top:22px;flex-wrap:wrap}
+  .stat b{display:block;font-size:22px;line-height:1.2}
+  .stat span{font-size:12px;color:#c7d2fe}
+
+  section{margin:28px 0}
+  h2{font-size:16px;margin:0 0 12px;display:flex;align-items:center;gap:8px}
+  h2 small{font-weight:400;color:var(--ink-3);font-size:12px}
+
+  .feeds{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+  .feed{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;
+    display:flex;flex-direction:column;gap:6px;position:relative}
+  .feed .nm{font-weight:600;font-size:14px}
+  .feed .cnt{color:var(--ink-3);font-size:12px}
+  .feed .acts{display:flex;gap:8px;margin-top:2px}
+  .btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:12px;
+    padding:4px 9px;border-radius:8px;cursor:pointer;font-family:inherit}
+  .btn:hover{border-color:var(--accent);color:var(--accent)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{opacity:.9;color:#fff}
+
+  details.how{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px;margin-top:12px}
+  details.how summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--ink-2)}
+  details.how ol{margin:10px 0 0;padding-left:20px;color:var(--ink-2);font-size:13.5px}
+  details.how li{margin:5px 0}
+  code{background:#f1f3f6;padding:1px 5px;border-radius:4px;font-size:12.5px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-all}
+
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;
+    font-size:13px;cursor:pointer;color:var(--ink-2);font-family:inherit}
+  .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .chip .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}
+  #q{flex:1;min-width:150px;border:1px solid var(--line);border-radius:10px;padding:7px 12px;
+    font-size:14px;font-family:inherit;background:#fff;outline:none}
+  #q:focus{border-color:var(--accent)}
+
+  .month{font-size:13px;font-weight:700;color:var(--ink-3);letter-spacing:.04em;
+    margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  .ev{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px 16px;display:flex;gap:14px;margin-bottom:10px}
+  .ev .d{flex:0 0 54px;text-align:center;border-right:1px solid var(--line);padding-right:12px}
+  .ev .d .day{font-size:22px;font-weight:700;line-height:1.1}
+  .ev .d .wd{font-size:11px;color:var(--ink-3);margin-top:2px}
+  .ev .body{flex:1;min-width:0}
+  .ev .t{font-weight:650;font-size:15.5px;line-height:1.4;margin-bottom:5px}
+  .ev .meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--ink-3)}
+  .tag{background:#f1f3f6;color:var(--ink-2);border-radius:5px;padding:1px 6px;font-size:11.5px}
+  .tag.cat{color:#fff}
+  .tag.ended{background:#f3f4f6;color:#9ca3af}
+  .tag.unconfirmed{background:#fef3c7;color:#92400e}
+  .tag.confirmed{background:#dcfce7;color:#166534}
+  .ev details{margin-top:8px}
+  .ev details summary{font-size:12.5px;color:var(--ink-3);cursor:pointer;list-style:none}
+  .ev details summary::-webkit-details-marker{display:none}
+  .ev details summary::before{content:"▸ ";}
+  .ev details[open] summary::before{content:"▾ ";}
+  .ev .detail-body{margin-top:8px;font-size:13.5px;color:var(--ink-2);white-space:pre-wrap;
+    background:#fafbfc;border-radius:10px;padding:10px 12px;border:1px solid var(--line)}
+  .ev .src{margin-top:8px;font-size:12px;color:var(--ink-3)}
+  .ev .src a{color:var(--accent)}
+  footer{color:var(--ink-3);font-size:12.5px;padding:30px 0 50px;border-top:1px solid var(--line);margin-top:34px}
+  .empty{color:var(--ink-3);text-align:center;padding:40px 0;font-size:14px}
+  @media (max-width:520px){
+    header h1{font-size:22px}
+    .ev{gap:10px;padding:12px}
+    .ev .d{flex-basis:44px;padding-right:8px}
+    .ev .d .day{font-size:18px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>科技发布会日历</h1>
+    <p>手机 / 数码 / AI / 汽车 / 互联网 —— 可订阅，不只可浏览。</p>
+    <div class="stats">
+      <div class="stat"><b>__TOTAL__</b><span>收录场次</span></div>
+      <div class="stat"><b id="s-upcoming">–</b><span>待举办</span></div>
+      <div class="stat"><b id="s-ended">–</b><span>已举办</span></div>
+      <div class="stat"><b id="s-soon">–</b><span>30 天内</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>订阅到日历 <small>选中后自动更新，无需重复添加</small></h2>
+    <div class="feeds" id="feeds"></div>
+    <details class="how">
+      <summary>怎么订阅？（飞书 / Google / Apple / Outlook）</summary>
+      <ol>
+        <li><b>飞书</b>：日历 → 左下「+ 添加日历」→「订阅日历」→ 粘贴下面的 <code>https://</code> 链接 → 添加。</li>
+        <li><b>Google 日历</b>：其他日历「+」→「通过网址添加」→ 粘贴 <code>https://</code> 链接。</li>
+        <li><b>iPhone / Mac</b>：点卡片上的「添加到日历」按钮（<code>webcal://</code>），或 日历 App → 文件 → 新建日历订阅。</li>
+        <li><b>Outlook</b>：添加日历 →「从 Web 订阅」→ 粘贴链接。</li>
+        <li>所有事件按北京时间（UTC+8）标注，全天事件只占日期不占时段，且为「空闲」状态，不会挡住你的会议。</li>
+      </ol>
+    </details>
+  </section>
+
+  <section>
+    <h2>浏览 <small>共 __TOTAL__ 场 · 更新于 __GENERATED_AT__</small></h2>
+    <div class="toolbar" id="chips"></div>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="搜索机型、车企、关键词…" autocomplete="off">
+      <button class="chip" id="future" aria-pressed="false">只看未举办</button>
+    </div>
+    <div id="list"></div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>数据以公开可核查来源为准；标注「待官方确认」的条目为媒体报道、官方尚未定档。
+     本站由 <a href="https://github.com/__REPO__">__REPO__</a> 自动生成，代码 MIT，数据 CC BY 4.0。
+     提交补充或纠错请走 Pull Request。</p>
+</footer>
+
+<script>
+const DATA = /*__DATA__*/;
+
+const WEEK = ['周日','周一','周二','周三','周四','周五','周六'];
+const MONTH_CN = ['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
+
+function parseDay(s){ // "2026-12-22" 或 "2026-12-22T19:00:00+08:00"
+  const [y,m,d] = s.slice(0,10).split('-').map(Number);
+  return {y,m,d, date:new Date(y, m-1, d)};
+}
+function timeOf(s){
+  if(s.length<=10) return '';
+  const t = s.slice(11,16);
+  return t === '00:00' ? '' : t;
+}
+function todayStr(){
+  const n = new Date();
+  const p = x => String(x).padStart(2,'0');
+  return `${n.getFullYear()}-${p(n.getMonth()+1)}-${p(n.getDate())}`;
+}
+function daysBetween(a,b){
+  return Math.round((parseDay(b).date - parseDay(a).date)/86400000);
+}
+
+const evs = DATA.events.slice().sort((a,b)=> a.start.localeCompare(b.start));
+const today = todayStr();
+
+// 顶部统计
+const upcoming = evs.filter(e => e.end >= today && e.status !== 'ended');
+document.getElementById('s-upcoming').textContent = upcoming.length;
+document.getElementById('s-ended').textContent = evs.length - upcoming.length;
+document.getElementById('s-soon').textContent =
+  upcoming.filter(e => daysBetween(today, e.start) <= 30).length;
+
+// 订阅卡片
+const feeds = [
+  ['all', '全部（推荐）'],
+  ...Object.entries(DATA.categories)
+].filter(([slug]) => slug === 'all' || evs.some(e => e.category === slug));
+const base = `https://raw.githubusercontent.com/${DATA.repo}/main/dist/`;
+const feedBox = document.getElementById('feeds');
+feeds.forEach(([slug, label]) => {
+  const url = base + slug + '.ics';
+  const count = slug === 'all' ? evs.length : evs.filter(e => e.category === slug).length;
+  const el = document.createElement('div');
+  el.className = 'feed';
+  el.innerHTML = `
+    <div class="nm">${label}</div>
+    <div class="cnt">${count} 场 · ${slug}.ics</div>
+    <div class="acts">
+      <button class="btn primary" data-copy="${url}">复制订阅链接</button>
+      <button class="btn" data-open="${url.replace('https://','webcal://')}">添加到日历</button>
+    </div>`;
+  feedBox.appendChild(el);
+});
+feedBox.addEventListener('click', e => {
+  const cp = e.target.closest('[data-copy]');
+  const op = e.target.closest('[data-open]');
+  if (cp) {
+    const url = cp.dataset.copy;
+    (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject())
+      .then(() => { cp.textContent = '已复制 ✓'; setTimeout(()=> cp.textContent='复制订阅链接', 1600); })
+      .catch(() => { window.prompt('复制这个订阅链接：', url); });
+  }
+  if (op) location.href = op.dataset.open;
+});
+
+// 筛选
+let activeCat = 'all', keyword = '', futureOnly = false;
+const chips = document.getElementById('chips');
+const catList = [['all','全部'], ...Object.entries(DATA.categories)];
+chips.innerHTML = catList.map(([k,label]) => {
+  if (k !== 'all' && !evs.some(e => e.category === k)) return '';
+  const color = k === 'all' ? '#111827' : `var(--${k})`;
+  return `<button class="chip" data-cat="${k}" aria-pressed="${k==='all'}">
+    <span class="dot" style="background:${color}"></span>${label}</button>`;
+}).join('');
+
+chips.addEventListener('click', e => {
+  const b = e.target.closest('[data-cat]');
+  if (!b) return;
+  activeCat = b.dataset.cat;
+  chips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+  render();
+});
+document.getElementById('q').addEventListener('input', e => { keyword = e.target.value.trim(); render(); });
+document.getElementById('future').addEventListener('click', e => {
+  futureOnly = !futureOnly;
+  e.target.setAttribute('aria-pressed', futureOnly);
+  render();
+});
+
+function mdLite(s){
+  const esc = (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  return esc
+    .replace(/^#{1,6}\s*(.+)$/gm, '<b>$1</b>')
+    .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
+    .replace(/^\s*[-*]\s+/gm, '· ')
+    .replace(/\n{3,}/g, '\n\n');
+}
+
+function render(){
+  const kw = keyword.toLowerCase();
+  const list = evs.filter(e => {
+    if (activeCat !== 'all' && e.category !== activeCat) return false;
+    if (futureOnly && e.end < today) return false;
+    if (!kw) return true;
+    return [e.title, e.company, e.location, e.details, (e.tags||[]).join(' ')]
+      .join(' ').toLowerCase().includes(kw);
+  });
+
+  const box = document.getElementById('list');
+  if (!list.length) { box.innerHTML = '<div class="empty">没有匹配的场次</div>'; return; }
+
+  let html = '', curMonth = '';
+  for (const e of list) {
+    const {y,m,d,date} = parseDay(e.start);
+    const mk = `${y}-${m}`;
+    if (mk !== curMonth) {
+      curMonth = mk;
+      html += `<div class="month">${y} 年 ${MONTH_CN[m-1]}</div>`;
+    }
+    const wd = WEEK[date.getDay()];
+    const t1 = timeOf(e.start), t2 = timeOf(e.end);
+    const time = t1 ? `${t1}${t2 ? '–'+t2 : ''}` : '全天';
+    const catLabel = DATA.categories[e.category] || e.category;
+    const stLabel = DATA.statuses[e.status] || e.status;
+    const srcs = (e.sources||[]).filter(s=>s.url)
+      .map((s,i)=>`<a href="${s.url}" target="_blank" rel="noopener">来源${i+1}</a>`).join(' · ');
+    const detail = mdLite(e.details||'');
+    html += `
+    <div class="ev">
+      <div class="d"><div class="day">${d}</div><div class="wd">${wd}</div></div>
+      <div class="body">
+        <div class="t">${e.title}</div>
+        <div class="meta">
+          <span class="tag cat" style="background:var(--${e.category})">${catLabel}</span>
+          <span>${e.company||''}</span>
+          <span>·</span><span>${time}</span>
+          <span>·</span><span>${e.location||'线上'}</span>
+          <span class="tag ${e.status}">${stLabel}</span>
+          ${(e.tags||[]).map(t=>`<span class="tag">${t}</span>`).join('')}
+        </div>
+        ${detail ? `<details><summary>看详情</summary><div class="detail-body">${detail}</div></details>` : ''}
+        ${(srcs || e.source_note) ? `<div class="src">${srcs || ''}${srcs && e.source_note ? ' · ' : ''}${e.source_note||''}${e.source_pending ? ' <span class="tag">待补可点击来源</span>' : ''}</div>` : ''}
+      </div>
+    </div>`;
+  }
+  box.innerHTML = html;
+}
+render();
+</script>
+</body>
+</html>

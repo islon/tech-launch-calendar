@@ -1,0 +1,304 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tech-launch-calendar//demo/x//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:科技发布会日历 · 手机 / 终端
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+X-LIC-LOCATION:Asia/Shanghai
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oneplus-16-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:一加 16 年度数字旗舰发布会
+LOCATION:线上
+DESCRIPTION:· 一加年度数字旗舰，影像、屏幕、续航全面升
+ 级\n· 官方定位：年度旗舰，主打产品力全面换代\n\n来
+ 源：中国网科技（2026-10-13）\n\nhttp://app.tech.china.com.cn/news
+ /column.php?cname=%E6%89%8B%E6%9C%BA&p=1
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://app.tech.china.com.cn/news/column.php?cname=%E6%89%8B%E6%9C%BA&p
+ =1
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-win2-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:荣耀 WIN2 / WIN2 RT2 电竞手机发布会（杭州）
+LOCATION:杭州
+DESCRIPTION:· 主题「荣耀 WIN 电竞宇宙嘉年华」，发布电竞
+ 手机 WIN2 与 WIN2 RT2\n· 双风扇主动散热；国补到手价 3149 
+ 元起\n\n来源：速途网（2026-10-21/22）\n\nhttp://www.sootoo.com/t
+ ag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:redmi-k100-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:REDMI K100 发布会
+LOCATION:线上
+DESCRIPTION:· 定位「双芯魔王，万级续航」\n· 骁龙 8 至尊
+ 版 + K 系列标准版首次配 AI 独显 D2，10000mAh 金沙江电池\n
+ \n来源：速途网（2026-10-27）\n\nhttp://www.sootoo.com/tag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:iqoo-neo12-padpro-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:iQOO Neo12 与 Pad Pro 8.8 英寸发布会
+LOCATION:线上
+DESCRIPTION:· 同场发布 iQOO Neo12 与 8.8 英寸电竞平板 iQOO Pad 
+ Pro\n· Neo12：2K + 185Hz 屏（联合清华、维信诺调校）、第
+ 五代骁龙 8 至尊版 + 自研 Q3、冰穹风冷、100W\n· 到手价
+ ：Neo12 3149 元起、Pad Pro 3249 元起\n\n来源：新华网（2026-10
+ -29 报道 10-28 发布会）\n\nhttp://www.news.cn/tech/20261029/d86e8f72
+ f48b4943b344273c974a6929/c.html
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.news.cn/tech/20261029/d86e8f72f48b4943b344273c974a6929/c.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:samsung-w27-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:心系天下三星 W27 发布会（与中国电信联合）
+LOCATION:线上
+DESCRIPTION:· 三星电子与中国电信联合举办，超高端 W 系列
+ 第十九代\n\n来源：速途网（2026-10-29）\n\nhttp://www.sootoo.co
+ m/tag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-magic9-hk-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:荣耀 Magic9 系列香港发布会
+LOCATION:中国香港
+DESCRIPTION:· 荣耀 Magic9 系列中国香港地区发布会，首发海
+ 外站\n· 会后登顶当地安卓旗舰销量榜首\n\n来源：中关
+ 村在线（2026-11-02 预告 / 11-04 举行）\n\nhttp://mobile.zol.com.c
+ n/more/2*426*15\\_2.shtml
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://mobile.zol.com.cn/more/2*426*15\_2.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-700-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:荣耀 700 系列发布会（武汉）
+LOCATION:武汉
+DESCRIPTION:· 荣耀 700 / 700 Pro / 700S 三款，定位潮趣影像轻
+ 旗舰\n· 全系 2 亿主摄、AI 灵动背屏（可测心率血氧）、
+ 9000mAh 第五代青海湖电池、MagicOS 11\n· 国补后 2899 元起，
+ 11 月 27 日首销（首销期至 12 月 31 日）\n\n来源：新华网
+ （2026-11-24）\n\nhttp://www3.xinhuanet.com/tech/20261124/e88b6fd4ebaf41
+ 73b95b52d2934dafec/c.html
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www3.xinhuanet.com/tech/20261124/e88b6fd4ebaf4173b95b52d2934dafe
+ c/c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:xiaomi-18-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:小米 18 标准版发布会
+LOCATION:线上
+DESCRIPTION:· 小米 2026 年度收官旗舰，标准版史上最大升级
+ \n· 官方口径：内存涨价背景下，起步存储与定价同步上
+ 移\n\n来源：速途网、中国网科技（2026-12-10/11）\n\nhttp://w
+ ww.sootoo.com/tag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:vivo-s70-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:vivo S70 系列发布会
+LOCATION:线上
+DESCRIPTION:· vivo S70 与 S70 旗舰版，主打「闪光 Live」暗光
+ 人像\n· 8000mAh 超薄电池；标准版 3399 元起、国补后 2899 
+ 元起；旗舰版 3999 元起、国补后 3499 元起\n· 12 月 18 日
+ 全渠道开售\n\n来源：速途网（2026-12-14）\n\nhttp://www.sootoo
+ .com/tag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:oneplus-turbo7-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:一加 Turbo 7 系列发布会
+LOCATION:线上
+DESCRIPTION:· 19:00 发布 Turbo 7 与 Turbo 7 Pro\n· Pro：第五代骁
+ 龙 8、185Hz 东方屏、风神战甲外置双路散热、2 亿主摄、I
+ P69\n· 标准版：独显芯片 A4 + 10000mAh\n· 12 月 18 日 10:00 全
+ 渠道开售，首销优惠至 12 月 27 日\n\n来源：太平洋科技
+ 、腾讯新闻（2026-12-14/17）\n\nhttps://mobile.pconline.com.cn/dclub
+ /
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://mobile.pconline.com.cn/dclub/
+END:VEVENT
+BEGIN:VEVENT
+UID:redmi-note18-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;TZID=Asia/Shanghai:20261222T190000
+DTEND;TZID=Asia/Shanghai:20261222T203000
+SUMMARY:REDMI Note 18 系列新品发布会
+LOCATION:线上直播
+DESCRIPTION:· 北京时间 12月22日 19:00\n· 三款齐发：Note 18 / N
+ ote 18 Pro / Note 18 Pro Max（Note 系列首次上 Pro Max）\n· 官方
+ 主张「超国标品质」：更抗摔、更防水、更长续航、更
+ 流畅\n· 累计销量口径：Note 系列十二年 517\,518\,528 台\n\n
+ 来源：REDMI 官方 / 卢伟冰微博（12月16日官宣，12月19日再
+ 发）\n\nhttps://m.weibo.cn/detail/5377812651577461
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://m.weibo.cn/detail/5377812651577461
+END:VEVENT
+BEGIN:VEVENT
+UID:oppo-a7-ultra-2026@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;TZID=Asia/Shanghai:20261224T143000
+DTEND;TZID=Asia/Shanghai:20261224T153000
+SUMMARY:OPPO A7 Ultra 新品发布会
+LOCATION:线上
+DESCRIPTION:时间：2026 年 12 月 24 日 14:30（OPPO 官方微博预热
+ 视频公布）\n已官宣信息：主打「全新耐用传奇」，官方
+ 打出「万次超耐摔 + 万级大电池」两大卖点；预约用户
+ 可 1 元享 2 年电池保。\n外观\n· 横向大矩阵后置摄像模
+ 组，白 / 红 / 黑三色，白色款背板带雪花纹理（主推色
+ ）\n电池（官方 + 入网）\n· 官方口径：12000mAh 级\n· 入
+ 网型号 PNC110：额定容量 11640mAh，典型容量约 11900mAh\n· 
+ 充电：80W 有线（入网信息，非官方发布口径）\n待官方
+ 公布\n· 处理器、屏幕、影像传感器、内存组合、机身厚
+ 度/重量、售价\n· 该机与 OPPO A7 Pro Max（10000mAh）同属大
+ 电池 A 系列，定位中端耐用长续航\n备注\n· 具体时间、
+ 版本与售价以 OPPO 官方发布为准。\n· 数据来源：OPPO 官
+ 方微博预热视频（12-21）、工信部入网信息（PNC110）、IT
+ 之家 12-21。
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:moto-razr-x-ces-2027@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:摩托罗拉 razr X 阔折叠发布（CES 2027）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 摩托罗拉官方预告：2027年1月6日（CES 开幕首
+ 日）；另有媒体按 CES 会期写 1月7日，具体场次以官方为
+ 准\n· 阔折叠形态，单手可握，区别于现有细长翻盖 Razr\
+ n· 爆料参数：6.92 英寸内屏 165Hz、4.97 英寸外屏、展开约
+  110×149×5.8mm、219g、骁龙 8 Gen 5、5000mAh、双 5000 万后摄\n
+ · 已过阿联酋 TDRA 与中国 3C 认证（支持 60W 有线快充）\n
+ \n来源：摩托罗拉官方 X、TechNode、CNMO\n\nhttps://technode.com/
+ 2026/12/16/motorola-announces-wide-format-razr-x-foldable-for-january-7/\n
+ \nhttps://m.weibo.cn/detail/5376377003966868
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://technode.com/2026/12/16/motorola-announces-wide-format-razr-x-f
+ oldable-for-january-7/
+END:VEVENT
+BEGIN:VEVENT
+UID:moto-razr-x-china-2027@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:moto razr X 国内发布会（阔折叠·骁龙8 Gen5增强版首
+ 发）
+LOCATION:国内
+DESCRIPTION:moto razr X 国内发布会\n· 芯片：骁龙 8 Gen 5 增强
+ 版（SM8845 Pro，2×3.8GHz Oryon-L + 6×3.4GHz Oryon-M，Adreno 829）\n
+ · 形态：阔折叠\n· 时间线：1/6 CES 全球亮相 → 1/7 国内
+ 发布
+CATEGORIES:手机 / 终端
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-power3-2027-reserve@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:荣耀 Power3 开启预约（户外轻旗舰）
+LOCATION:线上
+DESCRIPTION:· 荣耀在 2026 全球创作者盛典宣布：2027年1月14
+ 日开启预约，发布会时间另行公布\n· 定位「最强户外轻
+ 旗舰」：7 英寸 1.5K 大屏、天玑 8500 增强版、14000mAh 电池
+  + 90W 快充\n· 同场还公布：Magic9 Pro Max 幸运红 12月24日开
+ 售、荣耀 X90 Pro Max 开启预约\n\n来源：荣耀官方（2026年12
+ 月16-17日）、中关村在线\n\nhttp://mobile.zol.com.cn/more/3*506*2\
+ \_2.shtml
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://mobile.zol.com.cn/more/3*506*2\_2.shtml
+END:VEVENT
+END:VCALENDAR

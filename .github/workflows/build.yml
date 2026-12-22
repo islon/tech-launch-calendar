@@ -1,0 +1,67 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 1 * * *"   # 每天 09:00（北京时间）重建，让 upcoming.ics 与站内统计跟得上日期
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 校验数据并试构建
+        run: python3 scripts/build.py --repo "${{ github.repository }}"
+      - name: 确认 dist 与 index.html 与数据一致
+        run: |
+          git diff --exit-code --stat || (echo "::error::dist/ 或 index.html 与 data/events.json 不一致，请本地运行 scripts/build.py 后提交"; exit 1)
+
+  build:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 生成 ics / csv / 页面
+        run: python3 scripts/build.py --repo "${{ github.repository }}"
+      - name: 提交产物
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A dist data/events.csv index.html
+          if git diff --cached --quiet; then
+            echo "产物无变化"
+          else
+            git commit -m "chore: 重建订阅源与页面 [skip ci]"
+            git push
+          fi
+      - name: 准备 Pages 站点目录
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          cp -r dist _site/
+          mkdir -p _site/data && cp data/events.csv _site/data/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

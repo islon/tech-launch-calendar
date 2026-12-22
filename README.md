@@ -1,0 +1,110 @@
+# 科技发布会日历 · Tech Launch Calendar
+
+> 中文科技圈的发布会、上市、开售节点，整理成机器可读数据 + 可订阅的日历。
+> 覆盖 **手机 / 数码 / AI / 汽车 / 互联网** 五个方向，按北京时间（UTC+8）标注。
+
+大多数人做科技内容，卡的不是「不会讲」，而是「不知道明天有什么」。
+这个仓库把发布会时间线变成一份可以订阅的 `.ics`，加一次，之后自动更新。
+
+- 🗓 **在线浏览**：`https://__OWNER__.github.io/tech-launch-calendar/`
+- 📥 **订阅（全部）**：`https://raw.githubusercontent.com/__REPO__/main/dist/all.ics`
+- 📊 **表格版**：[`data/events.csv`](data/events.csv)
+- 🧾 **原始数据**：[`data/events.json`](data/events.json)
+
+## 订阅源
+
+| 订阅源 | 内容 | 链接 |
+| --- | --- | --- |
+| `all.ics` | 全部场次（含已举办，作归档） | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/all.ics) |
+| `upcoming.ics` | 只含尚未举办的场次 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/upcoming.ics) |
+| `phone.ics` | 手机 / 终端 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/phone.ics) |
+| `gadget.ics` | 数码 / 消费电子 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/gadget.ics) |
+| `ai.ics` | AI | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/ai.ics) |
+| `auto.ics` | 汽车 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/auto.ics) |
+| `internet.ics` | 互联网 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/internet.ics) |
+| `event.ics` | 综合展会（CES 等） | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/event.ics) |
+
+### 怎么加进自己的日历
+
+- **飞书**：日历 → 左下「+ 添加日历」→「订阅日历」→ 粘贴上面的 `https://` 链接。
+- **Google 日历**：其他日历「+」→「通过网址添加」→ 粘贴链接。
+- **Apple 日历**：把链接里 `https://` 换成 `webcal://` 后打开，或 文件 → 新建日历订阅。
+- **Outlook**：添加日历 →「从 Web 订阅」→ 粘贴链接。
+
+> 日历里所有事件都是 `TRANSP:TRANSPARENT`（空闲）状态，只会提醒你「今天有发布会」，不会把你的会议挡掉。
+> 客户端通常 6–24 小时拉取一次更新，飞书的刷新节奏取决于客户端缓存。
+
+## 数据长什么样
+
+`data/events.json` 是唯一数据源，一个数组，每条：
+
+```json
+{
+  "id": "redmi-note18-2026",
+  "title": "REDMI Note 18 系列新品发布会",
+  "category": "phone",
+  "company": "小米 / REDMI",
+  "start": "2026-12-22T19:00:00+08:00",
+  "end": "2026-12-22T20:30:00+08:00",
+  "all_day": false,
+  "status": "confirmed",
+  "location": "线上直播",
+  "tags": [],
+  "details": "- 三款齐发：Note 18 / Note 18 Pro / Note 18 Pro Max",
+  "source_note": "REDMI 官方 / 卢伟冰微博（12月16日官宣）",
+  "sources": [
+    { "title": "REDMI 官方微博", "url": "https://m.weibo.cn/detail/5377812651577461", "date": "2026-12-16" }
+  ]
+}
+```
+
+字段说明见 [`schema/event.schema.json`](schema/event.schema.json)。三条约定：
+
+1. **`status`** 只有三档：`confirmed`（官方已定档）/ `unconfirmed`（媒体报道、官方未确认，导出为 `TENTATIVE`）/ `ended`（已举办）。
+2. **`all_day: true`** 表示只占日期。很多发布会官方只给「某天」，不给钟点——这时就按全天记，**不编造开始时刻**。
+3. **`source_pending: true`** 表示目前只有文字来源、缺可点击链接。这类条目欢迎补 PR。
+
+## 本地构建
+
+零第三方依赖，Python 3.9+ 即可：
+
+```bash
+python3 scripts/build.py            # 校验 + 生成 dist/*.ics、data/events.csv、index.html
+python3 scripts/build.py --repo you/repo-name   # 手动指定仓库地址（影响订阅链接与页脚）
+```
+
+构建会做三件事：
+
+- 校验 `data/events.json`（id 唯一性、日期格式、时区偏移、枚举值、来源 URL 合法性），不通过直接退出 1；
+- 生成 8 个 `.ics`，并自检 CRLF、75 字节折行、VEVENT 数量；
+- 渲染 `index.html`（单文件、无外部依赖，靠 GitHub Pages 托管）。
+
+## 从飞书日历导入（可选）
+
+数据最初来自作者自己的飞书日历。如果你也用飞书管理发布会日程，可以导出再导入：
+
+```bash
+lark-cli calendar +agenda --start 2026-10-01 --end 2027-12-31 > /tmp/agenda.json
+python3 scripts/import_feishu.py /tmp/agenda.json
+```
+
+脚本会保留人工维护的 `category / company / status / location`（见脚本里的 `META` 表），
+只更新标题、起止时间、详情与来源。新增条目需要先在 `META` 里登记一行。
+
+## 贡献
+
+欢迎 PR。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。三条底线：
+
+- **必须有可核查来源**：官方公告 > 厂商新闻室 > 主流科技媒体。不要引用内容农场、聚合站、需要登录或付费的页面。
+- **不编造**：官方没说的钟点就按全天记；官方没公布的价格、配置写「待公布」，不要填媒体推测。
+- **一事件一条**：同一场发布会不要因为媒体转了几手就重复录入；跨场次只保留「新增进展」。
+
+## 许可
+
+- 代码：[MIT](LICENSE)
+- 数据（`data/`、`dist/`）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh)
+
+## 免责声明
+
+本项目是公开信息的整理，不构成任何官方发布。时间、价格、配置以厂商官方公告为准。
+收录的「待官方确认」条目为媒体报道，可能变更或取消。

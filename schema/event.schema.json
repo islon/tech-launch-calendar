@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/OWNER/tech-launch-calendar/schema/event.schema.json",
+  "title": "科技发布会日历 · 事件",
+  "description": "单条科技发布会/上市节点的数据结构。data/events.json 是这些对象的数组。",
+  "type": "object",
+  "required": ["id", "title", "category", "company", "start", "end", "all_day", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "全局唯一 kebab-case 标识，同时作为 .ics 的 UID 主体，一旦发布不要改。"
+    },
+    "title": { "type": "string", "minLength": 1, "description": "事件标题，中文。" },
+    "category": {
+      "type": "string",
+      "enum": ["phone", "gadget", "ai", "auto", "internet", "event"],
+      "description": "五大方向 + 综合展会。决定事件出现在哪个分类订阅源里。"
+    },
+    "company": { "type": "string", "description": "主办方或品牌，多个用 / 分隔。" },
+    "start": {
+      "type": "string",
+      "description": "开始时间。全天事件用 YYYY-MM-DD；有时刻的事件必须是带 +08:00 偏移的 ISO 8601。"
+    },
+    "end": {
+      "type": "string",
+      "description": "结束时间，格式同 start。全天事件的 end 与 start 相同（生成 .ics 时自动 +1 天）。"
+    },
+    "all_day": { "type": "boolean", "description": "true 表示只占日期不占时段。" },
+    "status": {
+      "type": "string",
+      "enum": ["confirmed", "unconfirmed", "ended"],
+      "description": "confirmed=官方已定档；unconfirmed=媒体报道、官方未确认（导出为 TENTATIVE）；ended=已举办。"
+    },
+    "location": { "type": "string", "description": "地点或「线上」。" },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "自由标签，用于站内检索，如 折叠屏 / 预售 / 展会。"
+    },
+    "details": {
+      "type": "string",
+      "description": "事实主体，Markdown 文本。写已确认的信息，未定档的一律标注「待公布」。"
+    },
+    "source_note": {
+      "type": "string",
+      "description": "人类可读的来源出处，如「极氪官方 2026-12-21 公告」。"
+    },
+    "sources": {
+      "type": "array",
+      "description": "可点击来源。优先官方公告、厂商新闻室、主流科技媒体。",
+      "items": {
+        "type": "object",
+        "required": ["title", "url"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string" },
+          "url": { "type": "string", "pattern": "^https?://" },
+          "date": { "type": "string", "description": "发布日期 YYYY-MM-DD 或 YYYY-MM。" }
+        }
+      }
+    },
+    "source_pending": {
+      "type": "boolean",
+      "description": "true 表示目前只有文字来源、缺可点击链接，欢迎补 PR。"
+    }
+  }
+}

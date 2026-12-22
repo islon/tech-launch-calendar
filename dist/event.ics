@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tech-launch-calendar//demo/x//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:科技发布会日历 · 综合展会
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+X-LIC-LOCATION:Asia/Shanghai
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ces-2027-media-days@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:CES 2027 Media Days（AMD / LG / 起亚 / 海信等记者会）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 当地时间 2027年1月4日–5日（北京时间 1月5日
+ –6日），拉斯维加斯 Mandalay Bay 及 LVCC 展馆\n· 已公布记
+ 者会名单：AMD、Bosch、Kia、LG Electronics、Siemens、Volkswagen
+ 、ADT、Chamberlain、海信、Brunswick\n· 1月4日 15:00 PT：CTA「Te
+ ch Trends to Watch」趋势发布；16:00–19:00 PT：CES Unveiled 新品
+ 预览\n· 1月5日 08:00 PT：LG 全球首映；18:30 PT：Waymo 联席 C
+ EO 主题演讲\n\n来源：CES 官方（CTA，2026年11月17日）、NVID
+ IA 官方议程\n\nhttps://www.ces.tech/press-releases/cta-announces-expan
+ ded-official-ces-2027-media-days-schedule
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
+ -2027-media-days-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:samsung-first-look-2027@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;TZID=Asia/Shanghai:20270105T110000
+DTEND;TZID=Asia/Shanghai:20270105T120000
+SUMMARY:三星 The First Look（CES 2027 展前发布会）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 当地时间 2027年1月4日 19:00 PST（22:00 ET），拉
+ 斯维加斯 Wynn / Encore\n· 北京时间 1月5日 11:00\n· 三星 DX 
+ 部门负责人 TM Roh 主题演讲，展示电视、家电、移动设备
+ 整合体验\n· 官方直播：Samsung Newsroom、三星官方 YouTube、
+ Samsung TV Plus\n\n来源：三星官方新闻室（12月15日发布）\n\
+ nhttps://news.samsung.com/za/samsung-electronics-to-unveil-wide-range-of-n
+ ew-products-for-2027-at-the-first-look
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://news.samsung.com/za/samsung-electronics-to-unveil-wide-range-of
+ -new-products-for-2027-at-the-first-look
+END:VEVENT
+BEGIN:VEVENT
+UID:lenovo-tech-world-2027@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:联想 Tech World @ CES 2027（混合式 AI 大会）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 官方公布：北京时间 2027年1月7日全球直播（
+ 当地时间 1月6日，拉斯维加斯 Sphere 球幕场馆）\n· 具体
+ 开场钟点官方尚未公布，本日程按日期提醒\n· 杨元庆发
+ 表 CES 主旨演讲，主题为混合式 AI\n· 三大方向：以人为
+ 中心的 AI、全栈效率（每个 Token 的价值）、构建信任\n·
+  上一届到场嘉宾含黄仁勋、陈立武、苏姿丰、安蒙\n\n来
+ 源：联想集团官方（2026年10月7日）\n\nhttps://m.lenovo.com.cn/
+ wiki/article-50086.html
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://m.lenovo.com.cn/wiki/article-50086.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ces-2027-opening@tech-launch-calendar
+DTSTAMP:20261222T153343Z
+DTSTART;TZID=Asia/Shanghai:20270107T020000
+DTEND;TZID=Asia/Shanghai:20270107T033000
+SUMMARY:CES 2027 开幕（含宝马纯电 M3 全球首发）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 展馆正式开放：当地时间 2027年1月6日 10:00 PT
+ ，拉斯维加斯\n· 会期：1月6日–9日（Media Days 为 1月4日
+ –5日）\n· 北京时间 1月7日 02:00（凌晨，建议次日看回
+ 放/中文快讯）\n\n本届重点场次\n· 宝马全新纯电 M3 全球
+ 首发（1月6日 CES）：四电机、约 850 马力 / 1200 N·m、800V
+ 、100kWh+、WLTP 约 650km\n· Stellantis 开幕首日演讲；吉利、
+ 小鹏确认参展（小鹏首次带乘用车体系）\n· NVIDIA：1月6
+ 日 15:40 PT 炉边对谈；展区在 Fontainebleau\n· LG 全球首映：
+ 1月5日 08:00 PT\n· 中国参展团：雷神科技、香港 66 家科技
+ 企业等\n\n来源：CES 官方（CTA）、NVIDIA 官方议程、宝马
+ 官方、36氪\n\nhttps://www.ces.tech/press-releases/cta-announces-expand
+ ed-official-ces-2027-media-days-schedule\n\nhttps://www.nvidia.com/zh-tw/e
+ vents/ces/\n\nhttp://m.toutiao.com/group/7720108795363344932/
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
+ -2027-media-days-schedule
+END:VEVENT
+END:VCALENDAR
