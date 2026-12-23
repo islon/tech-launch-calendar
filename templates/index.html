@@ -1059,7 +1059,7 @@ function renderNews(){
     return `<article class="ncard" style="--c:var(--${n.category})" data-i="${i}" tabindex="0"
       role="button" aria-label="${esc(newsTitle(n))}">
       <div class="thumb">
-        <img loading="lazy" src="assets/news/${n.img || n.category}-thumb.jpg" alt="">
+        <img loading="lazy" src="assets/news/${n.img || n.category}-thumb.jpg" alt="" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=this.src.split('?')[0]+'?r='+Date.now()}">
         <span class="tcat">${catLabel(n.category)}</span><span class="zoom">⤢</span>
       </div>
       <div class="txt">
@@ -1112,7 +1112,7 @@ function feedItemHTML(n){
     : `<span class="sk">${L().news_media}</span>`;
   return `<article class="nfi" id="nf-${esc(n.id)}" style="--c:var(--${n.category})">
     ${feedEventBar(n)}
-    <div class="nfi-img"><img loading="lazy" src="assets/news/${n.img || n.category}.jpg" alt=""></div>
+    <div class="nfi-img"><img loading="lazy" src="assets/news/${n.img || n.category}.jpg" alt="" onerror="if(!this.dataset.r){this.dataset.r=1;this.src=this.src.split('?')[0]+'?r='+Date.now()}"></div>
     <div class="nfi-body">
       <div class="nfi-meta">
         <span class="tcat">${catLabel(n.category)}</span>${sk}
