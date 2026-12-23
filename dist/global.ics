@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:apple-earnings-q1fy27@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:苹果 FY2027 第一财季财报（iPhone 19 首季销量）
@@ -41,7 +41,7 @@ URL:https://investor.apple.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:starship-2027-window@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:SpaceX 星舰 2027 试飞窗口（不定期）
@@ -60,7 +60,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:tesla-earnings-q4-2026@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:特斯拉 2026 年第四季度财报
@@ -78,7 +78,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:ces-2027-media-days@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:CES 2027 Media Days（AMD / LG / 起亚 / 海信等记者会）
@@ -101,7 +101,7 @@ URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung-first-look-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;TZID=Asia/Shanghai:20270105T110000
 DTEND;TZID=Asia/Shanghai:20270105T120000
 SUMMARY:三星 The First Look（CES 2027 展前发布会）
@@ -122,7 +122,7 @@ URL:https://news.samsung.com/za/samsung-electronics-to-unveil-wide-range-of
 END:VEVENT
 BEGIN:VEVENT
 UID:moto-razr-x-ces-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:摩托罗拉 razr X 阔折叠发布（CES 2027）
@@ -145,7 +145,7 @@ URL:https://technode.com/2026/12/16/motorola-announces-wide-format-razr-x-f
 END:VEVENT
 BEGIN:VEVENT
 UID:lenovo-tech-world-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:联想 Tech World @ CES 2027（混合式 AI 大会）
@@ -166,7 +166,7 @@ URL:https://m.lenovo.com.cn/wiki/article-50086.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ces-2027-opening@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;TZID=Asia/Shanghai:20270107T020000
 DTEND;TZID=Asia/Shanghai:20270107T033000
 SUMMARY:CES 2027 开幕（含宝马纯电 M3 全球首发）
@@ -193,7 +193,7 @@ URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:AAAI 2027（国际人工智能促进协会年会）
@@ -210,7 +210,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:nvidia-earnings-q4fy27@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:英伟达 FY2027 第四财季财报
@@ -230,7 +230,7 @@ URL:https://investor.nvidia.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:isscc-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270219
 SUMMARY:ISSCC 2027 国际固态电路会议
@@ -252,7 +252,7 @@ URL:https://isscc.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:galaxy-unpacked-s27-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:三星 Galaxy Unpacked（Galaxy S27 系列）
@@ -273,7 +273,7 @@ URL:https://news.samsung.com/global/
 END:VEVENT
 BEGIN:VEVENT
 UID:cp-plus-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:CP+ 2027 横滨相机与影像展
@@ -293,7 +293,7 @@ URL:https://prtimes.jp/main/html/rd/p/000000042.000086300.html
 END:VEVENT
 BEGIN:VEVENT
 UID:apple-spring-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Apple 春季发布会 2027（iPad / Mac 线）
@@ -313,7 +313,7 @@ URL:https://www.apple.com/apple-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:mwc-2027-barcelona@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305
 SUMMARY:MWC 2027 世界移动通信大会（巴塞罗那）
@@ -334,7 +334,7 @@ URL:https://www.mwcbarcelona.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:gtc-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:NVIDIA GTC 2027（圣何塞）
@@ -355,7 +355,7 @@ URL:https://www.nvidia.com/gtc/
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:ICLR 2027（国际学习表征会议）
@@ -375,7 +375,7 @@ URL:https://iclr.cc/
 END:VEVENT
 BEGIN:VEVENT
 UID:tsmc-tech-symposium-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:台积电 2027 技术论坛（全球巡回首站）
@@ -395,7 +395,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:google-io-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270521
 SUMMARY:Google I/O 2027 开发者大会
@@ -413,7 +413,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:microsoft-build-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270529
 SUMMARY:微软 Build 2027 开发者大会
@@ -432,7 +432,7 @@ URL:https://build.microsoft.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:computex-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270605
 SUMMARY:COMPUTEX 2027 台北国际电脑展
@@ -452,7 +452,7 @@ URL:https://www.computextaipei.com.tw/en/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:wwdc-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270612
 SUMMARY:Apple WWDC 2027 全球开发者大会
@@ -473,7 +473,7 @@ URL:https://www.apple.com/apple-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270625
 SUMMARY:CVPR 2027（IEEE/CVF 计算机视觉与模式识别会议）
@@ -494,7 +494,7 @@ URL:https://www.thecvf.com/?cat=2
 END:VEVENT
 BEGIN:VEVENT
 UID:acl-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ACL 2027（国际计算语言学大会）
@@ -513,7 +513,7 @@ URL:https://www.aclweb.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ICML 2027（国际机器学习大会）
@@ -532,7 +532,7 @@ URL:https://icml.cc/
 END:VEVENT
 BEGIN:VEVENT
 UID:galaxy-unpacked-fold8-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:三星 Galaxy Unpacked（Z Fold 8 / Flip 8）
@@ -552,7 +552,7 @@ URL:https://news.samsung.com/global/
 END:VEVENT
 BEGIN:VEVENT
 UID:siggraph-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:SIGGRAPH 2027
@@ -571,7 +571,7 @@ URL:https://s2027.siggraph.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:google-pixel-12-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Google Pixel 12 系列发布会
@@ -589,7 +589,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:hot-chips-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270825
 SUMMARY:Hot Chips 2027 高性能芯片研讨会
@@ -609,7 +609,7 @@ URL:https://www.hotchips.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270830
 SUMMARY:gamescom 2027 科隆国际游戏展
@@ -630,7 +630,7 @@ URL:https://www.gamescom.global/en/info/opening-times
 END:VEVENT
 BEGIN:VEVENT
 UID:ifa-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270908
 SUMMARY:IFA 2027 柏林国际电子消费品展
@@ -651,7 +651,7 @@ URL:https://www.ifa-berlin.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:apple-september-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Apple 秋季发布会（iPhone 19 系列）
@@ -672,7 +672,7 @@ URL:https://www.apple.com/apple-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:iaa-mobility-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270913
 SUMMARY:IAA Mobility 2027 慕尼黑车展
@@ -692,7 +692,7 @@ URL:https://www.iaa-mobility.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:tgs-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270921
 SUMMARY:东京电玩展 2027（TGS 2027）
@@ -711,7 +711,7 @@ URL:https://www.cesa.or.jp/information/info3/001293/2026_3.html
 END:VEVENT
 BEGIN:VEVENT
 UID:snapdragon-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:高通骁龙峰会 2027
@@ -730,7 +730,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:meta-connect-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Meta Connect 2027
@@ -748,7 +748,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:iccv-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271009
 SUMMARY:ICCV 2027（国际计算机视觉大会·香港）
@@ -767,7 +767,7 @@ URL:https://www.thecvf.com/?cat=2
 END:VEVENT
 BEGIN:VEVENT
 UID:japan-mobility-show-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271109
 SUMMARY:Japan Mobility Show 2027 东京车展
@@ -787,7 +787,7 @@ URL:https://www.japan-mobility-show.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:Web Summit 2027 里斯本
@@ -806,7 +806,7 @@ URL:https://websummit.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:aws-reinvent-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20271129
 DTEND;VALUE=DATE:20271203
 SUMMARY:AWS re:Invent 2027
@@ -826,7 +826,7 @@ URL:https://reinvent.awsevents.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:tga-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:The Game Awards 2027（TGA 年度游戏大奖）
@@ -844,7 +844,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271212
 SUMMARY:NeurIPS 2027
@@ -860,5 +860,247 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
 URL:https://neurips.cc/
+END:VEVENT
+BEGIN:VEVENT
+UID:mondial-paris-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261019
+SUMMARY:2026 巴黎国际车展（Mondial de l'Auto）
+LOCATION:法国 巴黎 凡尔赛门展览中心
+DESCRIPTION:· 第 91 届，官方公布 6 天共 518\,372 名观众、60+ 
+ 家整车厂、5\,000 张媒体与创作者证\n· 首次向公众开放
+ 自动驾驶车辆试乘，5 个展馆 + 每晚激光秀\n· 官方已宣
+ 布下一届为 2028 年 10 月（双年展）\n\n来源：Mondial de l'Au
+ to 官网（2026-12-17 数据回顾）\n\nhttps://mondial.paris/\n\nhttps:
+ //oica.net/events/mondial-de-lauto-paris-2026/
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://mondial.paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:nvidia-gtc-berlin-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261023
+SUMMARY:NVIDIA GTC Berlin 2026
+LOCATION:德国 柏林
+DESCRIPTION:· NVIDIA 官方日程把 GTC Berlin 定在 10 月 20–22 日
+ ，面向欧洲开发者与政企客户\n· 主题延续 AI 工厂、开
+ 放模型、Physical AI 与高性能计算\n· 与 11 月底华盛顿 GTC
+ 、次年 3 月圣何塞 GTC 2027 构成全年三站\n\n来源：NVIDIA GT
+ C 官方日程（2026-10）\n\nhttps://www.nvidia.com/gtc/session-catalog/
+ sessions/gtc26-s82052/
+CATEGORIES:芯片 / 半导体
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.nvidia.com/gtc/session-catalog/sessions/gtc26-s82052/
+END:VEVENT
+BEGIN:VEVENT
+UID:github-universe-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261030
+SUMMARY:GitHub Universe 2026
+LOCATION:美国 旧金山 Fort Mason Center
+DESCRIPTION:· 官方定档 10 月 28–29 日，两天，Fort Mason Center
+ ，线上免费\n· 开幕 keynote 9:00，主推 Copilot 与 agentic 开
+ 发（Copilot Fusion 为主要发布）\n· 议题覆盖 MCP 服务器细
+ 粒度安全、企业级 AI 度量、Ship & Tell 现场演示\n\n来源：
+ GitHub Blog（2026-08-13 日程公布）+ githubuniverse.com\n\nhttps://gi
+ thub.blog/news-insights/company-news/your-guide-to-github-universe-2026-is
+ -here-the-schedule-just-launched/\n\nhttps://githubuniverse.com/
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://github.blog/news-insights/company-news/your-guide-to-github-uni
+ verse-2026-is-here-the-schedule-just-launched/
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261113
+SUMMARY:Web Summit 2026（里斯本）
+LOCATION:葡萄牙 里斯本 MEO Arena
+DESCRIPTION:· 第 14 届，官方定档 11 月 9–12 日，MEO Arena，
+ 已售罄\n· 官方议程首日开场谈「the age of agents」，Cloudfl
+ are CEO Matthew Prince、Replit、MiniMax 等出席\n· 下一届：2027 
+ 年 11 月 8–11 日，同场地\n\n来源：Web Summit 官网（2026-11
+ ）\n\nhttps://websummit.com/web-summit-2026/
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://websummit.com/web-summit-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:adobe-max-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261113
+SUMMARY:Adobe MAX 2026
+LOCATION:美国 迈阿密海滩会议中心
+DESCRIPTION:· 会期 11 月 10–12 日（11 月 8–9 为会前课），
+ 线上 11 月 10–11 日免费\n· 发布 Adobe Creative Agent 扩展到 
+ Creative Cloud / Firefly，并预览 Photoshop、Premiere、After Effects 
+ 的本地 MCP 集成\n· 宣布与微软合作推出 Arm 版 Windows 的 P
+ hotoshop / Premiere / After Effects / Substance 3D Painter（beta）\n\n
+ 来源：Adobe 官方新闻稿（2026-11-10）+ max.adobe.com\n\nhttps://n
+ ews.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity\n\nhttps://m
+ ax.adobe.com/faq
+CATEGORIES:数码 / 消费电子
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-ignite-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261121
+SUMMARY:Microsoft Ignite 2026
+LOCATION:美国 旧金山 Moscone Center
+DESCRIPTION:· 11 月 17–20 日，Moscone Center，11 月 16 日为可选
+ 会前日；线上 17–19 日\n· Satya Nadella 开幕 keynote 主题「B
+ uilding the frontier ecosystem」，主线是 agent 时代的 Copilot 与 
+ Azure\n· Book of News 覆盖 Azure、Foundry、GitHub、Copilot、Windows
+  等条目；下一届 2027 年 11 月 16–19 日\n\n来源：Microsoft I
+ gnite 官网（2026-11）\n\nhttps://ignite.microsoft.com/\n\nhttps://news
+ .microsoft.com/events/ignite/2026/
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://ignite.microsoft.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:la-auto-show-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261130
+SUMMARY:2026 洛杉矶车展（LA Auto Show）
+LOCATION:美国 洛杉矶会议中心
+DESCRIPTION:· 公众日 11 月 20–29 日共 10 天，11 月 19 日为 Au
+ toMobility LA 媒体与行业日\n· 官方口径近 24 个品牌参展，
+ 含 Tesla、Rivian、Lucid、现代、福特、大众等\n· AutoMobility 
+ LA 当天现代做全球首发，福特、大众跟进发布\n\n来源：L
+ A Auto Show 官方新闻稿（2026-10-15 / 11-10）\n\nhttps://laautoshow.
+ com/press_releases/los-angeles-auto-show-brings-the-newest-vehicles-bigges
+ t-brands-and-more-ways-to-find-your-drive-in-southern-california/\n\nhttps
+ ://www.laconventioncenter.com/events/detail/la-auto-show-2026
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://laautoshow.com/press_releases/los-angeles-auto-show-brings-the-
+ newest-vehicles-biggest-brands-and-more-ways-to-find-your-drive-in-souther
+ n-california/
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-reinvent-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261205
+SUMMARY:AWS re:Invent 2026
+LOCATION:美国 拉斯维加斯（凯撒论坛 / 威尼斯人等）
+DESCRIPTION:· 11 月 30 日–12 月 4 日，第 15 届，官方预期 6 
+ 万+ 现场观众、2\,200+ 场 session\n· 五场 keynote：开发者（1
+ 1-30）、CEO Matt Garman（12-01）、数据与 AI（12-02）、合作伙
+ 伴（12-02）、技术与创新（12-03）\n· 主发布线：Amazon Ergo
+ 、Trainium3SR，以及 agent 治理 / 安全 / 成本控制；re:Invent 2
+ 027 定档 11 月 29 日–12 月 3 日\n\n来源：AWS 官方页面 + Ama
+ zon 官方新闻（2026-11-13）\n\nhttps://aws.amazon.com/events/reinvent
+ /\n\nhttps://www.aboutamazon.com/news/aws/what-is-aws-reinvent
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://aws.amazon.com/events/reinvent/
+END:VEVENT
+BEGIN:VEVENT
+UID:nvidia-gtc-dc-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261204
+SUMMARY:NVIDIA GTC Washington\, D.C. 2026
+LOCATION:美国 华盛顿特区（里根大楼为主会场）
+DESCRIPTION:· 11 月 30 日 workshops，12 月 1–3 日 sessions 与展
+ 区，多场馆「GTC campus」形式\n· 主题为开放模型、AI 工
+ 厂、Physical Super Intelligence 与美国科研\n· 与拉斯维加斯 r
+ e:Invent 同期，形成 11 月底美国双会拥挤档期\n\n来源：NVI
+ DIA GTC DC 官方 FAQ（2026）\n\nhttps://www.nvidia.com/gtc/dc/faq/
+CATEGORIES:芯片 / 半导体
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.nvidia.com/gtc/dc/faq/
+END:VEVENT
+BEGIN:VEVENT
+UID:neurips-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261214
+SUMMARY:NeurIPS 2026（悉尼 / 亚特兰大 / 巴黎三地）
+LOCATION:澳大利亚 悉尼 ICC（卫星：美国亚特兰大、法国巴
+ 黎）
+DESCRIPTION:· 史上首次三地举办：悉尼 12 月 6–12 日（主会
+ 场），亚特兰大与巴黎 12 月 9–13 日\n· 主会 12 月 8–10 
+ 日（悉尼）/ 12 月 9–11 日（亚特兰大、巴黎），workshop 1
+ 2 月 11–13 日\n· 收到 224 篇入选论文（168 主 track + 51 data
+ sets & benchmarks + 5 position），19 场 tutorial\n\n来源：NeurIPS 
+ 官方博客（2026-11-08）+ 伯克利 BAIR（2026-12-04）\n\nhttps://bl
+ og.neurips.cc/category/2026-conference/\n\nhttps://bair.berkeley.edu/blog/
+ 2026/12/04/bair-at-neurips-2026/
+CATEGORIES:AI
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://blog.neurips.cc/category/2026-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:blackhat-europe-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261211
+SUMMARY:Black Hat Europe 2026
+LOCATION:英国 伦敦 ExCeL
+DESCRIPTION:· 12 月 7–10 日，ExCeL London：7 日培训，8 日 Summi
+ t（含 AI Security Summit），9–10 日 Briefings\n· 四大主题：AI
+  与自主威胁、网络冲突与实战、系统承压、身份与信任\
+ n· 议题含「用物理动作注入劫持机器狗」、多云凭证窃
+ 取链路追踪等\n\n来源：Black Hat 官方新闻稿（2026-10-22 / 10
+ -29）\n\nhttps://blackhat.com/html/press/2026-10-22.html
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://blackhat.com/html/press/2026-10-22.html
+END:VEVENT
+BEGIN:VEVENT
+UID:tga-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:The Game Awards 2026（TGA 年度游戏大奖）
+LOCATION:美国 洛杉矶 Peacock Theater
+DESCRIPTION:· 12 月 10 日举办，官方公布全球直播观看 2.05 
+ 亿次，同比 +20%，峰值同时在线 570 万+\n· 现场有 The Weekn
+ d 惊喜演出、Lady Gaga 与 Keanu Reeves 露面；公布 BioShock、辛
+ 普森 Hit & Run 等新作\n· 2027 年档期未公布（官方仅确认
+ 今年场次结束）\n\n来源：The Game Awards 官方新闻（2026-12-1
+ 7）\n\nhttps://thegameawards.com/news/205-million-global-livestreams-the-
+ biggest-tga-yet\n\nhttps://thegameawards.com/
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://thegameawards.com/news/205-million-global-livestreams-the-bigge
+ st-tga-yet
 END:VEVENT
 END:VCALENDAR

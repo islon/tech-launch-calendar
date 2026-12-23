@@ -3242,5 +3242,358 @@
       }
     ],
     "source_pending": false
+  },
+  {
+    "id": "mondial-paris-2026",
+    "title": "2026 巴黎国际车展（Mondial de l'Auto）",
+    "category": "auto",
+    "region": "global",
+    "company": "Mondial de l'Auto",
+    "start": "2026-10-12",
+    "end": "2026-10-18",
+    "all_day": true,
+    "status": "ended",
+    "location": "法国 巴黎 凡尔赛门展览中心",
+    "tags": [
+      "已举办",
+      "欧洲最大车展"
+    ],
+    "details": "- 第 91 届，官方公布 6 天共 518,372 名观众、60+ 家整车厂、5,000 张媒体与创作者证\n- 首次向公众开放自动驾驶车辆试乘，5 个展馆 + 每晚激光秀\n- 官方已宣布下一届为 2028 年 10 月（双年展）",
+    "source_note": "Mondial de l'Auto 官网（2026-12-17 数据回顾）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://mondial.paris/",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "OICA 展会页",
+        "url": "https://oica.net/events/mondial-de-lauto-paris-2026/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "nvidia-gtc-berlin-2026",
+    "title": "NVIDIA GTC Berlin 2026",
+    "category": "chip",
+    "region": "global",
+    "company": "NVIDIA",
+    "start": "2026-10-20",
+    "end": "2026-10-22",
+    "all_day": true,
+    "status": "ended",
+    "location": "德国 柏林",
+    "tags": [
+      "已举办",
+      "AI 基础设施"
+    ],
+    "details": "- NVIDIA 官方日程把 GTC Berlin 定在 10 月 20–22 日，面向欧洲开发者与政企客户\n- 主题延续 AI 工厂、开放模型、Physical AI 与高性能计算\n- 与 11 月底华盛顿 GTC、次年 3 月圣何塞 GTC 2027 构成全年三站",
+    "source_note": "NVIDIA GTC 官方日程（2026-10）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.nvidia.com/gtc/session-catalog/sessions/gtc26-s82052/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "github-universe-2026",
+    "title": "GitHub Universe 2026",
+    "category": "internet",
+    "region": "global",
+    "company": "GitHub",
+    "start": "2026-10-28",
+    "end": "2026-10-29",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 旧金山 Fort Mason Center",
+    "tags": [
+      "已举办",
+      "开发者大会"
+    ],
+    "details": "- 官方定档 10 月 28–29 日，两天，Fort Mason Center，线上免费\n- 开幕 keynote 9:00，主推 Copilot 与 agentic 开发（Copilot Fusion 为主要发布）\n- 议题覆盖 MCP 服务器细粒度安全、企业级 AI 度量、Ship & Tell 现场演示",
+    "source_note": "GitHub Blog（2026-08-13 日程公布）+ githubuniverse.com",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched/",
+        "date": "2026-08-13"
+      },
+      {
+        "title": "GitHub Universe 官网",
+        "url": "https://githubuniverse.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "web-summit-2026",
+    "title": "Web Summit 2026（里斯本）",
+    "category": "internet",
+    "region": "global",
+    "company": "Web Summit",
+    "start": "2026-11-09",
+    "end": "2026-11-12",
+    "all_day": true,
+    "status": "ended",
+    "location": "葡萄牙 里斯本 MEO Arena",
+    "tags": [
+      "已举办",
+      "创投"
+    ],
+    "details": "- 第 14 届，官方定档 11 月 9–12 日，MEO Arena，已售罄\n- 官方议程首日开场谈「the age of agents」，Cloudflare CEO Matthew Prince、Replit、MiniMax 等出席\n- 下一届：2027 年 11 月 8–11 日，同场地",
+    "source_note": "Web Summit 官网（2026-11）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://websummit.com/web-summit-2026/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "adobe-max-2026",
+    "title": "Adobe MAX 2026",
+    "category": "gadget",
+    "region": "global",
+    "company": "Adobe",
+    "start": "2026-11-10",
+    "end": "2026-11-12",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 迈阿密海滩会议中心",
+    "tags": [
+      "已举办",
+      "创意工具"
+    ],
+    "details": "- 会期 11 月 10–12 日（11 月 8–9 为会前课），线上 11 月 10–11 日免费\n- 发布 Adobe Creative Agent 扩展到 Creative Cloud / Firefly，并预览 Photoshop、Premiere、After Effects 的本地 MCP 集成\n- 宣布与微软合作推出 Arm 版 Windows 的 Photoshop / Premiere / After Effects / Substance 3D Painter（beta）",
+    "source_note": "Adobe 官方新闻稿（2026-11-10）+ max.adobe.com",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity",
+        "date": "2026-11-10"
+      },
+      {
+        "title": "Adobe MAX 官网 FAQ",
+        "url": "https://max.adobe.com/faq",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "microsoft-ignite-2026",
+    "title": "Microsoft Ignite 2026",
+    "category": "internet",
+    "region": "global",
+    "company": "Microsoft",
+    "start": "2026-11-17",
+    "end": "2026-11-20",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 旧金山 Moscone Center",
+    "tags": [
+      "已举办",
+      "云与 AI"
+    ],
+    "details": "- 11 月 17–20 日，Moscone Center，11 月 16 日为可选会前日；线上 17–19 日\n- Satya Nadella 开幕 keynote 主题「Building the frontier ecosystem」，主线是 agent 时代的 Copilot 与 Azure\n- Book of News 覆盖 Azure、Foundry、GitHub、Copilot、Windows 等条目；下一届 2027 年 11 月 16–19 日",
+    "source_note": "Microsoft Ignite 官网（2026-11）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://ignite.microsoft.com/",
+        "date": ""
+      },
+      {
+        "title": "Microsoft 新闻中心",
+        "url": "https://news.microsoft.com/events/ignite/2026/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "la-auto-show-2026",
+    "title": "2026 洛杉矶车展（LA Auto Show）",
+    "category": "auto",
+    "region": "global",
+    "company": "LA Auto Show",
+    "start": "2026-11-20",
+    "end": "2026-11-29",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 洛杉矶会议中心",
+    "tags": [
+      "已举办",
+      "美国市场"
+    ],
+    "details": "- 公众日 11 月 20–29 日共 10 天，11 月 19 日为 AutoMobility LA 媒体与行业日\n- 官方口径近 24 个品牌参展，含 Tesla、Rivian、Lucid、现代、福特、大众等\n- AutoMobility LA 当天现代做全球首发，福特、大众跟进发布",
+    "source_note": "LA Auto Show 官方新闻稿（2026-10-15 / 11-10）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://laautoshow.com/press_releases/los-angeles-auto-show-brings-the-newest-vehicles-biggest-brands-and-more-ways-to-find-your-drive-in-southern-california/",
+        "date": "2026-10-15"
+      },
+      {
+        "title": "洛杉矶会议中心",
+        "url": "https://www.laconventioncenter.com/events/detail/la-auto-show-2026",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "aws-reinvent-2026",
+    "title": "AWS re:Invent 2026",
+    "category": "internet",
+    "region": "global",
+    "company": "AWS",
+    "start": "2026-11-30",
+    "end": "2026-12-04",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 拉斯维加斯（凯撒论坛 / 威尼斯人等）",
+    "tags": [
+      "已举办",
+      "云计算"
+    ],
+    "details": "- 11 月 30 日–12 月 4 日，第 15 届，官方预期 6 万+ 现场观众、2,200+ 场 session\n- 五场 keynote：开发者（11-30）、CEO Matt Garman（12-01）、数据与 AI（12-02）、合作伙伴（12-02）、技术与创新（12-03）\n- 主发布线：Amazon Ergo、Trainium3SR，以及 agent 治理 / 安全 / 成本控制；re:Invent 2027 定档 11 月 29 日–12 月 3 日",
+    "source_note": "AWS 官方页面 + Amazon 官方新闻（2026-11-13）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://aws.amazon.com/events/reinvent/",
+        "date": ""
+      },
+      {
+        "title": "About Amazon",
+        "url": "https://www.aboutamazon.com/news/aws/what-is-aws-reinvent",
+        "date": "2026-11-13"
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "nvidia-gtc-dc-2026",
+    "title": "NVIDIA GTC Washington, D.C. 2026",
+    "category": "chip",
+    "region": "global",
+    "company": "NVIDIA",
+    "start": "2026-11-30",
+    "end": "2026-12-03",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 华盛顿特区（里根大楼为主会场）",
+    "tags": [
+      "已举办",
+      "AI 工厂"
+    ],
+    "details": "- 11 月 30 日 workshops，12 月 1–3 日 sessions 与展区，多场馆「GTC campus」形式\n- 主题为开放模型、AI 工厂、Physical Super Intelligence 与美国科研\n- 与拉斯维加斯 re:Invent 同期，形成 11 月底美国双会拥挤档期",
+    "source_note": "NVIDIA GTC DC 官方 FAQ（2026）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.nvidia.com/gtc/dc/faq/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "neurips-2026",
+    "title": "NeurIPS 2026（悉尼 / 亚特兰大 / 巴黎三地）",
+    "category": "ai",
+    "region": "global",
+    "company": "NeurIPS Foundation",
+    "start": "2026-12-06",
+    "end": "2026-12-13",
+    "all_day": true,
+    "status": "ended",
+    "location": "澳大利亚 悉尼 ICC（卫星：美国亚特兰大、法国巴黎）",
+    "tags": [
+      "已举办",
+      "顶会",
+      "首次三地"
+    ],
+    "details": "- 史上首次三地举办：悉尼 12 月 6–12 日（主会场），亚特兰大与巴黎 12 月 9–13 日\n- 主会 12 月 8–10 日（悉尼）/ 12 月 9–11 日（亚特兰大、巴黎），workshop 12 月 11–13 日\n- 收到 224 篇入选论文（168 主 track + 51 datasets & benchmarks + 5 position），19 场 tutorial",
+    "source_note": "NeurIPS 官方博客（2026-11-08）+ 伯克利 BAIR（2026-12-04）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://blog.neurips.cc/category/2026-conference/",
+        "date": "2026-11-08"
+      },
+      {
+        "title": "BAIR 现场汇总",
+        "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+        "date": "2026-12-04"
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "blackhat-europe-2026",
+    "title": "Black Hat Europe 2026",
+    "category": "event",
+    "region": "global",
+    "company": "Black Hat",
+    "start": "2026-12-07",
+    "end": "2026-12-10",
+    "all_day": true,
+    "status": "ended",
+    "location": "英国 伦敦 ExCeL",
+    "tags": [
+      "已举办",
+      "安全"
+    ],
+    "details": "- 12 月 7–10 日，ExCeL London：7 日培训，8 日 Summit（含 AI Security Summit），9–10 日 Briefings\n- 四大主题：AI 与自主威胁、网络冲突与实战、系统承压、身份与信任\n- 议题含「用物理动作注入劫持机器狗」、多云凭证窃取链路追踪等",
+    "source_note": "Black Hat 官方新闻稿（2026-10-22 / 10-29）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://blackhat.com/html/press/2026-10-22.html",
+        "date": "2026-10-22"
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "tga-2026",
+    "title": "The Game Awards 2026（TGA 年度游戏大奖）",
+    "category": "event",
+    "region": "global",
+    "company": "The Game Awards",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 洛杉矶 Peacock Theater",
+    "tags": [
+      "已举办",
+      "游戏"
+    ],
+    "details": "- 12 月 10 日举办，官方公布全球直播观看 2.05 亿次，同比 +20%，峰值同时在线 570 万+\n- 现场有 The Weeknd 惊喜演出、Lady Gaga 与 Keanu Reeves 露面；公布 BioShock、辛普森 Hit & Run 等新作\n- 2027 年档期未公布（官方仅确认今年场次结束）",
+    "source_note": "The Game Awards 官方新闻（2026-12-17）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://thegameawards.com/news/205-million-global-livestreams-the-biggest-tga-yet",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "TGA 官网",
+        "url": "https://thegameawards.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   }
 ]

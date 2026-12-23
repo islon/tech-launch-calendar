@@ -106,7 +106,10 @@
   details.how summary::-webkit-details-marker{display:none}
   details.how summary::before{content:"＋ ";color:var(--cyan)}
   details.how[open] summary::before{content:"－ "}
-  details.how ol{margin:12px 0 0;padding-left:20px;color:var(--ink-2);font-size:13px}
+  details.how ol{margin:8px 0 0;padding-left:20px;color:var(--ink-2);font-size:13px}
+  .howh{margin:14px 0 0;font-size:12px;letter-spacing:.04em;color:var(--ink-3)}
+  .howh b{color:var(--ink-2);font-weight:650;font-size:13px}
+  .howh span{font-size:11.5px}
   details.how li{margin:6px 0}
   code{background:rgba(34,211,238,.10);border:1px solid rgba(34,211,238,.18);color:#9beaf7;
     padding:1px 6px;border-radius:5px;font-size:12px;
@@ -218,6 +221,8 @@
     .feed{flex:0 0 68%;scroll-snap-align:start;padding:12px 13px;border-radius:14px}
     .feed .nm{font-size:13px}
     .feed .acts{margin-top:auto}
+    .guides{grid-template-columns:1fr}
+    .guide{padding:12px 13px}
     .btn{padding:6px 9px;font-size:11px;min-height:30px}
 
     /* 筛选：吸顶只留一行「筛选 + 时间」，其余收进抽屉 */
@@ -272,7 +277,7 @@
   .ev .sum{margin-top:2px;font-size:13px;line-height:1.6;color:var(--ink-2)}
   .ev .src a.offi{color:#6ee7b7;border-bottom-color:rgba(110,231,183,.5)}
   /* 手机订阅指引 */
-  .guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+  .guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;align-items:start}
   .guide{border:1px solid var(--line);border-radius:14px;padding:14px 16px 13px;
     background:rgba(255,255,255,.045);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
   .guide h3{margin:0 0 9px;font-size:14.5px;display:flex;align-items:center;gap:7px;font-weight:650}
@@ -336,18 +341,14 @@
         <div class="feeds" id="feeds"></div>
         <button class="more" id="feedsmore" aria-expanded="false" aria-controls="feeds"></button>
         <p class="line" id="t-line"></p>
-        <details class="how">
-          <summary id="t-how">怎么订阅？（飞书 / Google / Apple / Outlook）</summary>
+        <details class="how" id="fold-how">
+          <summary id="t-how">怎么订阅？（iPhone / Android / 飞书 / Google / Apple / Outlook）</summary>
+          <p class="howh"><b id="t-h-mobile">手机上怎么订阅</b> <span id="t-h-mobile-note">iPhone / Android 两条路，设置一次长期自动更新</span></p>
+          <div class="guides" id="guides"></div>
+          <p class="howh" id="t-how-pc">电脑端 / 网页端（飞书 · Google · Apple · Outlook）</p>
           <ol id="t-how-body"></ol>
         </details>
       </div>
-    </details>
-  </section>
-
-  <section class="sec-guides">
-    <details class="fold" id="fold-guides" open>
-      <summary><h2><span id="t-h-mobile">手机上怎么订阅</span> <small id="t-h-mobile-note">iPhone / Android 两条路，设置一次长期自动更新</small></h2></summary>
-      <div class="fold-body"><div class="guides" id="guides"></div></div>
     </details>
   </section>
 
@@ -432,7 +433,8 @@ const T = {
     h_browse:'浏览', browsenote:(n,ts) => `共 ${n} 场 · 更新于 ${ts}`,
     line:'国内网络偶尔会卡（GitHub Pages 的 CDN 抖动）。每张卡片上的「⇄ 镜像」会复制 jsDelivr 的备用地址，适合日历客户端拉取，代价是可能滞后最多 12 小时；页面本身打不开就稍后重试或换网络。',
     h_mobile:'手机上怎么订阅', h_mobile_note:'iPhone / Android 两条路，设置一次长期自动更新',
-    how:'怎么订阅？（飞书 / Google / Apple / Outlook）',
+    how:'怎么订阅？（iPhone / Android / 飞书 / Google / Apple / Outlook）',
+    how_pc:'电脑端 / 网页端（飞书 · Google · Apple · Outlook）',
     how_body:[
       '<b>飞书</b>：日历 → 左下「+ 添加日历」→「订阅日历」→ 粘贴链接 → 添加。',
       '<b>Google 日历</b>：其他日历「+」→「通过网址添加」→ 粘贴 <code>https://</code> 链接。',
@@ -471,7 +473,8 @@ const T = {
     h_browse:'Browse', browsenote:(n,ts) => `${n} events · updated ${ts} (UTC+8)`,
     line:'GitHub Pages can be flaky from mainland China. The “⇄ mirror” button on each card copies a jsDelivr fallback URL — good for calendar clients, but it may lag up to 12 hours. If the page itself fails, retry later or switch networks.',
     h_mobile:'Subscribe on your phone', h_mobile_note:'Two paths for iPhone / Android — set once, updates forever',
-    how:'How to subscribe (Lark / Google / Apple / Outlook)',
+    how:'How to subscribe (iPhone / Android / Lark / Google / Apple / Outlook)',
+    how_pc:'Desktop / web (Lark · Google · Apple · Outlook)',
     how_body:[
       '<b>Lark / Feishu</b>: Calendar → “+ Add calendar” → “Subscribe to calendar” → paste the link.',
       '<b>Google Calendar</b>: Other calendars “+” → “From URL” → paste the <code>https://</code> link.',
@@ -560,9 +563,8 @@ evs.forEach(e => { const k = e.start.slice(0,7); if (!monthKeys.includes(k)) mon
 const thisMonth = today.slice(0,7);
 
 function defaultTime(){
-  if (monthKeys.includes(thisMonth)) return thisMonth;
-  const next = monthKeys.filter(k => k > thisMonth).sort()[0];
-  return next || 'all';
+  // 默认只看未举办：日历站的第一用途是「接下来有什么」，往期留给「已举办」自己翻
+  return 'future';
 }
 
 /* ---------------- 静态文案 ---------------- */
@@ -579,6 +581,7 @@ function applyStatic(){
   document.getElementById('t-browsenote').textContent = L().browsenote(TOTAL, TS);
   document.getElementById('t-how').textContent = L().how;
   document.getElementById('t-how-body').innerHTML = L().how_body.map(x => `<li>${x}</li>`).join('');
+  document.getElementById('t-how-pc').textContent = L().how_pc;
   document.getElementById('t-line').textContent = L().line;
   document.getElementById('t-h-mobile').textContent = L().h_mobile;
   document.getElementById('t-h-mobile-note').textContent = L().h_mobile_note;
@@ -851,14 +854,12 @@ applyAll();
 
 // 手机端默认收起「订阅 / 手机订阅」两块，让时间轴一进页面就在首屏
 const foldSub = document.getElementById('fold-sub');
-const foldGuides = document.getElementById('fold-guides');
 let wasMobile = null;
 function syncFolds(force) {
   const m = innerWidth <= 700;
   if (!force && m === wasMobile) return;
   wasMobile = m;
   foldSub.open = !m;
-  foldGuides.open = !m;
 }
 syncFolds(true);
 addEventListener('resize', () => syncFolds(false));

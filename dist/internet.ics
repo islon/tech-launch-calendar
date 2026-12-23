@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:wuzhen-summit-2026@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:2026 世界互联网大会乌镇峰会（11月2–5日）
@@ -41,7 +41,7 @@ URL:https://www.cac.gov.cn/2026-11/09/c\_1795978603792445.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:chinajoy-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ChinaJoy 2027（中国国际数码互动娱乐展览会）
@@ -60,7 +60,7 @@ URL:https://www.chinajoy.net/
 END:VEVENT
 BEGIN:VEVENT
 UID:gamescom-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270830
 SUMMARY:gamescom 2027 科隆国际游戏展
@@ -81,7 +81,7 @@ URL:https://www.gamescom.global/en/info/opening-times
 END:VEVENT
 BEGIN:VEVENT
 UID:tgs-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270921
 SUMMARY:东京电玩展 2027（TGS 2027）
@@ -100,7 +100,7 @@ URL:https://www.cesa.or.jp/information/info3/001293/2026_3.html
 END:VEVENT
 BEGIN:VEVENT
 UID:wuzhen-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271106
 SUMMARY:2027 世界互联网大会乌镇峰会
@@ -119,7 +119,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:Web Summit 2027 里斯本
@@ -138,7 +138,7 @@ URL:https://websummit.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:tga-2027@tech-launch-calendar
-DTSTAMP:20261223T105121Z
+DTSTAMP:20261223T105542Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:The Game Awards 2027（TGA 年度游戏大奖）
@@ -153,5 +153,85 @@ CATEGORIES:互联网
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:github-universe-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261030
+SUMMARY:GitHub Universe 2026
+LOCATION:美国 旧金山 Fort Mason Center
+DESCRIPTION:· 官方定档 10 月 28–29 日，两天，Fort Mason Center
+ ，线上免费\n· 开幕 keynote 9:00，主推 Copilot 与 agentic 开
+ 发（Copilot Fusion 为主要发布）\n· 议题覆盖 MCP 服务器细
+ 粒度安全、企业级 AI 度量、Ship & Tell 现场演示\n\n来源：
+ GitHub Blog（2026-08-13 日程公布）+ githubuniverse.com\n\nhttps://gi
+ thub.blog/news-insights/company-news/your-guide-to-github-universe-2026-is
+ -here-the-schedule-just-launched/\n\nhttps://githubuniverse.com/
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://github.blog/news-insights/company-news/your-guide-to-github-uni
+ verse-2026-is-here-the-schedule-just-launched/
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261113
+SUMMARY:Web Summit 2026（里斯本）
+LOCATION:葡萄牙 里斯本 MEO Arena
+DESCRIPTION:· 第 14 届，官方定档 11 月 9–12 日，MEO Arena，
+ 已售罄\n· 官方议程首日开场谈「the age of agents」，Cloudfl
+ are CEO Matthew Prince、Replit、MiniMax 等出席\n· 下一届：2027 
+ 年 11 月 8–11 日，同场地\n\n来源：Web Summit 官网（2026-11
+ ）\n\nhttps://websummit.com/web-summit-2026/
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://websummit.com/web-summit-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-ignite-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261121
+SUMMARY:Microsoft Ignite 2026
+LOCATION:美国 旧金山 Moscone Center
+DESCRIPTION:· 11 月 17–20 日，Moscone Center，11 月 16 日为可选
+ 会前日；线上 17–19 日\n· Satya Nadella 开幕 keynote 主题「B
+ uilding the frontier ecosystem」，主线是 agent 时代的 Copilot 与 
+ Azure\n· Book of News 覆盖 Azure、Foundry、GitHub、Copilot、Windows
+  等条目；下一届 2027 年 11 月 16–19 日\n\n来源：Microsoft I
+ gnite 官网（2026-11）\n\nhttps://ignite.microsoft.com/\n\nhttps://news
+ .microsoft.com/events/ignite/2026/
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://ignite.microsoft.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-reinvent-2026@tech-launch-calendar
+DTSTAMP:20261223T105542Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261205
+SUMMARY:AWS re:Invent 2026
+LOCATION:美国 拉斯维加斯（凯撒论坛 / 威尼斯人等）
+DESCRIPTION:· 11 月 30 日–12 月 4 日，第 15 届，官方预期 6 
+ 万+ 现场观众、2\,200+ 场 session\n· 五场 keynote：开发者（1
+ 1-30）、CEO Matt Garman（12-01）、数据与 AI（12-02）、合作伙
+ 伴（12-02）、技术与创新（12-03）\n· 主发布线：Amazon Ergo
+ 、Trainium3SR，以及 agent 治理 / 安全 / 成本控制；re:Invent 2
+ 027 定档 11 月 29 日–12 月 3 日\n\n来源：AWS 官方页面 + Ama
+ zon 官方新闻（2026-11-13）\n\nhttps://aws.amazon.com/events/reinvent
+ /\n\nhttps://www.aboutamazon.com/news/aws/what-is-aws-reinvent
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://aws.amazon.com/events/reinvent/
 END:VEVENT
 END:VCALENDAR
