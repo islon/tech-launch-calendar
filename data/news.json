@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 23:07",
+  "updated_at": "2026-12-24 03:04",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -200,6 +200,30 @@
       "img": "auto-3"
     },
     {
+      "id": "baic-xingtan-5x-ice-1225",
+      "event_id": "baic-xingtan-5x-ice-2026",
+      "category": "auto",
+      "title": "北京越野星钽 5X 燃油版 12 月 25 日上市：2.0T 187kW，方盒子补上燃油版",
+      "title_en": "Beijing Off-Road Xingtan 5X petrol debuts 25 December: 2.0T, 187 kW",
+      "lead": "北京越野宣布星钽 5X 燃油版 12 月 25 日上市，搭载 2.0T 发动机、最大功率 187kW，燃油/插混/纯电三条动力路线就此集齐。",
+      "lead_en": "Beijing Off-Road has confirmed the Xingtan 5X petrol version for 25 December, powered by a 2.0T engine making 187 kW, completing petrol, PHEV and EV line-ups.",
+      "points": [
+        "官方口径 12 月 25 日上市，2.0T 最大功率 187kW；燃油版换装直瀑式格栅与纯电/插混版区分（2026-12-19 汽车之家、12-20 易车报道，均称来自北京越野官方）",
+        "参考 11 月 12 日已上市的纯电/插混版 7 款车型，指导价 12.99–17.49 万元、限时焕新价 12.69–17.19 万元，燃油版价格尚未公布",
+        "车身 4865/2000/1910mm、轴距 2875mm，离地间隙 228mm、涉水 600mm、可选 1.6 吨拖挂，四驱版带能量中锁与后桥差速锁"
+      ],
+      "points_en": [
+        "Official date 25 December, 2.0T engine rated 187 kW; the petrol car swaps in a vertical-slat grille to differentiate it from the EV and PHEV (Auto Home 19 Dec, Yiche 20 Dec, both citing Beijing Off-Road)",
+        "Reference: the EV and PHEV versions launched 12 November with seven trims at 129,900–174,900 yuan (limited-time 126,900–171,900); petrol pricing is still unannounced",
+        "Body 4,865/2,000/1,910 mm, wheelbase 2,875 mm, 228 mm ground clearance, 600 mm wading depth, optional 1.6 t towing, locking rear diff on 4WD"
+      ],
+      "source": "凤凰网科技（IT之家）",
+      "source_kind": "media",
+      "url": "https://tech.ifeng.com/c/8yz3yep3JH7",
+      "published_at": "2026-12-19T15:30+08:00",
+      "img": "auto-5"
+    },
+    {
       "id": "ces-2027-60th",
       "event_id": "ces-2027-media-days",
       "category": "event",
@@ -248,28 +272,28 @@
       "img": "event-3"
     },
     {
-      "id": "omdia-2027-smartphone",
-      "event_id": null,
-      "category": "chip",
-      "title": "Omdia：2027 全球手机出货将跌破 10 亿台，2013 年来首次",
-      "title_en": "Omdia: 2027 smartphone shipments to fall below 1bn, first since 2013",
-      "lead": "内存涨价正在改写整机价格体系：Omdia 预计 2027 年出货 9.825 亿台（−8.4%），2026 年平均售价涨 27.5% 至 596 美元。",
-      "lead_en": "Memory prices are rewriting device economics: Omdia expects 982.5m units in 2027 (−8.4%), with 2026 ASP up 27.5% to $596.",
+      "id": "chery-arrizo7-launch-1228",
+      "event_id": "chery-arrizo7-2026",
+      "category": "auto",
+      "title": "奇瑞全新艾瑞泽 7 定档 12 月 28 日：8.39 万元起预售，A+ 级家轿复活",
+      "title_en": "Chery revives the Arrizo 7: launch on 28 December from 83,900 yuan",
+      "lead": "奇瑞官方确认全新艾瑞泽 7 于 12 月 28 日上市，广州车展开启预售的两款燃油版为 8.39 万与 9.29 万元，定位介于艾瑞泽 5 与艾瑞泽 8 之间。",
+      "lead_en": "Chery has confirmed the new Arrizo 7 for 28 December; the two petrol trims presold at Auto Guangzhou start at 83,900 and 92,900 yuan, slotting between the Arrizo 5 and Arrizo 8.",
       "points": [
-        "2027 年 ASP 预计 636 美元（+6.7%）；低于 200 美元的机型份额从 40.6% 降至 25.1%",
-        "4GB+64GB 内存成本已超 80 美元，入门机被迫涨价或减配",
-        "对发布会的直接影响：中低端新机可能缩配置、推迟档期"
+        "奇瑞官方 12 月 17 日确认上市日期，预售 1.5T 尊贵型 8.39 万元、旗舰型 9.29 万元，77 元下订享 2 年 4 次保养、3000 元置换补贴、终身质保等权益",
+        "车身 4739/1850/1491mm、轴距 2770mm，15.6 英寸 2.5K 中控屏 + 高通 8155，入门即配全景影像与双电动座椅；1.5T 115kW/235N·m，WLTC 6.2L/100km",
+        "另有 C-DM 插混版（1.5L + DHT，亏电综合油耗 0.65L、综合续航超 1700km），插混价格待上市公布"
       ],
       "points_en": [
-        "2027 ASP forecast at $636 (+6.7%); sub-$200 share falls from 40.6% to 25.1%",
-        "4 GB + 64 GB memory now costs over $80, forcing entry phones to raise prices or cut specs",
-        "Implication for launches: budget models may ship with fewer specs or slip dates"
+        "Chery confirmed the date on 17 December; presale prices 83,900 / 92,900 yuan with a 77-yuan deposit unlocking four services in two years, a 3,000-yuan trade-in subsidy and lifetime warranty",
+        "4,739/1,850/1,491 mm, 2,770 mm wheelbase, 15.6-inch 2.5K screen with Snapdragon 8155, panoramic camera and powered front seats standard; 1.5T 115 kW/235 Nm, 6.2 L/100km WLTC",
+        "A C-DM PHEV variant (1.5L + DHT, 0.65 L/100km combined, 1,700 km+ range) follows, with pricing still to come"
       ],
-      "source": "Omdia（新浪财经）",
+      "source": "PChome 科技",
       "source_kind": "media",
-      "url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkemqfn6489063.shtml",
-      "published_at": "2026-12-17T10:00+08:00",
-      "img": "chip-2"
+      "url": "https://www.pchome.tech/article/news/chery-arrizo-7-presale-launch",
+      "published_at": "2026-12-17T16:30+08:00",
+      "img": "auto-2"
     },
     {
       "id": "honor-power3-reserve",
