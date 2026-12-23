@@ -59,7 +59,7 @@ jobs:
           cp index.html _site/
           cp -r dist _site/
           cp -r assets _site/
-          mkdir -p _site/data && cp data/events.csv _site/data/
+          mkdir -p _site/data && cp data/events.csv data/news.json _site/data/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
