@@ -564,6 +564,67 @@
     "region": "cn"
   },
   {
+    "id": "apple-earnings-q1fy27",
+    "title": "苹果 FY2027 第一财季财报（iPhone 19 首季销量）",
+    "category": "phone",
+    "company": "苹果",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "线上电话会",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 1 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 苹果财年 Q1 覆盖 10–12 月，是 iPhone 新机首个完整季度，通常在 1 月底公布\n\n## 关注点\n- 大中华区营收、iPhone 均价与服务收入",
+    "source_note": "官方未公布 2027 年财报日；往年 1 月底",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "starship-2027-window",
+    "title": "SpaceX 星舰 2027 试飞窗口（不定期）",
+    "category": "event",
+    "company": "SpaceX",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "美国得州 Starbase",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定",
+      "不定期"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 1 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 星舰试飞没有固定日期，一年内会有多次窗口，本条仅作年度占位提醒\n\n## 关注点\n- 轨道级入轨、在轨加注、V3 版本首飞\n- 每次试飞都是当天最大的科技热点",
+    "source_note": "无固定档期，随试飞许可与测试进度推进；本条为年度占位",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "tesla-earnings-q4-2026",
+    "title": "特斯拉 2026 年第四季度财报",
+    "category": "auto",
+    "company": "特斯拉",
+    "start": "2027-01-01",
+    "end": "2027-01-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "线上电话会",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 1 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 特斯拉通常在 1 月下旬公布 Q4 与全年数据\n\n## 关注点\n- 交付量与毛利率、FSD/Robotaxi 进展、廉价车型计划",
+    "source_note": "官方未公布财报日；往年 1 月下旬",
+    "sources": [],
+    "source_pending": true
+  },
+  {
     "id": "ces-2027-media-days",
     "title": "CES 2027 Media Days（AMD / LG / 起亚 / 海信等记者会）",
     "category": "event",
@@ -766,6 +827,46 @@
     "region": "cn"
   },
   {
+    "id": "aaai-2027",
+    "title": "AAAI 2027（国际人工智能促进协会年会）",
+    "category": "ai",
+    "company": "AAAI",
+    "start": "2027-02-01",
+    "end": "2027-02-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年北美轮办）",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 2 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- AAAI 是历史最久的 AI 综合会议，往年 2 月举办\n\n## 关注点\n- 传统 AI 与 LLM 融合、评测基准",
+    "source_note": "官方未公布 2027 年档期；AAAI 往年 2 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "nvidia-earnings-q4fy27",
+    "title": "英伟达 FY2027 第四财季财报",
+    "category": "chip",
+    "company": "英伟达",
+    "start": "2027-02-01",
+    "end": "2027-02-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "线上电话会",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 2 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 英伟达财年 Q4 覆盖 11 月–1 月，通常在 2 月下旬公布，是 AI 算力需求的季度体检\n\n## 关注点\n- 数据中心收入与 Blackwell/Rubin 出货节奏\n- 对华销售限制的影响口径",
+    "source_note": "官方未公布 2027 年财报日；往年 2 月下旬",
+    "sources": [],
+    "source_pending": true
+  },
+  {
     "id": "isscc-2027",
     "title": "ISSCC 2027 国际固态电路会议",
     "category": "chip",
@@ -808,6 +909,74 @@
     ],
     "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：Galaxy S 系列近年在 1 月下旬–2 月下旬发布。\n\n- 预期看点：S27 系列的影像与 AI 功能、Exynos 与骁龙的地区分配\n- 对做内容的意义：安卓旗舰年度基准线，国产旗舰的对比标尺",
     "source_note": "官方未定档；三星往年 Galaxy Unpacked 集中在 1–2 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "cp-plus-2027",
+    "title": "CP+ 2027 横滨相机与影像展",
+    "category": "gadget",
+    "company": "CIPA",
+    "start": "2027-02-25",
+    "end": "2027-02-28",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "日本横滨 Pacifico 会展中心",
+    "region": "global",
+    "tags": [],
+    "details": "**官方已公布**：2027 年 2 月 25–28 日在横滨 Pacifico 举办，138 家厂商、超 1000 个展位，为 CP+ 史上最大规模；恰逢摄影术诞生 200 周年，设古典工艺体验与经典相机展。\n\n## 关注点\n- 佳能、索尼、尼康、富士的新机身与镜头\n- 影像旗舰手机的传感器供应链动向",
+    "source_note": "CIPA 官方新闻稿（2026-12-07）",
+    "sources": [
+      {
+        "title": "CIPA 官方新闻稿 · CP+2027 举办概要",
+        "url": "https://prtimes.jp/main/html/rd/p/000000042.000086300.html",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "CP+ 官网",
+        "url": "https://www.cpplus.jp/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "apple-spring-2027",
+    "title": "Apple 春季发布会 2027（iPad / Mac 线）",
+    "category": "gadget",
+    "company": "苹果",
+    "start": "2027-03-01",
+    "end": "2027-03-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "线上（Apple Park 录播）",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 3 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 苹果春季场历来是 iPad / Mac / 配件的中量级更新，不走 iPhone 主线\n- 关注 M 系列芯片迭代、iPad 产品线重整、以及是否有低价 MacBook",
+    "source_note": "官方未公布 2027 年档期；苹果春季发布会往年 3 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "byd-earnings-2026-annual",
+    "title": "比亚迪 2026 年年度财报",
+    "category": "auto",
+    "company": "比亚迪",
+    "start": "2027-03-01",
+    "end": "2027-03-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "线上电话会",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 3 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 比亚迪通常在 3 月公布年报\n\n## 关注点\n- 单车利润、海外销量占比、智驾投入",
+    "source_note": "官方未公布财报日；往年 3 月",
     "sources": [],
     "source_pending": true
   },
@@ -856,6 +1025,46 @@
       }
     ],
     "source_pending": false
+  },
+  {
+    "id": "oppo-findx-spring-2027",
+    "title": "OPPO Find X 系列春季旗舰发布会（2027）",
+    "category": "phone",
+    "company": "OPPO",
+    "start": "2027-03-01",
+    "end": "2027-03-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年深圳）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 3 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- Find X 系列固定在春季发布，哈苏影像与天玑旗舰平台\n\n## 关注点\n- 折叠与直板双线节奏\n- 与 ColorOS 大版本同台",
+    "source_note": "官方未公布 2027 年档期；Find X 系列往年 3–4 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "xiaomi-earnings-q4-2026",
+    "title": "小米 2026 年第四季度及全年财报",
+    "category": "phone",
+    "company": "小米",
+    "start": "2027-03-01",
+    "end": "2027-03-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "线上电话会",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 3 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 小米通常在 3 月公布 Q4 与年报，是「手机+汽车+IoT」三线同看的一份财报\n\n## 关注点\n- 汽车业务毛利率与交付指引、手机高端化 ASP",
+    "source_note": "官方未公布财报日；往年 3 月",
+    "sources": [],
+    "source_pending": true
   },
   {
     "id": "gtc-2027",
@@ -910,6 +1119,66 @@
     "source_pending": false
   },
   {
+    "id": "digital-china-summit-2027",
+    "title": "数字中国建设峰会 2027（福州）",
+    "category": "event",
+    "company": "国家网信办等",
+    "start": "2027-04-01",
+    "end": "2027-04-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "福建福州（待定）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 国家级数字化政策峰会，往年 4–5 月在福州举办\n\n## 关注点\n- 数据要素、算力网络、政务 AI 的政策口径\n- 央企与地方的数字经济签约",
+    "source_note": "官方未公布 2027 年档期",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "huawei-pura-spring-2027",
+    "title": "华为 Pura 系列春季影像旗舰发布会（2027）",
+    "category": "phone",
+    "company": "华为",
+    "start": "2027-04-01",
+    "end": "2027-04-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年上海/深圳）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- Pura（原 P 系列）固定在春季发布，主打影像\n\n## 关注点\n- 影像硬件堆料与国产传感器\n- 与 Mate 的差异化定价",
+    "source_note": "官方未公布 2027 年档期；Pura 系列往年 3–5 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "iclr-2027",
+    "title": "ICLR 2027（国际学习表征会议）",
+    "category": "ai",
+    "company": "ICLR",
+    "start": "2027-04-01",
+    "end": "2027-04-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年新加坡/维也纳等）",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 深度学习表征学习第一会，OpenReview 公开评审，论文讨论热度高\n\n## 关注点\n- 大模型训练与推理效率、Agent、世界模型\n- 中国团队录用情况",
+    "source_note": "官方未公布 2027 年档期；ICLR 往年 4–5 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
     "id": "mediatek-mddc-2027",
     "title": "MediaTek 天玑开发者大会（MDDC 2027）",
     "category": "chip",
@@ -946,6 +1215,26 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- QCon 每年在北京、上海等多站举办，北京站往年 4 月\n- 架构演进、AI 工程化、大模型落地实践",
     "source_note": "官方未公布 2027 日程",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "vivo-x-spring-2027",
+    "title": "vivo X 系列影像旗舰春季发布会（2027）",
+    "category": "phone",
+    "company": "vivo",
+    "start": "2027-04-01",
+    "end": "2027-04-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年深圳/上海）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- vivo X 系列固定在春季发布，影像（蔡司联名）与蓝心大模型是主线\n\n## 关注点\n- 长焦与计算摄影的代际提升\n- 天玑/骁龙双平台策略",
+    "source_note": "官方未公布 2027 年档期；X 系列往年 3–5 月",
     "sources": [],
     "source_pending": true
   },
@@ -1052,6 +1341,26 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 5 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 双年展，2025 年在深圳举办，2027 年应回归，是国内电池产业链最大展\n- 固态电池进展、快充与热管理、储能",
     "source_note": "官方未公布 2027 日程；CIBF 双年展、往年 5 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "huawei-summer-2027",
+    "title": "华为夏季全场景新品发布会（2027）",
+    "category": "gadget",
+    "company": "华为",
+    "start": "2027-05-01",
+    "end": "2027-05-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年深圳/上海）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 5 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 华为在 5 月前后办全场景场，主角是笔记本、平板、穿戴、智慧屏\n- 关注鸿蒙 PC 进展、麒麟芯片下放到中端设备",
+    "source_note": "官方未公布 2027 年档期；华为夏季全场景场往年 5 月",
     "sources": [],
     "source_pending": true
   },
@@ -1211,6 +1520,25 @@
     "source_pending": false
   },
   {
+    "id": "ecom-618-2027",
+    "title": "618 年中大促（数码价格战窗口）",
+    "category": "gadget",
+    "company": "京东 / 天猫 / 抖音电商等",
+    "start": "2027-06-01",
+    "end": "2027-06-18",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "线上",
+    "region": "cn",
+    "tags": [
+      "电商节点"
+    ],
+    "details": "各大平台的年度固定大促周期，2027 年落在 6 月 1–18 日（预售通常 5 月下旬开启）。\n\n## 关注点\n- 手机、笔电、显卡、耳机的历史低价对比\n- 国补/以旧换新政策与大促叠加后的真实到手价\n\n> 平台玩法每年调整，具体时间以当年官方公告为准。",
+    "source_note": "平台年度固定大促周期（6/1–6/18），具体玩法每年调整",
+    "sources": [],
+    "source_pending": true
+  },
+  {
     "id": "openvela-salon-2027",
     "title": "openvela 城市沙龙 2027（全年多城巡回）",
     "category": "event",
@@ -1305,6 +1633,77 @@
     "source_pending": false
   },
   {
+    "id": "cvpr-2027",
+    "title": "CVPR 2027（IEEE/CVF 计算机视觉与模式识别会议）",
+    "category": "ai",
+    "company": "IEEE / CVF",
+    "start": "2027-06-20",
+    "end": "2027-06-24",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "美国西雅图",
+    "region": "global",
+    "tags": [],
+    "details": "**官方已公布**：2027 年 6 月 20–24 日在美国西雅图举办（CVF 官网列为 6 月 20–24 日，IEEE 页面含 workshop 至 26 日）。CVPR 是计算机视觉第一大会，2026 年在丹佛举办，参会超过一万人。\n\n## 关注点\n- 最佳论文与具身智能、多模态、3D 生成方向\n- 中国团队与企业研究院的录用数量",
+    "source_note": "CVF 官网 Upcoming Conferences（2026-12-03）",
+    "sources": [
+      {
+        "title": "The Computer Vision Foundation · 会议日程",
+        "url": "https://www.thecvf.com/?cat=2",
+        "date": "2026-12-03"
+      },
+      {
+        "title": "IEEE Computer Society · CVPR 2027 Call for Submissions",
+        "url": "https://www.computer.org/conferences/cfp-ieee-cvpr-2027",
+        "date": "2026-10-02"
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "mwc-shanghai-2027",
+    "title": "MWC27 上海（世界移动通信大会·上海）",
+    "category": "event",
+    "company": "GSMA",
+    "start": "2027-06-23",
+    "end": "2027-06-25",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "上海新国际博览中心（SNIEC）",
+    "region": "cn",
+    "tags": [],
+    "details": "**官方已公布**：2027 年 6 月 23–25 日在上海新国际博览中心举办。2027 年主打「AI 原生连接」，覆盖连接、云、边缘计算、智能终端、算力与数据安全。\n\n## 关注点\n- 国内厂商（华为、荣耀、小米、vivo、OPPO、中兴）的 6G 与端侧 AI 展示\n- 相比巴塞罗那场，上海场更偏中国市场落地与商用",
+    "source_note": "GSMA 官网活动页 / MWC 上海官网（2027 档期）",
+    "sources": [
+      {
+        "title": "GSMA 官网 · MWC27 Shanghai 23-25 June 2027",
+        "url": "https://www.gsm.org",
+        "date": "2026-12-23"
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "acl-2027",
+    "title": "ACL 2027（国际计算语言学大会）",
+    "category": "ai",
+    "company": "ACL",
+    "start": "2027-07-01",
+    "end": "2027-07-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年亚洲/欧洲轮办）",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 7 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 自然语言处理第一会，往年 7 月举办\n\n## 关注点\n- 多语言、长上下文、评测与幻觉治理",
+    "source_note": "官方未公布 2027 年档期；ACL 往年 7 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
     "id": "chinajoy-2027",
     "title": "ChinaJoy 2027（中国国际数码互动娱乐展览会）",
     "category": "internet",
@@ -1321,6 +1720,26 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 7 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 7 月底–8 月初在上海举办，国内游戏与数字娱乐最大展\n- 游戏版号与新游、硬件外设、二次元 IP",
     "source_note": "官方未公布 2027 日程；ChinaJoy 往年 7–8 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "icml-2027",
+    "title": "ICML 2027（国际机器学习大会）",
+    "category": "ai",
+    "company": "ICML",
+    "start": "2027-07-01",
+    "end": "2027-07-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年北美/欧洲轮办）",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 7 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 机器学习三大顶会之一，往年 7 月举办\n\n## 关注点\n- 基础模型理论、对齐与安全\n- 工业界论文与开源模型联动",
+    "source_note": "官方未公布 2027 年档期；ICML 往年 7 月",
     "sources": [],
     "source_pending": true
   },
@@ -1524,6 +1943,29 @@
     "source_pending": false
   },
   {
+    "id": "gamescom-2027",
+    "title": "gamescom 2027 科隆国际游戏展",
+    "category": "internet",
+    "company": "Koelnmesse / game",
+    "start": "2027-08-25",
+    "end": "2027-08-29",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "德国科隆国际展览中心",
+    "region": "global",
+    "tags": [],
+    "details": "**官方已公布**：2027 年 8 月 25–29 日在科隆举办，8 月 23–24 日为开发者会议 gamescom dev，8 月 24 日晚 Opening Night Live（首次移师 LANXESS arena，现场容量从此前约 5000 人扩到 1 万人以上），8 月 25 日为商务与媒体日，26 日起对公众开放。\n\n## 关注点\n- ONL 开场的全球首曝与发售日公布\n- 硬件厂商（掌机、显卡、外设）在展会期间的降价与新品",
+    "source_note": "gamescom 官网 Opening times 页（2027 档期）",
+    "sources": [
+      {
+        "title": "gamescom 官网 · 开放时间（含 2027 档期）",
+        "url": "https://www.gamescom.global/en/info/opening-times",
+        "date": "2026-12-23"
+      }
+    ],
+    "source_pending": false
+  },
+  {
     "id": "chengdu-auto-show-2027",
     "title": "成都国际车展 2027",
     "category": "auto",
@@ -1540,6 +1982,66 @@
     ],
     "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：成都车展往年 8 月末开幕，卖车属性强于发布属性。\n\n- 预期看点：西南市场新车、终端优惠力度\n- 对做内容的意义：更适合做「降价 / 终端行情」类内容，而不是首发",
     "source_note": "官方未公布 2027 展期；往年 8 月末",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "cioe-2027",
+    "title": "中国国际光电博览会（CIOE 2027·深圳）",
+    "category": "chip",
+    "company": "CIOE",
+    "start": "2027-09-01",
+    "end": "2027-09-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "深圳国际会展中心",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 9 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 全球规模最大的光电展，往年 9 月在深圳举办\n\n## 关注点\n- 光模块与 800G/1.6T、硅光与 CPO\n- 光学镜头与影像供应链",
+    "source_note": "官方未公布 2027 年档期；CIOE 往年 9 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "huawei-connect-2027",
+    "title": "华为全联接大会 2027（HUAWEI CONNECT）",
+    "category": "event",
+    "company": "华为",
+    "start": "2027-09-01",
+    "end": "2027-09-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年上海）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 9 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 华为面向政企与开发者的年度大会，往年 9 月在上海举办\n\n## 关注点\n- 昇腾算力与行业大模型方案\n- 与 HDC（开发者）分工：这场偏 B 端与产业",
+    "source_note": "官方未公布 2027 年档期；HC 往年 9 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "huawei-mate-autumn-2027",
+    "title": "华为 Mate 系列秋季旗舰发布会（2027）",
+    "category": "phone",
+    "company": "华为",
+    "start": "2027-09-01",
+    "end": "2027-09-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年深圳/上海）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 9 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 华为每年 9–11 月发布 Mate 系列，是全年关注度最高的国产旗舰场\n- 2026 年 Mate 90 系列在该窗口发布\n\n## 关注点\n- 新一代麒麟芯片与制程信息\n- 影像（红枫/XD Fusion）与鸿蒙新版本同台",
+    "source_note": "官方未公布 2027 年档期；Mate 系列往年 9–11 月",
     "sources": [],
     "source_pending": true
   },
@@ -1580,6 +2082,46 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 9 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- QECon 秋季场，往年 9 月\n- 效能平台建设、AI 编码在团队中的真实收益",
     "source_note": "官方未公布 2027 日程；QECon 往年 5 月与 9 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "smart-china-expo-2027",
+    "title": "中国国际智能产业博览会（智博会 2027·重庆）",
+    "category": "event",
+    "company": "重庆市政府等",
+    "start": "2027-09-01",
+    "end": "2027-09-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "重庆（待定）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 9 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 8–9 月在重庆举办，偏智能制造与智能网联汽车\n\n## 关注点\n- 智能网联汽车与工业 AI 落地项目",
+    "source_note": "官方未公布 2027 年档期",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "xiaomi-flagship-autumn-2027",
+    "title": "小米数字系列秋季旗舰发布会（2027）",
+    "category": "phone",
+    "company": "小米",
+    "start": "2027-09-01",
+    "end": "2027-09-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年北京）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 9 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 小米数字系列（2026 年为小米 18）固定在 9–10 月与高通新平台同步\n\n## 关注点\n- 骁龙新平台首发、澎湃 OS 大版本\n- 与小米汽车的车机协同演示",
+    "source_note": "官方未公布 2027 年档期；数字系列往年 9–10 月",
     "sources": [],
     "source_pending": true
   },
@@ -1658,6 +2200,29 @@
         "title": "IAA Mobility 官网",
         "url": "https://www.iaa-mobility.com/",
         "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "tgs-2027",
+    "title": "东京电玩展 2027（TGS 2027）",
+    "category": "internet",
+    "company": "CESA",
+    "start": "2027-09-16",
+    "end": "2027-09-20",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "日本千叶幕张展览馆",
+    "region": "global",
+    "tags": [],
+    "details": "**官方已公布**：2027 年 9 月 16–20 日共 5 天，9 月 16–17 日为商务日，18–20 日对公众开放，场馆仍为幕张展览馆。\n\n## 关注点\n- 日系大厂（任天堂、索尼、卡普空、万代）新作与试玩\n- 2026 年因台风 25 号取消了最后一天，2027 年恢复 5 天全档期",
+    "source_note": "CESA 官方公告（2026-09-20）",
+    "sources": [
+      {
+        "title": "CESA 官方 · 东京电玩展 2027 举办概要",
+        "url": "https://www.cesa.or.jp/information/info3/001293/2026_3.html",
+        "date": "2026-09-20"
       }
     ],
     "source_pending": false
@@ -1789,6 +2354,26 @@
     "source_pending": true
   },
   {
+    "id": "honor-magic-autumn-2027",
+    "title": "荣耀 Magic 系列秋季旗舰发布会（2027）",
+    "category": "phone",
+    "company": "荣耀",
+    "start": "2027-10-01",
+    "end": "2027-10-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（往年深圳/北京）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 10 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 荣耀 Magic 系列固定在 10–11 月发布，主打影像与 AI\n\n## 关注点\n- 与 ARRI 等影像厂牌的联名进展\n- 端侧智能体功能",
+    "source_note": "官方未公布 2027 年档期；Magic 系列往年 10–11 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
     "id": "kanxue-sdc-2027",
     "title": "看雪安全开发者峰会（SDC 2027）",
     "category": "event",
@@ -1845,6 +2430,48 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 10 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 10 月举办，产品经理群体的年度大会\n- AI 产品方法论、需求与增长",
     "source_note": "官方未公布 2027 日程",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "iccv-2027",
+    "title": "ICCV 2027（国际计算机视觉大会·香港）",
+    "category": "ai",
+    "company": "IEEE / CVF",
+    "start": "2027-10-02",
+    "end": "2027-10-08",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "中国香港",
+    "region": "global",
+    "tags": [],
+    "details": "**官方已公布**：2027 年 10 月 2–8 日在中国香港举办。ICCV 为双年会议（奇数年），与 CVPR、ECCV 并称视觉三大顶会。\n\n## 关注点\n- 这是三大视觉顶会里少见的落地中国场次，线下参与与报道门槛低\n- 视频生成、世界模型的最新进展",
+    "source_note": "CVF 官网 Upcoming Conferences（2026-12-03）",
+    "sources": [
+      {
+        "title": "The Computer Vision Foundation · 会议日程",
+        "url": "https://www.thecvf.com/?cat=2",
+        "date": "2026-12-03"
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "ecom-double11-2027",
+    "title": "双 11 大促（数码价格战窗口）",
+    "category": "gadget",
+    "company": "天猫 / 京东 / 抖音电商等",
+    "start": "2027-10-20",
+    "end": "2027-11-11",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "线上",
+    "region": "cn",
+    "tags": [
+      "电商节点"
+    ],
+    "details": "年度最大促销周期，2027 年按惯例 10 月 20 日前后开启预售、11 月 11 日收尾。\n\n## 关注点\n- 旗舰机的年度最低价与清库存节奏\n- 换代窗口：哪些机型在大促后立刻被新品取代\n\n> 平台玩法每年调整，具体时间以当年官方公告为准。",
+    "source_note": "平台年度固定大促周期（10 月下旬–11/11），具体玩法每年调整",
     "sources": [],
     "source_pending": true
   },
@@ -2056,6 +2683,46 @@
     "source_pending": true
   },
   {
+    "id": "world-5g-conf-2027",
+    "title": "世界 5G 大会 2027",
+    "category": "event",
+    "company": "国家发改委 / 工信部等",
+    "start": "2027-11-01",
+    "end": "2027-11-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（城市轮办）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 11–12 月在城市间轮办，近年议题已扩展到 5G-A 与 6G\n\n## 关注点\n- 5G-A 商用进展、6G 标准时间表",
+    "source_note": "官方未公布 2027 年档期",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "world-display-conf-2027",
+    "title": "世界显示产业大会 2027",
+    "category": "chip",
+    "company": "工信部 / 地方政府",
+    "start": "2027-11-01",
+    "end": "2027-11-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "待定（成都/合肥轮办）",
+    "region": "cn",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 显示面板产业的年度国家级会议，往年 11–12 月\n\n## 关注点\n- 国产 OLED、Micro LED、印刷显示进展\n- 面板价格与产能格局",
+    "source_note": "官方未公布 2027 年档期",
+    "sources": [],
+    "source_pending": true
+  },
+  {
     "id": "xiaomi-dev-conf-2027",
     "title": "小米开发者大会（MIDC 2027）",
     "category": "event",
@@ -2094,6 +2761,29 @@
     "source_note": "官方未公布 2027 日程；往年 11 月上旬",
     "sources": [],
     "source_pending": true
+  },
+  {
+    "id": "ciie-2027",
+    "title": "第十届中国国际进口博览会（CIIE 2027）",
+    "category": "event",
+    "company": "商务部 / 上海市政府",
+    "start": "2027-11-05",
+    "end": "2027-11-10",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "国家会展中心（上海）",
+    "region": "cn",
+    "tags": [],
+    "details": "**官方已公布**：第十届进博会定于 2027 年 11 月 5–10 日在国家会展中心（上海）举办，第九届（2026）展览面积首次突破 44 万平方米。\n\n## 关注点\n- 汽车与智能出行展区的新车全球首发\n- 消费电子、半导体设备的中国首秀\n- 虹桥国际经济论坛的政策表述",
+    "source_note": "进博会官网（2026-07-28 招展启动稿明写第十届档期）",
+    "sources": [
+      {
+        "title": "进博会官网 · 第十届进博会招展启动",
+        "url": "https://www.ciie.org/zbh/bqgffb/20260728/63288.html",
+        "date": "2026-07-28"
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "web-summit-2027",
@@ -2258,6 +2948,26 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 12 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 12 月举办，国内体验设计领域规模最大的会议\n- AI 与设计工作流、多端体验一致性",
     "source_note": "官方未公布 2027 日程；IXDC 往年 12 月",
+    "sources": [],
+    "source_pending": true
+  },
+  {
+    "id": "tga-2027",
+    "title": "The Game Awards 2027（TGA 年度游戏大奖）",
+    "category": "internet",
+    "company": "TGA",
+    "start": "2027-12-01",
+    "end": "2027-12-01",
+    "all_day": true,
+    "status": "unconfirmed",
+    "location": "美国洛杉矶（待定）",
+    "region": "global",
+    "tags": [
+      "预估",
+      "月份待定"
+    ],
+    "details": "**具体日期尚未公布**，按往年档期在 2027 年 12 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 每年 12 月中举办的游戏年度颁奖，全球观看量最大的游戏活动之一\n\n## 关注点\n- 年度游戏归属与各奖项争议\n- 现场全球首曝预告",
+    "source_note": "官方未公布 2027 年档期；TGA 往年 12 月中",
     "sources": [],
     "source_pending": true
   },

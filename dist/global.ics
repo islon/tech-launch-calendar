@@ -20,8 +20,63 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:apple-earnings-q1fy27@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:苹果 FY2027 第一财季财报（iPhone 19 首季销量）
+LOCATION:线上电话会
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 1 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 苹果财年 Q1 覆盖 10–12 月
+ ，是 iPhone 新机首个完整季度，通常在 1 月底公布\n关注
+ 点\n· 大中华区营收、iPhone 均价与服务收入\n\n来源：官
+ 方未公布 2027 年财报日；往年 1 月底
+CATEGORIES:手机 / 终端
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:starship-2027-window@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:SpaceX 星舰 2027 试飞窗口（不定期）
+LOCATION:美国得州 Starbase
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 1 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 星舰试飞没有固定日期，
+ 一年内会有多次窗口，本条仅作年度占位提醒\n关注点\n
+ · 轨道级入轨、在轨加注、V3 版本首飞\n· 每次试飞都是
+ 当天最大的科技热点\n\n来源：无固定档期，随试飞许可
+ 与测试进度推进；本条为年度占位
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tesla-earnings-q4-2026@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:特斯拉 2026 年第四季度财报
+LOCATION:线上电话会
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 1 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 特斯拉通常在 1 月下旬公
+ 布 Q4 与全年数据\n关注点\n· 交付量与毛利率、FSD/Robotaxi
+  进展、廉价车型计划\n\n来源：官方未公布财报日；往年
+  1 月下旬
+CATEGORIES:汽车
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:ces-2027-media-days@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:CES 2027 Media Days（AMD / LG / 起亚 / 海信等记者会）
@@ -44,7 +99,7 @@ URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung-first-look-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;TZID=Asia/Shanghai:20270105T110000
 DTEND;TZID=Asia/Shanghai:20270105T120000
 SUMMARY:三星 The First Look（CES 2027 展前发布会）
@@ -65,7 +120,7 @@ URL:https://news.samsung.com/za/samsung-electronics-to-unveil-wide-range-of
 END:VEVENT
 BEGIN:VEVENT
 UID:moto-razr-x-ces-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:摩托罗拉 razr X 阔折叠发布（CES 2027）
@@ -88,7 +143,7 @@ URL:https://technode.com/2026/12/16/motorola-announces-wide-format-razr-x-f
 END:VEVENT
 BEGIN:VEVENT
 UID:lenovo-tech-world-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:联想 Tech World @ CES 2027（混合式 AI 大会）
@@ -109,7 +164,7 @@ URL:https://m.lenovo.com.cn/wiki/article-50086.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ces-2027-opening@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;TZID=Asia/Shanghai:20270107T020000
 DTEND;TZID=Asia/Shanghai:20270107T033000
 SUMMARY:CES 2027 开幕（含宝马纯电 M3 全球首发）
@@ -135,8 +190,44 @@ URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
  -2027-media-days-schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:aaai-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:AAAI 2027（国际人工智能促进协会年会）
+LOCATION:待定（往年北美轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 2 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· AAAI 是历史最久的 AI 综合
+ 会议，往年 2 月举办\n关注点\n· 传统 AI 与 LLM 融合、评
+ 测基准\n\n来源：官方未公布 2027 年档期；AAAI 往年 2 月
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:nvidia-earnings-q4fy27@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:英伟达 FY2027 第四财季财报
+LOCATION:线上电话会
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 2 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 英伟达财年 Q4 覆盖 11 月
+ –1 月，通常在 2 月下旬公布，是 AI 算力需求的季度体
+ 检\n关注点\n· 数据中心收入与 Blackwell/Rubin 出货节奏\n· 
+ 对华销售限制的影响口径\n\n来源：官方未公布 2027 年财
+ 报日；往年 2 月下旬
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:isscc-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270219
 SUMMARY:ISSCC 2027 国际固态电路会议
@@ -158,7 +249,7 @@ URL:https://isscc.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:galaxy-unpacked-s27-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:三星 Galaxy Unpacked（Galaxy S27 系列）
@@ -176,8 +267,46 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:cp-plus-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:CP+ 2027 横滨相机与影像展
+LOCATION:日本横滨 Pacifico 会展中心
+DESCRIPTION:官方已公布：2027 年 2 月 25–28 日在横滨 Pacifico 
+ 举办，138 家厂商、超 1000 个展位，为 CP+ 史上最大规模
+ ；恰逢摄影术诞生 200 周年，设古典工艺体验与经典相机
+ 展。\n关注点\n· 佳能、索尼、尼康、富士的新机身与镜
+ 头\n· 影像旗舰手机的传感器供应链动向\n\n来源：CIPA 官
+ 方新闻稿（2026-12-07）\n\nhttps://prtimes.jp/main/html/rd/p/00000004
+ 2.000086300.html\n\nhttps://www.cpplus.jp/
+CATEGORIES:数码 / 消费电子
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://prtimes.jp/main/html/rd/p/000000042.000086300.html
+END:VEVENT
+BEGIN:VEVENT
+UID:apple-spring-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Apple 春季发布会 2027（iPad / Mac 线）
+LOCATION:线上（Apple Park 录播）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 3 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 苹果春季场历来是 iPad / Ma
+ c / 配件的中量级更新，不走 iPhone 主线\n· 关注 M 系列芯
+ 片迭代、iPad 产品线重整、以及是否有低价 MacBook\n\n来源
+ ：官方未公布 2027 年档期；苹果春季发布会往年 3 月
+CATEGORIES:数码 / 消费电子
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:mwc-2027-barcelona@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305
 SUMMARY:MWC 2027 世界移动通信大会（巴塞罗那）
@@ -198,7 +327,7 @@ URL:https://www.mwcbarcelona.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:gtc-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:NVIDIA GTC 2027（圣何塞）
@@ -218,8 +347,26 @@ SEQUENCE:0
 URL:https://www.nvidia.com/gtc/
 END:VEVENT
 BEGIN:VEVENT
+UID:iclr-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:ICLR 2027（国际学习表征会议）
+LOCATION:待定（往年新加坡/维也纳等）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 4 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 深度学习表征学习第一会
+ ，OpenReview 公开评审，论文讨论热度高\n关注点\n· 大模
+ 型训练与推理效率、Agent、世界模型\n· 中国团队录用情
+ 况\n\n来源：官方未公布 2027 年档期；ICLR 往年 4–5 月
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:tsmc-tech-symposium-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:台积电 2027 技术论坛（全球巡回首站）
@@ -239,7 +386,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:google-io-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270521
 SUMMARY:Google I/O 2027 开发者大会
@@ -257,7 +404,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:microsoft-build-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270529
 SUMMARY:微软 Build 2027 开发者大会
@@ -276,7 +423,7 @@ URL:https://build.microsoft.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:computex-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270605
 SUMMARY:COMPUTEX 2027 台北国际电脑展
@@ -296,7 +443,7 @@ URL:https://www.computextaipei.com.tw/en/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:wwdc-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270612
 SUMMARY:Apple WWDC 2027 全球开发者大会
@@ -316,8 +463,64 @@ SEQUENCE:0
 URL:https://www.apple.com/apple-events/
 END:VEVENT
 BEGIN:VEVENT
+UID:cvpr-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270625
+SUMMARY:CVPR 2027（IEEE/CVF 计算机视觉与模式识别会议）
+LOCATION:美国西雅图
+DESCRIPTION:官方已公布：2027 年 6 月 20–24 日在美国西雅图
+ 举办（CVF 官网列为 6 月 20–24 日，IEEE 页面含 workshop 至 
+ 26 日）。CVPR 是计算机视觉第一大会，2026 年在丹佛举办
+ ，参会超过一万人。\n关注点\n· 最佳论文与具身智能、
+ 多模态、3D 生成方向\n· 中国团队与企业研究院的录用数
+ 量\n\n来源：CVF 官网 Upcoming Conferences（2026-12-03）\n\nhttps:/
+ /www.thecvf.com/?cat=2\n\nhttps://www.computer.org/conferences/cfp-ieee-cv
+ pr-2027
+CATEGORIES:AI
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.thecvf.com/?cat=2
+END:VEVENT
+BEGIN:VEVENT
+UID:acl-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:ACL 2027（国际计算语言学大会）
+LOCATION:待定（往年亚洲/欧洲轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 7 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 自然语言处理第一会，往
+ 年 7 月举办\n关注点\n· 多语言、长上下文、评测与幻觉
+ 治理\n\n来源：官方未公布 2027 年档期；ACL 往年 7 月
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:icml-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:ICML 2027（国际机器学习大会）
+LOCATION:待定（往年北美/欧洲轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 7 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 机器学习三大顶会之一，
+ 往年 7 月举办\n关注点\n· 基础模型理论、对齐与安全\n·
+  工业界论文与开源模型联动\n\n来源：官方未公布 2027 年
+ 档期；ICML 往年 7 月
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:galaxy-unpacked-fold8-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:三星 Galaxy Unpacked（Z Fold 8 / Flip 8）
@@ -335,7 +538,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:siggraph-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:SIGGRAPH 2027
@@ -352,7 +555,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:google-pixel-12-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:Google Pixel 12 系列发布会
@@ -370,7 +573,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:hot-chips-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270825
 SUMMARY:Hot Chips 2027 高性能芯片研讨会
@@ -389,8 +592,29 @@ SEQUENCE:0
 URL:https://www.hotchips.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:gamescom-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270830
+SUMMARY:gamescom 2027 科隆国际游戏展
+LOCATION:德国科隆国际展览中心
+DESCRIPTION:官方已公布：2027 年 8 月 25–29 日在科隆举办，8
+  月 23–24 日为开发者会议 gamescom dev，8 月 24 日晚 Opening 
+ Night Live（首次移师 LANXESS arena，现场容量从此前约 5000 
+ 人扩到 1 万人以上），8 月 25 日为商务与媒体日，26 日
+ 起对公众开放。\n关注点\n· ONL 开场的全球首曝与发售日
+ 公布\n· 硬件厂商（掌机、显卡、外设）在展会期间的降
+ 价与新品\n\n来源：gamescom 官网 Opening times 页（2027 档期
+ ）\n\nhttps://www.gamescom.global/en/info/opening-times
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.gamescom.global/en/info/opening-times
+END:VEVENT
+BEGIN:VEVENT
 UID:ifa-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270908
 SUMMARY:IFA 2027 柏林国际电子消费品展
@@ -411,7 +635,7 @@ URL:https://www.ifa-berlin.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:apple-september-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270908
 SUMMARY:Apple 秋季发布会（iPhone 19 系列）
@@ -432,7 +656,7 @@ URL:https://www.apple.com/apple-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:iaa-mobility-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270913
 SUMMARY:IAA Mobility 2027 慕尼黑车展
@@ -451,8 +675,27 @@ SEQUENCE:0
 URL:https://www.iaa-mobility.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:tgs-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270921
+SUMMARY:东京电玩展 2027（TGS 2027）
+LOCATION:日本千叶幕张展览馆
+DESCRIPTION:官方已公布：2027 年 9 月 16–20 日共 5 天，9 月 1
+ 6–17 日为商务日，18–20 日对公众开放，场馆仍为幕张
+ 展览馆。\n关注点\n· 日系大厂（任天堂、索尼、卡普空
+ 、万代）新作与试玩\n· 2026 年因台风 25 号取消了最后一
+ 天，2027 年恢复 5 天全档期\n\n来源：CESA 官方公告（2026-0
+ 9-20）\n\nhttps://www.cesa.or.jp/information/info3/001293/2026_3.html
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.cesa.or.jp/information/info3/001293/2026_3.html
+END:VEVENT
+BEGIN:VEVENT
 UID:snapdragon-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:高通骁龙峰会 2027
@@ -471,7 +714,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:meta-connect-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Meta Connect 2027
@@ -488,8 +731,27 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:iccv-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271009
+SUMMARY:ICCV 2027（国际计算机视觉大会·香港）
+LOCATION:中国香港
+DESCRIPTION:官方已公布：2027 年 10 月 2–8 日在中国香港举
+ 办。ICCV 为双年会议（奇数年），与 CVPR、ECCV 并称视觉
+ 三大顶会。\n关注点\n· 这是三大视觉顶会里少见的落地
+ 中国场次，线下参与与报道门槛低\n· 视频生成、世界模
+ 型的最新进展\n\n来源：CVF 官网 Upcoming Conferences（2026-12-0
+ 3）\n\nhttps://www.thecvf.com/?cat=2
+CATEGORIES:AI
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.thecvf.com/?cat=2
+END:VEVENT
+BEGIN:VEVENT
 UID:japan-mobility-show-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20271028
 DTEND;VALUE=DATE:20271109
 SUMMARY:Japan Mobility Show 2027 东京车展
@@ -509,7 +771,7 @@ URL:https://www.japan-mobility-show.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:Web Summit 2027 里斯本
@@ -527,7 +789,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:aws-reinvent-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20271129
 DTEND;VALUE=DATE:20271203
 SUMMARY:AWS re:Invent 2027
@@ -546,8 +808,26 @@ SEQUENCE:0
 URL:https://reinvent.awsevents.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:tga-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:The Game Awards 2027（TGA 年度游戏大奖）
+LOCATION:美国洛杉矶（待定）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 12 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 每年 12 月中举办的游戏
+ 年度颁奖，全球观看量最大的游戏活动之一\n关注点\n· 
+ 年度游戏归属与各奖项争议\n· 现场全球首曝预告\n\n来
+ 源：官方未公布 2027 年档期；TGA 往年 12 月中
+CATEGORIES:互联网
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:neurips-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271212
 SUMMARY:NeurIPS 2027

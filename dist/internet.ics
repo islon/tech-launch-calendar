@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:wuzhen-summit-2026@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:2026 世界互联网大会乌镇峰会（11月2–5日）
@@ -41,7 +41,7 @@ URL:https://www.cac.gov.cn/2026-11/09/c\_1795978603792445.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:chinajoy-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ChinaJoy 2027（中国国际数码互动娱乐展览会）
@@ -58,8 +58,48 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:gamescom-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270830
+SUMMARY:gamescom 2027 科隆国际游戏展
+LOCATION:德国科隆国际展览中心
+DESCRIPTION:官方已公布：2027 年 8 月 25–29 日在科隆举办，8
+  月 23–24 日为开发者会议 gamescom dev，8 月 24 日晚 Opening 
+ Night Live（首次移师 LANXESS arena，现场容量从此前约 5000 
+ 人扩到 1 万人以上），8 月 25 日为商务与媒体日，26 日
+ 起对公众开放。\n关注点\n· ONL 开场的全球首曝与发售日
+ 公布\n· 硬件厂商（掌机、显卡、外设）在展会期间的降
+ 价与新品\n\n来源：gamescom 官网 Opening times 页（2027 档期
+ ）\n\nhttps://www.gamescom.global/en/info/opening-times
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.gamescom.global/en/info/opening-times
+END:VEVENT
+BEGIN:VEVENT
+UID:tgs-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270921
+SUMMARY:东京电玩展 2027（TGS 2027）
+LOCATION:日本千叶幕张展览馆
+DESCRIPTION:官方已公布：2027 年 9 月 16–20 日共 5 天，9 月 1
+ 6–17 日为商务日，18–20 日对公众开放，场馆仍为幕张
+ 展览馆。\n关注点\n· 日系大厂（任天堂、索尼、卡普空
+ 、万代）新作与试玩\n· 2026 年因台风 25 号取消了最后一
+ 天，2027 年恢复 5 天全档期\n\n来源：CESA 官方公告（2026-0
+ 9-20）\n\nhttps://www.cesa.or.jp/information/info3/001293/2026_3.html
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.cesa.or.jp/information/info3/001293/2026_3.html
+END:VEVENT
+BEGIN:VEVENT
 UID:wuzhen-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271106
 SUMMARY:2027 世界互联网大会乌镇峰会
@@ -78,7 +118,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:Web Summit 2027 里斯本
@@ -89,6 +129,24 @@ DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
  创业公司、AI 应用层、出海与融资\n· 对做内容的意义：
  看「非中美」的科技创业生态\n\n来源：官方未定档；Web 
  Summit 往年 11 月里斯本
+CATEGORIES:互联网
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:tga-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:The Game Awards 2027（TGA 年度游戏大奖）
+LOCATION:美国洛杉矶（待定）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 12 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 每年 12 月中举办的游戏
+ 年度颁奖，全球观看量最大的游戏活动之一\n关注点\n· 
+ 年度游戏归属与各奖项争议\n· 现场全球首曝预告\n\n来
+ 源：官方未公布 2027 年档期；TGA 往年 12 月中
 CATEGORIES:互联网
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT

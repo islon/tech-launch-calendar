@@ -20,8 +20,82 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:cp-plus-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270301
+SUMMARY:CP+ 2027 横滨相机与影像展
+LOCATION:日本横滨 Pacifico 会展中心
+DESCRIPTION:官方已公布：2027 年 2 月 25–28 日在横滨 Pacifico 
+ 举办，138 家厂商、超 1000 个展位，为 CP+ 史上最大规模
+ ；恰逢摄影术诞生 200 周年，设古典工艺体验与经典相机
+ 展。\n关注点\n· 佳能、索尼、尼康、富士的新机身与镜
+ 头\n· 影像旗舰手机的传感器供应链动向\n\n来源：CIPA 官
+ 方新闻稿（2026-12-07）\n\nhttps://prtimes.jp/main/html/rd/p/00000004
+ 2.000086300.html\n\nhttps://www.cpplus.jp/
+CATEGORIES:数码 / 消费电子
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://prtimes.jp/main/html/rd/p/000000042.000086300.html
+END:VEVENT
+BEGIN:VEVENT
+UID:apple-spring-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Apple 春季发布会 2027（iPad / Mac 线）
+LOCATION:线上（Apple Park 录播）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 3 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 苹果春季场历来是 iPad / Ma
+ c / 配件的中量级更新，不走 iPhone 主线\n· 关注 M 系列芯
+ 片迭代、iPad 产品线重整、以及是否有低价 MacBook\n\n来源
+ ：官方未公布 2027 年档期；苹果春季发布会往年 3 月
+CATEGORIES:数码 / 消费电子
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:huawei-summer-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:华为夏季全场景新品发布会（2027）
+LOCATION:待定（往年深圳/上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 5 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 华为在 5 月前后办全场景
+ 场，主角是笔记本、平板、穿戴、智慧屏\n· 关注鸿蒙 PC
+  进展、麒麟芯片下放到中端设备\n\n来源：官方未公布 20
+ 27 年档期；华为夏季全场景场往年 5 月
+CATEGORIES:数码 / 消费电子
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ecom-618-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270619
+SUMMARY:618 年中大促（数码价格战窗口）
+LOCATION:线上
+DESCRIPTION:各大平台的年度固定大促周期，2027 年落在 6 月 
+ 1–18 日（预售通常 5 月下旬开启）。\n关注点\n· 手机、
+ 笔电、显卡、耳机的历史低价对比\n· 国补/以旧换新政
+ 策与大促叠加后的真实到手价\n\n> 平台玩法每年调整，
+ 具体时间以当年官方公告为准。\n\n来源：平台年度固定
+ 大促周期（6/1–6/18），具体玩法每年调整
+CATEGORIES:数码 / 消费电子
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:ifa-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270908
 SUMMARY:IFA 2027 柏林国际电子消费品展
@@ -42,7 +116,7 @@ URL:https://www.ifa-berlin.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:meta-connect-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Meta Connect 2027
@@ -59,8 +133,26 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:ecom-double11-2027@tech-launch-calendar
+DTSTAMP:20261223T094552Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271112
+SUMMARY:双 11 大促（数码价格战窗口）
+LOCATION:线上
+DESCRIPTION:年度最大促销周期，2027 年按惯例 10 月 20 日前
+ 后开启预售、11 月 11 日收尾。\n关注点\n· 旗舰机的年度
+ 最低价与清库存节奏\n· 换代窗口：哪些机型在大促后立
+ 刻被新品取代\n\n> 平台玩法每年调整，具体时间以当年
+ 官方公告为准。\n\n来源：平台年度固定大促周期（10 月
+ 下旬–11/11），具体玩法每年调整
+CATEGORIES:数码 / 消费电子
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:gas-audio-2027@tech-launch-calendar
-DTSTAMP:20261223T093950Z
+DTSTAMP:20261223T094552Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:中国国际音频产业大会（GAS 2027）
