@@ -1,0 +1,556 @@
+{
+  "events": {
+    "oneplus-16-2026": {
+      "title": "OnePlus 16 annual flagship launch",
+      "summary": "OnePlus' yearly flagship phone event, focused on camera, display and battery upgrades."
+    },
+    "honor-win2-2026": {
+      "title": "HONOR WIN2 / WIN2 RT2 gaming phone launch (Hangzhou)",
+      "summary": "HONOR's gaming-focused line refresh, held in Hangzhou."
+    },
+    "gdf-2026-shanghai": {
+      "title": "Global Developer Frontier Conference 2026 (Shanghai)",
+      "summary": "A China-based developer gathering on AI and open-source ecosystems."
+    },
+    "redmi-k100-2026": {
+      "title": "REDMI K100 launch",
+      "summary": "Xiaomi's performance-oriented REDMI K series refresh."
+    },
+    "iqoo-neo12-padpro-2026": {
+      "title": "iQOO Neo12 and Pad Pro 8.8-inch launch",
+      "summary": "vivo's iQOO sub-brand launches a phone plus a compact gaming tablet."
+    },
+    "samsung-w27-2026": {
+      "title": "Samsung W27 launch with China Telecom",
+      "summary": "Samsung's China-only luxury flip phone, co-branded with China Telecom."
+    },
+    "wuzhen-summit-2026": {
+      "title": "World Internet Conference Wuzhen Summit 2026 (Nov 2–5)",
+      "summary": "China's flagship internet governance and industry summit in Wuzhen."
+    },
+    "honor-magic9-hk-2026": {
+      "title": "HONOR Magic9 series launch (Hong Kong)",
+      "summary": "HONOR's flagship camera phone debut for the Hong Kong market."
+    },
+    "baidu-world-2026": {
+      "title": "Baidu World 2026 (Beijing)",
+      "summary": "Baidu's annual showcase for its large models, search and autonomous driving."
+    },
+    "aito-m8-2026": {
+      "title": "AITO M8 refresh launch",
+      "summary": "Huawei-backed AITO updates its M8 SUV."
+    },
+    "honor-700-2026": {
+      "title": "HONOR 700 series launch (Wuhan)",
+      "summary": "HONOR's mid-range number series refresh."
+    },
+    "bmw-ix3-neue-klasse-2026": {
+      "title": "BMW iX3 Neue Klasse launch",
+      "summary": "First production model on BMW's Neue Klasse EV platform."
+    },
+    "guangzhou-auto-show-2026": {
+      "title": "Guangzhou Auto Show 2026 (Nov 27 – Dec 6)",
+      "summary": "China's year-end auto show, where brands preview next-year line-ups."
+    },
+    "im-ls9-2026": {
+      "title": "IM Motors LS9 debut",
+      "summary": "SAIC's premium EV brand shows its large flagship SUV."
+    },
+    "xiaomi-18-2026": {
+      "title": "Xiaomi 18 standard edition launch",
+      "summary": "Xiaomi's flagship refresh, tied to Qualcomm's new Snapdragon platform."
+    },
+    "vivo-s70-2026": {
+      "title": "vivo S70 series launch",
+      "summary": "vivo's portrait-focused mid-range line refresh."
+    },
+    "oneplus-turbo7-2026": {
+      "title": "OnePlus Turbo 7 series launch",
+      "summary": "OnePlus' performance-value line refresh."
+    },
+    "nio-day-2026": {
+      "title": "NIO Day 2026 (Wuhan) — new ET5T",
+      "summary": "NIO's annual user event, used to launch the updated ET5T."
+    },
+    "redmi-note18-2026": {
+      "title": "REDMI Note 18 series launch",
+      "summary": "Xiaomi's volume mid-range line, this year centred on big batteries."
+    },
+    "zeekr-001-2027-presale": {
+      "title": "2027 Zeekr 001 presale opens",
+      "summary": "Zeekr opens presales for the 2027 model year 001."
+    },
+    "oppo-a7-ultra-2026": {
+      "title": "OPPO A7 Ultra launch",
+      "summary": "OPPO's durability-focused phone with a 12,000mAh-class battery."
+    },
+    "aion-n60-510-pro-2026": {
+      "title": "AION N60 510 Pro launch (new entry trim)",
+      "summary": "GAC AION adds an entry trim to its N60 EV line."
+    },
+    "baic-xingtan-5x-ice-2026": {
+      "title": "BAIC XINGTAN 5X petrol version launch",
+      "summary": "BAIC's off-road brand adds a petrol variant."
+    },
+    "xiaomi-ultra-night-2026": {
+      "title": "Xiaomi Ultra Night — new SU7 Ultra launch and pricing",
+      "summary": "Xiaomi's year-end event, headlined by the new SU7 Ultra."
+    },
+    "chery-arrizo7-2026": {
+      "title": "All-new Chery Arrizo 7 launch",
+      "summary": "Chery refreshes its mainstream sedan."
+    },
+    "denza-z-2026": {
+      "title": "Denza Z launch",
+      "summary": "BYD's premium brand launches its Z model in Shenzhen."
+    },
+    "apple-earnings-q1fy27": {
+      "title": "Apple FY2027 Q1 earnings (first full iPhone 19 quarter)",
+      "summary": "Apple's December-quarter results, due late January — the first read on iPhone 19 demand."
+    },
+    "starship-2027-window": {
+      "title": "SpaceX Starship 2027 flight windows (irregular)",
+      "summary": "Starship has no fixed schedule; this marks the year for flight-window watch."
+    },
+    "tesla-earnings-q4-2026": {
+      "title": "Tesla Q4 2026 earnings",
+      "summary": "Tesla's quarterly results, due late January."
+    },
+    "ces-2027-media-days": {
+      "title": "CES 2027 Media Days (AMD, LG, Kia, Hisense and more)",
+      "summary": "Two days of pre-show press conferences before CES opens."
+    },
+    "samsung-first-look-2027": {
+      "title": "Samsung The First Look (CES 2027 pre-show)",
+      "summary": "Samsung's CES curtain-raiser, usually teasing displays and home appliances."
+    },
+    "moto-razr-x-ces-2027": {
+      "title": "Motorola razr X wide-fold launch (CES 2027)",
+      "summary": "Motorola's CES phone launch, a wide-aspect foldable."
+    },
+    "lenovo-tech-world-2027": {
+      "title": "Lenovo Tech World @ CES 2027 (hybrid AI)",
+      "summary": "Lenovo's annual AI strategy event, held during CES."
+    },
+    "moto-razr-x-china-2027": {
+      "title": "moto razr X China launch",
+      "summary": "The China edition of Motorola's razr X, with a Snapdragon 8 Gen5 variant."
+    },
+    "ces-2027-opening": {
+      "title": "CES 2027 opens (BMW electric M3 world premiere)",
+      "summary": "The world's largest consumer electronics show opens in Las Vegas."
+    },
+    "zeekr-001-2027-launch": {
+      "title": "2027 Zeekr 001 official launch",
+      "summary": "Zeekr's flagship shooting brake gets its 2027 model-year update."
+    },
+    "honor-power3-2027-reserve": {
+      "title": "HONOR Power3 reservations open",
+      "summary": "HONOR's outdoor-oriented phone with a large battery."
+    },
+    "aaai-2027": {
+      "title": "AAAI 2027",
+      "summary": "The oldest broad AI conference, usually held in February in North America."
+    },
+    "nvidia-earnings-q4fy27": {
+      "title": "NVIDIA FY2027 Q4 earnings",
+      "summary": "NVIDIA's quarterly check-up on AI compute demand, due late February."
+    },
+    "isscc-2027": {
+      "title": "ISSCC 2027 (International Solid-State Circuits Conference)",
+      "summary": "The flagship chip-design conference, held in San Francisco."
+    },
+    "galaxy-unpacked-s27-2027": {
+      "title": "Samsung Galaxy Unpacked (Galaxy S27 series)",
+      "summary": "Samsung's flagship Galaxy S launch event."
+    },
+    "cp-plus-2027": {
+      "title": "CP+ 2027 Yokohama camera show",
+      "summary": "CIPA's camera and imaging show, its largest edition yet."
+    },
+    "apple-spring-2027": {
+      "title": "Apple spring event 2027 (iPad / Mac)",
+      "summary": "Apple's mid-tier spring launch, usually iPad, Mac and accessories."
+    },
+    "byd-earnings-2026-annual": {
+      "title": "BYD 2026 annual results",
+      "summary": "BYD's full-year results, due in March."
+    },
+    "electronica-china-2027": {
+      "title": "electronica China 2027 (Munich Shanghai)",
+      "summary": "China's main trade fair for electronic components and semiconductors."
+    },
+    "mwc-2027-barcelona": {
+      "title": "MWC 2027 Barcelona",
+      "summary": "The world's largest mobile industry event, at Fira Gran Via."
+    },
+    "oppo-findx-spring-2027": {
+      "title": "OPPO Find X spring flagship launch (2027)",
+      "summary": "OPPO's flagship line, usually launched in March with Hasselblad imaging."
+    },
+    "xiaomi-earnings-q4-2026": {
+      "title": "Xiaomi Q4 2026 and full-year results",
+      "summary": "Xiaomi's results, where phones, EVs and IoT are read together."
+    },
+    "gtc-2027": {
+      "title": "NVIDIA GTC 2027 (San Jose)",
+      "summary": "NVIDIA's AI developer conference and roadmap event."
+    },
+    "semicon-china-2027": {
+      "title": "SEMICON China 2027",
+      "summary": "China's largest semiconductor equipment and materials exhibition."
+    },
+    "digital-china-summit-2027": {
+      "title": "Digital China Summit 2027 (Fuzhou)",
+      "summary": "A national policy summit on digitalisation, usually held in spring."
+    },
+    "huawei-pura-spring-2027": {
+      "title": "Huawei Pura spring imaging flagship (2027)",
+      "summary": "Huawei's camera-first line, launched in spring."
+    },
+    "iclr-2027": {
+      "title": "ICLR 2027",
+      "summary": "The leading deep-learning representation conference, with open peer review."
+    },
+    "mediatek-mddc-2027": {
+      "title": "MediaTek Dimensity Developer Conference (MDDC 2027)",
+      "summary": "MediaTek's developer event for on-device AI and gaming tuning."
+    },
+    "qcon-2027-beijing": {
+      "title": "QCon Beijing 2027",
+      "summary": "InfoQ's software architecture and engineering conference."
+    },
+    "vivo-x-spring-2027": {
+      "title": "vivo X spring imaging flagship (2027)",
+      "summary": "vivo's ZEISS-branded camera flagship, launched in spring."
+    },
+    "shanghai-auto-show-2027": {
+      "title": "21st Shanghai International Auto Show",
+      "summary": "China's largest auto show, held in odd years in Shanghai."
+    },
+    "tsmc-tech-symposium-2027": {
+      "title": "TSMC 2027 Technology Symposium (first stop)",
+      "summary": "TSMC's annual customer roadmap event, starting in Hsinchu."
+    },
+    "ai-rd-summit-2027": {
+      "title": "AI+ R&D Digital Summit 2027",
+      "summary": "A Chinese conference on applying AI across the software R&D workflow."
+    },
+    "ccig-2027": {
+      "title": "China Conference on Image and Graphics (CCIG 2027)",
+      "summary": "CSIG's annual image and graphics conference."
+    },
+    "cibf-2027": {
+      "title": "CIBF 2027 (China International Battery Fair)",
+      "summary": "China's largest battery-industry exhibition, held in odd years."
+    },
+    "huawei-summer-2027": {
+      "title": "Huawei summer all-scenario launch (2027)",
+      "summary": "Huawei's mid-year event for laptops, tablets and wearables."
+    },
+    "qecon-2027-spring": {
+      "title": "QECon spring 2027 (software quality and efficiency)",
+      "summary": "A Chinese conference on QA and engineering productivity, held twice a year."
+    },
+    "google-io-2027": {
+      "title": "Google I/O 2027",
+      "summary": "Google's annual developer conference for Android, Gemini and Cloud."
+    },
+    "microsoft-build-2027": {
+      "title": "Microsoft Build 2027",
+      "summary": "Microsoft's developer conference for Azure, Windows and Copilot."
+    },
+    "aicon-2027-jun": {
+      "title": "AICon 2027 (June edition)",
+      "summary": "InfoQ's AI and machine-learning conference, one of three yearly editions."
+    },
+    "archsummit-2027": {
+      "title": "ArchSummit 2027",
+      "summary": "InfoQ's conference for software architects."
+    },
+    "bytedance-tech-salon-2027": {
+      "title": "ByteDance tech salons 2027 (incl. Douyin Android)",
+      "summary": "Irregular salons on large-app architecture and performance."
+    },
+    "computex-2027": {
+      "title": "COMPUTEX 2027 Taipei",
+      "summary": "Taipei's PC and hardware trade show, at Nangang Exhibition Center."
+    },
+    "ecom-618-2027": {
+      "title": "618 mid-year sales (digital price war window)",
+      "summary": "China's mid-year shopping festival, the key window for device discounts."
+    },
+    "openvela-salon-2027": {
+      "title": "openvela city salons 2027 (multi-city)",
+      "summary": "Irregular meetups for the openvela lightweight OS community."
+    },
+    "secon-2027-spring": {
+      "title": "SECon spring 2027 (software engineering)",
+      "summary": "A Chinese software-engineering conference, held twice a year."
+    },
+    "wwdc-2027": {
+      "title": "Apple WWDC 2027",
+      "summary": "Apple's developer conference for iOS, macOS and on-device AI."
+    },
+    "huawei-hdc-2027": {
+      "title": "Huawei Developer Conference (HDC 2027)",
+      "summary": "Huawei's main developer event for HarmonyOS and ecosystem tooling."
+    },
+    "cvpr-2027": {
+      "title": "CVPR 2027 (Seattle)",
+      "summary": "The top computer-vision conference, held in Seattle."
+    },
+    "mwc-shanghai-2027": {
+      "title": "MWC27 Shanghai",
+      "summary": "GSMA's Asia edition of MWC, themed around AI-native connectivity."
+    },
+    "acl-2027": {
+      "title": "ACL 2027",
+      "summary": "The leading natural language processing conference."
+    },
+    "chinajoy-2027": {
+      "title": "ChinaJoy 2027 (Shanghai)",
+      "summary": "China's largest digital entertainment and gaming expo."
+    },
+    "icml-2027": {
+      "title": "ICML 2027",
+      "summary": "One of the three flagship machine-learning conferences."
+    },
+    "galaxy-unpacked-fold8-2027": {
+      "title": "Samsung Galaxy Unpacked (Z Fold 8 / Flip 8)",
+      "summary": "Samsung's foldable launch event."
+    },
+    "waic-2027": {
+      "title": "World Artificial Intelligence Conference (WAIC 2027)",
+      "summary": "China's largest AI conference, held in Shanghai."
+    },
+    "aicon-2027-aug": {
+      "title": "AICon 2027 (August edition)",
+      "summary": "The summer edition of InfoQ's AI conference."
+    },
+    "ccf-storage-2027": {
+      "title": "CCF China Storage Conference 2027",
+      "summary": "A specialist conference on memory, flash and storage systems."
+    },
+    "google-dev-conf-cn-2027": {
+      "title": "Google Developer Conference China 2027",
+      "summary": "Google's developer event for the China market (not I/O)."
+    },
+    "siggraph-2027": {
+      "title": "SIGGRAPH 2027",
+      "summary": "The top computer graphics and interactive techniques conference."
+    },
+    "google-pixel-12-2027": {
+      "title": "Google Pixel 12 series launch",
+      "summary": "Google's flagship phone launch, usually in August."
+    },
+    "world-robot-conference-2027": {
+      "title": "World Robot Conference 2027 (Beijing)",
+      "summary": "China's largest robotics conference and expo."
+    },
+    "hot-chips-2027": {
+      "title": "Hot Chips 2027",
+      "summary": "The semiconductor architecture symposium at Stanford."
+    },
+    "gamescom-2027": {
+      "title": "gamescom 2027 Cologne",
+      "summary": "The world's largest gaming event, with ONL moving to LANXESS arena."
+    },
+    "chengdu-auto-show-2027": {
+      "title": "Chengdu Auto Show 2027",
+      "summary": "China's major south-west auto show."
+    },
+    "cioe-2027": {
+      "title": "CIOE 2027 Shenzhen (optoelectronics)",
+      "summary": "The world's largest optoelectronics exhibition, key for optical modules."
+    },
+    "huawei-connect-2027": {
+      "title": "Huawei Connect 2027",
+      "summary": "Huawei's enterprise and industry event, focused on Ascend and industry AI."
+    },
+    "huawei-mate-autumn-2027": {
+      "title": "Huawei Mate autumn flagship (2027)",
+      "summary": "Huawei's highest-profile annual launch, usually September to November."
+    },
+    "openharmony-dev-conf-2027": {
+      "title": "OpenHarmony Developer Conference 2027",
+      "summary": "The open-source community event behind HarmonyOS."
+    },
+    "qecon-2027-autumn": {
+      "title": "QECon autumn 2027 (software quality and efficiency)",
+      "summary": "The autumn edition of the QA and engineering productivity conference."
+    },
+    "smart-china-expo-2027": {
+      "title": "Smart China Expo 2027 (Chongqing)",
+      "summary": "A national expo on smart manufacturing and connected vehicles."
+    },
+    "xiaomi-flagship-autumn-2027": {
+      "title": "Xiaomi flagship autumn launch (2027)",
+      "summary": "Xiaomi's main flagship event, tied to Qualcomm's new platform."
+    },
+    "ifa-2027": {
+      "title": "IFA 2027 Berlin",
+      "summary": "Europe's largest consumer electronics show."
+    },
+    "apple-september-2027": {
+      "title": "Apple September event (iPhone 19 series)",
+      "summary": "Apple's main iPhone launch event."
+    },
+    "iaa-mobility-2027": {
+      "title": "IAA Mobility 2027 Munich",
+      "summary": "Europe's major mobility show, held in Munich in odd years."
+    },
+    "tgs-2027": {
+      "title": "Tokyo Game Show 2027",
+      "summary": "Japan's largest game show, a five-day run at Makuhari Messe."
+    },
+    "yunqi-2027": {
+      "title": "Apsara Conference 2027 (Yunqi)",
+      "summary": "Alibaba Cloud's annual flagship conference in Hangzhou."
+    },
+    "snapdragon-summit-2027": {
+      "title": "Qualcomm Snapdragon Summit 2027",
+      "summary": "Qualcomm's annual flagship chip launch, held in Hawaii."
+    },
+    "meta-connect-2027": {
+      "title": "Meta Connect 2027",
+      "summary": "Meta's annual AR/VR and AI event."
+    },
+    "ces-human-factors-2027": {
+      "title": "Chinese Ergonomics Society annual conference 2027",
+      "summary": "An academic conference on human factors and ergonomics."
+    },
+    "china-multimedia-2027": {
+      "title": "China Multimedia Conference 2027",
+      "summary": "CCF's multimedia technical conference."
+    },
+    "geekcon-2027": {
+      "title": "GEEKCON 2027 security contest",
+      "summary": "China's most talked-about security contest, heavy on live exploits demos."
+    },
+    "honor-magic-autumn-2027": {
+      "title": "HONOR Magic autumn flagship (2027)",
+      "summary": "HONOR's flagship line, usually launched October to November."
+    },
+    "kanxue-sdc-2027": {
+      "title": "Kanxue Security Developer Conference (SDC 2027)",
+      "summary": "A hands-on security conference focused on reverse engineering."
+    },
+    "linux-kernel-dev-conf-2027": {
+      "title": "Linux Kernel Developers Conference 2027 (China)",
+      "summary": "The annual gathering of Chinese kernel developers."
+    },
+    "pm-conference-2027": {
+      "title": "Product Manager Conference 2027 (China)",
+      "summary": "A large conference for product managers."
+    },
+    "iccv-2027": {
+      "title": "ICCV 2027 (Hong Kong)",
+      "summary": "One of the three top vision conferences, held in Hong Kong this cycle."
+    },
+    "ecom-double11-2027": {
+      "title": "Double 11 sales (digital price war window)",
+      "summary": "China's biggest shopping festival, the year's deepest device discounts."
+    },
+    "japan-mobility-show-2027": {
+      "title": "Japan Mobility Show 2027 (Tokyo)",
+      "summary": "Japan's rebranded motor show, at Tokyo Big Sight."
+    },
+    "aidd-2027": {
+      "title": "AiDD R&D Digital Summit 2027",
+      "summary": "A Chinese conference on AI-driven software development."
+    },
+    "ccf-chinasoft-2027": {
+      "title": "CCF ChinaSoft 2027",
+      "summary": "CCF's national software conference."
+    },
+    "gas-audio-2027": {
+      "title": "China International Audio Industry Conference (GAS 2027)",
+      "summary": "An industry conference covering headphones, speakers and car audio."
+    },
+    "honor-dev-conf-2027": {
+      "title": "HONOR Developer Conference (HODC 2027)",
+      "summary": "HONOR's developer event for MagicOS and its on-device agent."
+    },
+    "icgip-2027": {
+      "title": "ICGIP 2027 (image and graphics processing)",
+      "summary": "An international conference on image processing."
+    },
+    "oppo-dev-conf-2027": {
+      "title": "OPPO Developer Conference (ODC 2027)",
+      "summary": "OPPO's developer event for ColorOS and the Andes model."
+    },
+    "secon-2027-autumn": {
+      "title": "SECon autumn 2027 (software engineering)",
+      "summary": "The autumn edition of the software-engineering conference."
+    },
+    "userfriendly-2027": {
+      "title": "User Friendly 2027 (UX conference)",
+      "summary": "UXPA China's annual user experience conference."
+    },
+    "vivo-dev-conf-2027": {
+      "title": "vivo Developer Conference (VDC 2027)",
+      "summary": "vivo's developer event for BlueLM and OriginOS."
+    },
+    "world-5g-conf-2027": {
+      "title": "World 5G Convention 2027",
+      "summary": "A national 5G/5G-A/6G conference that rotates between cities."
+    },
+    "world-display-conf-2027": {
+      "title": "World Display Industry Conference 2027",
+      "summary": "China's national display-panel industry conference."
+    },
+    "xiaomi-dev-conf-2027": {
+      "title": "Xiaomi Developer Conference (MIDC 2027)",
+      "summary": "Xiaomi's developer event for HyperOS and its car ecosystem."
+    },
+    "wuzhen-summit-2027": {
+      "title": "World Internet Conference Wuzhen Summit 2027",
+      "summary": "China's flagship internet summit, held in Wuzhen."
+    },
+    "ciie-2027": {
+      "title": "10th China International Import Expo (CIIE 2027)",
+      "summary": "China's national import expo, at NECC Shanghai."
+    },
+    "web-summit-2027": {
+      "title": "Web Summit 2027 Lisbon",
+      "summary": "Europe's largest tech conference."
+    },
+    "mediatek-summit-2027": {
+      "title": "MediaTek Dimensity flagship launch 2027",
+      "summary": "MediaTek's annual flagship chipset launch."
+    },
+    "guangzhou-auto-show-2027": {
+      "title": "Guangzhou Auto Show 2027",
+      "summary": "China's year-end auto show at Canton Fair complex."
+    },
+    "aws-reinvent-2027": {
+      "title": "AWS re:Invent 2027",
+      "summary": "Amazon's flagship cloud conference in Las Vegas."
+    },
+    "aicon-2027-dec": {
+      "title": "AICon 2027 (December edition)",
+      "summary": "The year-end edition of InfoQ's AI conference."
+    },
+    "ebpf-dev-conf-2027": {
+      "title": "eBPF Developer Conference 2027",
+      "summary": "A conference on eBPF for observability, security and networking."
+    },
+    "geekpark-if-2027": {
+      "title": "GeekPark Innovation Festival (IF 2027)",
+      "summary": "A year-end Chinese tech and business trends conference."
+    },
+    "ixdc-2027": {
+      "title": "IXDC 2027 (International Experience Design Conference)",
+      "summary": "China's largest experience design conference."
+    },
+    "tga-2027": {
+      "title": "The Game Awards 2027",
+      "summary": "The year's biggest game awards show, usually mid-December."
+    },
+    "neurips-2027": {
+      "title": "NeurIPS 2027",
+      "summary": "The largest machine-learning conference, held in December."
+    }
+  }
+}

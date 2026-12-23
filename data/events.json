@@ -580,8 +580,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 1 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 苹果财年 Q1 覆盖 10–12 月，是 iPhone 新机首个完整季度，通常在 1 月底公布\n\n## 关注点\n- 大中华区营收、iPhone 均价与服务收入",
     "source_note": "官方未公布 2027 年财报日；往年 1 月底",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://investor.apple.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "starship-2027-window",
@@ -863,8 +869,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 2 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 英伟达财年 Q4 覆盖 11 月–1 月，通常在 2 月下旬公布，是 AI 算力需求的季度体检\n\n## 关注点\n- 数据中心收入与 Blackwell/Rubin 出货节奏\n- 对华销售限制的影响口径",
     "source_note": "官方未公布 2027 年财报日；往年 2 月下旬",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://investor.nvidia.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "isscc-2027",
@@ -908,9 +920,15 @@
       "预估"
     ],
     "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：Galaxy S 系列近年在 1 月下旬–2 月下旬发布。\n\n- 预期看点：S27 系列的影像与 AI 功能、Exynos 与骁龙的地区分配\n- 对做内容的意义：安卓旗舰年度基准线，国产旗舰的对比标尺",
-    "source_note": "官方未定档；三星往年 Galaxy Unpacked 集中在 1–2 月",
-    "sources": [],
-    "source_pending": true
+    "source_note": "官方新闻室未定档（news.samsung.com）；三星往年 Galaxy Unpacked 集中在 1–2 月",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://news.samsung.com/global/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "cp-plus-2027",
@@ -957,8 +975,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 3 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 苹果春季场历来是 iPad / Mac / 配件的中量级更新，不走 iPhone 主线\n- 关注 M 系列芯片迭代、iPad 产品线重整、以及是否有低价 MacBook",
     "source_note": "官方未公布 2027 年档期；苹果春季发布会往年 3 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.apple.com/apple-events/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "byd-earnings-2026-annual",
@@ -977,8 +1001,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 3 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 比亚迪通常在 3 月公布年报\n\n## 关注点\n- 单车利润、海外销量占比、智驾投入",
     "source_note": "官方未公布财报日；往年 3 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.bydglobal.com/cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "electronica-china-2027",
@@ -997,8 +1027,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 3 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 3 月在上海举办，电子元器件与半导体产业链的国内主场\n- 国产芯片与元器件、汽车电子、功率器件",
     "source_note": "官方未公布 2027 日程；往年 3 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.electronica-china.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "mwc-2027-barcelona",
@@ -1135,8 +1171,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 国家级数字化政策峰会，往年 4–5 月在福州举办\n\n## 关注点\n- 数据要素、算力网络、政务 AI 的政策口径\n- 央企与地方的数字经济签约",
     "source_note": "官方未公布 2027 年档期",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.szzg.gov.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "huawei-pura-spring-2027",
@@ -1175,8 +1217,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 深度学习表征学习第一会，OpenReview 公开评审，论文讨论热度高\n\n## 关注点\n- 大模型训练与推理效率、Agent、世界模型\n- 中国团队录用情况",
     "source_note": "官方未公布 2027 年档期；ICLR 往年 4–5 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://iclr.cc/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "mediatek-mddc-2027",
@@ -1195,8 +1243,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 4–5 月举办，天玑平台的开发者专场，讲端侧 AI 与游戏调优\n- 天玑端侧 AI 工具链、游戏引擎适配、开发者套件",
     "source_note": "官方未公布 2027 日程；MDDC 往年 4–5 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.mediatek.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "qcon-2027-beijing",
@@ -1215,8 +1269,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- QCon 每年在北京、上海等多站举办，北京站往年 4 月\n- 架构演进、AI 工程化、大模型落地实践",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://qcon.infoq.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "vivo-x-spring-2027",
@@ -1301,8 +1361,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 5 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 5 月与 11 月举办，聚焦 AI 在研发流程里的落地\n- AI 编码助手真实效率、研发数据治理",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.msup.com.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "ccig-2027",
@@ -1449,8 +1515,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 6 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- AICon 每年多场，6 月、8 月、12 月各有侧重\n- 大模型工程化、Agent 落地、推理成本",
     "source_note": "官方未公布 2027 日程；AICon 往年 6/8/12 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://aicon.infoq.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "archsummit-2027",
@@ -1469,8 +1541,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 6 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 6 月（北京）与 12 月（深圳）各一场\n- 大模型时代的架构变迁、成本与稳定性",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://archsummit.infoq.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "bytedance-tech-salon-2027",
@@ -1700,8 +1778,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 7 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 自然语言处理第一会，往年 7 月举办\n\n## 关注点\n- 多语言、长上下文、评测与幻觉治理",
     "source_note": "官方未公布 2027 年档期；ACL 往年 7 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.aclweb.org/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "chinajoy-2027",
@@ -1720,8 +1804,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 7 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 7 月底–8 月初在上海举办，国内游戏与数字娱乐最大展\n- 游戏版号与新游、硬件外设、二次元 IP",
     "source_note": "官方未公布 2027 日程；ChinaJoy 往年 7–8 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.chinajoy.net/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "icml-2027",
@@ -1740,8 +1830,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 7 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 机器学习三大顶会之一，往年 7 月举办\n\n## 关注点\n- 基础模型理论、对齐与安全\n- 工业界论文与开源模型联动",
     "source_note": "官方未公布 2027 年档期；ICML 往年 7 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://icml.cc/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "galaxy-unpacked-fold8-2027",
@@ -1760,9 +1856,15 @@
       "折叠屏"
     ],
     "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：折叠屏 Unpacked 往年 7 月。\n\n- 预期看点：折叠厚度与折痕、铰链方案、价格策略\n- 对做内容的意义：折叠屏年度标杆，国产阔折叠的对照组",
-    "source_note": "官方未定档；三星折叠屏 Unpacked 往年 7 月",
-    "sources": [],
-    "source_pending": true
+    "source_note": "官方新闻室未定档（news.samsung.com）；三星折叠屏 Unpacked 往年 7 月",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://news.samsung.com/global/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "waic-2027",
@@ -1807,8 +1909,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 8 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- AICon 夏季场，往年 8 月\n- 多模态、端侧模型、AI 应用商业化",
     "source_note": "官方未公布 2027 日程；AICon 往年 6/8/12 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://aicon.infoq.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "ccf-storage-2027",
@@ -1827,8 +1935,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 8 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 存储方向的专业会议，覆盖闪存、内存、分布式存储\n- HBM 之外的存储路线、QLC/PLC、存算一体",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.ccf.org.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "google-dev-conf-cn-2027",
@@ -1847,8 +1961,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 8 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 8 月举办，面向中国开发者的技术专场（非 I/O）\n- Android 新特性落地、Gemini API、出海开发者政策",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://developers.google.cn/events/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "siggraph-2027",
@@ -1866,9 +1986,15 @@
       "月份待定"
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 8 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 图形学顶会，往年 8 月在北美的城市轮办\n- 实时渲染、神经渲染、3D 生成",
-    "source_note": "官方未公布 2027 日程；SIGGRAPH 往年 8 月",
-    "sources": [],
-    "source_pending": true
+    "source_note": "官网已上线（SIGGRAPH 2027 站点）；具体日程待公布，往年 8 月北美轮办",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://s2027.siggraph.org/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "google-pixel-12-2027",
@@ -2002,8 +2128,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 9 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 全球规模最大的光电展，往年 9 月在深圳举办\n\n## 关注点\n- 光模块与 800G/1.6T、硅光与 CPO\n- 光学镜头与影像供应链",
     "source_note": "官方未公布 2027 年档期；CIOE 往年 9 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.cioe.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "huawei-connect-2027",
@@ -2022,8 +2154,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 9 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 华为面向政企与开发者的年度大会，往年 9 月在上海举办\n\n## 关注点\n- 昇腾算力与行业大模型方案\n- 与 HDC（开发者）分工：这场偏 B 端与产业",
     "source_note": "官方未公布 2027 年档期；HC 往年 9 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.huawei.com/cn/events/huaweiconnect",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "huawei-mate-autumn-2027",
@@ -2062,8 +2200,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 9 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年秋季举办，由开放原子开源基金会主办，是鸿蒙底座的开源社区主场\n- 开源鸿蒙版本节奏、第三方设备装机量、海外社区进展",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.openharmony.io/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "qecon-2027-autumn",
@@ -2350,8 +2494,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 10 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 10 月举办，国内最具话题性的安全赛事（原 GeekPwn）\n- 智能汽车/手机/IoT 的攻防演示，天然适合短视频",
     "source_note": "官方未公布 2027 日程；往年 10 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://geekcon.org/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "honor-magic-autumn-2027",
@@ -2390,8 +2540,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 10 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 10 月举办，偏实战与逆向工程的安全开发者会议\n- 移动安全、固件逆向、AI 安全",
     "source_note": "官方未公布 2027 日程；SDC 往年 10 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.kanxue.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "linux-kernel-dev-conf-2027",
@@ -2409,7 +2565,7 @@
       "月份待定"
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 10 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 10 月举办，国内内核开发者的年度线下聚会\n- 内核新版本特性、国产芯片适配、调度与内存",
-    "source_note": "官方未公布 2027 日程；往年 10 月",
+    "source_note": "官方站点暂不可达（社区站点 503），待补可点击来源；往年 10 月",
     "sources": [],
     "source_pending": true
   },
@@ -2430,8 +2586,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 10 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 10 月举办，产品经理群体的年度大会\n- AI 产品方法论、需求与增长",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.woshipm.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "iccv-2027",
@@ -2519,8 +2681,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 11 月举办，与 AI+ 研发峰会同一主办方体系\n- AI 驱动的研发效能、智能测试",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.msup.com.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "ccf-chinasoft-2027",
@@ -2539,8 +2707,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- CCF 主办的国家级软件学术会议，往年 11 月\n- 软件工程前沿论文、产学研合作",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.ccf.org.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "gas-audio-2027",
@@ -2559,8 +2733,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 音频产业的专业会议，覆盖耳机、音箱、车载音频\n- TWS 与开放式耳机、空间音频、车载声学",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "http://www.caianet.org.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "honor-dev-conf-2027",
@@ -2579,8 +2759,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 11–12 月举办，MagicOS 与 YOYO 智能体的主场\n- MagicOS 演进、端侧智能体、跨设备协同",
     "source_note": "官方未公布 2027 日程；HODC 往年 11–12 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.honor.com/cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "icgip-2027",
@@ -2599,8 +2785,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 图像处理方向的国际会议，往年 11 月\n- 图像增强、计算摄影、医学影像",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "http://www.icgip.org/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "oppo-dev-conf-2027",
@@ -2659,8 +2851,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 11 月举办，UXPA 中国主办\n- 体验度量、AI 交互范式",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "http://www.uxpa.org.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "vivo-dev-conf-2027",
@@ -2679,8 +2877,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 11 月举办，vivo 每年对外讲蓝心大模型、OriginOS 与生态开放\n- 端侧大模型落地、蓝河/蓝心生态、跨端互联",
     "source_note": "官方未公布 2027 日程；VDC 往年 11 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.vivo.com.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "world-5g-conf-2027",
@@ -2719,8 +2923,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 显示面板产业的年度国家级会议，往年 11–12 月\n\n## 关注点\n- 国产 OLED、Micro LED、印刷显示进展\n- 面板价格与产能格局",
     "source_note": "官方未公布 2027 年档期",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.cena.com.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "xiaomi-dev-conf-2027",
@@ -2739,8 +2949,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 11 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 11 月举办，小米对外讲澎湃 OS、端侧 AI 与汽车生态\n- 澎湃 OS 与车机协同、端侧模型、开发者分成政策",
     "source_note": "官方未公布 2027 日程；MIDC 往年 11 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://dev.mi.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "wuzhen-summit-2027",
@@ -2802,8 +3018,14 @@
     ],
     "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：Web Summit 往年 11 月在里斯本。\n\n- 预期看点：欧洲创业公司、AI 应用层、出海与融资\n- 对做内容的意义：看「非中美」的科技创业生态",
     "source_note": "官方未定档；Web Summit 往年 11 月里斯本",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://websummit.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "mediatek-summit-2027",
@@ -2821,8 +3043,14 @@
     ],
     "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：天玑旗舰平台往年 11 月在国内发布。\n\n- 预期看点：新一代天玑 9 系、端侧 AI、能效\n- 对做内容的意义：国产旗舰「第二芯片方案」的年度节点",
     "source_note": "官方未定档；天玑旗舰往年 11 月发布",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.mediatek.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "guangzhou-auto-show-2027",
@@ -2888,8 +3116,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 12 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- AICon 年终场，往年 12 月，通常带年度技术盘点\n- 年度技术复盘、明年方向预判",
     "source_note": "官方未公布 2027 日程；AICon 往年 6/8/12 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://aicon.infoq.cn/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "ebpf-dev-conf-2027",
@@ -2908,8 +3142,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 12 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年年末举办，可观测性与内核可编程方向的专场\n- eBPF 在可观测性、安全、网络里的新用法",
     "source_note": "官方未公布 2027 日程",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://ebpf.io/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "geekpark-if-2027",
@@ -2948,8 +3188,14 @@
     ],
     "details": "**具体日期尚未公布**，按往年档期在 2027 年 12 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 12 月举办，国内体验设计领域规模最大的会议\n- AI 与设计工作流、多端体验一致性",
     "source_note": "官方未公布 2027 日程；IXDC 往年 12 月",
-    "sources": [],
-    "source_pending": true
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.ixdc.org/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "tga-2027",

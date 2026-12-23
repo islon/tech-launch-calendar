@@ -7,7 +7,8 @@
 大多数人做科技内容，卡的不是「不会讲」，而是「不知道明天有什么」。
 这个仓库把发布会时间线变成一份可以订阅的 `.ics`，加一次，之后自动更新。
 
-- 🗓 **在线浏览**：<https://islon.github.io/tech-launch-calendar/>
+- 🗓 **在线浏览（中文）**：<https://islon.github.io/tech-launch-calendar/>
+- 🌐 **English site**：<https://islon.github.io/tech-launch-calendar/?lang=en>（页面右上角也可一键切换）
 - 📥 **订阅（全部）**：`https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/all.ics`
 - 📊 **表格版**：[`data/events.csv`](data/events.csv)
 - 🧾 **原始数据**：[`data/events.json`](data/events.json)
@@ -84,6 +85,25 @@
 这类条目统一记为「当月 1 日」并打 `月份待定` 标签，页面上同样是「日期为预估」，
 详情第一行会写明「本条落在该月 1 日，不代表真实举办日期」。
 这样你只会看到「11 月有 OPPO 开发者大会」，而不会看到一个假的 11 月 18 日。
+
+## 中英文双语
+
+站点是单页 + 前端切换，不依赖任何构建期翻译服务：
+
+- 界面文案（标题、筛选、订阅说明、页脚）在 `templates/index.html` 的 `T.zh` / `T.en` 两个字典里。
+- 事件级英文在 `data/i18n/en.json`：`{"events": {"<event id>": {"title": "...", "summary": "..."}}}`。
+  只给「英文标题 + 一句话摘要」，**不翻译中文详情** —— 避免二手翻译把事实细节改错。缺英文的条目在英文模式下自动回退中文，不会出现空白卡。
+- 语言优先级：`?lang=zh` / `?lang=en` 参数 > 上次选择（localStorage）> 浏览器语言。
+- 想直接分享英文版：把 `?lang=en` 拼在站点地址后面即可，例如
+  `https://islon.github.io/tech-launch-calendar/?lang=en`。
+
+## 来源优先级：官方 > 三方
+
+每条事件的 `sources[]` 最多几条，展示顺序即优先级：
+
+1. **官方**（`"title": "官方"`）：厂商官网、活动官网、官方新闻室、投资者关系页。页面上标成绿色的「官方来源」。
+2. **三方**（`"title": "来源1"` …）：主流科技媒体。官方没公布细节时才用，并在 `source_note` 里写清「官方未公布…；往年 X 月」。
+3. 两者都没有的条目，`source_pending: true`，页面上明确标「待补可点击来源」——**不编 URL**。
 
 ## 本地构建
 

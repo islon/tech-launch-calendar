@@ -25,7 +25,7 @@ baic-xingtan-5x-ice-2026,北京越野 星钽5X 燃油版上市,auto,汽车,北�
 xiaomi-ultra-night-2026,小米 Ultra 年度之夜｜新款 SU7 Ultra 发布与定价,auto,汽车,小米汽车,2026-12-26,2026-12-26,true,confirmed,cn,上海国际赛车场,,
 chery-arrizo7-2026,全新奇瑞 艾瑞泽7 上市,auto,汽车,奇瑞,2026-12-28,2026-12-28,true,confirmed,cn,线上,,汽车之家车家号《12月下旬将要上市的5款新车》（2026-12-21 08:56）
 denza-z-2026,腾势 Z 上市发布会,auto,汽车,腾势 / 比亚迪,2026-12-29T19:30:00+08:00,2026-12-29T20:30:00+08:00,false,confirmed,cn,深圳,,
-apple-earnings-q1fy27,苹果 FY2027 第一财季财报（iPhone 19 首季销量）,phone,手机 / 终端,苹果,2027-01-01,2027-01-01,true,unconfirmed,global,线上电话会,,官方未公布 2027 年财报日；往年 1 月底
+apple-earnings-q1fy27,苹果 FY2027 第一财季财报（iPhone 19 首季销量）,phone,手机 / 终端,苹果,2027-01-01,2027-01-01,true,unconfirmed,global,线上电话会,https://investor.apple.com/,官方未公布 2027 年财报日；往年 1 月底
 starship-2027-window,SpaceX 星舰 2027 试飞窗口（不定期）,event,综合展会,SpaceX,2027-01-01,2027-01-01,true,unconfirmed,global,美国得州 Starbase,,无固定档期，随试飞许可与测试进度推进；本条为年度占位
 tesla-earnings-q4-2026,特斯拉 2026 年第四季度财报,auto,汽车,特斯拉,2027-01-01,2027-01-01,true,unconfirmed,global,线上电话会,,官方未公布财报日；往年 1 月下旬
 ces-2027-media-days,CES 2027 Media Days（AMD / LG / 起亚 / 海信等记者会）,event,综合展会,CTA,2027-01-05,2027-01-05,true,confirmed,global,拉斯维加斯,https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule,CES 官方（CTA，2026年11月17日）、NVIDIA 官方议程
@@ -37,35 +37,35 @@ ces-2027-opening,CES 2027 开幕（含宝马纯电 M3 全球首发）,event,综�
 zeekr-001-2027-launch,2027款极氪001 上市,auto,汽车,极氪,2027-01-08,2027-01-08,true,unconfirmed,cn,线上,,
 honor-power3-2027-reserve,荣耀 Power3 开启预约（户外轻旗舰）,phone,手机 / 终端,荣耀,2027-01-14,2027-01-14,true,confirmed,cn,线上,http://mobile.zol.com.cn/more/3*506*2\_2.shtml,荣耀官方（2026年12月16-17日）、中关村在线
 aaai-2027,AAAI 2027（国际人工智能促进协会年会）,ai,AI,AAAI,2027-02-01,2027-02-01,true,unconfirmed,global,待定（往年北美轮办）,,官方未公布 2027 年档期；AAAI 往年 2 月
-nvidia-earnings-q4fy27,英伟达 FY2027 第四财季财报,chip,芯片 / 半导体,英伟达,2027-02-01,2027-02-01,true,unconfirmed,global,线上电话会,,官方未公布 2027 年财报日；往年 2 月下旬
+nvidia-earnings-q4fy27,英伟达 FY2027 第四财季财报,chip,芯片 / 半导体,英伟达,2027-02-01,2027-02-01,true,unconfirmed,global,线上电话会,https://investor.nvidia.com/,官方未公布 2027 年财报日；往年 2 月下旬
 isscc-2027,ISSCC 2027 国际固态电路会议,chip,芯片 / 半导体,IEEE,2027-02-14,2027-02-18,true,confirmed,global,美国旧金山,https://isscc.org/,ISSCC 官网（isscc.org）公布 2027 年 2 月 14–18 日
-galaxy-unpacked-s27-2027,三星 Galaxy Unpacked（Galaxy S27 系列）,phone,手机 / 终端,三星,2027-02-17,2027-02-17,true,unconfirmed,global,美国（城市未定）,,官方未定档；三星往年 Galaxy Unpacked 集中在 1–2 月
+galaxy-unpacked-s27-2027,三星 Galaxy Unpacked（Galaxy S27 系列）,phone,手机 / 终端,三星,2027-02-17,2027-02-17,true,unconfirmed,global,美国（城市未定）,https://news.samsung.com/global/,官方新闻室未定档（news.samsung.com）；三星往年 Galaxy Unpacked 集中在 1–2 月
 cp-plus-2027,CP+ 2027 横滨相机与影像展,gadget,数码 / 消费电子,CIPA,2027-02-25,2027-02-28,true,confirmed,global,日本横滨 Pacifico 会展中心,https://prtimes.jp/main/html/rd/p/000000042.000086300.html,CIPA 官方新闻稿（2026-12-07）
-apple-spring-2027,Apple 春季发布会 2027（iPad / Mac 线）,gadget,数码 / 消费电子,苹果,2027-03-01,2027-03-01,true,unconfirmed,global,线上（Apple Park 录播）,,官方未公布 2027 年档期；苹果春季发布会往年 3 月
-byd-earnings-2026-annual,比亚迪 2026 年年度财报,auto,汽车,比亚迪,2027-03-01,2027-03-01,true,unconfirmed,cn,线上电话会,,官方未公布财报日；往年 3 月
-electronica-china-2027,慕尼黑上海电子展（electronica China 2027）,chip,芯片 / 半导体,Messe München,2027-03-01,2027-03-01,true,unconfirmed,cn,上海新国际博览中心,,官方未公布 2027 日程；往年 3 月
+apple-spring-2027,Apple 春季发布会 2027（iPad / Mac 线）,gadget,数码 / 消费电子,苹果,2027-03-01,2027-03-01,true,unconfirmed,global,线上（Apple Park 录播）,https://www.apple.com/apple-events/,官方未公布 2027 年档期；苹果春季发布会往年 3 月
+byd-earnings-2026-annual,比亚迪 2026 年年度财报,auto,汽车,比亚迪,2027-03-01,2027-03-01,true,unconfirmed,cn,线上电话会,https://www.bydglobal.com/cn/,官方未公布财报日；往年 3 月
+electronica-china-2027,慕尼黑上海电子展（electronica China 2027）,chip,芯片 / 半导体,Messe München,2027-03-01,2027-03-01,true,unconfirmed,cn,上海新国际博览中心,https://www.electronica-china.com/,官方未公布 2027 日程；往年 3 月
 mwc-2027-barcelona,MWC 2027 世界移动通信大会（巴塞罗那）,event,综合展会,GSMA,2027-03-01,2027-03-04,true,confirmed,global,西班牙巴塞罗那 Fira Gran Via,https://www.mwcbarcelona.com/,GSMA 官网（mwcbarcelona.com）2027 年 3 月 1–4 日
 oppo-findx-spring-2027,OPPO Find X 系列春季旗舰发布会（2027）,phone,手机 / 终端,OPPO,2027-03-01,2027-03-01,true,unconfirmed,cn,待定（往年深圳）,,官方未公布 2027 年档期；Find X 系列往年 3–4 月
 xiaomi-earnings-q4-2026,小米 2026 年第四季度及全年财报,phone,手机 / 终端,小米,2027-03-01,2027-03-01,true,unconfirmed,cn,线上电话会,,官方未公布财报日；往年 3 月
 gtc-2027,NVIDIA GTC 2027（圣何塞）,ai,AI,英伟达,2027-03-15,2027-03-18,true,confirmed,global,美国圣何塞,https://www.nvidia.com/gtc/,NVIDIA GTC 官网（nvidia.com/gtc）写明 2027 年 3 月 15–18 日
 semicon-china-2027,SEMICON China 2027 中国国际半导体展,chip,芯片 / 半导体,SEMI,2027-03-17,2027-03-19,true,unconfirmed,cn,上海新国际博览中心,https://www.semiconchina.org/,官方未公布 2027 日程；SEMI 往年 3 月办展
-digital-china-summit-2027,数字中国建设峰会 2027（福州）,event,综合展会,国家网信办等,2027-04-01,2027-04-01,true,unconfirmed,cn,福建福州（待定）,,官方未公布 2027 年档期
+digital-china-summit-2027,数字中国建设峰会 2027（福州）,event,综合展会,国家网信办等,2027-04-01,2027-04-01,true,unconfirmed,cn,福建福州（待定）,https://www.szzg.gov.cn/,官方未公布 2027 年档期
 huawei-pura-spring-2027,华为 Pura 系列春季影像旗舰发布会（2027）,phone,手机 / 终端,华为,2027-04-01,2027-04-01,true,unconfirmed,cn,待定（往年上海/深圳）,,官方未公布 2027 年档期；Pura 系列往年 3–5 月
-iclr-2027,ICLR 2027（国际学习表征会议）,ai,AI,ICLR,2027-04-01,2027-04-01,true,unconfirmed,global,待定（往年新加坡/维也纳等）,,官方未公布 2027 年档期；ICLR 往年 4–5 月
-mediatek-mddc-2027,MediaTek 天玑开发者大会（MDDC 2027）,chip,芯片 / 半导体,联发科,2027-04-01,2027-04-01,true,unconfirmed,cn,待定（往年深圳）,,官方未公布 2027 日程；MDDC 往年 4–5 月
-qcon-2027-beijing,QCon 全球软件开发大会（2027 北京站）,event,综合展会,InfoQ 中国,2027-04-01,2027-04-01,true,unconfirmed,cn,北京（待定）,,官方未公布 2027 日程
+iclr-2027,ICLR 2027（国际学习表征会议）,ai,AI,ICLR,2027-04-01,2027-04-01,true,unconfirmed,global,待定（往年新加坡/维也纳等）,https://iclr.cc/,官方未公布 2027 年档期；ICLR 往年 4–5 月
+mediatek-mddc-2027,MediaTek 天玑开发者大会（MDDC 2027）,chip,芯片 / 半导体,联发科,2027-04-01,2027-04-01,true,unconfirmed,cn,待定（往年深圳）,https://www.mediatek.com/,官方未公布 2027 日程；MDDC 往年 4–5 月
+qcon-2027-beijing,QCon 全球软件开发大会（2027 北京站）,event,综合展会,InfoQ 中国,2027-04-01,2027-04-01,true,unconfirmed,cn,北京（待定）,https://qcon.infoq.cn/,官方未公布 2027 日程
 vivo-x-spring-2027,vivo X 系列影像旗舰春季发布会（2027）,phone,手机 / 终端,vivo,2027-04-01,2027-04-01,true,unconfirmed,cn,待定（往年深圳/上海）,,官方未公布 2027 年档期；X 系列往年 3–5 月
 shanghai-auto-show-2027,第 21 届上海国际汽车工业展览会,auto,汽车,中国汽车工业协会等,2027-04-21,2027-04-30,true,unconfirmed,cn,上海国家会展中心,https://www.autoshanghai.org/,官方未公布 2027 展期；上海车展双年举办
 tsmc-tech-symposium-2027,台积电 2027 技术论坛（全球巡回首站）,chip,芯片 / 半导体,台积电,2027-04-22,2027-04-22,true,unconfirmed,global,中国台湾新竹（首站）,,官方未公布 2027 日程；台积电往年 4–6 月巡回办论坛
-ai-rd-summit-2027,AI+ 研发数字峰会 2027,ai,AI,msup,2027-05-01,2027-05-01,true,unconfirmed,cn,待定（往年北京/上海）,,官方未公布 2027 日程
+ai-rd-summit-2027,AI+ 研发数字峰会 2027,ai,AI,msup,2027-05-01,2027-05-01,true,unconfirmed,cn,待定（往年北京/上海）,https://www.msup.com.cn/,官方未公布 2027 日程
 ccig-2027,中国图象图形大会（CCIG 2027）,event,综合展会,中国图象图形学学会 CSIG,2027-05-01,2027-05-01,true,unconfirmed,cn,待定（往年多城市轮办）,,官方未公布 2027 日程
 cibf-2027,中国国际电池技术交流会（CIBF 2027）,auto,汽车,中国化学与物理电源行业协会,2027-05-01,2027-05-01,true,unconfirmed,cn,待定（往年深圳）,,官方未公布 2027 日程；CIBF 双年展、往年 5 月
 huawei-summer-2027,华为夏季全场景新品发布会（2027）,gadget,数码 / 消费电子,华为,2027-05-01,2027-05-01,true,unconfirmed,cn,待定（往年深圳/上海）,,官方未公布 2027 年档期；华为夏季全场景场往年 5 月
 qecon-2027-spring,QECon 全球软件质量 & 效能大会（2027 春季场）,event,综合展会,QECon,2027-05-01,2027-05-01,true,unconfirmed,cn,待定（往年北京/上海）,,官方未公布 2027 日程；QECon 往年 5 月与 9 月
 google-io-2027,Google I/O 2027 开发者大会,ai,AI,谷歌,2027-05-19,2027-05-20,true,unconfirmed,global,美国山景城 Shoreline（未定）,,官方未定档；Google I/O 往年 5 月中下旬
 microsoft-build-2027,微软 Build 2027 开发者大会,ai,AI,微软,2027-05-25,2027-05-28,true,unconfirmed,global,美国西雅图（未定）,https://build.microsoft.com/,官方未定档；Build 往年 5 月下旬
-aicon-2027-jun,AICon 全球人工智能与机器学习大会（2027 6 月场）,ai,AI,InfoQ 中国,2027-06-01,2027-06-01,true,unconfirmed,cn,待定（往年北京）,,官方未公布 2027 日程；AICon 往年 6/8/12 月
-archsummit-2027,ArchSummit 全球架构师峰会 2027,event,综合展会,InfoQ 中国,2027-06-01,2027-06-01,true,unconfirmed,cn,待定（往年北京/深圳）,,官方未公布 2027 日程
+aicon-2027-jun,AICon 全球人工智能与机器学习大会（2027 6 月场）,ai,AI,InfoQ 中国,2027-06-01,2027-06-01,true,unconfirmed,cn,待定（往年北京）,https://aicon.infoq.cn/,官方未公布 2027 日程；AICon 往年 6/8/12 月
+archsummit-2027,ArchSummit 全球架构师峰会 2027,event,综合展会,InfoQ 中国,2027-06-01,2027-06-01,true,unconfirmed,cn,待定（往年北京/深圳）,https://archsummit.infoq.cn/,官方未公布 2027 日程
 bytedance-tech-salon-2027,字节跳动技术沙龙（抖音 Android 技术等）2027,event,综合展会,字节跳动,2027-06-01,2027-06-01,true,unconfirmed,cn,北京/上海/深圳（待定）,,不定期举办，无固定档期；本条为年度占位
 computex-2027,COMPUTEX 2027 台北国际电脑展,chip,芯片 / 半导体,TAITRA / TCA,2027-06-01,2027-06-04,true,confirmed,global,中国台北南港展览馆,https://www.computextaipei.com.tw/en/index.html,COMPUTEX 官网（computextaipei.com.tw）写明 2027 年 6 月 1–4 日
 ecom-618-2027,618 年中大促（数码价格战窗口）,gadget,数码 / 消费电子,京东 / 天猫 / 抖音电商等,2027-06-01,2027-06-18,true,confirmed,cn,线上,,平台年度固定大促周期（6/1–6/18），具体玩法每年调整
@@ -75,24 +75,24 @@ wwdc-2027,Apple WWDC 2027 全球开发者大会,event,综合展会,苹果,2027-0
 huawei-hdc-2027,华为开发者大会 HDC 2027,event,综合展会,华为,2027-06-18,2027-06-20,true,unconfirmed,cn,广东东莞松山湖（未定）,https://developer.huawei.com/consumer/cn/,官方未定档；HDC 往年 6–7 月松山湖
 cvpr-2027,CVPR 2027（IEEE/CVF 计算机视觉与模式识别会议）,ai,AI,IEEE / CVF,2027-06-20,2027-06-24,true,confirmed,global,美国西雅图,https://www.thecvf.com/?cat=2,CVF 官网 Upcoming Conferences（2026-12-03）
 mwc-shanghai-2027,MWC27 上海（世界移动通信大会·上海）,event,综合展会,GSMA,2027-06-23,2027-06-25,true,confirmed,cn,上海新国际博览中心（SNIEC）,https://www.gsm.org,GSMA 官网活动页 / MWC 上海官网（2027 档期）
-acl-2027,ACL 2027（国际计算语言学大会）,ai,AI,ACL,2027-07-01,2027-07-01,true,unconfirmed,global,待定（往年亚洲/欧洲轮办）,,官方未公布 2027 年档期；ACL 往年 7 月
-chinajoy-2027,ChinaJoy 2027（中国国际数码互动娱乐展览会）,internet,互联网,ChinaJoy 组委会,2027-07-01,2027-07-01,true,unconfirmed,cn,上海新国际博览中心,,官方未公布 2027 日程；ChinaJoy 往年 7–8 月
-icml-2027,ICML 2027（国际机器学习大会）,ai,AI,ICML,2027-07-01,2027-07-01,true,unconfirmed,global,待定（往年北美/欧洲轮办）,,官方未公布 2027 年档期；ICML 往年 7 月
-galaxy-unpacked-fold8-2027,三星 Galaxy Unpacked（Z Fold 8 / Flip 8）,phone,手机 / 终端,三星,2027-07-21,2027-07-21,true,unconfirmed,global,韩国首尔或美国纽约（未定）,,官方未定档；三星折叠屏 Unpacked 往年 7 月
+acl-2027,ACL 2027（国际计算语言学大会）,ai,AI,ACL,2027-07-01,2027-07-01,true,unconfirmed,global,待定（往年亚洲/欧洲轮办）,https://www.aclweb.org/,官方未公布 2027 年档期；ACL 往年 7 月
+chinajoy-2027,ChinaJoy 2027（中国国际数码互动娱乐展览会）,internet,互联网,ChinaJoy 组委会,2027-07-01,2027-07-01,true,unconfirmed,cn,上海新国际博览中心,https://www.chinajoy.net/,官方未公布 2027 日程；ChinaJoy 往年 7–8 月
+icml-2027,ICML 2027（国际机器学习大会）,ai,AI,ICML,2027-07-01,2027-07-01,true,unconfirmed,global,待定（往年北美/欧洲轮办）,https://icml.cc/,官方未公布 2027 年档期；ICML 往年 7 月
+galaxy-unpacked-fold8-2027,三星 Galaxy Unpacked（Z Fold 8 / Flip 8）,phone,手机 / 终端,三星,2027-07-21,2027-07-21,true,unconfirmed,global,韩国首尔或美国纽约（未定）,https://news.samsung.com/global/,官方新闻室未定档（news.samsung.com）；三星折叠屏 Unpacked 往年 7 月
 waic-2027,世界人工智能大会 WAIC 2027,ai,AI,上海市政府等,2027-07-22,2027-07-25,true,unconfirmed,cn,上海（场馆待定）,https://www.worldaic.com.cn/,官方未公布 2027 日程；WAIC 往年 7 月
-aicon-2027-aug,AICon 全球人工智能与机器学习大会（2027 8 月场）,ai,AI,InfoQ 中国,2027-08-01,2027-08-01,true,unconfirmed,cn,待定（往年上海）,,官方未公布 2027 日程；AICon 往年 6/8/12 月
-ccf-storage-2027,CCF 中国存储大会 2027,chip,芯片 / 半导体,中国计算机学会 CCF,2027-08-01,2027-08-01,true,unconfirmed,cn,待定（往年多城市轮办）,,官方未公布 2027 日程
-google-dev-conf-cn-2027,Google 开发者大会（中国）2027,event,综合展会,谷歌,2027-08-01,2027-08-01,true,unconfirmed,cn,待定（往年北京/上海）,,官方未公布 2027 日程
-siggraph-2027,SIGGRAPH 2027,event,综合展会,ACM SIGGRAPH,2027-08-01,2027-08-01,true,unconfirmed,global,北美（城市待定）,,官方未公布 2027 日程；SIGGRAPH 往年 8 月
+aicon-2027-aug,AICon 全球人工智能与机器学习大会（2027 8 月场）,ai,AI,InfoQ 中国,2027-08-01,2027-08-01,true,unconfirmed,cn,待定（往年上海）,https://aicon.infoq.cn/,官方未公布 2027 日程；AICon 往年 6/8/12 月
+ccf-storage-2027,CCF 中国存储大会 2027,chip,芯片 / 半导体,中国计算机学会 CCF,2027-08-01,2027-08-01,true,unconfirmed,cn,待定（往年多城市轮办）,https://www.ccf.org.cn/,官方未公布 2027 日程
+google-dev-conf-cn-2027,Google 开发者大会（中国）2027,event,综合展会,谷歌,2027-08-01,2027-08-01,true,unconfirmed,cn,待定（往年北京/上海）,https://developers.google.cn/events/,官方未公布 2027 日程
+siggraph-2027,SIGGRAPH 2027,event,综合展会,ACM SIGGRAPH,2027-08-01,2027-08-01,true,unconfirmed,global,北美（城市待定）,https://s2027.siggraph.org/,官网已上线（SIGGRAPH 2027 站点）；具体日程待公布，往年 8 月北美轮办
 google-pixel-12-2027,Google Pixel 12 系列发布会,phone,手机 / 终端,谷歌,2027-08-18,2027-08-18,true,unconfirmed,global,美国山景城（未定）,,官方未定档；Pixel 往年 8 月发布
 world-robot-conference-2027,世界机器人大会 2027,ai,AI,中国电子学会等,2027-08-19,2027-08-23,true,unconfirmed,cn,北京亦创国际会展中心（未定）,https://www.worldrobotconference.com/,官方未公布 2027 日程；往年 8 月北京
 hot-chips-2027,Hot Chips 2027 高性能芯片研讨会,chip,芯片 / 半导体,IEEE / 斯坦福,2027-08-22,2027-08-24,true,unconfirmed,global,美国斯坦福大学（未定）,https://www.hotchips.org/,官方未定档；Hot Chips 往年 8 月下旬
 gamescom-2027,gamescom 2027 科隆国际游戏展,internet,互联网,Koelnmesse / game,2027-08-25,2027-08-29,true,confirmed,global,德国科隆国际展览中心,https://www.gamescom.global/en/info/opening-times,gamescom 官网 Opening times 页（2027 档期）
 chengdu-auto-show-2027,成都国际车展 2027,auto,汽车,成都市政府等,2027-08-27,2027-09-05,true,unconfirmed,cn,成都中国西部国际博览城（未定）,,官方未公布 2027 展期；往年 8 月末
-cioe-2027,中国国际光电博览会（CIOE 2027·深圳）,chip,芯片 / 半导体,CIOE,2027-09-01,2027-09-01,true,unconfirmed,cn,深圳国际会展中心,,官方未公布 2027 年档期；CIOE 往年 9 月
-huawei-connect-2027,华为全联接大会 2027（HUAWEI CONNECT）,event,综合展会,华为,2027-09-01,2027-09-01,true,unconfirmed,cn,待定（往年上海）,,官方未公布 2027 年档期；HC 往年 9 月
+cioe-2027,中国国际光电博览会（CIOE 2027·深圳）,chip,芯片 / 半导体,CIOE,2027-09-01,2027-09-01,true,unconfirmed,cn,深圳国际会展中心,https://www.cioe.cn/,官方未公布 2027 年档期；CIOE 往年 9 月
+huawei-connect-2027,华为全联接大会 2027（HUAWEI CONNECT）,event,综合展会,华为,2027-09-01,2027-09-01,true,unconfirmed,cn,待定（往年上海）,https://www.huawei.com/cn/events/huaweiconnect,官方未公布 2027 年档期；HC 往年 9 月
 huawei-mate-autumn-2027,华为 Mate 系列秋季旗舰发布会（2027）,phone,手机 / 终端,华为,2027-09-01,2027-09-01,true,unconfirmed,cn,待定（往年深圳/上海）,,官方未公布 2027 年档期；Mate 系列往年 9–11 月
-openharmony-dev-conf-2027,OpenHarmony 开发者大会 2027,event,综合展会,开放原子开源基金会,2027-09-01,2027-09-01,true,unconfirmed,cn,待定（往年深圳/北京）,,官方未公布 2027 日程
+openharmony-dev-conf-2027,OpenHarmony 开发者大会 2027,event,综合展会,开放原子开源基金会,2027-09-01,2027-09-01,true,unconfirmed,cn,待定（往年深圳/北京）,https://www.openharmony.io/,官方未公布 2027 日程
 qecon-2027-autumn,QECon 全球软件质量 & 效能大会（2027 秋季场）,event,综合展会,QECon,2027-09-01,2027-09-01,true,unconfirmed,cn,待定（往年深圳/上海）,,官方未公布 2027 日程；QECon 往年 5 月与 9 月
 smart-china-expo-2027,中国国际智能产业博览会（智博会 2027·重庆）,event,综合展会,重庆市政府等,2027-09-01,2027-09-01,true,unconfirmed,cn,重庆（待定）,,官方未公布 2027 年档期
 xiaomi-flagship-autumn-2027,小米数字系列秋季旗舰发布会（2027）,phone,手机 / 终端,小米,2027-09-01,2027-09-01,true,unconfirmed,cn,待定（往年北京）,,官方未公布 2027 年档期；数字系列往年 9–10 月
@@ -105,35 +105,35 @@ snapdragon-summit-2027,高通骁龙峰会 2027,chip,芯片 / 半导体,高通,20
 meta-connect-2027,Meta Connect 2027,gadget,数码 / 消费电子,Meta,2027-09-22,2027-09-22,true,unconfirmed,global,美国门洛帕克 / 线上（未定）,,官方未定档；Meta Connect 往年 9 月下旬
 ces-human-factors-2027,中国人类工效学学会学术会议 2027,event,综合展会,中国人类工效学学会,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年多城市轮办）,,官方未公布 2027 日程
 china-multimedia-2027,中国多媒体大会 2027,event,综合展会,中国计算机学会 CCF,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年多城市轮办）,,官方未公布 2027 日程
-geekcon-2027,GEEKCON 安全极客大赛 2027,event,综合展会,GEEKCON,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年上海）,,官方未公布 2027 日程；往年 10 月
+geekcon-2027,GEEKCON 安全极客大赛 2027,event,综合展会,GEEKCON,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年上海）,https://geekcon.org/,官方未公布 2027 日程；往年 10 月
 honor-magic-autumn-2027,荣耀 Magic 系列秋季旗舰发布会（2027）,phone,手机 / 终端,荣耀,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年深圳/北京）,,官方未公布 2027 年档期；Magic 系列往年 10–11 月
-kanxue-sdc-2027,看雪安全开发者峰会（SDC 2027）,event,综合展会,看雪学院,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年上海）,,官方未公布 2027 日程；SDC 往年 10 月
-linux-kernel-dev-conf-2027,Linux 内核开发者大会 2027,event,综合展会,Linux 内核社区 / 国内主办方,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年北京/上海）,,官方未公布 2027 日程；往年 10 月
-pm-conference-2027,产品经理大会 2027,event,综合展会,人人都是产品经理等,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年北京/上海/深圳）,,官方未公布 2027 日程
+kanxue-sdc-2027,看雪安全开发者峰会（SDC 2027）,event,综合展会,看雪学院,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年上海）,https://www.kanxue.com/,官方未公布 2027 日程；SDC 往年 10 月
+linux-kernel-dev-conf-2027,Linux 内核开发者大会 2027,event,综合展会,Linux 内核社区 / 国内主办方,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年北京/上海）,,官方站点暂不可达（社区站点 503），待补可点击来源；往年 10 月
+pm-conference-2027,产品经理大会 2027,event,综合展会,人人都是产品经理等,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年北京/上海/深圳）,https://www.woshipm.com/,官方未公布 2027 日程
 iccv-2027,ICCV 2027（国际计算机视觉大会·香港）,ai,AI,IEEE / CVF,2027-10-02,2027-10-08,true,confirmed,global,中国香港,https://www.thecvf.com/?cat=2,CVF 官网 Upcoming Conferences（2026-12-03）
 ecom-double11-2027,双 11 大促（数码价格战窗口）,gadget,数码 / 消费电子,天猫 / 京东 / 抖音电商等,2027-10-20,2027-11-11,true,confirmed,cn,线上,,平台年度固定大促周期（10 月下旬–11/11），具体玩法每年调整
 japan-mobility-show-2027,Japan Mobility Show 2027 东京车展,auto,汽车,日本自动车工业会 JAMA,2027-10-28,2027-11-08,true,unconfirmed,global,日本东京有明国际会展中心,https://www.japan-mobility-show.com/,官方未公布 2027 展期；Japan Mobility Show 双年展
-aidd-2027,AiDD 研发数字峰会 2027,ai,AI,msup,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳）,,官方未公布 2027 日程
-ccf-chinasoft-2027,CCF 中国软件大会（ChinaSoft 2027）,event,综合展会,中国计算机学会 CCF,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年多城市轮办）,,官方未公布 2027 日程
-gas-audio-2027,中国国际音频产业大会（GAS 2027）,gadget,数码 / 消费电子,中国电子音响行业协会,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳/上海）,,官方未公布 2027 日程
-honor-dev-conf-2027,荣耀开发者大会（HODC 2027）,event,综合展会,荣耀,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳/北京）,,官方未公布 2027 日程；HODC 往年 11–12 月
-icgip-2027,图形与图像处理国际会议（ICGIP 2027）,event,综合展会,ICGIP 组委会,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年亚洲城市轮办）,,官方未公布 2027 日程
+aidd-2027,AiDD 研发数字峰会 2027,ai,AI,msup,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳）,https://www.msup.com.cn/,官方未公布 2027 日程
+ccf-chinasoft-2027,CCF 中国软件大会（ChinaSoft 2027）,event,综合展会,中国计算机学会 CCF,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年多城市轮办）,https://www.ccf.org.cn/,官方未公布 2027 日程
+gas-audio-2027,中国国际音频产业大会（GAS 2027）,gadget,数码 / 消费电子,中国电子音响行业协会,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳/上海）,http://www.caianet.org.cn/,官方未公布 2027 日程
+honor-dev-conf-2027,荣耀开发者大会（HODC 2027）,event,综合展会,荣耀,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳/北京）,https://www.honor.com/cn/,官方未公布 2027 日程；HODC 往年 11–12 月
+icgip-2027,图形与图像处理国际会议（ICGIP 2027）,event,综合展会,ICGIP 组委会,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年亚洲城市轮办）,http://www.icgip.org/,官方未公布 2027 日程
 oppo-dev-conf-2027,OPPO 开发者大会（ODC 2027）,event,综合展会,OPPO,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳）,,官方未公布 2027 日程；ODC 往年 11 月
 secon-2027-autumn,SECon 全球软件工程技术大会（2027 秋季场）,event,综合展会,SECon,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年上海）,,官方未公布 2027 日程；SECon 往年 6 月与 11 月
-userfriendly-2027,User Friendly 国际用户体验大会 2027,event,综合展会,UXPA 中国,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年多城市轮办）,,官方未公布 2027 日程
-vivo-dev-conf-2027,vivo 开发者大会（VDC 2027）,event,综合展会,vivo,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳）,,官方未公布 2027 日程；VDC 往年 11 月
+userfriendly-2027,User Friendly 国际用户体验大会 2027,event,综合展会,UXPA 中国,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年多城市轮办）,http://www.uxpa.org.cn/,官方未公布 2027 日程
+vivo-dev-conf-2027,vivo 开发者大会（VDC 2027）,event,综合展会,vivo,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳）,https://www.vivo.com.cn/,官方未公布 2027 日程；VDC 往年 11 月
 world-5g-conf-2027,世界 5G 大会 2027,event,综合展会,国家发改委 / 工信部等,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（城市轮办）,,官方未公布 2027 年档期
-world-display-conf-2027,世界显示产业大会 2027,chip,芯片 / 半导体,工信部 / 地方政府,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（成都/合肥轮办）,,官方未公布 2027 年档期
-xiaomi-dev-conf-2027,小米开发者大会（MIDC 2027）,event,综合展会,小米,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年北京）,,官方未公布 2027 日程；MIDC 往年 11 月
+world-display-conf-2027,世界显示产业大会 2027,chip,芯片 / 半导体,工信部 / 地方政府,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（成都/合肥轮办）,https://www.cena.com.cn/,官方未公布 2027 年档期
+xiaomi-dev-conf-2027,小米开发者大会（MIDC 2027）,event,综合展会,小米,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年北京）,https://dev.mi.com/,官方未公布 2027 日程；MIDC 往年 11 月
 wuzhen-summit-2027,2027 世界互联网大会乌镇峰会,internet,互联网,国家网信办,2027-11-02,2027-11-05,true,unconfirmed,cn,浙江乌镇,,官方未公布 2027 日程；往年 11 月上旬
 ciie-2027,第十届中国国际进口博览会（CIIE 2027）,event,综合展会,商务部 / 上海市政府,2027-11-05,2027-11-10,true,confirmed,cn,国家会展中心（上海）,https://www.ciie.org/zbh/bqgffb/20260728/63288.html,进博会官网（2026-07-28 招展启动稿明写第十届档期）
-web-summit-2027,Web Summit 2027 里斯本,internet,互联网,Web Summit,2027-11-08,2027-11-11,true,unconfirmed,global,葡萄牙里斯本,,官方未定档；Web Summit 往年 11 月里斯本
-mediatek-summit-2027,联发科天玑旗舰平台发布会 2027,chip,芯片 / 半导体,联发科,2027-11-11,2027-11-11,true,unconfirmed,cn,深圳或线上（未定）,,官方未定档；天玑旗舰往年 11 月发布
+web-summit-2027,Web Summit 2027 里斯本,internet,互联网,Web Summit,2027-11-08,2027-11-11,true,unconfirmed,global,葡萄牙里斯本,https://websummit.com/,官方未定档；Web Summit 往年 11 月里斯本
+mediatek-summit-2027,联发科天玑旗舰平台发布会 2027,chip,芯片 / 半导体,联发科,2027-11-11,2027-11-11,true,unconfirmed,cn,深圳或线上（未定）,https://www.mediatek.com/,官方未定档；天玑旗舰往年 11 月发布
 guangzhou-auto-show-2027,广州国际车展 2027,auto,汽车,广州市政府等,2027-11-19,2027-11-28,true,unconfirmed,cn,广州琶洲广交会展馆（未定）,,官方未公布 2027 展期；往年 11 月中下旬
 aws-reinvent-2027,AWS re:Invent 2027,ai,AI,亚马逊云科技,2027-11-29,2027-12-02,true,unconfirmed,global,美国拉斯维加斯（未定）,https://reinvent.awsevents.com/,官方未定档；re:Invent 往年 11 月末–12 月初
-aicon-2027-dec,AICon 全球人工智能与机器学习大会（2027 12 月场）,ai,AI,InfoQ 中国,2027-12-01,2027-12-01,true,unconfirmed,cn,待定（往年北京）,,官方未公布 2027 日程；AICon 往年 6/8/12 月
-ebpf-dev-conf-2027,eBPF 开发者大会 2027,event,综合展会,eBPF 社区,2027-12-01,2027-12-01,true,unconfirmed,cn,待定（往年线上/北京）,,官方未公布 2027 日程
+aicon-2027-dec,AICon 全球人工智能与机器学习大会（2027 12 月场）,ai,AI,InfoQ 中国,2027-12-01,2027-12-01,true,unconfirmed,cn,待定（往年北京）,https://aicon.infoq.cn/,官方未公布 2027 日程；AICon 往年 6/8/12 月
+ebpf-dev-conf-2027,eBPF 开发者大会 2027,event,综合展会,eBPF 社区,2027-12-01,2027-12-01,true,unconfirmed,cn,待定（往年线上/北京）,https://ebpf.io/,官方未公布 2027 日程
 geekpark-if-2027,极客公园创新大会（IF 2027）,event,综合展会,极客公园,2027-12-01,2027-12-01,true,unconfirmed,cn,待定（往年北京）,,官方未公布 2027 日程；IF 往年 12 月
-ixdc-2027,IXDC 国际体验设计大会 2027,event,综合展会,IXDC,2027-12-01,2027-12-01,true,unconfirmed,cn,待定（往年北京/广州）,,官方未公布 2027 日程；IXDC 往年 12 月
+ixdc-2027,IXDC 国际体验设计大会 2027,event,综合展会,IXDC,2027-12-01,2027-12-01,true,unconfirmed,cn,待定（往年北京/广州）,https://www.ixdc.org/,官方未公布 2027 日程；IXDC 往年 12 月
 tga-2027,The Game Awards 2027（TGA 年度游戏大奖）,internet,互联网,TGA,2027-12-01,2027-12-01,true,unconfirmed,global,美国洛杉矶（待定）,,官方未公布 2027 年档期；TGA 往年 12 月中
 neurips-2027,NeurIPS 2027,ai,AI,NeurIPS 基金会,2027-12-06,2027-12-11,true,unconfirmed,global,待定,https://neurips.cc/,官方未定档；NeurIPS 往年 12 月

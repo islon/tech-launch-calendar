@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nvidia-earnings-q4fy27@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:英伟达 FY2027 第四财季财报
@@ -32,15 +32,16 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 2 月举
  –1 月，通常在 2 月下旬公布，是 AI 算力需求的季度体
  检\n关注点\n· 数据中心收入与 Blackwell/Rubin 出货节奏\n· 
  对华销售限制的影响口径\n\n来源：官方未公布 2027 年财
- 报日；往年 2 月下旬
+ 报日；往年 2 月下旬\n\nhttps://investor.nvidia.com/
 CATEGORIES:芯片 / 半导体
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://investor.nvidia.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:isscc-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270219
 SUMMARY:ISSCC 2027 国际固态电路会议
@@ -62,7 +63,7 @@ URL:https://isscc.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:electronica-china-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:慕尼黑上海电子展（electronica China 2027）
@@ -72,15 +73,16 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 3 月举
  举办日期。\n往年与关注点\n· 往年 3 月在上海举办，电
  子元器件与半导体产业链的国内主场\n· 国产芯片与元器
  件、汽车电子、功率器件\n\n来源：官方未公布 2027 日程
- ；往年 3 月
+ ；往年 3 月\n\nhttps://www.electronica-china.com/
 CATEGORIES:芯片 / 半导体
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.electronica-china.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:semicon-china-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270320
 SUMMARY:SEMICON China 2027 中国国际半导体展
@@ -100,7 +102,7 @@ URL:https://www.semiconchina.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:mediatek-mddc-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:MediaTek 天玑开发者大会（MDDC 2027）
@@ -110,15 +112,16 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 4 月举
  举办日期。\n往年与关注点\n· 往年 4–5 月举办，天玑平
  台的开发者专场，讲端侧 AI 与游戏调优\n· 天玑端侧 AI 
  工具链、游戏引擎适配、开发者套件\n\n来源：官方未公
- 布 2027 日程；MDDC 往年 4–5 月
+ 布 2027 日程；MDDC 往年 4–5 月\n\nhttps://www.mediatek.com/
 CATEGORIES:芯片 / 半导体
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.mediatek.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:tsmc-tech-symposium-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:台积电 2027 技术论坛（全球巡回首站）
@@ -138,7 +141,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:computex-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270605
 SUMMARY:COMPUTEX 2027 台北国际电脑展
@@ -158,7 +161,7 @@ URL:https://www.computextaipei.com.tw/en/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ccf-storage-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:CCF 中国存储大会 2027
@@ -167,15 +170,17 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 8 月举
  办。本条落在该月 1 日，仅用于标记月份，不代表真实
  举办日期。\n往年与关注点\n· 存储方向的专业会议，覆
  盖闪存、内存、分布式存储\n· HBM 之外的存储路线、QLC/P
- LC、存算一体\n\n来源：官方未公布 2027 日程
+ LC、存算一体\n\n来源：官方未公布 2027 日程\n\nhttps://www.c
+ cf.org.cn/
 CATEGORIES:芯片 / 半导体
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.ccf.org.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:hot-chips-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270825
 SUMMARY:Hot Chips 2027 高性能芯片研讨会
@@ -195,7 +200,7 @@ URL:https://www.hotchips.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:cioe-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:中国国际光电博览会（CIOE 2027·深圳）
@@ -205,15 +210,16 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 9 月举
  举办日期。\n往年与关注点\n· 全球规模最大的光电展，
  往年 9 月在深圳举办\n关注点\n· 光模块与 800G/1.6T、硅光
  与 CPO\n· 光学镜头与影像供应链\n\n来源：官方未公布 202
- 7 年档期；CIOE 往年 9 月
+ 7 年档期；CIOE 往年 9 月\n\nhttps://www.cioe.cn/
 CATEGORIES:芯片 / 半导体
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.cioe.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:snapdragon-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:高通骁龙峰会 2027
@@ -232,7 +238,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:world-display-conf-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:世界显示产业大会 2027
@@ -242,15 +248,16 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
  实举办日期。\n往年与关注点\n· 显示面板产业的年度国
  家级会议，往年 11–12 月\n关注点\n· 国产 OLED、Micro LED
  、印刷显示进展\n· 面板价格与产能格局\n\n来源：官方
- 未公布 2027 年档期
+ 未公布 2027 年档期\n\nhttps://www.cena.com.cn/
 CATEGORIES:芯片 / 半导体
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.cena.com.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:mediatek-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:联发科天玑旗舰平台发布会 2027
@@ -260,10 +267,11 @@ DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
  参照：天玑旗舰平台往年 11 月在国内发布。\n· 预期看
  点：新一代天玑 9 系、端侧 AI、能效\n· 对做内容的意义
  ：国产旗舰「第二芯片方案」的年度节点\n\n来源：官方
- 未定档；天玑旗舰往年 11 月发布
+ 未定档；天玑旗舰往年 11 月发布\n\nhttps://www.mediatek.com/
 CATEGORIES:芯片 / 半导体
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.mediatek.com/
 END:VEVENT
 END:VCALENDAR

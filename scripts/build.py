@@ -246,6 +246,22 @@ def build_csv(events: list[dict]) -> str:
     return buf.getvalue()
 
 
+# ---------------------------------------------------------------- 英文文案
+EN_FILE = ROOT / "data" / "i18n" / "en.json"
+
+
+def load_en() -> dict:
+    """英文标题与一句话摘要。缺失不阻断构建，页面会回退到中文。"""
+    if not EN_FILE.exists():
+        return {"events": {}}
+    try:
+        data = json.loads(EN_FILE.read_text(encoding="utf-8"))
+        return {"events": data.get("events", {})}
+    except Exception as exc:  # noqa: BLE001
+        print(f"[warn] en.json 解析失败，英文版本将回退中文：{exc}")
+        return {"events": {}}
+
+
 # ---------------------------------------------------------------- HTML
 def build_html(events: list[dict], repo: str) -> str:
     now = datetime.now(timezone.utc).astimezone(timezone(timedelta(hours=8)))
@@ -256,6 +272,7 @@ def build_html(events: list[dict], repo: str) -> str:
         "regions": REGIONS,
         "statuses": STATUSES,
         "events": events,
+        "en": load_en(),
     }
     html = TEMPLATE.read_text(encoding="utf-8")
     return (

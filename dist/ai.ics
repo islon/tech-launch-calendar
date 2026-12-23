@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:gdf-2026-shanghai@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:2026 全球开发者先锋大会（上海）
@@ -39,7 +39,7 @@ URL:http://sh.people.com.cn/n2/2026/1113/c134768-41750241.html
 END:VEVENT
 BEGIN:VEVENT
 UID:baidu-world-2026@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:百度世界 2026（北京）
@@ -59,7 +59,7 @@ URL:http://www.cnr.cn/bj/sijh/20261112/t20261112\_527870324.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:AAAI 2027（国际人工智能促进协会年会）
@@ -76,7 +76,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:gtc-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:NVIDIA GTC 2027（圣何塞）
@@ -97,7 +97,7 @@ URL:https://www.nvidia.com/gtc/
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:ICLR 2027（国际学习表征会议）
@@ -107,15 +107,17 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 4 月举
  举办日期。\n往年与关注点\n· 深度学习表征学习第一会
  ，OpenReview 公开评审，论文讨论热度高\n关注点\n· 大模
  型训练与推理效率、Agent、世界模型\n· 中国团队录用情
- 况\n\n来源：官方未公布 2027 年档期；ICLR 往年 4–5 月
+ 况\n\n来源：官方未公布 2027 年档期；ICLR 往年 4–5 月\n\n
+ https://iclr.cc/
 CATEGORIES:AI
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://iclr.cc/
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-rd-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:AI+ 研发数字峰会 2027
@@ -124,15 +126,17 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 5 月举
  办。本条落在该月 1 日，仅用于标记月份，不代表真实
  举办日期。\n往年与关注点\n· 往年 5 月与 11 月举办，聚
  焦 AI 在研发流程里的落地\n· AI 编码助手真实效率、研
- 发数据治理\n\n来源：官方未公布 2027 日程
+ 发数据治理\n\n来源：官方未公布 2027 日程\n\nhttps://www.msu
+ p.com.cn/
 CATEGORIES:AI
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.msup.com.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:google-io-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270521
 SUMMARY:Google I/O 2027 开发者大会
@@ -150,7 +154,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:microsoft-build-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270529
 SUMMARY:微软 Build 2027 开发者大会
@@ -169,7 +173,7 @@ URL:https://build.microsoft.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:aicon-2027-jun@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:AICon 全球人工智能与机器学习大会（2027 6 月场）
@@ -178,15 +182,17 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 6 月举
  办。本条落在该月 1 日，仅用于标记月份，不代表真实
  举办日期。\n往年与关注点\n· AICon 每年多场，6 月、8 月
  、12 月各有侧重\n· 大模型工程化、Agent 落地、推理成本
- \n\n来源：官方未公布 2027 日程；AICon 往年 6/8/12 月
+ \n\n来源：官方未公布 2027 日程；AICon 往年 6/8/12 月\n\nhttp
+ s://aicon.infoq.cn/
 CATEGORIES:AI
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://aicon.infoq.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270625
 SUMMARY:CVPR 2027（IEEE/CVF 计算机视觉与模式识别会议）
@@ -207,7 +213,7 @@ URL:https://www.thecvf.com/?cat=2
 END:VEVENT
 BEGIN:VEVENT
 UID:acl-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ACL 2027（国际计算语言学大会）
@@ -216,15 +222,17 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 7 月举
  办。本条落在该月 1 日，仅用于标记月份，不代表真实
  举办日期。\n往年与关注点\n· 自然语言处理第一会，往
  年 7 月举办\n关注点\n· 多语言、长上下文、评测与幻觉
- 治理\n\n来源：官方未公布 2027 年档期；ACL 往年 7 月
+ 治理\n\n来源：官方未公布 2027 年档期；ACL 往年 7 月\n\nht
+ tps://www.aclweb.org/
 CATEGORIES:AI
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.aclweb.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ICML 2027（国际机器学习大会）
@@ -234,15 +242,16 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 7 月举
  举办日期。\n往年与关注点\n· 机器学习三大顶会之一，
  往年 7 月举办\n关注点\n· 基础模型理论、对齐与安全\n·
   工业界论文与开源模型联动\n\n来源：官方未公布 2027 年
- 档期；ICML 往年 7 月
+ 档期；ICML 往年 7 月\n\nhttps://icml.cc/
 CATEGORIES:AI
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://icml.cc/
 END:VEVENT
 BEGIN:VEVENT
 UID:waic-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270726
 SUMMARY:世界人工智能大会 WAIC 2027
@@ -261,7 +270,7 @@ URL:https://www.worldaic.com.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:aicon-2027-aug@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:AICon 全球人工智能与机器学习大会（2027 8 月场）
@@ -270,15 +279,16 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 8 月举
  办。本条落在该月 1 日，仅用于标记月份，不代表真实
  举办日期。\n往年与关注点\n· AICon 夏季场，往年 8 月\n·
   多模态、端侧模型、AI 应用商业化\n\n来源：官方未公布
-  2027 日程；AICon 往年 6/8/12 月
+  2027 日程；AICon 往年 6/8/12 月\n\nhttps://aicon.infoq.cn/
 CATEGORIES:AI
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://aicon.infoq.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:world-robot-conference-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270824
 SUMMARY:世界机器人大会 2027
@@ -298,7 +308,7 @@ URL:https://www.worldrobotconference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:yunqi-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270919
 SUMMARY:云栖大会 2027
@@ -318,7 +328,7 @@ URL:https://yunqi.aliyun.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:iccv-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271009
 SUMMARY:ICCV 2027（国际计算机视觉大会·香港）
@@ -337,7 +347,7 @@ URL:https://www.thecvf.com/?cat=2
 END:VEVENT
 BEGIN:VEVENT
 UID:aidd-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:AiDD 研发数字峰会 2027
@@ -346,15 +356,16 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
  举办。本条落在该月 1 日，仅用于标记月份，不代表真
  实举办日期。\n往年与关注点\n· 往年 11 月举办，与 AI+ 
  研发峰会同一主办方体系\n· AI 驱动的研发效能、智能测
- 试\n\n来源：官方未公布 2027 日程
+ 试\n\n来源：官方未公布 2027 日程\n\nhttps://www.msup.com.cn/
 CATEGORIES:AI
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.msup.com.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:aws-reinvent-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20271129
 DTEND;VALUE=DATE:20271203
 SUMMARY:AWS re:Invent 2027
@@ -374,7 +385,7 @@ URL:https://reinvent.awsevents.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:aicon-2027-dec@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:AICon 全球人工智能与机器学习大会（2027 12 月场）
@@ -383,15 +394,17 @@ DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 12 月
  举办。本条落在该月 1 日，仅用于标记月份，不代表真
  实举办日期。\n往年与关注点\n· AICon 年终场，往年 12 月
  ，通常带年度技术盘点\n· 年度技术复盘、明年方向预判
- \n\n来源：官方未公布 2027 日程；AICon 往年 6/8/12 月
+ \n\n来源：官方未公布 2027 日程；AICon 往年 6/8/12 月\n\nhttp
+ s://aicon.infoq.cn/
 CATEGORIES:AI
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://aicon.infoq.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2027@tech-launch-calendar
-DTSTAMP:20261223T095056Z
+DTSTAMP:20261223T100441Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271212
 SUMMARY:NeurIPS 2027
