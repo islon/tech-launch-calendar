@@ -59,14 +59,6 @@
     filter:drop-shadow(0 2px 20px rgba(34,211,238,.25))}
   .sub{margin:0;color:#c3cce4;font-size:14px;max-width:600px}
   .sub b{color:#fff;font-weight:600}
-  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:28px}
-  .stat{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:14px;
-    padding:12px 14px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-  .stat b{display:block;font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.02em;
-    font-variant-numeric:tabular-nums;
-    background:linear-gradient(180deg,#fff,#8fd9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .stat span{font-size:11.5px;color:var(--ink-3);letter-spacing:.02em}
-
   section{margin:34px 0}
   h2{font-size:15px;margin:0 0 14px;display:flex;align-items:baseline;gap:9px;letter-spacing:.01em;font-weight:700}
   h2::before{content:"";width:3px;height:15px;border-radius:2px;
@@ -200,18 +192,12 @@
     h1{font-size:29px}
     section > h2 small{display:block;margin-top:3px;font-size:11px}
     .hero .wrap{padding-top:26px;padding-bottom:20px}
-    .stat{padding:8px 7px;border-radius:11px}
-    .stat b{font-size:17px}
-    .stat span{font-size:9.5px;letter-spacing:0;opacity:.75}
     .sec-browse{margin-top:4px}
     .sec-sub,.sec-guides{margin:14px 0}
     .fold > summary{padding:12px 13px}
     .fold > summary h2 small{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
     .fold-body{padding:0 13px 13px}
     .sub{font-size:13px}
-    .stats{grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
-    .stat{padding:10px 12px;border-radius:12px}
-    .stat b{font-size:20px}
     section{margin:26px 0}
 
     /* 订阅源：横滑一行，节省纵向空间 */
@@ -296,7 +282,7 @@
   .line{margin:10px 0 0;font-size:11.5px;line-height:1.7;color:var(--ink-3)}
   /* 折叠块 + 手机端优先日程 */
   main.wrap{display:flex;flex-direction:column}
-  .sec-sub{order:1} .sec-browse{order:2} .sec-guides{order:3}
+  .sec-news{order:1} .sec-sub{order:2} .sec-browse{order:3} .sec-guides{order:4}
   .fold{border:1px solid var(--line);border-radius:16px;overflow:hidden;
     background:rgba(255,255,255,.04);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
   .fold > summary{list-style:none;cursor:pointer;padding:13px 16px;display:flex;align-items:center;gap:10px}
@@ -309,9 +295,8 @@
   .fold[open] > summary::after{transform:rotate(-135deg) translateY(-2px)}
   .fold-body{padding:0 16px 15px}
 
-  /* ================= 日程新闻 ================= */
-  .sec-news{order:2} .sec-browse{order:3}
-  .news-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+  /* ================= 日程新闻（首页置顶 + 全屏信息流） ================= */
+  .news-head{display:flex;align-items:center;gap:10px;margin-bottom:11px}
   .news-head h2{margin:0;flex:1;min-width:0}
   .news-head h2 small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
   .news-tools{display:flex;align-items:center;gap:6px;flex:none}
@@ -356,52 +341,69 @@
   .ncard .sk.official{color:#6ee7b7;border-color:rgba(110,231,183,.35);background:rgba(52,211,153,.1)}
   .news-empty{color:var(--ink-3);font-size:12px;padding:16px 0;margin:0}
 
-  /* 全屏新闻阅读 */
-  #nmodal{position:fixed;inset:0;z-index:120;display:none;
-    background:rgba(3,5,12,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
-  #nmodal.on{display:block}
-  .nm-sheet{position:relative;width:min(860px,calc(100% - 28px));max-height:94vh;margin:3vh auto;
-    overflow:hidden;border-radius:20px;border:1px solid var(--line-2);
-    background:linear-gradient(180deg,#0b1020,#070a13);box-shadow:0 50px 130px -50px #000}
-  .nm-sheet:fullscreen{height:100vh;width:100vw;border-radius:0;margin:0;border:0}
-  .nm-scroll{max-height:94vh;overflow-y:auto;overscroll-behavior:contain}
-  .nm-x,.nm-fs{position:absolute;z-index:8;top:12px;width:30px;height:30px;border-radius:50%;
-    border:1px solid rgba(255,255,255,.25);background:rgba(5,7,15,.62);color:#eef2ff;font-size:13px;
-    cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:inherit;
-    display:flex;align-items:center;justify-content:center}
-  .nm-x{right:12px} .nm-fs{right:50px;width:auto;padding:0 10px;border-radius:999px;font-size:10.5px;gap:4px}
-  .nm-x:hover,.nm-fs:hover{background:rgba(34,211,238,.2);border-color:var(--cyan)}
-  .nm-hero{position:relative;aspect-ratio:16/8;max-height:44vh;overflow:hidden;background:#080b16}
-  .nm-hero img{width:100%;height:100%;object-fit:cover}
-  .nm-hero::after{content:"";position:absolute;inset:0;
-    background:linear-gradient(180deg,rgba(7,10,19,.2) 38%,#0b1020 100%)}
-  .nm-hero .hm{position:absolute;z-index:2;left:28px;bottom:16px;display:flex;gap:8px;align-items:center;
-    font-size:11px;color:var(--ink-2);flex-wrap:wrap}
-  .nm-hero .hm .tcat{font-size:10.5px;font-weight:700;padding:2px 9px;border-radius:999px;
+  /* 全屏新闻页：整页就是信息流，可一直往下滑 */
+  #nfeed{position:fixed;inset:0;z-index:120;display:none;flex-direction:column;
+    background:
+      radial-gradient(1100px 560px at 18% -12%,rgba(34,211,238,.12),transparent 62%),
+      radial-gradient(900px 520px at 88% -8%,rgba(139,92,246,.14),transparent 60%),
+      #05070f}
+  #nfeed.on{display:flex}
+  .nf-top{display:flex;align-items:center;gap:10px;padding:10px 16px;
+    padding-top:calc(10px + env(safe-area-inset-top));
+    border-bottom:1px solid var(--line);background:rgba(5,7,15,.86);
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+  .nf-back{display:inline-flex;align-items:center;gap:6px;font-family:inherit;cursor:pointer;
+    font-size:12px;color:#c9f7ff;padding:6px 12px;border-radius:999px;
+    border:1px solid rgba(34,211,238,.36);background:rgba(34,211,238,.1);transition:.16s}
+  .nf-back:hover{background:rgba(34,211,238,.2);border-color:var(--cyan)}
+  .nf-top h2{margin:0;flex:1;min-width:0;font-size:14px;display:flex;align-items:center;gap:9px}
+  .nf-tabs{display:flex;gap:7px;overflow-x:auto;padding:10px 16px 3px;scrollbar-width:none;
+    -webkit-overflow-scrolling:touch}
+  .nf-tabs::-webkit-scrollbar{display:none}
+  .nf-tab{flex:none;font-family:inherit;cursor:pointer;font-size:11.5px;color:var(--ink-2);
+    padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);
+    display:inline-flex;align-items:center;gap:6px;transition:.16s}
+  .nf-tab:hover{color:#fff;border-color:var(--line-2)}
+  .nf-tab[aria-pressed="true"]{color:#04121a;border-color:transparent;font-weight:700;
+    background:linear-gradient(135deg,var(--cyan),#67e8f9)}
+  .nf-tab .n{font-variant-numeric:tabular-nums;font-size:10.5px;opacity:.8}
+  .nf-scroll{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+    scrollbar-width:thin;scrollbar-color:rgba(34,211,238,.4) transparent}
+  .nf-scroll::-webkit-scrollbar{width:8px}
+  .nf-scroll::-webkit-scrollbar-thumb{background:rgba(34,211,238,.32);border-radius:8px}
+  .nf-inner{max-width:880px;margin:0 auto;padding:16px 16px calc(32px + env(safe-area-inset-bottom))}
+  .nfi{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card);
+    margin-bottom:16px;transition:border-color .2s,box-shadow .25s}
+  .nfi.focus{border-color:rgba(34,211,238,.6);
+    box-shadow:0 0 0 2px rgba(34,211,238,.16),0 26px 60px -32px var(--c,var(--cyan))}
+  .nfi-ev{display:flex;align-items:center;gap:9px;padding:11px 14px;font-size:12px;color:var(--ink-2);
+    background:linear-gradient(90deg,rgba(34,211,238,.11),rgba(34,211,238,.02));
+    border-bottom:1px solid var(--line)}
+  .nfi-ev .d2{font-weight:800;color:#9bf7ff;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12.5px}
+  .nfi-ev .sep{color:var(--ink-3);flex:none}
+  .nfi-ev .t2{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#dbe7ff}
+  .nfi-ev button{flex:none;font-family:inherit;cursor:pointer;font-size:11px;color:#04121a;font-weight:700;
+    padding:4px 10px;border-radius:999px;border:0;background:linear-gradient(135deg,var(--cyan),#67e8f9)}
+  .nfi-ev button:hover{filter:brightness(1.08)}
+  .nfi-ev.industry{background:rgba(255,255,255,.03)}
+  .nfi-ev.industry .d2{color:var(--c,var(--cyan))}
+  .nfi-img{height:clamp(230px,40vh,420px);overflow:hidden;background:#080b16}
+  .nfi-img img{width:100%;height:100%;object-fit:cover}
+  .nfi-body{padding:14px 18px 18px;display:flex;flex-direction:column;gap:10px}
+  .nfi-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--ink-3)}
+  .nfi-meta .tcat{font-size:10.5px;font-weight:700;padding:2px 9px;border-radius:999px;
     background:var(--c,var(--cyan));color:#04121a}
-  .nm-hero .hm .sk{padding:1px 7px;border-radius:5px;border:1px solid var(--line-2);color:var(--ink-2)}
-  .nm-hero .hm .sk.official{color:#6ee7b7;border-color:rgba(110,231,183,.35);background:rgba(52,211,153,.1)}
-  .nm-body{padding:0 28px 26px;position:relative;z-index:2;margin-top:-20px}
-  .nm-body h3{margin:8px 0 10px;font-size:clamp(19px,2.5vw,26px);line-height:1.32;color:#fff;letter-spacing:-.01em}
-  .nm-lead{margin:0 0 16px;font-size:14px;line-height:1.78;color:#c9d3ea}
-  .nm-points{margin:0 0 18px;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
-  .nm-points li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.75;color:var(--ink-2)}
-  .nm-points li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:2px;
-    background:var(--c,var(--cyan));box-shadow:0 0 10px var(--c,var(--cyan))}
-  .nm-rel{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 14px}
-  .nm-rel .lb2{font-size:11px;color:var(--ink-3);letter-spacing:.04em}
-  .nm-rel button{font-family:inherit;cursor:pointer;font-size:12px;color:#c9f7ff;padding:5px 11px;
-    border-radius:9px;border:1px solid rgba(34,211,238,.35);background:rgba(34,211,238,.09);
-    text-align:left;max-width:100%;white-space:normal;line-height:1.5}
-  .nm-rel button:hover{background:rgba(34,211,238,.18)}
-  .nm-src{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
-    border-top:1px dashed var(--line);padding-top:12px}
-  .nm-src a{color:#7dd3fc;font-weight:600}
-  .nm-nav{display:flex;gap:10px;margin-top:16px}
-  .nm-nav button{flex:1;font-family:inherit;cursor:pointer;padding:9px;border-radius:11px;font-size:12px;
-    border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:var(--ink-2)}
-  .nm-nav button:hover{color:#fff;border-color:var(--cyan);background:rgba(34,211,238,.08)}
-  .nm-nav button:disabled{opacity:.32;cursor:default}
+  .nfi-meta .sk{padding:1px 7px;border-radius:5px;border:1px solid var(--line-2);color:var(--ink-2);font-size:10px}
+  .nfi-meta .sk.official{color:#6ee7b7;border-color:rgba(110,231,183,.35);background:rgba(52,211,153,.1)}
+  .nfi-body h3{margin:0;font-size:clamp(17px,2.2vw,22px);line-height:1.35;color:#fff;letter-spacing:-.01em}
+  .nfi-lead{margin:0;font-size:13.5px;line-height:1.75;color:#c3cfe8}
+  .nfi-pts p{margin:0 0 5px;font-size:12.5px;line-height:1.75;color:var(--ink-2)}
+  .nfi-pts p:last-child{margin-bottom:0}
+  .nfi-src{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#7dd3fc;
+    font-weight:600;padding:7px 12px;border-radius:10px;border:1px solid rgba(125,211,252,.28);
+    background:rgba(125,211,252,.07);transition:.16s}
+  .nfi-src:hover{background:rgba(125,211,252,.15)}
+  #nf-empty{color:var(--ink-3);font-size:13px;padding:44px 0;text-align:center}
   .ev.flash{box-shadow:0 0 0 2px rgba(34,211,238,.6),0 22px 50px -24px var(--c,var(--cyan));
     border-color:rgba(34,211,238,.6);transition:box-shadow .3s,border-color .3s}
 
@@ -415,14 +417,22 @@
     .news-head h2 small{display:none}
     .nstat{padding:2px 7px;font-size:10px}
     .nbtn{width:25px;height:25px}
-    .nm-sheet{width:100%;height:100vh;max-height:none;margin:0;border-radius:0;border:0}
-    .nm-scroll{height:100vh;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
-    .nm-hero{aspect-ratio:4/3;max-height:38vh}
-    .nm-hero .hm{left:16px;bottom:14px}
-    .nm-body{padding:0 18px 20px}
-    .nm-body h3{font-size:19px}
-    .nm-points li{font-size:13px}
-    .nm-fs{right:48px}
+    .nf-top{padding:9px 13px;padding-top:calc(9px + env(safe-area-inset-top))}
+    .nf-back{padding:5px 10px;font-size:11.5px}
+    .nf-top h2{font-size:13px}
+    .nf-tabs{padding:9px 13px 3px}
+    .nf-tab{font-size:11px;padding:5px 10px}
+    .nf-inner{padding:12px 13px calc(28px + env(safe-area-inset-bottom))}
+    .nfi{border-radius:15px;margin-bottom:13px}
+    .nfi-ev{padding:9px 12px;font-size:11px;gap:7px}
+    .nfi-ev .d2{font-size:11.5px}
+    .nfi-ev .t2{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+    .nfi-ev button{font-size:10.5px;padding:4px 8px}
+    .nfi-img{height:clamp(170px,30vh,260px)}
+    .nfi-body{padding:12px 14px 15px;gap:8px}
+    .nfi-body h3{font-size:17px}
+    .nfi-lead{font-size:13px}
+    .nfi-pts p{font-size:12px}
   }
 </style>
 </head>
@@ -439,12 +449,6 @@
     </div>
     <h1 id="t-title">科技发布会日历</h1>
     <p class="sub" id="t-sub">手机 / 数码 / AI / 汽车 / 互联网 / 芯片 —— <b>国内 + 海外</b>，可订阅，不只可浏览。</p>
-    <div class="stats">
-      <div class="stat"><b>__TOTAL__</b><span data-t="s_total">收录场次</span></div>
-      <div class="stat"><b id="s-upcoming">–</b><span data-t="s_up">待举办</span></div>
-      <div class="stat"><b id="s-ended">–</b><span data-t="s_end">已举办</span></div>
-      <div class="stat"><b id="s-global">–</b><span data-t="s_global">海外场次</span></div>
-    </div>
   </div>
 </header>
 
@@ -474,7 +478,7 @@
       <div class="news-tools">
         <span class="nstat"><i></i><span id="news-upd">–</span></span>
         <button class="nbtn" id="news-refresh" aria-label="刷新">↻</button>
-        <button class="nbtn wide" id="news-full" aria-label="全屏"><span>⤢</span><span id="news-full-t">全屏</span></button>
+        <button class="nbtn wide" id="news-full" aria-label="全部新闻"><span>☰</span><span id="news-full-t">全部新闻</span></button>
       </div>
     </div>
     <div class="news" id="newslist"></div>
@@ -501,12 +505,14 @@
 
 </main>
 
-<div class="nm" id="nmodal" role="dialog" aria-modal="true" aria-labelledby="nm-title" hidden>
-  <div class="nm-sheet" id="nmsheet">
-    <button class="nm-fs" id="nm-fs"><span id="nm-fs-label">⛶</span></button>
-    <button class="nm-x" id="nm-close" aria-label="关闭">✕</button>
-    <div class="nm-scroll" id="nm-scroll"></div>
+<div id="nfeed" role="dialog" aria-modal="true" aria-label="日程新闻">
+  <div class="nf-top">
+    <button class="nf-back" id="nf-back">← <span id="nf-back-t">返回日历</span></button>
+    <h2><span id="t-nf-title">日程新闻</span></h2>
+    <span class="nstat"><i></i><span id="nf-upd">–</span></span>
   </div>
+  <div class="nf-tabs" id="nf-tabs"></div>
+  <div class="nf-scroll" id="nf-scroll"><div class="nf-inner" id="nf-list"></div></div>
 </div>
 
 <footer>
@@ -572,6 +578,7 @@ const T = {
     news_upd:t => `更新于 ${t}`, news_empty:'暂无关联新闻，稍后会自动刷新',
     news_rel:'关联日程', news_industry:'行业动态', news_official:'官方', news_media:'媒体',
     news_full:'全屏', news_close:'关闭', news_prev:'‹ 上一条', news_next:'下一条 ›',
+    news_all:'全部新闻', news_back:'返回日历', news_norel:'暂无对应日程',
     news_jump:'在日历里看', news_src:'查看原文', news_pub:'发布于', news_points:'关键信息',
     news_ago_min:n => `${n} 分钟前`, news_ago_hr:n => `${n} 小时前`, news_ago_day:n => `${n} 天前`,
     line:'国内网络偶尔会卡（GitHub Pages 的 CDN 抖动）。每张卡片上的「⇄ 镜像」会复制 jsDelivr 的备用地址，适合日历客户端拉取，代价是可能滞后最多 12 小时；页面本身打不开就稍后重试或换网络。',
@@ -618,6 +625,7 @@ const T = {
     news_upd:t => `updated ${t}`, news_empty:'No linked news yet — it will refresh automatically.',
     news_rel:'Linked event', news_industry:'Industry', news_official:'Official', news_media:'Media',
     news_full:'Fullscreen', news_close:'Close', news_prev:'‹ Previous', news_next:'Next ›',
+    news_all:'All news', news_back:'Back to calendar', news_norel:'No linked event yet',
     news_jump:'Open in calendar', news_src:'Read source', news_pub:'Published', news_points:'Key facts',
     news_ago_min:n => `${n} min ago`, news_ago_hr:n => `${n} h ago`, news_ago_day:n => `${n} d ago`,
     line:'GitHub Pages can be flaky from mainland China. The “⇄ mirror” button on each card copies a jsDelivr fallback URL — good for calendar clients, but it may lag up to 12 hours. If the page itself fails, retry later or switch networks.',
@@ -729,10 +737,6 @@ function applyStatic(){
   document.getElementById('t-h-news').textContent = L().h_news;
   document.getElementById('t-h-newsnote').textContent = L().h_newsnote;
   document.getElementById('news-refresh').setAttribute('aria-label', LANG === 'en' ? 'Refresh' : '刷新');
-  document.getElementById('news-full').setAttribute('aria-label', L().news_full);
-  document.getElementById('news-full-t').textContent = L().news_full;
-  document.getElementById('news-full').title = L().news_full;
-  document.getElementById('nm-close').setAttribute('aria-label', L().news_close);
   applyNewsStatic();
 
   document.getElementById('t-browsenote').textContent = L().browsenote(TOTAL, TS);
@@ -754,9 +758,6 @@ function applyStatic(){
   document.getElementById('t-filter').textContent = L().f_filter;
   document.getElementById('q').placeholder = L().search;
   document.getElementById('t-footer').innerHTML = L().footer();
-  document.getElementById('s-upcoming').textContent = upcoming.length;
-  document.getElementById('s-ended').textContent = evs.length - upcoming.length;
-  document.getElementById('s-global').textContent = evs.filter(e => e.region === 'global').length;
   document.querySelectorAll('.lang button').forEach(b => {
     b.setAttribute('aria-pressed', b.dataset.lang === LANG ? 'true' : 'false');
   });
@@ -816,10 +817,11 @@ function buildRegionChips(){
   }).join('');
 }
 function buildTimeChips(){
+  const endedN = evs.filter(e => e.end < today || e.status === 'ended').length;
   const defs = [
-    { k:'all', label:L().all },
-    { k:'future', label:L().future },
-    { k:'ended', label:L().ended },
+    { k:'all', label:L().all, n: evs.length },
+    { k:'future', label:L().future, n: upcoming.length },
+    { k:'ended', label:L().ended, n: endedN },
     ...monthKeys.map(k => ({ k, label: monthLabel(k), n: evs.filter(e => e.start.slice(0,7) === k).length }))
   ];
   const el = document.getElementById('times');
@@ -998,7 +1000,7 @@ document.querySelectorAll('.lang button').forEach(b => {
 });
 
 /* ---------------- 日程新闻 ---------------- */
-let NEWS = null, newsAt = 0, nmIdx = 0, newsBusy = false;
+let NEWS = null, newsAt = 0, newsBusy = false, nfOpen = false, nfCat = 'all', nfFocus = null, pageY = 0;
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
   .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -1044,8 +1046,9 @@ function renderNews(){
   if (!box) return;
   if (!NEWS || !(NEWS.items || []).length){
     box.innerHTML = '';
-    document.getElementById('newsempty').hidden = false;
-    document.getElementById('newsempty').textContent = L().news_empty;
+    const emp = document.getElementById('newsempty');
+    emp.hidden = false;
+    emp.textContent = L().news_empty;
     return;
   }
   document.getElementById('newsempty').hidden = true;
@@ -1069,72 +1072,106 @@ function renderNews(){
 }
 
 function applyNewsStatic(){
-  const sec = document.getElementById('sec-news');
-  if (!sec) return;
   const upd = NEWS && NEWS.updated_at ? NEWS.updated_at.slice(11, 16) : '–';
   document.getElementById('news-upd').textContent = L().news_upd(upd);
+  const fu = document.getElementById('nf-upd');
+  if (fu) fu.textContent = L().news_upd(upd);
+  const b = document.getElementById('news-full');
+  b.setAttribute('aria-label', L().news_all);
+  b.title = L().news_all;
+  document.getElementById('news-full-t').textContent = L().news_all;
+  document.getElementById('t-nf-title').textContent = L().h_news;
+  document.getElementById('nf-back-t').textContent = L().news_back;
 }
 
-function newsModalHTML(n){
+/* ---------------- 全屏新闻页（整页信息流） ---------------- */
+function newsFeedList(){
+  const all = ((NEWS && NEWS.items) || []).slice()
+    .sort((a, b) => String(b.published_at || '').localeCompare(String(a.published_at || '')));
+  return nfCat === 'all' ? all : all.filter(n => n.category === nfCat);
+}
+function feedEventBar(n){
   const e = evById(n.event_id);
+  if (!e){
+    return `<div class="nfi-ev industry" style="--c:var(--${n.category})">
+      <span class="d2">${catLabel(n.category)}</span>
+      <span class="t2">${L().news_industry} · ${L().news_norel}</span></div>`;
+  }
+  const d = parseDay(e.start);
+  const wk = LANG === 'en' ? WEEK_EN[d.date.getDay()] : WEEK_ZH[d.date.getDay()];
+  const t = timeOf(e.start);
+  return `<div class="nfi-ev">
+      <span class="d2">${d.m}/${d.d} ${wk}${t ? ' ' + t : ''}</span>
+      <span class="sep">·</span>
+      <span class="t2">${esc(evTitle(e))}</span>
+      <button data-jump="${esc(e.id)}">${L().news_jump} →</button></div>`;
+}
+function feedItemHTML(n){
   const sk = n.source_kind === 'official'
     ? `<span class="sk official">${L().news_official}</span>`
     : `<span class="sk">${L().news_media}</span>`;
-  const pts = newsPoints(n).map(p => `<li>${esc(p)}</li>`).join('');
-  const rel = e
-    ? `<div class="nm-rel"><span class="lb2">${L().news_rel}</span>
-        <button data-jump="${esc(e.id)}">${pubDayLite(e)} ${esc(evTitle(e))} · ${L().news_jump} →</button></div>`
-    : `<div class="nm-rel"><span class="lb2">${L().news_rel}</span>
-        <span class="lb2">${esc(catLabel(n.category))} · ${L().news_industry}</span></div>`;
-  return `
-  <div class="nm-hero">
-    <img src="assets/news/${n.img || n.category}.jpg" alt="">
-    <div class="hm"><span class="tcat">${catLabel(n.category)}</span>${sk}<span>${L().news_pub} ${pubLabel(n.published_at)}</span></div>
-  </div>
-  <div class="nm-body" style="--c:var(--${n.category})">
-    <h3 id="nm-title">${esc(newsTitle(n))}</h3>
-    <p class="nm-lead">${esc(newsLead(n))}</p>
-    <ul class="nm-points">${pts}</ul>
-    ${rel}
-    <div class="nm-src">
-      <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.source)} · ${L().news_src} ↗</a>
+  return `<article class="nfi" id="nf-${esc(n.id)}" style="--c:var(--${n.category})">
+    ${feedEventBar(n)}
+    <div class="nfi-img"><img loading="lazy" src="assets/news/${n.img || n.category}.jpg" alt=""></div>
+    <div class="nfi-body">
+      <div class="nfi-meta">
+        <span class="tcat">${catLabel(n.category)}</span>${sk}
+        <span>${L().news_pub} ${pubLabel(n.published_at)}</span><span>·</span><span>${agoLabel(n.published_at)}</span>
+      </div>
+      <h3>${esc(newsTitle(n))}</h3>
+      <p class="nfi-lead">${esc(newsLead(n))}</p>
+      ${newsPoints(n).length ? `<div class="nfi-pts">${newsPoints(n).map(x => `<p>• ${esc(x)}</p>`).join('')}</div>` : ''}
+      <a class="nfi-src" href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.source)} · ${L().news_src} ↗</a>
     </div>
-    <div class="nm-nav">
-      <button data-nav="-1"${nmIdx <= 0 ? ' disabled' : ''}>${L().news_prev}</button>
-      <button data-nav="1"${nmIdx >= NEWS.items.length - 1 ? ' disabled' : ''}>${L().news_next}</button>
-    </div>
-  </div>`;
+  </article>`;
 }
-function pubDayLite(e){
-  const d = parseDay(e.start);
-  return `${d.m}/${d.d}`;
+function renderFeedTabs(){
+  const box = document.getElementById('nf-tabs');
+  if (!box || !NEWS) return;
+  const cats = ['all', ...Object.keys(DATA.categories).filter(k => NEWS.items.some(n => n.category === k))];
+  box.innerHTML = cats.map(k => {
+    const n = k === 'all' ? NEWS.items.length : NEWS.items.filter(x => x.category === k).length;
+    return `<button class="nf-tab" data-nfcat="${k}" aria-pressed="${k === nfCat}">
+      ${k === 'all' ? L().all : catLabel(k)}<span class="n">${n}</span></button>`;
+  }).join('');
 }
-
-function paintNewsModal(){
-  const n = NEWS && NEWS.items[nmIdx];
-  if (!n) return;
-  document.getElementById('nm-scroll').innerHTML = newsModalHTML(n);
-  document.getElementById('nm-scroll').scrollTop = 0;
-  document.getElementById('nm-fs-label').textContent =
-    document.fullscreenElement ? (LANG === 'en' ? 'Exit' : '退出全屏') : L().news_full;
+function renderNewsFeed(focusId){
+  if (!NEWS) return;
+  renderFeedTabs();
+  const list = newsFeedList();
+  document.getElementById('nf-list').innerHTML = list.length
+    ? list.map(feedItemHTML).join('')
+    : `<div id="nf-empty">${L().news_empty}</div>`;
+  document.getElementById('nf-scroll').scrollTop = 0;
+  if (!focusId) return;
+  requestAnimationFrame(() => {
+    const el = document.getElementById('nf-' + focusId);
+    if (!el) return;
+    el.scrollIntoView({ block: 'start' });
+    el.classList.add('focus');
+    setTimeout(() => el.classList.remove('focus'), 2400);
+  });
 }
-
-function openNews(i){
-  if (!NEWS || !NEWS.items[i]) return;
-  nmIdx = i;
-  paintNewsModal();
-  const m = document.getElementById('nmodal');
-  m.hidden = false;
-  m.classList.add('on');
+function openFeed(idx){
+  if (!NEWS || !NEWS.items.length) return;
+  const n = NEWS.items[idx];
+  nfFocus = n ? n.id : null;
+  nfCat = 'all';
+  if (!nfOpen) pageY = scrollY;
+  nfOpen = true;
+  const el = document.getElementById('nfeed');
+  el.classList.add('on');
   document.documentElement.style.overflow = 'hidden';
-  document.getElementById('nm-close').focus({ preventScroll:true });
+  renderNewsFeed(nfFocus);
+  document.getElementById('nf-back').focus({ preventScroll: true });
 }
-function closeNews(){
-  const m = document.getElementById('nmodal');
-  m.classList.remove('on');
-  m.hidden = true;
+function closeFeed(){
+  if (!nfOpen) return;
+  nfOpen = false;
+  nfFocus = null;
+  document.getElementById('nfeed').classList.remove('on');
   document.documentElement.style.overflow = '';
-  if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+  scrollTo(0, pageY);
 }
 
 async function loadNews(){
@@ -1143,13 +1180,12 @@ async function loadNews(){
   try {
     const res = await fetch(`data/news.json?v=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(res.status);
-    const data = await res.json();
-    NEWS = data;
+    NEWS = await res.json();
     newsAt = Date.now();
     renderNews();
     applyNewsStatic();
     document.getElementById('sec-news').hidden = false;
-    if (document.getElementById('nmodal').classList.contains('on')) paintNewsModal();
+    if (nfOpen) renderNewsFeed(nfFocus);
   } catch (err) {
     if (!NEWS) document.getElementById('sec-news').hidden = true;
   } finally {
@@ -1160,7 +1196,7 @@ async function loadNews(){
 function jumpToEvent(id){
   const e = evById(id);
   if (!e) return;
-  closeNews();
+  closeFeed();
   activeCat = 'all'; activeRegion = 'all'; keyword = ''; activeTime = e.start.slice(0, 7);
   buildCatChips(); buildRegionChips(); buildTimeChips(); syncFilterCount(); render();
   requestAnimationFrame(() => {
@@ -1174,46 +1210,29 @@ function jumpToEvent(id){
 
 document.getElementById('newslist').addEventListener('click', e => {
   const c = e.target.closest('.ncard');
-  if (c) openNews(Number(c.dataset.i));
+  if (c) openFeed(Number(c.dataset.i));
 });
 document.getElementById('newslist').addEventListener('keydown', e => {
   if (e.key !== 'Enter' && e.key !== ' ') return;
   const c = e.target.closest('.ncard');
   if (!c) return;
-  e.preventDefault(); openNews(Number(c.dataset.i));
+  e.preventDefault(); openFeed(Number(c.dataset.i));
 });
-document.getElementById('news-full').addEventListener('click', () => openNews(nmIdx || 0));
+document.getElementById('news-full').addEventListener('click', () => openFeed(0));
 document.getElementById('news-refresh').addEventListener('click', loadNews);
-document.getElementById('nm-close').addEventListener('click', closeNews);
-document.getElementById('nm-fs').addEventListener('click', () => {
-  const el = document.getElementById('nmsheet');
-  if (!document.fullscreenElement){
-    if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
-  } else {
-    document.exitFullscreen().catch(() => {});
-  }
+document.getElementById('nf-back').addEventListener('click', closeFeed);
+document.getElementById('nf-tabs').addEventListener('click', e => {
+  const b = e.target.closest('[data-nfcat]');
+  if (!b) return;
+  nfCat = b.dataset.nfcat;
+  renderNewsFeed(null);
 });
-document.addEventListener('fullscreenchange', () => {
-  document.getElementById('nm-fs-label').textContent =
-    document.fullscreenElement ? (LANG === 'en' ? 'Exit' : '退出全屏') : L().news_full;
-});
-document.getElementById('nmodal').addEventListener('click', e => {
-  if (e.target.id === 'nmodal') { closeNews(); return; }
-  const jump = e.target.closest('[data-jump]');
-  if (jump) { jumpToEvent(jump.dataset.jump); return; }
-  const nav = e.target.closest('[data-nav]');
-  if (nav){
-    const next = nmIdx + Number(nav.dataset.nav);
-    if (next >= 0 && next < NEWS.items.length){ nmIdx = next; paintNewsModal(); }
-    return;
-  }
+document.getElementById('nf-list').addEventListener('click', e => {
+  const j = e.target.closest('[data-jump]');
+  if (j) jumpToEvent(j.dataset.jump);
 });
 document.addEventListener('keydown', e => {
-  const open = document.getElementById('nmodal').classList.contains('on');
-  if (!open) return;
-  if (e.key === 'Escape') closeNews();
-  if (e.key === 'ArrowLeft' && nmIdx > 0){ nmIdx--; paintNewsModal(); }
-  if (e.key === 'ArrowRight' && nmIdx < (NEWS ? NEWS.items.length - 1 : 0)){ nmIdx++; paintNewsModal(); }
+  if (e.key === 'Escape' && nfOpen) closeFeed();
 });
 
 loadNews();
@@ -1232,7 +1251,7 @@ function applyAll(){
   render();
   if (NEWS){
     renderNews(); applyNewsStatic();
-    if (document.getElementById('nmodal').classList.contains('on')) paintNewsModal();
+    if (nfOpen) renderNewsFeed(nfFocus);
   }
 }
 activeTime = defaultTime();
