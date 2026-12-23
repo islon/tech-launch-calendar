@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:oneplus-16-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:一加 16 年度数字旗舰发布会
@@ -39,7 +39,7 @@ URL:http://app.tech.china.com.cn/news/column.php?cname=%E6%89%8B%E6%9C%BA&p
 END:VEVENT
 BEGIN:VEVENT
 UID:honor-win2-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:荣耀 WIN2 / WIN2 RT2 电竞手机发布会（杭州）
@@ -56,7 +56,7 @@ URL:http://www.sootoo.com/tag/430
 END:VEVENT
 BEGIN:VEVENT
 UID:gdf-2026-shanghai@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:2026 全球开发者先锋大会（上海）
@@ -74,7 +74,7 @@ URL:http://sh.people.com.cn/n2/2026/1113/c134768-41750241.html
 END:VEVENT
 BEGIN:VEVENT
 UID:redmi-k100-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:REDMI K100 发布会
@@ -90,7 +90,7 @@ URL:http://www.sootoo.com/tag/430
 END:VEVENT
 BEGIN:VEVENT
 UID:iqoo-neo12-padpro-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:iQOO Neo12 与 Pad Pro 8.8 英寸发布会
@@ -110,7 +110,7 @@ URL:http://www.news.cn/tech/20261029/d86e8f72f48b4943b344273c974a6929/c.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung-w27-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:心系天下三星 W27 发布会（与中国电信联合）
@@ -126,7 +126,7 @@ URL:http://www.sootoo.com/tag/430
 END:VEVENT
 BEGIN:VEVENT
 UID:wuzhen-summit-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:2026 世界互联网大会乌镇峰会（11月2–5日）
@@ -146,7 +146,7 @@ URL:https://www.cac.gov.cn/2026-11/09/c\_1795978603792445.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:honor-magic9-hk-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:荣耀 Magic9 系列香港发布会
@@ -163,7 +163,7 @@ URL:http://mobile.zol.com.cn/more/2*426*15\_2.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:baidu-world-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:百度世界 2026（北京）
@@ -183,7 +183,7 @@ URL:http://www.cnr.cn/bj/sijh/20261112/t20261112\_527870324.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:aito-m8-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:问界新 M8 发布
@@ -198,7 +198,7 @@ URL:http://auto.china.com.cn/newcar/index.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:honor-700-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:荣耀 700 系列发布会（武汉）
@@ -218,7 +218,7 @@ URL:http://www3.xinhuanet.com/tech/20261124/e88b6fd4ebaf4173b95b52d2934dafe
 END:VEVENT
 BEGIN:VEVENT
 UID:bmw-ix3-neue-klasse-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:新世代 BMW iX3 上市
@@ -237,7 +237,7 @@ URL:https://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:guangzhou-auto-show-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:2026 广州车展（11月27日–12月6日）
@@ -259,7 +259,7 @@ URL:https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post\_11126729.html
 END:VEVENT
 BEGIN:VEVENT
 UID:im-ls9-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:智己 LS9 亮相
@@ -275,7 +275,7 @@ URL:http://auto.china.com.cn/newcar/index.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:xiaomi-18-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:小米 18 标准版发布会
@@ -292,7 +292,7 @@ URL:http://www.sootoo.com/tag/430
 END:VEVENT
 BEGIN:VEVENT
 UID:vivo-s70-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:vivo S70 系列发布会
@@ -310,7 +310,7 @@ URL:http://www.sootoo.com/tag/430
 END:VEVENT
 BEGIN:VEVENT
 UID:oneplus-turbo7-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:一加 Turbo 7 系列发布会
@@ -329,7 +329,7 @@ URL:https://mobile.pconline.com.cn/dclub/
 END:VEVENT
 BEGIN:VEVENT
 UID:nio-day-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:蔚来 NIO Day 2026（武汉）· 全新 ET5T 发布
@@ -348,7 +348,7 @@ URL:https://www.nio.com/news/20261219001
 END:VEVENT
 BEGIN:VEVENT
 UID:redmi-note18-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;TZID=Asia/Shanghai:20261222T190000
 DTEND;TZID=Asia/Shanghai:20261222T203000
 SUMMARY:REDMI Note 18 系列新品发布会
@@ -367,7 +367,7 @@ URL:https://m.weibo.cn/detail/5377812651577461
 END:VEVENT
 BEGIN:VEVENT
 UID:zeekr-001-2027-presale@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:2027款极氪001 开启预售
@@ -389,7 +389,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:oppo-a7-ultra-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;TZID=Asia/Shanghai:20261224T143000
 DTEND;TZID=Asia/Shanghai:20261224T153000
 SUMMARY:OPPO A7 Ultra 新品发布会
@@ -415,7 +415,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:aion-n60-510-pro-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:埃安 N60 510 Pro 上市（新增入门版）
@@ -439,7 +439,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:baic-xingtan-5x-ice-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:北京越野 星钽5X 燃油版上市
@@ -460,7 +460,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:xiaomi-ultra-night-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:小米 Ultra 年度之夜｜新款 SU7 Ultra 发布与定价
@@ -491,7 +491,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:chery-arrizo7-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:全新奇瑞 艾瑞泽7 上市
@@ -512,7 +512,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:denza-z-2026@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;TZID=Asia/Shanghai:20261229T193000
 DTEND;TZID=Asia/Shanghai:20261229T203000
 SUMMARY:腾势 Z 上市发布会
@@ -534,7 +534,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:moto-razr-x-china-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:moto razr X 国内发布会（阔折叠·骁龙8 Gen5增强版首
@@ -551,7 +551,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:zeekr-001-2027-launch@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:2027款极氪001 上市
@@ -572,7 +572,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:honor-power3-2027-reserve@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:荣耀 Power3 开启预约（户外轻旗舰）
@@ -591,8 +591,26 @@ SEQUENCE:0
 URL:http://mobile.zol.com.cn/more/3*506*2\_2.shtml
 END:VEVENT
 BEGIN:VEVENT
+UID:electronica-china-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:慕尼黑上海电子展（electronica China 2027）
+LOCATION:上海新国际博览中心
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 3 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 往年 3 月在上海举办，电
+ 子元器件与半导体产业链的国内主场\n· 国产芯片与元器
+ 件、汽车电子、功率器件\n\n来源：官方未公布 2027 日程
+ ；往年 3 月
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:semicon-china-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270320
 SUMMARY:SEMICON China 2027 中国国际半导体展
@@ -611,8 +629,43 @@ SEQUENCE:0
 URL:https://www.semiconchina.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:mediatek-mddc-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:MediaTek 天玑开发者大会（MDDC 2027）
+LOCATION:待定（往年深圳）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 4 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 往年 4–5 月举办，天玑平
+ 台的开发者专场，讲端侧 AI 与游戏调优\n· 天玑端侧 AI 
+ 工具链、游戏引擎适配、开发者套件\n\n来源：官方未公
+ 布 2027 日程；MDDC 往年 4–5 月
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qcon-2027-beijing@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:QCon 全球软件开发大会（2027 北京站）
+LOCATION:北京（待定）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 4 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· QCon 每年在北京、上海等
+ 多站举办，北京站往年 4 月\n· 架构演进、AI 工程化、大
+ 模型落地实践\n\n来源：官方未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:shanghai-auto-show-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270501
 SUMMARY:第 21 届上海国际汽车工业展览会
@@ -632,8 +685,166 @@ SEQUENCE:0
 URL:https://www.autoshanghai.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:ai-rd-summit-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:AI+ 研发数字峰会 2027
+LOCATION:待定（往年北京/上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 5 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 往年 5 月与 11 月举办，聚
+ 焦 AI 在研发流程里的落地\n· AI 编码助手真实效率、研
+ 发数据治理\n\n来源：官方未公布 2027 日程
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ccig-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:中国图象图形大会（CCIG 2027）
+LOCATION:待定（往年多城市轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 5 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· CSIG 年度大会，往年 5 月\n
+ · 图像生成、视觉大模型、计算摄影\n\n来源：官方未公
+ 布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:cibf-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:中国国际电池技术交流会（CIBF 2027）
+LOCATION:待定（往年深圳）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 5 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 双年展，2025 年在深圳举
+ 办，2027 年应回归，是国内电池产业链最大展\n· 固态电
+ 池进展、快充与热管理、储能\n\n来源：官方未公布 2027 
+ 日程；CIBF 双年展、往年 5 月
+CATEGORIES:汽车
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qecon-2027-spring@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:QECon 全球软件质量 & 效能大会（2027 春季场）
+LOCATION:待定（往年北京/上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 5 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· QECon 每年 5 月与 9 月各办
+ 一场，聚焦质量与研发效能\n· AI 辅助测试、效能度量、
+ 质量左移\n\n来源：官方未公布 2027 日程；QECon 往年 5 月
+ 与 9 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:aicon-2027-jun@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:AICon 全球人工智能与机器学习大会（2027 6 月场）
+LOCATION:待定（往年北京）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 6 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· AICon 每年多场，6 月、8 月
+ 、12 月各有侧重\n· 大模型工程化、Agent 落地、推理成本
+ \n\n来源：官方未公布 2027 日程；AICon 往年 6/8/12 月
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:archsummit-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:ArchSummit 全球架构师峰会 2027
+LOCATION:待定（往年北京/深圳）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 6 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 往年 6 月（北京）与 12 月
+ （深圳）各一场\n· 大模型时代的架构变迁、成本与稳定
+ 性\n\n来源：官方未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:bytedance-tech-salon-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:字节跳动技术沙龙（抖音 Android 技术等）2027
+LOCATION:北京/上海/深圳（待定）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 6 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 不定期举办的技术沙龙，
+ 抖音 Android 技术是其中一条固定线\n· 超大 App 的架构与
+ 性能、端智能、包体积治理\n\n来源：不定期举办，无固
+ 定档期；本条为年度占位
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:openvela-salon-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:openvela 城市沙龙 2027（全年多城巡回）
+LOCATION:多城市巡回（待定）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 6 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 不定期、多城市巡回的线
+ 下沙龙，本条仅作年度占位\n· 轻量系统在 IoT 与穿戴上
+ 的落地、社区共建\n\n来源：不定期多城举办，无固定档
+ 期；本条为年度占位
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:secon-2027-spring@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:SECon 全球软件工程技术大会（2027 春季场）
+LOCATION:待定（往年上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 6 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· SECon 每年 6 月与 11 月各办
+ 一场，偏工程技术与一线实践\n· 工程效率、平台工程、
+ 研发数字化转型\n\n来源：官方未公布 2027 日程；SECon 往
+ 年 6 月与 11 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:huawei-hdc-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 SUMMARY:华为开发者大会 HDC 2027
@@ -652,8 +863,26 @@ SEQUENCE:0
 URL:https://developer.huawei.com/consumer/cn/
 END:VEVENT
 BEGIN:VEVENT
+UID:chinajoy-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:ChinaJoy 2027（中国国际数码互动娱乐展览会）
+LOCATION:上海新国际博览中心
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 7 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 往年 7 月底–8 月初在上
+ 海举办，国内游戏与数字娱乐最大展\n· 游戏版号与新游
+ 、硬件外设、二次元 IP\n\n来源：官方未公布 2027 日程；C
+ hinaJoy 往年 7–8 月
+CATEGORIES:互联网
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:waic-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270726
 SUMMARY:世界人工智能大会 WAIC 2027
@@ -671,8 +900,59 @@ SEQUENCE:0
 URL:https://www.worldaic.com.cn/
 END:VEVENT
 BEGIN:VEVENT
+UID:aicon-2027-aug@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:AICon 全球人工智能与机器学习大会（2027 8 月场）
+LOCATION:待定（往年上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 8 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· AICon 夏季场，往年 8 月\n·
+  多模态、端侧模型、AI 应用商业化\n\n来源：官方未公布
+  2027 日程；AICon 往年 6/8/12 月
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ccf-storage-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:CCF 中国存储大会 2027
+LOCATION:待定（往年多城市轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 8 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 存储方向的专业会议，覆
+ 盖闪存、内存、分布式存储\n· HBM 之外的存储路线、QLC/P
+ LC、存算一体\n\n来源：官方未公布 2027 日程
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:google-dev-conf-cn-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Google 开发者大会（中国）2027
+LOCATION:待定（往年北京/上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 8 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 往年 8 月举办，面向中国
+ 开发者的技术专场（非 I/O）\n· Android 新特性落地、Gemini
+  API、出海开发者政策\n\n来源：官方未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:world-robot-conference-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270824
 SUMMARY:世界机器人大会 2027
@@ -692,7 +972,7 @@ URL:https://www.worldrobotconference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:chengdu-auto-show-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270906
 SUMMARY:成都国际车展 2027
@@ -709,8 +989,43 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:openharmony-dev-conf-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:OpenHarmony 开发者大会 2027
+LOCATION:待定（往年深圳/北京）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 9 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· 往年秋季举办，由开放原
+ 子开源基金会主办，是鸿蒙底座的开源社区主场\n· 开源
+ 鸿蒙版本节奏、第三方设备装机量、海外社区进展\n\n来
+ 源：官方未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:qecon-2027-autumn@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:QECon 全球软件质量 & 效能大会（2027 秋季场）
+LOCATION:待定（往年深圳/上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 9 月举
+ 办。本条落在该月 1 日，仅用于标记月份，不代表真实
+ 举办日期。\n往年与关注点\n· QECon 秋季场，往年 9 月\n·
+  效能平台建设、AI 编码在团队中的真实收益\n\n来源：官
+ 方未公布 2027 日程；QECon 往年 5 月与 9 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:yunqi-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270919
 SUMMARY:云栖大会 2027
@@ -729,8 +1044,286 @@ SEQUENCE:0
 URL:https://yunqi.aliyun.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:ces-human-factors-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:中国人类工效学学会学术会议 2027
+LOCATION:待定（往年多城市轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 10 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 学术型会议，覆盖人因
+ 、工效、人机交互\n· 手机/车机的人因研究、疲劳与注
+ 意力\n\n来源：官方未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:china-multimedia-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:中国多媒体大会 2027
+LOCATION:待定（往年多城市轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 10 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· CCF 多媒体专委主办，往
+ 年 10 月\n· 多模态理解与生成、视频编码\n\n来源：官方
+ 未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:geekcon-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:GEEKCON 安全极客大赛 2027
+LOCATION:待定（往年上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 10 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 10 月举办，国内最
+ 具话题性的安全赛事（原 GeekPwn）\n· 智能汽车/手机/IoT 
+ 的攻防演示，天然适合短视频\n\n来源：官方未公布 2027 
+ 日程；往年 10 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:kanxue-sdc-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:看雪安全开发者峰会（SDC 2027）
+LOCATION:待定（往年上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 10 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 10 月举办，偏实战
+ 与逆向工程的安全开发者会议\n· 移动安全、固件逆向、
+ AI 安全\n\n来源：官方未公布 2027 日程；SDC 往年 10 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:linux-kernel-dev-conf-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Linux 内核开发者大会 2027
+LOCATION:待定（往年北京/上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 10 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 10 月举办，国内内
+ 核开发者的年度线下聚会\n· 内核新版本特性、国产芯片
+ 适配、调度与内存\n\n来源：官方未公布 2027 日程；往年 
+ 10 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:pm-conference-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:产品经理大会 2027
+LOCATION:待定（往年北京/上海/深圳）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 10 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 10 月举办，产品经
+ 理群体的年度大会\n· AI 产品方法论、需求与增长\n\n来
+ 源：官方未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:aidd-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:AiDD 研发数字峰会 2027
+LOCATION:待定（往年深圳）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 11 月举办，与 AI+ 
+ 研发峰会同一主办方体系\n· AI 驱动的研发效能、智能测
+ 试\n\n来源：官方未公布 2027 日程
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ccf-chinasoft-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:CCF 中国软件大会（ChinaSoft 2027）
+LOCATION:待定（往年多城市轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· CCF 主办的国家级软件学
+ 术会议，往年 11 月\n· 软件工程前沿论文、产学研合作\n
+ \n来源：官方未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:gas-audio-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:中国国际音频产业大会（GAS 2027）
+LOCATION:待定（往年深圳/上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 音频产业的专业会议，
+ 覆盖耳机、音箱、车载音频\n· TWS 与开放式耳机、空间
+ 音频、车载声学\n\n来源：官方未公布 2027 日程
+CATEGORIES:数码 / 消费电子
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-dev-conf-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:荣耀开发者大会（HODC 2027）
+LOCATION:待定（往年深圳/北京）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 11–12 月举办，Magi
+ cOS 与 YOYO 智能体的主场\n· MagicOS 演进、端侧智能体、跨
+ 设备协同\n\n来源：官方未公布 2027 日程；HODC 往年 11–12
+  月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:icgip-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:图形与图像处理国际会议（ICGIP 2027）
+LOCATION:待定（往年亚洲城市轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 图像处理方向的国际会
+ 议，往年 11 月\n· 图像增强、计算摄影、医学影像\n\n来
+ 源：官方未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:oppo-dev-conf-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:OPPO 开发者大会（ODC 2027）
+LOCATION:待定（往年深圳）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 11 月举办，ColorOS 
+ 与安第斯大模型的主要发布场合\n· ColorOS 新版本、AI 功
+ 能开放、IoT 生态\n\n来源：官方未公布 2027 日程；ODC 往
+ 年 11 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:secon-2027-autumn@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:SECon 全球软件工程技术大会（2027 秋季场）
+LOCATION:待定（往年上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· SECon 秋季场，往年 11 月
+ \n· 技术债治理、多团队协作、AI 提效实测\n\n来源：官
+ 方未公布 2027 日程；SECon 往年 6 月与 11 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:userfriendly-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:User Friendly 国际用户体验大会 2027
+LOCATION:待定（往年多城市轮办）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 11 月举办，UXPA 中
+ 国主办\n· 体验度量、AI 交互范式\n\n来源：官方未公布 2
+ 027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:vivo-dev-conf-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:vivo 开发者大会（VDC 2027）
+LOCATION:待定（往年深圳）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 11 月举办，vivo 每
+ 年对外讲蓝心大模型、OriginOS 与生态开放\n· 端侧大模型
+ 落地、蓝河/蓝心生态、跨端互联\n\n来源：官方未公布 20
+ 27 日程；VDC 往年 11 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiaomi-dev-conf-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:小米开发者大会（MIDC 2027）
+LOCATION:待定（往年北京）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 11 月举办，小米对
+ 外讲澎湃 OS、端侧 AI 与汽车生态\n· 澎湃 OS 与车机协同
+ 、端侧模型、开发者分成政策\n\n来源：官方未公布 2027 
+ 日程；MIDC 往年 11 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:wuzhen-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20271102
 DTEND;VALUE=DATE:20271106
 SUMMARY:2027 世界互联网大会乌镇峰会
@@ -749,7 +1342,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:mediatek-summit-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:联发科天玑旗舰平台发布会 2027
@@ -767,7 +1360,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:guangzhou-auto-show-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271129
 SUMMARY:广州国际车展 2027
@@ -779,6 +1372,74 @@ DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
  的意义：「年度最值得买」类盘点视频的最佳素材场\n\n
  来源：官方未公布 2027 展期；往年 11 月中下旬
 CATEGORIES:汽车
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:aicon-2027-dec@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:AICon 全球人工智能与机器学习大会（2027 12 月场）
+LOCATION:待定（往年北京）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 12 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· AICon 年终场，往年 12 月
+ ，通常带年度技术盘点\n· 年度技术复盘、明年方向预判
+ \n\n来源：官方未公布 2027 日程；AICon 往年 6/8/12 月
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ebpf-dev-conf-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:eBPF 开发者大会 2027
+LOCATION:待定（往年线上/北京）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 12 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年年末举办，可观测
+ 性与内核可编程方向的专场\n· eBPF 在可观测性、安全、
+ 网络里的新用法\n\n来源：官方未公布 2027 日程
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:geekpark-if-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:极客公园创新大会（IF 2027）
+LOCATION:待定（往年北京）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 12 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 12 月举办，偏「科
+ 技与商业趋势」的年度大会\n· 年度创新盘点、创始人对
+ 话\n\n来源：官方未公布 2027 日程；IF 往年 12 月
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:ixdc-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:IXDC 国际体验设计大会 2027
+LOCATION:待定（往年北京/广州）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 12 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 往年 12 月举办，国内体
+ 验设计领域规模最大的会议\n· AI 与设计工作流、多端体
+ 验一致性\n\n来源：官方未公布 2027 日程；IXDC 往年 12 月
+CATEGORIES:综合展会
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0

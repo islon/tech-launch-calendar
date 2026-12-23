@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ifa-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270903
 DTEND;VALUE=DATE:20270908
 SUMMARY:IFA 2027 柏林国际电子消费品展
@@ -42,7 +42,7 @@ URL:https://www.ifa-berlin.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:meta-connect-2027@tech-launch-calendar
-DTSTAMP:20261223T092417Z
+DTSTAMP:20261223T093707Z
 DTSTART;VALUE=DATE:20270922
 DTEND;VALUE=DATE:20270923
 SUMMARY:Meta Connect 2027
@@ -53,6 +53,23 @@ DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
  硬件、Ray-Ban 智能眼镜、Llama 与端侧 AI\n· 对做内容的意
  义：AI 眼镜这条线唯一稳定的年度发布窗口\n\n来源：官
  方未定档；Meta Connect 往年 9 月下旬
+CATEGORIES:数码 / 消费电子
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:gas-audio-2027@tech-launch-calendar
+DTSTAMP:20261223T093707Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:中国国际音频产业大会（GAS 2027）
+LOCATION:待定（往年深圳/上海）
+DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 11 月
+ 举办。本条落在该月 1 日，仅用于标记月份，不代表真
+ 实举办日期。\n往年与关注点\n· 音频产业的专业会议，
+ 覆盖耳机、音箱、车载音频\n· TWS 与开放式耳机、空间
+ 音频、车载声学\n\n来源：官方未公布 2027 日程
 CATEGORIES:数码 / 消费电子
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
