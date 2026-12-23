@@ -618,7 +618,7 @@ function render(){
         </div>
         ${summary ? `<div class="sum">${summary}</div>` : ''}
         ${detail ? `<details><summary>${L().detail}</summary><div class="detail-body">${detail}</div></details>` : ''}
-        ${(srcs || e.source_note) ? `<div class="src">${srcs}${srcs && e.source_note && LANG !== 'en' ? ' · ' : ''}${LANG === 'en' && srcs ? '' : (e.source_note || '')}${e.source_pending ? ` <span class="tag">${L().srcpending}</span>` : ''}</div>` : ''}
+        ${(srcs || e.source_note) ? `<div class="src">${srcs}${srcs && e.source_note && LANG !== 'en' ? ' · ' : ''}${LANG === 'en' ? (srcs ? '' : 'Official schedule not yet published') : (e.source_note || '')}${e.source_pending ? ` <span class="tag">${L().srcpending}</span>` : ''}</div>` : ''}
       </div>
     </div>`;
   }
