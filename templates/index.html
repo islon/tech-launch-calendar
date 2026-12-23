@@ -248,6 +248,19 @@
   .lang button[aria-pressed="true"]{background:rgba(255,255,255,.18);color:#fff;font-weight:650}
   .ev .sum{margin-top:2px;font-size:13px;line-height:1.6;color:var(--ink-2)}
   .ev .src a.offi{color:#6ee7b7;border-bottom-color:rgba(110,231,183,.5)}
+  /* 手机订阅指引 */
+  .guides{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+  .guide{border:1px solid var(--line);border-radius:14px;padding:14px 16px 13px;
+    background:rgba(255,255,255,.045);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .guide h3{margin:0 0 9px;font-size:14.5px;display:flex;align-items:center;gap:7px;font-weight:650}
+  .guide ol{margin:0;padding-left:17px;color:var(--ink-2);font-size:12.5px;line-height:1.8}
+  .guide li{margin-bottom:5px}
+  .guide li:last-child{margin-bottom:0}
+  .guide .tip{margin-top:9px;padding-top:8px;border-top:1px dashed var(--line);
+    font-size:11.5px;line-height:1.65;color:var(--ink-3)}
+  .guide code{background:rgba(255,255,255,.09);padding:1px 5px;border-radius:4px;font-size:11.5px}
+  .views{margin-top:10px !important;font-size:11px;color:var(--ink-3)}
+  .views b{color:var(--ink-2);font-weight:600;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -283,6 +296,11 @@
     </details>
   </section>
 
+  <section>
+    <h2><span id="t-h-mobile">手机上怎么订阅</span> <small id="t-h-mobile-note">iPhone / Android 两条路，设置一次长期自动更新</small></h2>
+    <div class="guides" id="guides"></div>
+  </section>
+
   <section style="margin-bottom:0">
     <h2><span id="t-h-browse">浏览</span> <small id="t-browsenote"></small></h2>
   </section>
@@ -305,6 +323,7 @@
 
 <footer>
   <p id="t-footer"></p>
+  <p class="views"><span id="t-views-label">本站访问</span> · PV <b id="busuanzi_value_site_pv">–</b> · UV <b id="busuanzi_value_site_uv">–</b></p>
 </footer>
 
 <script>
@@ -361,6 +380,7 @@ const T = {
     s_total:'收录场次', s_up:'待举办', s_end:'已举办', s_global:'海外场次',
     h_sub:'订阅到日历', h_subnote:'选中后自动更新，无需重复添加',
     h_browse:'浏览', browsenote:(n,ts) => `共 ${n} 场 · 更新于 ${ts}`,
+    h_mobile:'手机上怎么订阅', h_mobile_note:'iPhone / Android 两条路，设置一次长期自动更新',
     how:'怎么订阅？（飞书 / Google / Apple / Outlook）',
     how_body:[
       '<b>飞书</b>：日历 → 左下「+ 添加日历」→「订阅日历」→ 粘贴链接 → 添加。',
@@ -374,6 +394,20 @@ const T = {
     copy:'复制订阅链接', copied:'已复制 ✓', addcal:'添加到日历', prompt:'复制这个订阅链接：',
     detail:'看详情', official:'官方', srcpending:'待补可点击来源', all_day:'全天',
     empty:'该条件下没有场次，换个时间或地区试试',
+    guides:[
+      { icon:'🍎', title:'iPhone / iPad（系统日历）', steps:[
+        '复制任意订阅源链接：点本页任意卡片上的「复制订阅链接」，例如 <code>…/dist/all.ics</code>。',
+        '打开「日历」App → 点底部或顶部的「日历」按钮 → 「添加日历」→「添加订阅日历」。',
+        '粘贴链接 → 点「查找」（部分版本显示为「订阅」）→ 填写名称、选个颜色 → 账户选 <b>iCloud</b> → 完成。',
+        '老系统走这条：设置 → App → 日历 → 日历账户 → 添加账户 → 其他 → 添加已订阅的日历 → 粘贴链接 → 下一步 → 存储。'
+      ], tip:'刷新频率：设置 → App → 日历 → 账户 → 获取新数据（每 15 分钟 / 每小时 / 手动）。iOS 只认 https 链接，粘贴时别换成 webcal://。' },
+      { icon:'🤖', title:'Android（Google 日历 / 系统日历）', steps:[
+        'Google 日历 App 本身加不了订阅（Google 官方明确说 App 内不支持），要在网页版加：手机浏览器打开 <code>calendar.google.com</code>，菜单里勾「桌面版网站」→ 左下「其他日历 +」→「通过网址添加」→ 粘贴链接 → 添加。',
+        '回到 App：左侧菜单勾选这个日历，顶上确认已开启同步，事件就会出现在手机上。',
+        '不想依赖 Google 的话，装开源 App <b>ICSx⁵</b>（icsx5.bitfire.at，F-Droid / Google Play 都有）→「+」→ 粘贴 <code>.ics</code> 链接 → Next → 命名、选色 → 完成，事件会同步进系统日历。',
+        '小米 / 华为 / 荣耀 / OPPO / vivo 自带日历多数不支持按 URL 订阅，用上面任一条即可。'
+      ], tip:'已知坑：ICSx⁵ 同步含远期事件（一年以上）的日历时，个别事件时间可能显示成 01:00，日期是对的；介意就用 Google 网页版订阅。' }
+    ],
     feed_all:'全部（含已举办）', feed_up:'只看未举办 ⭐', feed_cn:'只看国内', feed_global:'只看海外',
     footer:() => `数据以公开可核查来源为准；标注「待官方确认」的条目为媒体报道、官方尚未定档；标注「日期为预估」的年度大会，日期按往年档期推定，不是官方档期。本站由 <a href="https://github.com/${REPO}">${REPO}</a> 自动生成，代码 MIT，数据 CC BY 4.0。提交补充或纠错请走 Pull Request。`
   },
@@ -383,6 +417,7 @@ const T = {
     s_total:'Events', s_up:'Upcoming', s_end:'Past', s_global:'Global',
     h_sub:'Subscribe', h_subnote:'auto-updates, no need to re-add',
     h_browse:'Browse', browsenote:(n,ts) => `${n} events · updated ${ts} (UTC+8)`,
+    h_mobile:'Subscribe on your phone', h_mobile_note:'Two paths for iPhone / Android — set once, updates forever',
     how:'How to subscribe (Lark / Google / Apple / Outlook)',
     how_body:[
       '<b>Lark / Feishu</b>: Calendar → “+ Add calendar” → “Subscribe to calendar” → paste the link.',
@@ -396,6 +431,20 @@ const T = {
     copy:'Copy feed URL', copied:'Copied ✓', addcal:'Add to calendar', prompt:'Copy this feed URL:',
     detail:'Details', official:'Official', srcpending:'clickable source pending', all_day:'All day',
     empty:'Nothing matches these filters — try another month or region.',
+    guides:[
+      { icon:'🍎', title:'iPhone / iPad (Apple Calendar)', steps:[
+        'Copy any feed URL: tap “Copy feed URL” on a card on this page, e.g. <code>…/dist/all.ics</code>.',
+        'Open the Calendar app → tap the “Calendars” button → “Add Calendar” → “Add Subscription Calendar”.',
+        'Paste the URL → tap “Find” (some versions say “Subscribe”) → set a name and colour → choose <b>iCloud</b> as the account → Done.',
+        'Older iOS: Settings → Apps → Calendar → Calendar Accounts → Add Account → Other → Add Subscribed Calendar → paste URL → Next → Save.'
+      ], tip:'Refresh interval: Settings → Apps → Calendar → Accounts → Fetch New Data (every 15 min / hourly / manually). iOS only accepts https URLs — do not swap in webcal://.' },
+      { icon:'🤖', title:'Android (Google Calendar / system calendar)', steps:[
+        'The Google Calendar app cannot add subscriptions by URL (Google states this explicitly). Add it on the web instead: open <code>calendar.google.com</code> in your phone browser, request the desktop site → “Other calendars +” → “From URL” → paste → Add.',
+        'Back in the app: tick the calendar in the left menu and make sure sync is on; events then show up on the phone.',
+        'Prefer not to depend on Google? Install the open-source app <b>ICSx⁵</b> (icsx5.bitfire.at, also on F-Droid / Play) → “+” → paste the <code>.ics</code> URL → Next → name and colour → done; events sync into your system calendar.',
+        'Stock calendar apps on Xiaomi / HUAWEI / HONOR / OPPO / vivo generally cannot subscribe by URL — use one of the two paths above.'
+      ], tip:'Known quirk: with calendars containing far-future events (a year+), ICSx⁵ may show some events at 01:00 — the date is still correct. Use the Google web route if that bothers you.' }
+    ],
     feed_all:'All events', feed_up:'Upcoming only ⭐', feed_cn:'China only', feed_global:'Global only',
     footer:() => `Only publicly verifiable sources are used. “Unconfirmed” means media-reported but not officially scheduled; “Estimated date” means the month is inferred from past editions, not an official date. Generated from <a href="https://github.com/${REPO}">${REPO}</a>. Code MIT, data CC BY 4.0. Corrections welcome via pull request.`
   }
@@ -470,9 +519,19 @@ function applyStatic(){
   document.getElementById('t-h-sub').textContent = L().h_sub;
   document.getElementById('t-h-subnote').textContent = L().h_subnote;
   document.getElementById('t-h-browse').textContent = L().h_browse;
+
   document.getElementById('t-browsenote').textContent = L().browsenote(TOTAL, TS);
   document.getElementById('t-how').textContent = L().how;
   document.getElementById('t-how-body').innerHTML = L().how_body.map(x => `<li>${x}</li>`).join('');
+  document.getElementById('t-h-mobile').textContent = L().h_mobile;
+  document.getElementById('t-h-mobile-note').textContent = L().h_mobile_note;
+  document.getElementById('guides').innerHTML = L().guides.map(g => `
+    <div class="guide">
+      <h3><span>${g.icon}</span>${g.title}</h3>
+      <ol>${g.steps.map(x => `<li>${x}</li>`).join('')}</ol>
+      <div class="tip">${g.tip}</div>
+    </div>`).join('');
+  document.getElementById('t-views-label').textContent = LANG === 'en' ? 'Visits' : '本站访问';
   document.getElementById('t-f-cat').textContent = L().f_cat;
   document.getElementById('t-f-region').textContent = L().f_region;
   document.getElementById('t-filter').textContent = L().f_filter;
@@ -684,6 +743,15 @@ function applyAll(){
 }
 activeTime = defaultTime();
 applyAll();
+
+// 访问量：不蒜子（第三方计数，失败不影响页面；不想用可删这三行）
+(function () {
+  if (location.protocol === 'file:') return;
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
+  document.body.appendChild(s);
+})();
 </script>
 </body>
 </html>
