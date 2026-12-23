@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>科技发布会日历 · 手机 / 数码 / AI / 汽车 / 互联网</title>
-<meta name="description" content="中文科技发布会日历，覆盖手机、数码、AI、汽车、互联网。可订阅到飞书 / Google / Apple / Outlook 日历。">
+<title>科技发布会日历 · 手机 / 数码 / AI / 汽车 / 互联网 / 芯片</title>
+<meta name="description" content="中文科技发布会日历，覆盖手机、数码、AI、汽车、互联网、芯片，国内 + 海外。可按时间切换查看，可订阅到飞书 / Google / Apple / Outlook 日历。">
 <meta property="og:title" content="科技发布会日历">
 <meta property="og:description" content="收录中文科技发布会与上市节点，一键订阅到你的日历。">
 <style>
   :root{
     --bg:#f6f7f9; --card:#fff; --ink:#111827; --ink-2:#4b5563; --ink-3:#8b95a5;
     --line:#e6e8ec; --accent:#2563eb; --accent-soft:#eff4ff;
-    --phone:#2563eb; --gadget:#7c3aed; --ai:#059669; --auto:#dc2626; --internet:#d97706; --event:#0f766e;
+    --phone:#2563eb; --gadget:#7c3aed; --ai:#059669; --auto:#dc2626; --internet:#d97706; --event:#0f766e; --chip:#0891b2;
     --radius:14px;
   }
   *{box-sizing:border-box}
@@ -57,6 +57,19 @@
     font-size:13px;cursor:pointer;color:var(--ink-2);font-family:inherit}
   .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
   .chip .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}
+  .chip.dim{opacity:.45}
+  .frow{display:flex;gap:8px;align-items:flex-start;margin-bottom:10px}
+  .frow > .lb{flex:0 0 38px;font-size:12px;color:var(--ink-3);padding-top:7px;letter-spacing:.02em}
+  .frow > .chips{flex:1;min-width:0;display:flex;gap:8px;flex-wrap:wrap}
+  .frow.scroll > .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;
+    scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+  .frow.scroll > .chips::-webkit-scrollbar{height:5px}
+  .frow.scroll > .chips::-webkit-scrollbar-thumb{background:#d7dbe2;border-radius:9px}
+  .frow.scroll .chip{white-space:nowrap;flex:0 0 auto}
+  .chip .n{color:var(--ink-3);font-size:11px;margin-left:5px}
+  .chip[aria-pressed="true"] .n{color:#c7d2fe}
+  .tag.region{background:#eef2ff;color:#3730a3}
+  .tag.est{background:#fff1f2;color:#9f1239}
   #q{flex:1;min-width:150px;border:1px solid var(--line);border-radius:10px;padding:7px 12px;
     font-size:14px;font-family:inherit;background:#fff;outline:none}
   #q:focus{border-color:var(--accent)}
@@ -99,12 +112,12 @@
 <header>
   <div class="wrap">
     <h1>科技发布会日历</h1>
-    <p>手机 / 数码 / AI / 汽车 / 互联网 —— 可订阅，不只可浏览。</p>
+    <p>手机 / 数码 / AI / 汽车 / 互联网 / 芯片 —— 国内 + 海外，可订阅，不只可浏览。</p>
     <div class="stats">
       <div class="stat"><b>__TOTAL__</b><span>收录场次</span></div>
       <div class="stat"><b id="s-upcoming">–</b><span>待举办</span></div>
       <div class="stat"><b id="s-ended">–</b><span>已举办</span></div>
-      <div class="stat"><b id="s-soon">–</b><span>30 天内</span></div>
+      <div class="stat"><b id="s-global">–</b><span>海外场次</span></div>
     </div>
   </div>
 </header>
@@ -128,10 +141,11 @@
 
   <section>
     <h2>浏览 <small>共 __TOTAL__ 场 · 更新于 __GENERATED_AT__</small></h2>
-    <div class="toolbar" id="chips"></div>
-    <div class="toolbar">
+    <div class="frow"><span class="lb">方向</span><div class="chips" id="chips"></div></div>
+    <div class="frow"><span class="lb">地区</span><div class="chips" id="regions"></div></div>
+    <div class="frow scroll"><span class="lb">时间</span><div class="chips" id="times"></div></div>
+    <div class="toolbar" style="margin-top:12px">
       <input id="q" type="search" placeholder="搜索机型、车企、关键词…" autocomplete="off">
-      <button class="chip" id="future" aria-pressed="false">只看未举办</button>
     </div>
     <div id="list"></div>
   </section>
@@ -139,7 +153,8 @@
 </main>
 
 <footer class="wrap">
-  <p>数据以公开可核查来源为准；标注「待官方确认」的条目为媒体报道、官方尚未定档。
+  <p>数据以公开可核查来源为准；标注「待官方确认」的条目为媒体报道、官方尚未定档；
+     标注「日期为预估」的年度大会，日期按往年档期推定，不是官方档期。
      本站由 <a href="https://github.com/__REPO__">__REPO__</a> 自动生成，代码 MIT，数据 CC BY 4.0。
      提交补充或纠错请走 Pull Request。</p>
 </footer>
@@ -175,19 +190,24 @@ const today = todayStr();
 const upcoming = evs.filter(e => e.end >= today && e.status !== 'ended');
 document.getElementById('s-upcoming').textContent = upcoming.length;
 document.getElementById('s-ended').textContent = evs.length - upcoming.length;
-document.getElementById('s-soon').textContent =
-  upcoming.filter(e => daysBetween(today, e.start) <= 30).length;
+document.getElementById('s-global').textContent = evs.filter(e => e.region === 'global').length;
 
 // 订阅卡片
 const catFeeds = Object.entries(DATA.categories).map(([k, label]) => ({
   slug: k, label, count: evs.filter(e => e.category === k).length
 }));
+const regionFeeds = Object.entries(DATA.regions).map(([k, label]) => ({
+  slug: k, label: `只看${label}`, count: evs.filter(e => e.region === k).length
+}));
 const feeds = [
   { slug: 'all', label: '全部（含已举办）', count: evs.length },
   { slug: 'upcoming', label: '只看未举办 ⭐', count: upcoming.length },
+  ...regionFeeds.filter(f => f.count > 0),
   ...catFeeds.filter(f => f.count > 0)
 ];
-const base = `https://raw.githubusercontent.com/${DATA.repo}/main/dist/`;
+// 订阅源走 GitHub Pages 域名：国内访问比 raw.githubusercontent.com 稳
+const [OWNER, REPO_NAME] = DATA.repo.split('/');
+const base = `https://${OWNER}.github.io/${REPO_NAME}/dist/`;
 const feedBox = document.getElementById('feeds');
 feeds.forEach(({slug, label, count}) => {
   const url = base + slug + '.ics';
@@ -214,17 +234,18 @@ feedBox.addEventListener('click', e => {
   if (op) location.href = op.dataset.open;
 });
 
-// 筛选
-let activeCat = 'all', keyword = '', futureOnly = false;
-const chips = document.getElementById('chips');
+// 筛选：方向 / 地区 / 时间
+let activeCat = 'all', activeRegion = 'all', activeTime = 'all', keyword = '';
 const catList = [['all','全部'], ...Object.entries(DATA.categories)];
+
+// —— 方向
+const chips = document.getElementById('chips');
 chips.innerHTML = catList.map(([k,label]) => {
   if (k !== 'all' && !evs.some(e => e.category === k)) return '';
   const color = k === 'all' ? '#111827' : `var(--${k})`;
   return `<button class="chip" data-cat="${k}" aria-pressed="${k==='all'}">
     <span class="dot" style="background:${color}"></span>${label}</button>`;
 }).join('');
-
 chips.addEventListener('click', e => {
   const b = e.target.closest('[data-cat]');
   if (!b) return;
@@ -232,12 +253,51 @@ chips.addEventListener('click', e => {
   chips.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
   render();
 });
-document.getElementById('q').addEventListener('input', e => { keyword = e.target.value.trim(); render(); });
-document.getElementById('future').addEventListener('click', e => {
-  futureOnly = !futureOnly;
-  e.target.setAttribute('aria-pressed', futureOnly);
+
+// —— 地区
+const regEl = document.getElementById('regions');
+regEl.innerHTML = [['all','全部地区'], ...Object.entries(DATA.regions)].map(([k,label]) => {
+  const n = k === 'all' ? evs.length : evs.filter(e => e.region === k).length;
+  return `<button class="chip" data-region="${k}" aria-pressed="${k==='all'}">${label}<span class="n">${n}</span></button>`;
+}).join('');
+regEl.addEventListener('click', e => {
+  const b = e.target.closest('[data-region]');
+  if (!b) return;
+  activeRegion = b.dataset.region;
+  regEl.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
   render();
 });
+
+// —— 时间维度：先给「全部 / 未举办 / 已举办」，再按月列出（数据里出现过的月份）
+const monthKeys = [];
+evs.forEach(e => { const k = e.start.slice(0,7); if (!monthKeys.includes(k)) monthKeys.push(k); });
+const timeDefs = [
+  { k:'all', label:'全部' },
+  { k:'future', label:'未举办' },
+  { k:'ended', label:'已举办' },
+  ...monthKeys.map(k => ({
+    k,
+    label: `${k.slice(0,4)} 年 ${Number(k.slice(5))} 月`,
+    n: evs.filter(e => e.start.slice(0,7) === k).length
+  }))
+];
+const timeEl = document.getElementById('times');
+timeEl.innerHTML = timeDefs.map(d => {
+  const isMonth = /^\d{4}-\d{2}$/.test(d.k);
+  const dim = isMonth && d.n === 0 ? ' dim' : '';
+  const n = d.n != null ? `<span class="n">${d.n}</span>` : '';
+  return `<button class="chip${dim}" data-time="${d.k}" aria-pressed="${d.k==='all'}">${d.label}${n}</button>`;
+}).join('');
+timeEl.addEventListener('click', e => {
+  const b = e.target.closest('[data-time]');
+  if (!b) return;
+  activeTime = b.dataset.time;
+  timeEl.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+  render();
+  document.getElementById('list').scrollIntoView({ behavior:'smooth', block:'start' });
+});
+
+document.getElementById('q').addEventListener('input', e => { keyword = e.target.value.trim(); render(); });
 
 function mdLite(s){
   const esc = (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
@@ -252,14 +312,17 @@ function render(){
   const kw = keyword.toLowerCase();
   const list = evs.filter(e => {
     if (activeCat !== 'all' && e.category !== activeCat) return false;
-    if (futureOnly && e.end < today) return false;
+    if (activeRegion !== 'all' && e.region !== activeRegion) return false;
+    if (activeTime === 'future' && e.end < today) return false;
+    if (activeTime === 'ended' && e.end >= today) return false;
+    if (/^\d{4}-\d{2}$/.test(activeTime) && e.start.slice(0,7) !== activeTime) return false;
     if (!kw) return true;
     return [e.title, e.company, e.location, e.details, (e.tags||[]).join(' ')]
       .join(' ').toLowerCase().includes(kw);
   });
 
   const box = document.getElementById('list');
-  if (!list.length) { box.innerHTML = '<div class="empty">没有匹配的场次</div>'; return; }
+  if (!list.length) { box.innerHTML = '<div class="empty">该条件下没有场次，换个时间或地区试试</div>'; return; }
 
   let html = '', curMonth = '';
   for (const e of list) {
@@ -284,11 +347,13 @@ function render(){
         <div class="t">${e.title}</div>
         <div class="meta">
           <span class="tag cat" style="background:var(--${e.category})">${catLabel}</span>
+          <span class="tag region">${e.region === 'global' ? '海外' : '国内'}</span>
           <span>${e.company||''}</span>
           <span>·</span><span>${time}</span>
           <span>·</span><span>${e.location||'线上'}</span>
           <span class="tag ${e.status}">${stLabel}</span>
-          ${(e.tags||[]).map(t=>`<span class="tag">${t}</span>`).join('')}
+          ${(e.tags||[]).filter(t => t !== '海外' && t !== '预估').map(t=>`<span class="tag">${t}</span>`).join('')}
+          ${(e.tags||[]).includes('预估') ? '<span class="tag est">日期为预估</span>' : ''}
         </div>
         ${detail ? `<details><summary>看详情</summary><div class="detail-body">${detail}</div></details>` : ''}
         ${(srcs || e.source_note) ? `<div class="src">${srcs || ''}${srcs && e.source_note ? ' · ' : ''}${e.source_note||''}${e.source_pending ? ' <span class="tag">待补可点击来源</span>' : ''}</div>` : ''}

@@ -5,7 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:科技发布会日历 · 综合展会
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网
+X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网/
+ 芯片 · 国内+海外
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -20,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ces-2027-media-days@tech-launch-calendar
-DTSTAMP:20261223T090940Z
+DTSTAMP:20261223T092400Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:CES 2027 Media Days（AMD / LG / 起亚 / 海信等记者会）
@@ -43,7 +44,7 @@ URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
 END:VEVENT
 BEGIN:VEVENT
 UID:samsung-first-look-2027@tech-launch-calendar
-DTSTAMP:20261223T090940Z
+DTSTAMP:20261223T092400Z
 DTSTART;TZID=Asia/Shanghai:20270105T110000
 DTEND;TZID=Asia/Shanghai:20270105T120000
 SUMMARY:三星 The First Look（CES 2027 展前发布会）
@@ -64,7 +65,7 @@ URL:https://news.samsung.com/za/samsung-electronics-to-unveil-wide-range-of
 END:VEVENT
 BEGIN:VEVENT
 UID:lenovo-tech-world-2027@tech-launch-calendar
-DTSTAMP:20261223T090940Z
+DTSTAMP:20261223T092400Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:联想 Tech World @ CES 2027（混合式 AI 大会）
@@ -85,7 +86,7 @@ URL:https://m.lenovo.com.cn/wiki/article-50086.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ces-2027-opening@tech-launch-calendar
-DTSTAMP:20261223T090940Z
+DTSTAMP:20261223T092400Z
 DTSTART;TZID=Asia/Shanghai:20270107T020000
 DTEND;TZID=Asia/Shanghai:20270107T033000
 SUMMARY:CES 2027 开幕（含宝马纯电 M3 全球首发）
@@ -109,5 +110,67 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
  -2027-media-days-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-2027-barcelona@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC 2027 世界移动通信大会（巴塞罗那）
+LOCATION:西班牙巴塞罗那 Fira Gran Via
+DESCRIPTION:全球最大移动通信展，每年 3 月初在巴塞罗那。
+ 国产手机厂商的「海外首秀」几乎都放在这里。\n· 官方
+ 日期：2027 年 3 月 1–4 日（官网 startDate / endDate 字段）\n
+ · 常规看点：国产旗舰的全球版定价、6G 与卫星直连、AI
+  手机形态、运营商设备\n· 对做内容的意义：海外版价
+ 格经常和国内差一大截，是天然的对比选题\n\n来源：GSMA
+  官网（mwcbarcelona.com）2027 年 3 月 1–4 日\n\nhttps://www.mwcba
+ rcelona.com/
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.mwcbarcelona.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:wwdc-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:Apple WWDC 2027 全球开发者大会
+LOCATION:美国库比蒂诺 Apple Park（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：WWDC 往年 6 月上旬开幕（多为 6 月第一个完整周的
+ 周一）。\n· 预期看点：iOS / macOS / iPadOS 大版本、Apple Int
+ elligence 新能力、端侧模型策略\n· 对做内容的意义：软
+ 件生态年度最大节点，「苹果 AI 到底行不行」每年都被
+ 重问一次\n\n来源：官方未定档；WWDC 往年 6 月上旬\n\nhttp
+ s://www.apple.com/apple-events/
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.apple.com/apple-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:huawei-hdc-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:华为开发者大会 HDC 2027
+LOCATION:广东东莞松山湖（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：HDC 往年 6–7 月在东莞松山湖举行。\n· 预期看点
+ ：鸿蒙大版本、原生应用生态进度、盘古与端侧 AI\n· 对
+ 做内容的意义：鸿蒙生态的唯一官方年度窗口\n\n来源：
+ 官方未定档；HDC 往年 6–7 月松山湖\n\nhttps://developer.huawe
+ i.com/consumer/cn/
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://developer.huawei.com/consumer/cn/
 END:VEVENT
 END:VCALENDAR

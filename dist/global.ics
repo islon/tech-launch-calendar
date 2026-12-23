@@ -1,0 +1,550 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tech-launch-calendar//islon/tech-launch-calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:科技发布会日历 · 海外
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网/
+ 芯片 · 国内+海外
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+X-LIC-LOCATION:Asia/Shanghai
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ces-2027-media-days@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:CES 2027 Media Days（AMD / LG / 起亚 / 海信等记者会）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 当地时间 2027年1月4日–5日（北京时间 1月5日
+ –6日），拉斯维加斯 Mandalay Bay 及 LVCC 展馆\n· 已公布记
+ 者会名单：AMD、Bosch、Kia、LG Electronics、Siemens、Volkswagen
+ 、ADT、Chamberlain、海信、Brunswick\n· 1月4日 15:00 PT：CTA「Te
+ ch Trends to Watch」趋势发布；16:00–19:00 PT：CES Unveiled 新品
+ 预览\n· 1月5日 08:00 PT：LG 全球首映；18:30 PT：Waymo 联席 C
+ EO 主题演讲\n\n来源：CES 官方（CTA，2026年11月17日）、NVID
+ IA 官方议程\n\nhttps://www.ces.tech/press-releases/cta-announces-expan
+ ded-official-ces-2027-media-days-schedule
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
+ -2027-media-days-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:samsung-first-look-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;TZID=Asia/Shanghai:20270105T110000
+DTEND;TZID=Asia/Shanghai:20270105T120000
+SUMMARY:三星 The First Look（CES 2027 展前发布会）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 当地时间 2027年1月4日 19:00 PST（22:00 ET），拉
+ 斯维加斯 Wynn / Encore\n· 北京时间 1月5日 11:00\n· 三星 DX 
+ 部门负责人 TM Roh 主题演讲，展示电视、家电、移动设备
+ 整合体验\n· 官方直播：Samsung Newsroom、三星官方 YouTube、
+ Samsung TV Plus\n\n来源：三星官方新闻室（12月15日发布）\n\
+ nhttps://news.samsung.com/za/samsung-electronics-to-unveil-wide-range-of-n
+ ew-products-for-2027-at-the-first-look
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://news.samsung.com/za/samsung-electronics-to-unveil-wide-range-of
+ -new-products-for-2027-at-the-first-look
+END:VEVENT
+BEGIN:VEVENT
+UID:moto-razr-x-ces-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:摩托罗拉 razr X 阔折叠发布（CES 2027）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 摩托罗拉官方预告：2027年1月6日（CES 开幕首
+ 日）；另有媒体按 CES 会期写 1月7日，具体场次以官方为
+ 准\n· 阔折叠形态，单手可握，区别于现有细长翻盖 Razr\
+ n· 爆料参数：6.92 英寸内屏 165Hz、4.97 英寸外屏、展开约
+  110×149×5.8mm、219g、骁龙 8 Gen 5、5000mAh、双 5000 万后摄\n
+ · 已过阿联酋 TDRA 与中国 3C 认证（支持 60W 有线快充）\n
+ \n来源：摩托罗拉官方 X、TechNode、CNMO\n\nhttps://technode.com/
+ 2026/12/16/motorola-announces-wide-format-razr-x-foldable-for-january-7/\n
+ \nhttps://m.weibo.cn/detail/5376377003966868
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://technode.com/2026/12/16/motorola-announces-wide-format-razr-x-f
+ oldable-for-january-7/
+END:VEVENT
+BEGIN:VEVENT
+UID:lenovo-tech-world-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:联想 Tech World @ CES 2027（混合式 AI 大会）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 官方公布：北京时间 2027年1月7日全球直播（
+ 当地时间 1月6日，拉斯维加斯 Sphere 球幕场馆）\n· 具体
+ 开场钟点官方尚未公布，本日程按日期提醒\n· 杨元庆发
+ 表 CES 主旨演讲，主题为混合式 AI\n· 三大方向：以人为
+ 中心的 AI、全栈效率（每个 Token 的价值）、构建信任\n·
+  上一届到场嘉宾含黄仁勋、陈立武、苏姿丰、安蒙\n\n来
+ 源：联想集团官方（2026年10月7日）\n\nhttps://m.lenovo.com.cn/
+ wiki/article-50086.html
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://m.lenovo.com.cn/wiki/article-50086.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ces-2027-opening@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;TZID=Asia/Shanghai:20270107T020000
+DTEND;TZID=Asia/Shanghai:20270107T033000
+SUMMARY:CES 2027 开幕（含宝马纯电 M3 全球首发）
+LOCATION:拉斯维加斯
+DESCRIPTION:· 展馆正式开放：当地时间 2027年1月6日 10:00 PT
+ ，拉斯维加斯\n· 会期：1月6日–9日（Media Days 为 1月4日
+ –5日）\n· 北京时间 1月7日 02:00（凌晨，建议次日看回
+ 放/中文快讯）\n\n本届重点场次\n· 宝马全新纯电 M3 全球
+ 首发（1月6日 CES）：四电机、约 850 马力 / 1200 N·m、800V
+ 、100kWh+、WLTP 约 650km\n· Stellantis 开幕首日演讲；吉利、
+ 小鹏确认参展（小鹏首次带乘用车体系）\n· NVIDIA：1月6
+ 日 15:40 PT 炉边对谈；展区在 Fontainebleau\n· LG 全球首映：
+ 1月5日 08:00 PT\n· 中国参展团：雷神科技、香港 66 家科技
+ 企业等\n\n来源：CES 官方（CTA）、NVIDIA 官方议程、宝马
+ 官方、36氪\n\nhttps://www.ces.tech/press-releases/cta-announces-expand
+ ed-official-ces-2027-media-days-schedule\n\nhttps://www.nvidia.com/zh-tw/e
+ vents/ces/\n\nhttp://m.toutiao.com/group/7720108795363344932/
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.ces.tech/press-releases/cta-announces-expanded-official-ces
+ -2027-media-days-schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:isscc-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270219
+SUMMARY:ISSCC 2027 国际固态电路会议
+LOCATION:美国旧金山
+DESCRIPTION:芯片界「奥林匹克」，每年 2 月在旧金山举行，
+ 全球最顶尖的 ISSCC 论文在这里首发。\n· 官方日期：2027 
+ 年 2 月 14–18 日，旧金山\n· 看点：先进制程 SRAM、HBM4 
+ 之后的存储路线、存算一体、AI 加速器能效比\n· 对做内
+ 容的意义：这是「明年芯片长什么样」最早被公开的场
+ 合，比任何发布会都早半年\n选题角度\n· 「芯片界的奥
+ 运会，今年最猛的三篇论文」\n· 「HBM 之后，内存往哪
+ 走」\n\n来源：ISSCC 官网（isscc.org）公布 2027 年 2 月 14–1
+ 8 日\n\nhttps://isscc.org/
+CATEGORIES:芯片 / 半导体
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://isscc.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:galaxy-unpacked-s27-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:三星 Galaxy Unpacked（Galaxy S27 系列）
+LOCATION:美国（城市未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Galaxy S 系列近年在 1 月下旬–2 月下旬发布。\n· 
+ 预期看点：S27 系列的影像与 AI 功能、Exynos 与骁龙的地
+ 区分配\n· 对做内容的意义：安卓旗舰年度基准线，国产
+ 旗舰的对比标尺\n\n来源：官方未定档；三星往年 Galaxy Un
+ packed 集中在 1–2 月
+CATEGORIES:手机 / 终端
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:mwc-2027-barcelona@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:MWC 2027 世界移动通信大会（巴塞罗那）
+LOCATION:西班牙巴塞罗那 Fira Gran Via
+DESCRIPTION:全球最大移动通信展，每年 3 月初在巴塞罗那。
+ 国产手机厂商的「海外首秀」几乎都放在这里。\n· 官方
+ 日期：2027 年 3 月 1–4 日（官网 startDate / endDate 字段）\n
+ · 常规看点：国产旗舰的全球版定价、6G 与卫星直连、AI
+  手机形态、运营商设备\n· 对做内容的意义：海外版价
+ 格经常和国内差一大截，是天然的对比选题\n\n来源：GSMA
+  官网（mwcbarcelona.com）2027 年 3 月 1–4 日\n\nhttps://www.mwcba
+ rcelona.com/
+CATEGORIES:综合展会
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.mwcbarcelona.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:gtc-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:NVIDIA GTC 2027（圣何塞）
+LOCATION:美国圣何塞
+DESCRIPTION:英伟达年度技术大会，黄仁勋主题演讲固定在这
+ 里。过去两年 AI 硬件的方向基本都由这场定调。\n· 官
+ 方日期：2027 年 3 月 15–18 日，圣何塞（官网明确写 March
+  15–18\, 2027）\n· 常规看点：下一代 GPU 架构、机架级方
+ 案、推理成本、CUDA 生态与机器人\n· 对做内容的意义：
+ 这是全年 AI 硬件叙事起点，做科技号的必蹲\n\n来源：NVI
+ DIA GTC 官网（nvidia.com/gtc）写明 2027 年 3 月 15–18 日\n\nhtt
+ ps://www.nvidia.com/gtc/
+CATEGORIES:AI
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.nvidia.com/gtc/
+END:VEVENT
+BEGIN:VEVENT
+UID:tsmc-tech-symposium-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:台积电 2027 技术论坛（全球巡回首站）
+LOCATION:中国台湾新竹（首站）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：台积电技术论坛往年 4–6 月在全球巡回，新竹首
+ 站通常最早。\n· 预期看点：下一代制程路线（A16 之后
+ ）、先进封装 CoWoS 产能、客户名单\n· 对做内容的意义
+ ：判断「明年旗舰芯片什么时候能上」的最早信号\n\n来
+ 源：官方未公布 2027 日程；台积电往年 4–6 月巡回办论
+ 坛
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:google-io-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:Google I/O 2027 开发者大会
+LOCATION:美国山景城 Shoreline（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Google I/O 往年 5 月中下旬，多为两天。\n· 预期看
+ 点：Gemini 新版本、Android 新特性、AI 搜索与端侧模型\n· 
+ 对做内容的意义：安卓生态年度风向标\n\n来源：官方未
+ 定档；Google I/O 往年 5 月中下旬
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-build-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:微软 Build 2027 开发者大会
+LOCATION:美国西雅图（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Build 往年 5 月下旬在西雅图。\n· 预期看点：Copilo
+ t 与 Windows 的 AI 整合、Azure AI 基础设施、Agent 平台\n· 对
+ 做内容的意义：企业级 AI 落地的最佳观察窗\n\n来源：官
+ 方未定档；Build 往年 5 月下旬\n\nhttps://build.microsoft.com/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://build.microsoft.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:computex-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:COMPUTEX 2027 台北国际电脑展
+LOCATION:中国台北南港展览馆
+DESCRIPTION:PC 与半导体产业链的年度主场，Intel / AMD / NVIDIA 
+ / 高通 / 联发科都在这发新品或定调。\n· 官方日期：2027
+  年 6 月 1–4 日（官网写明 June 1–4\, 2027）\n· 常规看点
+ ：AI PC 平台迭代、主板与散热、服务器与液冷、边缘 AI\n
+ · 对做内容的意义：装机 / 硬件向选题的富矿\n\n来源：C
+ OMPUTEX 官网（computextaipei.com.tw）写明 2027 年 6 月 1–4 日\n
+ \nhttps://www.computextaipei.com.tw/en/index.html
+CATEGORIES:芯片 / 半导体
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.computextaipei.com.tw/en/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:wwdc-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:Apple WWDC 2027 全球开发者大会
+LOCATION:美国库比蒂诺 Apple Park（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：WWDC 往年 6 月上旬开幕（多为 6 月第一个完整周的
+ 周一）。\n· 预期看点：iOS / macOS / iPadOS 大版本、Apple Int
+ elligence 新能力、端侧模型策略\n· 对做内容的意义：软
+ 件生态年度最大节点，「苹果 AI 到底行不行」每年都被
+ 重问一次\n\n来源：官方未定档；WWDC 往年 6 月上旬\n\nhttp
+ s://www.apple.com/apple-events/
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.apple.com/apple-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:galaxy-unpacked-fold8-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:三星 Galaxy Unpacked（Z Fold 8 / Flip 8）
+LOCATION:韩国首尔或美国纽约（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：折叠屏 Unpacked 往年 7 月。\n· 预期看点：折叠厚
+ 度与折痕、铰链方案、价格策略\n· 对做内容的意义：折
+ 叠屏年度标杆，国产阔折叠的对照组\n\n来源：官方未定
+ 档；三星折叠屏 Unpacked 往年 7 月
+CATEGORIES:手机 / 终端
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:google-pixel-12-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:Google Pixel 12 系列发布会
+LOCATION:美国山景城（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Pixel 数字系列往年 8 月发布。\n· 预期看点：Tensor
+  新芯片、Gemini 端侧整合、影像算法\n· 对做内容的意义
+ ：安卓 AI 手机的原生样板\n\n来源：官方未定档；Pixel 往
+ 年 8 月发布
+CATEGORIES:手机 / 终端
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:hot-chips-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270825
+SUMMARY:Hot Chips 2027 高性能芯片研讨会
+LOCATION:美国斯坦福大学（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Hot Chips 往年 8 月下旬在斯坦福。\n· 预期看点：
+ 各家 AI 加速器架构细节、CPU 新核、互连与封装\n· 对做
+ 内容的意义：芯片架构层面最硬核的信息源，适合做深
+ 度口播\n\n来源：官方未定档；Hot Chips 往年 8 月下旬\n\nht
+ tps://www.hotchips.org/
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.hotchips.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:ifa-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270908
+SUMMARY:IFA 2027 柏林国际电子消费品展
+LOCATION:德国柏林
+DESCRIPTION:欧洲最大消费电子展，家电、音频、PC、可穿戴
+ 的主场，近年越来越多中国品牌把全球首发放在这里。\n
+ · 官方日期：2027 年 9 月 3–7 日（官网结构化数据 startDa
+ te 2027-09-03 / endDate 2027-09-07）\n· 常规看点：电视与投影
+ 、耳机与音箱、扫地机与家电、PC 新品\n· 对做内容的意
+ 义：和 9 月苹果发布会撞期，适合做「非苹果阵营怎么
+ 打」\n\n来源：IFA 官网（ifa-berlin.com）2027 年 9 月 3–7 日\
+ n\nhttps://www.ifa-berlin.com/
+CATEGORIES:数码 / 消费电子
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.ifa-berlin.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:apple-september-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Apple 秋季发布会（iPhone 19 系列）
+LOCATION:美国库比蒂诺 Apple Park（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：iPhone 秋季发布会往年 9 月上中旬（多为 9 月第二
+ 周）。\n· 预期看点：iPhone 19 系列、影像与芯片、AI 功
+ 能、价格\n· 对做内容的意义：全年手机流量最高的单点
+ 事件，提前一个月就要排选题\n\n来源：官方未定档；历
+ 年秋季发布会均在 9 月上中旬\n\nhttps://www.apple.com/apple-eve
+ nts/
+CATEGORIES:手机 / 终端
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.apple.com/apple-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:iaa-mobility-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270913
+SUMMARY:IAA Mobility 2027 慕尼黑车展
+LOCATION:德国慕尼黑
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：IAA Mobility 为双年展（2025 年在 9 月），2027 年回归
+ 慕尼黑。\n· 预期看点：欧洲车企电动化路线、中国品牌
+ 欧洲落地、智驾法规\n· 对做内容的意义：看「中国车出
+ 海欧洲」最好的现场\n\n来源：官方未公布 2027 档期；IAA 
+ Mobility 双年展\n\nhttps://www.iaa-mobility.com/
+CATEGORIES:汽车
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.iaa-mobility.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:snapdragon-summit-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:高通骁龙峰会 2027
+LOCATION:美国夏威夷（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：骁龙峰会往年 9 月下旬在夏威夷，发布下一代骁
+ 龙 8 系。\n· 预期看点：新一代骁龙 8 系、端侧 AI 算力
+ 、PC 级芯片\n· 对做内容的意义：安卓旗舰芯片的年度起
+ 点，比手机发布早 1–2 个月\n\n来源：官方未定档；骁龙
+ 峰会往年 9 月下旬
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:meta-connect-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Meta Connect 2027
+LOCATION:美国门洛帕克 / 线上（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Meta Connect 往年 9 月下旬。\n· 预期看点：Quest 新
+ 硬件、Ray-Ban 智能眼镜、Llama 与端侧 AI\n· 对做内容的意
+ 义：AI 眼镜这条线唯一稳定的年度发布窗口\n\n来源：官
+ 方未定档；Meta Connect 往年 9 月下旬
+CATEGORIES:数码 / 消费电子
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:japan-mobility-show-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271109
+SUMMARY:Japan Mobility Show 2027 东京车展
+LOCATION:日本东京有明国际会展中心
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：该展为双年展（2025 年 10–11 月举办），2027 年回
+ 归。\n· 预期看点：日系电动化与固态电池、K-Car 电动化
+ 、中国品牌进入日本\n· 对做内容的意义：看日系怎么反
+ 击电动化，反差感强\n\n来源：官方未公布 2027 展期；Japa
+ n Mobility Show 双年展\n\nhttps://www.japan-mobility-show.com/
+CATEGORIES:汽车
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.japan-mobility-show.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027 里斯本
+LOCATION:葡萄牙里斯本
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Web Summit 往年 11 月在里斯本。\n· 预期看点：欧洲
+ 创业公司、AI 应用层、出海与融资\n· 对做内容的意义：
+ 看「非中美」的科技创业生态\n\n来源：官方未定档；Web 
+ Summit 往年 11 月里斯本
+CATEGORIES:互联网
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-reinvent-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271203
+SUMMARY:AWS re:Invent 2027
+LOCATION:美国拉斯维加斯（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：re:Invent 往年 11 月末–12 月初在拉斯维加斯。\n· 
+ 预期看点：自研芯片（Trainium / Inferentia）、模型平台、
+ 企业 Agent\n· 对做内容的意义：看云厂商怎么把 AI 卖成
+ 「水电」\n\n来源：官方未定档；re:Invent 往年 11 月末–12
+  月初\n\nhttps://reinvent.awsevents.com/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://reinvent.awsevents.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:neurips-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271212
+SUMMARY:NeurIPS 2027
+LOCATION:待定
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：NeurIPS 往年 12 月上中旬。\n· 预期看点：年度最重
+ 要论文、Agent 与推理、评测基准\n· 对做内容的意义：偏
+ 硬核，适合做「今年 AI 到底进步了什么」年度总结\n\n来
+ 源：官方未定档；NeurIPS 往年 12 月\n\nhttps://neurips.cc/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://neurips.cc/
+END:VEVENT
+END:VCALENDAR

@@ -5,7 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:科技发布会日历 · 互联网
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网
+X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网/
+ 芯片 · 国内+海外
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -20,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:wuzhen-summit-2026@tech-launch-calendar
-DTSTAMP:20261223T090940Z
+DTSTAMP:20261223T092400Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:2026 世界互联网大会乌镇峰会（11月2–5日）
@@ -37,5 +38,42 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
 URL:https://www.cac.gov.cn/2026-11/09/c\_1795978603792445.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:wuzhen-summit-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:2027 世界互联网大会乌镇峰会
+LOCATION:浙江乌镇
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：乌镇峰会往年 11 月上旬举办（2026 年为 11 月 2–5 
+ 日）。\n· 预期看点：互联网治理口径、开源与 AI 倡议
+ 、产业数字化\n· 对做内容的意义：政策向内容的权威来
+ 源，做解读类选题的锚点\n\n来源：官方未公布 2027 日程
+ ；往年 11 月上旬
+CATEGORIES:互联网
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:web-summit-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271112
+SUMMARY:Web Summit 2027 里斯本
+LOCATION:葡萄牙里斯本
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Web Summit 往年 11 月在里斯本。\n· 预期看点：欧洲
+ 创业公司、AI 应用层、出海与融资\n· 对做内容的意义：
+ 看「非中美」的科技创业生态\n\n来源：官方未定档；Web 
+ Summit 往年 11 月里斯本
+CATEGORIES:互联网
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
 END:VEVENT
 END:VCALENDAR

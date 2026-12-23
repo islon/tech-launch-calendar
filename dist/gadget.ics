@@ -5,7 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:科技发布会日历 · 数码 / 消费电子
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网
+X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网/
+ 芯片 · 国内+海外
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -18,4 +19,43 @@ TZNAME:CST
 DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:ifa-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270908
+SUMMARY:IFA 2027 柏林国际电子消费品展
+LOCATION:德国柏林
+DESCRIPTION:欧洲最大消费电子展，家电、音频、PC、可穿戴
+ 的主场，近年越来越多中国品牌把全球首发放在这里。\n
+ · 官方日期：2027 年 9 月 3–7 日（官网结构化数据 startDa
+ te 2027-09-03 / endDate 2027-09-07）\n· 常规看点：电视与投影
+ 、耳机与音箱、扫地机与家电、PC 新品\n· 对做内容的意
+ 义：和 9 月苹果发布会撞期，适合做「非苹果阵营怎么
+ 打」\n\n来源：IFA 官网（ifa-berlin.com）2027 年 9 月 3–7 日\
+ n\nhttps://www.ifa-berlin.com/
+CATEGORIES:数码 / 消费电子
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.ifa-berlin.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:meta-connect-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:Meta Connect 2027
+LOCATION:美国门洛帕克 / 线上（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Meta Connect 往年 9 月下旬。\n· 预期看点：Quest 新
+ 硬件、Ray-Ban 智能眼镜、Llama 与端侧 AI\n· 对做内容的意
+ 义：AI 眼镜这条线唯一稳定的年度发布窗口\n\n来源：官
+ 方未定档；Meta Connect 往年 9 月下旬
+CATEGORIES:数码 / 消费电子
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
 END:VCALENDAR

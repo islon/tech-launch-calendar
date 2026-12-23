@@ -1,7 +1,8 @@
 # 科技发布会日历 · Tech Launch Calendar
 
 > 中文科技圈的发布会、上市、开售节点，整理成机器可读数据 + 可订阅的日历。
-> 覆盖 **手机 / 数码 / AI / 汽车 / 互联网** 五个方向，按北京时间（UTC+8）标注。
+> 覆盖 **手机 / 数码 / AI / 汽车 / 互联网 / 芯片** 六个方向，分 **国内 / 海外**，按北京时间（UTC+8）标注。
+> 收的不只是国内发布会，还有 CES / MWC / GTC / COMPUTEX / IFA / ISSCC 这类海外展会与开发者大会。
 
 大多数人做科技内容，卡的不是「不会讲」，而是「不知道明天有什么」。
 这个仓库把发布会时间线变成一份可以订阅的 `.ics`，加一次，之后自动更新。
@@ -17,11 +18,14 @@
 | --- | --- | --- |
 | `all.ics` | 全部场次（含已举办，作归档） | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/all.ics) |
 | `upcoming.ics` | 只含尚未举办的场次 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/upcoming.ics) |
+| `cn.ics` | 只看国内场次 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/cn.ics) |
+| `global.ics` | 只看海外场次 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/global.ics) |
 | `phone.ics` | 手机 / 终端 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/phone.ics) |
 | `gadget.ics` | 数码 / 消费电子 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/gadget.ics) |
 | `ai.ics` | AI | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/ai.ics) |
 | `auto.ics` | 汽车 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/auto.ics) |
 | `internet.ics` | 互联网 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/internet.ics) |
+| `chip.ics` | 芯片 / 半导体 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/chip.ics) |
 | `event.ics` | 综合展会（CES 等） | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/event.ics) |
 
 ### 怎么加进自己的日历
@@ -31,6 +35,7 @@
 - **Apple 日历**：把链接里 `https://` 换成 `webcal://` 后打开，或 文件 → 新建日历订阅。
 - **Outlook**：添加日历 →「从 Web 订阅」→ 粘贴链接。
 
+> 订阅链接同时托管在 `https://islon.github.io/tech-launch-calendar/dist/` 下（同一份文件），国内访问比 `raw.githubusercontent.com` 稳，任选其一。
 > 日历里所有事件都是 `TRANSP:TRANSPARENT`（空闲）状态，只会提醒你「今天有发布会」，不会把你的会议挡掉。
 > 客户端通常 6–24 小时拉取一次更新，飞书的刷新节奏取决于客户端缓存。
 
@@ -48,6 +53,7 @@
   "end": "2026-12-22T20:30:00+08:00",
   "all_day": false,
   "status": "confirmed",
+  "region": "cn",
   "location": "线上直播",
   "tags": [],
   "details": "- 三款齐发：Note 18 / Note 18 Pro / Note 18 Pro Max",
@@ -63,6 +69,16 @@
 1. **`status`** 只有三档：`confirmed`（官方已定档）/ `unconfirmed`（媒体报道、官方未确认，导出为 `TENTATIVE`）/ `ended`（已举办）。
 2. **`all_day: true`** 表示只占日期。很多发布会官方只给「某天」，不给钟点——这时就按全天记，**不编造开始时刻**。
 3. **`source_pending: true`** 表示目前只有文字来源、缺可点击链接。这类条目欢迎补 PR。
+4. **`tags` 里有 `预估`** 表示官方尚未公布具体日期，条目里的日期是按往年档期推定的，只用于提前规划，**不是官方档期**。页面上这类条目会显示「日期为预估」角标。
+
+### 关于「预估」条目
+
+年度型大会（WWDC、Google I/O、IFA、上海车展…）通常只提前 1–6 个月公布档期。
+为了让时间线不至于缺一整年，本项目会收录一部分**官方尚未定档**的年度大会：
+日期取往年档期的中间日，`status` 一律为 `unconfirmed`，`tags` 带 `预估`，`details` 里写清参照的是哪一年的档期。
+一旦官方公布，改 `status` 为 `confirmed`、去掉 `预估` 标签、按官方日期修正即可。
+
+只认官方来源：CES / MWC / GTC / COMPUTEX / IFA / ISSCC 这类已经公布 2027 档期的，直接取官网日期，不标 `预估`。
 
 ## 本地构建
 
@@ -76,7 +92,7 @@ python3 scripts/build.py --repo you/repo-name   # 手动指定仓库地址（影
 构建会做三件事：
 
 - 校验 `data/events.json`（id 唯一性、日期格式、时区偏移、枚举值、来源 URL 合法性），不通过直接退出 1；
-- 生成 8 个 `.ics`，并自检 CRLF、75 字节折行、VEVENT 数量；
+- 生成 11 个 `.ics`，并自检 CRLF、75 字节折行、VEVENT 数量；
 - 渲染 `index.html`（单文件、无外部依赖，靠 GitHub Pages 托管）。
 
 ## 从飞书日历导入（可选）

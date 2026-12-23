@@ -1,0 +1,786 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tech-launch-calendar//islon/tech-launch-calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:科技发布会日历 · 国内
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网/
+ 芯片 · 国内+海外
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+X-LIC-LOCATION:Asia/Shanghai
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:oneplus-16-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:一加 16 年度数字旗舰发布会
+LOCATION:线上
+DESCRIPTION:· 一加年度数字旗舰，影像、屏幕、续航全面升
+ 级\n· 官方定位：年度旗舰，主打产品力全面换代\n\n来
+ 源：中国网科技（2026-10-13）\n\nhttp://app.tech.china.com.cn/news
+ /column.php?cname=%E6%89%8B%E6%9C%BA&p=1
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://app.tech.china.com.cn/news/column.php?cname=%E6%89%8B%E6%9C%BA&p
+ =1
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-win2-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:荣耀 WIN2 / WIN2 RT2 电竞手机发布会（杭州）
+LOCATION:杭州
+DESCRIPTION:· 主题「荣耀 WIN 电竞宇宙嘉年华」，发布电竞
+ 手机 WIN2 与 WIN2 RT2\n· 双风扇主动散热；国补到手价 3149 
+ 元起\n\n来源：速途网（2026-10-21/22）\n\nhttp://www.sootoo.com/t
+ ag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:gdf-2026-shanghai@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:2026 全球开发者先锋大会（上海）
+LOCATION:上海
+DESCRIPTION:· 上海市政府在大会上披露：2026 上半年全市规
+ 上人工智能产业规模超 3300 亿元，同比 +22.6%\n· 同期举
+ 办国际具身智能技能大赛\n\n来源：人民网上海频道（2026
+ -11-13 简报回溯）\n\nhttp://sh.people.com.cn/n2/2026/1113/c134768-417
+ 50241.html
+CATEGORIES:AI
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://sh.people.com.cn/n2/2026/1113/c134768-41750241.html
+END:VEVENT
+BEGIN:VEVENT
+UID:redmi-k100-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:REDMI K100 发布会
+LOCATION:线上
+DESCRIPTION:· 定位「双芯魔王，万级续航」\n· 骁龙 8 至尊
+ 版 + K 系列标准版首次配 AI 独显 D2，10000mAh 金沙江电池\n
+ \n来源：速途网（2026-10-27）\n\nhttp://www.sootoo.com/tag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:iqoo-neo12-padpro-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:iQOO Neo12 与 Pad Pro 8.8 英寸发布会
+LOCATION:线上
+DESCRIPTION:· 同场发布 iQOO Neo12 与 8.8 英寸电竞平板 iQOO Pad 
+ Pro\n· Neo12：2K + 185Hz 屏（联合清华、维信诺调校）、第
+ 五代骁龙 8 至尊版 + 自研 Q3、冰穹风冷、100W\n· 到手价
+ ：Neo12 3149 元起、Pad Pro 3249 元起\n\n来源：新华网（2026-10
+ -29 报道 10-28 发布会）\n\nhttp://www.news.cn/tech/20261029/d86e8f72
+ f48b4943b344273c974a6929/c.html
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.news.cn/tech/20261029/d86e8f72f48b4943b344273c974a6929/c.htm
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:samsung-w27-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:心系天下三星 W27 发布会（与中国电信联合）
+LOCATION:线上
+DESCRIPTION:· 三星电子与中国电信联合举办，超高端 W 系列
+ 第十九代\n\n来源：速途网（2026-10-29）\n\nhttp://www.sootoo.co
+ m/tag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:wuzhen-summit-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:2026 世界互联网大会乌镇峰会（11月2–5日）
+LOCATION:浙江乌镇
+DESCRIPTION:· 11 月 2–5 日，浙江乌镇，主题「开源开放 共
+ 建共享」\n· 138 个国家和地区约 1800 名嘉宾，27 场分论
+ 坛（历年最多）\n· 首次发布《携手构建全球开放人工智
+ 能行动倡议》18 条\n· 「互联网之光」博览会：671 家中
+ 外企业、1000 余项新技术新产品、100 多款具身智能机器
+ 人现场作业\n\n来源：中央网信办、人民日报（2026-11-06/09
+ ）\n\nhttps://www.cac.gov.cn/2026-11/09/c\\_1795978603792445.htm
+CATEGORIES:互联网
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.cac.gov.cn/2026-11/09/c\_1795978603792445.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-magic9-hk-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:荣耀 Magic9 系列香港发布会
+LOCATION:中国香港
+DESCRIPTION:· 荣耀 Magic9 系列中国香港地区发布会，首发海
+ 外站\n· 会后登顶当地安卓旗舰销量榜首\n\n来源：中关
+ 村在线（2026-11-02 预告 / 11-04 举行）\n\nhttp://mobile.zol.com.c
+ n/more/2*426*15\\_2.shtml
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://mobile.zol.com.cn/more/2*426*15\_2.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:baidu-world-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:百度世界 2026（北京）
+LOCATION:北京
+DESCRIPTION:· 李彦宏提出「智能组织」，发布大模型交易平
+ 台「词元所」\n· 文心 5.5 Flash 预览版：总参数 2800 亿、
+ 激活 140 亿、100 万 Token 上下文\n· 智能体矩阵升级：百
+ 度搭子、库库、百度一镜、伐谋 3.0\n· 智能云天池 1024 
+ 卡超节点；昆仑芯 M100 已上市、M300 明年推出\n\n来源：
+ 央广网（2026-11-12）\n\nhttp://www.cnr.cn/bj/sijh/20261112/t20261112\
+ \_527870324.shtml
+CATEGORIES:AI
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.cnr.cn/bj/sijh/20261112/t20261112\_527870324.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:aito-m8-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:问界新 M8 发布
+LOCATION:线上
+DESCRIPTION:· 依托用户反馈做产品迭代\n\n来源：中国网汽
+ 车（2026-11-16）\n\nhttp://auto.china.com.cn/newcar/index.shtml
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://auto.china.com.cn/newcar/index.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-700-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:荣耀 700 系列发布会（武汉）
+LOCATION:武汉
+DESCRIPTION:· 荣耀 700 / 700 Pro / 700S 三款，定位潮趣影像轻
+ 旗舰\n· 全系 2 亿主摄、AI 灵动背屏（可测心率血氧）、
+ 9000mAh 第五代青海湖电池、MagicOS 11\n· 国补后 2899 元起，
+ 11 月 27 日首销（首销期至 12 月 31 日）\n\n来源：新华网
+ （2026-11-24）\n\nhttp://www3.xinhuanet.com/tech/20261124/e88b6fd4ebaf41
+ 73b95b52d2934dafec/c.html
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www3.xinhuanet.com/tech/20261124/e88b6fd4ebaf4173b95b52d2934dafe
+ c/c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:bmw-ix3-neue-klasse-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:新世代 BMW iX3 上市
+LOCATION:线上
+DESCRIPTION:· 新世代（Neue Klasse）首款智能豪华纯电 SAV，广
+ 州车展前夕上市\n· 26.99 万–33.99 万元；全域 800V、第六
+ 代 eDrive；50L xDrive 版 113.4kWh、CLTC 最高 919km\n\n来源：央
+ 视网汽车（2026-11-11 预告）、腾讯新闻车展盘点（2026-11-2
+ 7）\n\nhttps://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.sh
+ tml
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:guangzhou-auto-show-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:2026 广州车展（11月27日–12月6日）
+LOCATION:广州
+DESCRIPTION:· 第 24 届广州车展，主题「新科技·新生活」，
+ 面积 22 万平米\n· 展车 1106 台，首发新车 115 台，新能源
+  707 台\n· 重点上市：新世代 BMW i3（24.99 万起）、全新红
+ 旗 H9 PHEV、2027 款极氪 7X、零跑 Lafa5、东风日产 NX7、奔驰
+ 纯电 GLC\n· 首秀：奥迪 Q9 中国首秀、比亚迪海鲸全球首
+ 发、阿维塔 T09、星途 EX6\n· 小鹏人形机器人 IRON 现场「
+ 上岗」讲解\n\n来源：广州市政府、中国质量新闻网、腾
+ 讯新闻（2026-11-27/28）\n\nhttps://www.gz.gov.cn/ysgz/xwdt/ysdt/conte
+ nt/post\\_11126729.html
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post\_11126729.html
+END:VEVENT
+BEGIN:VEVENT
+UID:im-ls9-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:智己 LS9 亮相
+LOCATION:线上
+DESCRIPTION:· 全车系搭载全线控底盘\n\n来源：中国网汽车
+ （2026-11-27 预告、12-10 亮相）\n\nhttp://auto.china.com.cn/newcar/
+ index.shtml
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://auto.china.com.cn/newcar/index.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:xiaomi-18-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:小米 18 标准版发布会
+LOCATION:线上
+DESCRIPTION:· 小米 2026 年度收官旗舰，标准版史上最大升级
+ \n· 官方口径：内存涨价背景下，起步存储与定价同步上
+ 移\n\n来源：速途网、中国网科技（2026-12-10/11）\n\nhttp://w
+ ww.sootoo.com/tag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:vivo-s70-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:vivo S70 系列发布会
+LOCATION:线上
+DESCRIPTION:· vivo S70 与 S70 旗舰版，主打「闪光 Live」暗光
+ 人像\n· 8000mAh 超薄电池；标准版 3399 元起、国补后 2899 
+ 元起；旗舰版 3999 元起、国补后 3499 元起\n· 12 月 18 日
+ 全渠道开售\n\n来源：速途网（2026-12-14）\n\nhttp://www.sootoo
+ .com/tag/430
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://www.sootoo.com/tag/430
+END:VEVENT
+BEGIN:VEVENT
+UID:oneplus-turbo7-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:一加 Turbo 7 系列发布会
+LOCATION:线上
+DESCRIPTION:· 19:00 发布 Turbo 7 与 Turbo 7 Pro\n· Pro：第五代骁
+ 龙 8、185Hz 东方屏、风神战甲外置双路散热、2 亿主摄、I
+ P69\n· 标准版：独显芯片 A4 + 10000mAh\n· 12 月 18 日 10:00 全
+ 渠道开售，首销优惠至 12 月 27 日\n\n来源：太平洋科技
+ 、腾讯新闻（2026-12-14/17）\n\nhttps://mobile.pconline.com.cn/dclub
+ /
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://mobile.pconline.com.cn/dclub/
+END:VEVENT
+BEGIN:VEVENT
+UID:nio-day-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:蔚来 NIO Day 2026（武汉）· 全新 ET5T 发布
+LOCATION:武汉
+DESCRIPTION:· 全新 ET5T：长续航版 27.88 万起（BaaS 17.08 万）
+ 、性能签名版 29.88 万起、Contour 版 31.88 万起\n· 全系 102k
+ Wh、CLTC 最高 805km、风阻 0.23、全域 900V 480kW\n· 前后备厢
+ 合计 982L（前 216L）、31 个感知硬件 + 5nm 车规芯片 NX9031
+ 、NWM 3.0\n\n来源：蔚来官网（2026-12-19）\n\nhttps://www.nio.com
+ /news/20261219001
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.nio.com/news/20261219001
+END:VEVENT
+BEGIN:VEVENT
+UID:redmi-note18-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;TZID=Asia/Shanghai:20261222T190000
+DTEND;TZID=Asia/Shanghai:20261222T203000
+SUMMARY:REDMI Note 18 系列新品发布会
+LOCATION:线上直播
+DESCRIPTION:· 北京时间 12月22日 19:00\n· 三款齐发：Note 18 / N
+ ote 18 Pro / Note 18 Pro Max（Note 系列首次上 Pro Max）\n· 官方
+ 主张「超国标品质」：更抗摔、更防水、更长续航、更
+ 流畅\n· 累计销量口径：Note 系列十二年 517\,518\,528 台\n\n
+ 来源：REDMI 官方 / 卢伟冰微博（12月16日官宣，12月19日再
+ 发）\n\nhttps://m.weibo.cn/detail/5377812651577461
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://m.weibo.cn/detail/5377812651577461
+END:VEVENT
+BEGIN:VEVENT
+UID:zeekr-001-2027-presale@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:2027款极氪001 开启预售
+LOCATION:线上
+DESCRIPTION:· 2026-12-24 开启预售，展车同步到店\n· 2027-01-08 
+ 正式上市，上市即交付（从预售到上市仅约两周）\n官方
+ 已确认\n· 全系标配 900V 兆瓦智充\n· 电量 10%→80% 最快 5
+ .5 分钟\n· 延续经典猎装造型，新增哑光岩灰车色、冰川
+ 灰内饰\n· 尺寸 4977（选装 5029）×1999×1545（空气悬架 1533
+ ）mm，轴距 3005mm\n· 工信部申报单电机版：最大功率 370kW
+ ，磷酸铁锂电池\n· 极氪001 上市五年，七次打破吉尼斯
+ 世界纪录，全球车主突破 40 万\n关注点\n· 具体版型、价
+ 格、充电曲线参数待公布\n· 现款已全系 900V，「900V」不
+ 是新增卖点，新增的是舒适配置与个性化选项
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:oppo-a7-ultra-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;TZID=Asia/Shanghai:20261224T143000
+DTEND;TZID=Asia/Shanghai:20261224T153000
+SUMMARY:OPPO A7 Ultra 新品发布会
+LOCATION:线上
+DESCRIPTION:时间：2026 年 12 月 24 日 14:30（OPPO 官方微博预热
+ 视频公布）\n已官宣信息：主打「全新耐用传奇」，官方
+ 打出「万次超耐摔 + 万级大电池」两大卖点；预约用户
+ 可 1 元享 2 年电池保。\n外观\n· 横向大矩阵后置摄像模
+ 组，白 / 红 / 黑三色，白色款背板带雪花纹理（主推色
+ ）\n电池（官方 + 入网）\n· 官方口径：12000mAh 级\n· 入
+ 网型号 PNC110：额定容量 11640mAh，典型容量约 11900mAh\n· 
+ 充电：80W 有线（入网信息，非官方发布口径）\n待官方
+ 公布\n· 处理器、屏幕、影像传感器、内存组合、机身厚
+ 度/重量、售价\n· 该机与 OPPO A7 Pro Max（10000mAh）同属大
+ 电池 A 系列，定位中端耐用长续航\n备注\n· 具体时间、
+ 版本与售价以 OPPO 官方发布为准。\n· 数据来源：OPPO 官
+ 方微博预热视频（12-21）、工信部入网信息（PNC110）、IT
+ 之家 12-21。
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:aion-n60-510-pro-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:埃安 N60 510 Pro 上市（新增入门版）
+LOCATION:线上
+DESCRIPTION:广汽埃安 N60 510 Pro 将于 2026-12-25 正式上市\n· 定
+ 位：新增入门配置版本，CLTC 纯电续航 510km\n· 现款参考
+ ：在售均为 Ultra 版本，售价 10.98–12.98 万元；Pro 版加入
+ 后起售价有望下探\n· 车身：4615×1883×1673mm，轴距 2775mm
+ ；半隐藏式门把手、前后贯穿灯组\n· 座舱：15.6 英寸 2.5
+ K 中控屏 + ADiGO 6.0\n· 动力（参考现款）：单电机 165kW / 2
+ 05N·m，30%→80% 充电约 23 分钟\n· 现款智驾：全系标配激
+ 光雷达 + 4D 毫米波雷达、高通 8650（200TOPS）、与文远知
+ 行联合方案\n\n待公布：Pro 版完整配置表、与 Ultra 版在
+ 座椅/座舱/智驾上的具体差异、正式售价\n\n来源：广汽
+ 埃安官方 2026-12-22 公告（第一电动快讯 14:51 / IT之家 12-22
+  15:xx）
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:baic-xingtan-5x-ice-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:北京越野 星钽5X 燃油版上市
+LOCATION:线上
+DESCRIPTION:北京越野星钽 5X 燃油版定档 12 月 25 日上市，补
+ 齐动力矩阵。\n· 纯电版/插混版已于 11 月 12 日上市，7 
+ 款车型，12.99 万–17.49 万元（权益后限时 12.69 万–17.19 
+ 万元）\n· 燃油版售价与车型数量官方尚未公布\n· 车身
+ 参考在售新能源版：4865/2000/1910mm，轴距 2875mm，选装外挂
+ 备胎后车长 5005mm\n· 在售新能源版配 15.6 英寸屏或 15.6+15
+ .6 双联屏、540° 全景影像，智驾为华为乾崑 ADS 5 Pro\n\n来
+ 源：汽车之家车家号《12月下旬将要上市的5款新车》（20
+ 26-12-21 08:56）
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:xiaomi-ultra-night-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:小米 Ultra 年度之夜｜新款 SU7 Ultra 发布与定价
+LOCATION:上海国际赛车场
+DESCRIPTION:> 汽车类发布会 · 新建于 2026-12-21\n是什么\n小米
+ 「Ultra 年度之夜」——新款 SU7 Ultra 发布与定价，地点上
+ 海国际赛车场（邀请 100 位 SU7 Ultra 车主到场，活动含赛
+ 道环节）。官方暂未公布精确开始时刻，故按全天占位
+ 。\n已知信息（工信部公示口径）\n· 工信部 12 月 16 日
+ 《减免车辆购置税的新能源汽车车型目录（第三十八批
+ ）》收录；此前已列入第 414 批《道路机动车辆生产企业
+ 及产品公告》新产品公示\n· 93.7kWh 宁德时代三元锂电池
+ ，CLTC 续航 6 个版本：475 / 506 / 530 / 555 / 616 / 630 km\n· 三
+ 电机四驱，系统综合最大功率 1138kW，最高车速 318km/h\n· 
+ 整备质量 2375 / 2380kg；轴距 3000mm；最长车长 5315mm（比现
+ 款 +200mm）\n· 已批 14 种 21 英寸轮毂，轮胎可选倍耐力 P 
+ Zero 与 Trofeo RS\n· 现款 SU7 Ultra 2025 年 2 月上市，售价 52.9
+ 9 万元\n需要留意的点\n· 具体发布会时间与最终售价以
+ 小米汽车官方公告为准\n· SU7 Ultra 一直是「光环车型」
+ 而非走量车型，本次改款看点在于定价与选装策略\n参考
+ 来源\n· IT之家 2026-12-20 23:09（工信部目录动力信息曝光
+ ）\n· CarNewsChina 2026-12-18（Ultra 年度之夜 12 月 26 日、上
+ 赛、邀请 100 位车主）
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:chery-arrizo7-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:全新奇瑞 艾瑞泽7 上市
+LOCATION:线上
+DESCRIPTION:全新艾瑞泽 7 定档 12 月 28 日上市，垂直换代，A
+ + 级紧凑型轿车，产品位置介于艾瑞泽 5 与艾瑞泽 8 之间
+ 。\n· 广州车展已开启预售，先期两款 1.5T 燃油：尊贵型
+  8.39 万元、旗舰型 9.29 万元，后续补 1.5L 插混\n· 8.8 英
+ 寸液晶仪表 + 15.6 英寸 2.5K 悬浮中控屏，高通骁龙 8155，
+ 内置 Carmind 智能体\n· 旗舰型 L2 级辅助驾驶，13 个感知
+ 硬件（ACC/AEB/FCW/LDW/LKA/LCA/ICA/TJA/BSD/RCW/RCTA/RCTB/DOW + 疲劳监
+ 测）\n\n来源：汽车之家车家号《12月下旬将要上市的5款
+ 新车》（2026-12-21 08:56）
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:denza-z-2026@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;TZID=Asia/Shanghai:20261229T193000
+DTEND;TZID=Asia/Shanghai:20261229T203000
+SUMMARY:腾势 Z 上市发布会
+LOCATION:深圳
+DESCRIPTION:· 时间：2026 年 12 月 29 日 19:30\n· 地点：中国·
+ 深圳\n· 车型定位：量产纯电性能车，官方称已拿下「量
+ 产电车纽北圈速第一」\n已知信息\n· 官方宣传口径：「
+ 三电领先保时捷 4 秒多」\n· 前脸：刀锋 LED 水滴大灯\n·
+  机盖设有立体风道，用于散热与降低风阻\n· 具体售价
+ 、续航、版本配置尚未公布，以发布会为准\n关注点（做
+ 内容可用）\n1. 纽北圈速第一的定价策略——性能车能不
+ 能卖上价\n2. 三电（电池/电机/电控）对标保时捷的实测
+ 差距\n3. 与小米 SU7 Ultra（12/26 年度之夜）前后脚，形成
+ 「国产性能车一周双发」
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:moto-razr-x-china-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:moto razr X 国内发布会（阔折叠·骁龙8 Gen5增强版首
+ 发）
+LOCATION:国内
+DESCRIPTION:moto razr X 国内发布会\n· 芯片：骁龙 8 Gen 5 增强
+ 版（SM8845 Pro，2×3.8GHz Oryon-L + 6×3.4GHz Oryon-M，Adreno 829）\n
+ · 形态：阔折叠\n· 时间线：1/6 CES 全球亮相 → 1/7 国内
+ 发布
+CATEGORIES:手机 / 终端
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:zeekr-001-2027-launch@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:2027款极氪001 上市
+LOCATION:线上
+DESCRIPTION:节奏：据易车/爱卡汽车 12-22 报道，2027 款极氪 0
+ 01 将于 12 月 25 日开启预售，2027 年 1 月 8 日正式上市。\
+ n\n已知信息\n· 现款极氪 001 已全系搭载全栈 900V 高压架
+ 构、具备兆瓦级快充能力；2027 款并非首次换 900V 平台（
+ 媒体特别提示这一点，避免误传为"首次升级"）。\n· 具
+ 体改款内容、价格、版型均未公布，以官方发布为准。\n
+ \n关注点\n· 改款幅度与定价策略（现款所处价格带竞争
+ 激烈，小米 SU7 Ultra、腾势 Z 等陆续入场）。\n· 是否延
+ 续"全栈 900V + 兆瓦快充"作为核心卖点。
+CATEGORIES:汽车
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:honor-power3-2027-reserve@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:荣耀 Power3 开启预约（户外轻旗舰）
+LOCATION:线上
+DESCRIPTION:· 荣耀在 2026 全球创作者盛典宣布：2027年1月14
+ 日开启预约，发布会时间另行公布\n· 定位「最强户外轻
+ 旗舰」：7 英寸 1.5K 大屏、天玑 8500 增强版、14000mAh 电池
+  + 90W 快充\n· 同场还公布：Magic9 Pro Max 幸运红 12月24日开
+ 售、荣耀 X90 Pro Max 开启预约\n\n来源：荣耀官方（2026年12
+ 月16-17日）、中关村在线\n\nhttp://mobile.zol.com.cn/more/3*506*2\
+ \_2.shtml
+CATEGORIES:手机 / 终端
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:http://mobile.zol.com.cn/more/3*506*2\_2.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:semicon-china-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:SEMICON China 2027 中国国际半导体展
+LOCATION:上海新国际博览中心
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：SEMICON China 往年固定在 3 月中下旬、上海新国际博
+ 览中心。\n· 预期看点：国产设备与材料进展、先进封装
+ 、EDA\n· 对做内容的意义：国产替代叙事最集中的线下场
+ \n\n来源：官方未公布 2027 日程；SEMI 往年 3 月办展\n\nhttp
+ s://www.semiconchina.org/
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.semiconchina.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:shanghai-auto-show-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270501
+SUMMARY:第 21 届上海国际汽车工业展览会
+LOCATION:上海国家会展中心
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：上海车展为双年展（2025 年为 4 月 23 日–5 月 2 日
+ ），2027 年应回归。\n· 预期看点：新势力年度旗舰、智
+ 驾方案、外资品牌在华电动化反攻\n· 对做内容的意义：
+ 国内车圈全年最大流量场，提前一个月就要开始备选题\n
+ \n来源：官方未公布 2027 展期；上海车展双年举办\n\nhttps
+ ://www.autoshanghai.org/
+CATEGORIES:汽车
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.autoshanghai.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:huawei-hdc-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:华为开发者大会 HDC 2027
+LOCATION:广东东莞松山湖（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：HDC 往年 6–7 月在东莞松山湖举行。\n· 预期看点
+ ：鸿蒙大版本、原生应用生态进度、盘古与端侧 AI\n· 对
+ 做内容的意义：鸿蒙生态的唯一官方年度窗口\n\n来源：
+ 官方未定档；HDC 往年 6–7 月松山湖\n\nhttps://developer.huawe
+ i.com/consumer/cn/
+CATEGORIES:综合展会
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://developer.huawei.com/consumer/cn/
+END:VEVENT
+BEGIN:VEVENT
+UID:waic-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:世界人工智能大会 WAIC 2027
+LOCATION:上海（场馆待定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：WAIC 往年 7 月在上海举办。\n· 预期看点：国产大
+ 模型与算力、具身智能整机、政策口径\n· 对做内容的意
+ 义：国内 AI 政策与技术的最集中展示\n\n来源：官方未公
+ 布 2027 日程；WAIC 往年 7 月\n\nhttps://www.worldaic.com.cn/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.worldaic.com.cn/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-robot-conference-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270824
+SUMMARY:世界机器人大会 2027
+LOCATION:北京亦创国际会展中心（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：世界机器人大会往年 8 月在北京举行。\n· 预期看
+ 点：人形机器人整机、灵巧手、具身智能大模型\n· 对做
+ 内容的意义：国内机器人最集中的实机展示场，短视频
+ 素材极佳\n\n来源：官方未公布 2027 日程；往年 8 月北京\
+ n\nhttps://www.worldrobotconference.com/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.worldrobotconference.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:chengdu-auto-show-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270906
+SUMMARY:成都国际车展 2027
+LOCATION:成都中国西部国际博览城（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：成都车展往年 8 月末开幕，卖车属性强于发布属
+ 性。\n· 预期看点：西南市场新车、终端优惠力度\n· 对
+ 做内容的意义：更适合做「降价 / 终端行情」类内容，
+ 而不是首发\n\n来源：官方未公布 2027 展期；往年 8 月末
+CATEGORIES:汽车
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:yunqi-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270919
+SUMMARY:云栖大会 2027
+LOCATION:浙江杭州云栖小镇（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：云栖大会往年 9 月在杭州云栖小镇。\n· 预期看点
+ ：阿里云与通义新进展、算力基础设施、开源模型\n· 对
+ 做内容的意义：国内云与开源模型的主场之一\n\n来源：
+ 官方未公布 2027 日程；往年 9 月杭州\n\nhttps://yunqi.aliyun.c
+ om/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://yunqi.aliyun.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:wuzhen-summit-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271106
+SUMMARY:2027 世界互联网大会乌镇峰会
+LOCATION:浙江乌镇
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：乌镇峰会往年 11 月上旬举办（2026 年为 11 月 2–5 
+ 日）。\n· 预期看点：互联网治理口径、开源与 AI 倡议
+ 、产业数字化\n· 对做内容的意义：政策向内容的权威来
+ 源，做解读类选题的锚点\n\n来源：官方未公布 2027 日程
+ ；往年 11 月上旬
+CATEGORIES:互联网
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:mediatek-summit-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:联发科天玑旗舰平台发布会 2027
+LOCATION:深圳或线上（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：天玑旗舰平台往年 11 月在国内发布。\n· 预期看
+ 点：新一代天玑 9 系、端侧 AI、能效\n· 对做内容的意义
+ ：国产旗舰「第二芯片方案」的年度节点\n\n来源：官方
+ 未定档；天玑旗舰往年 11 月发布
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:guangzhou-auto-show-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271129
+SUMMARY:广州国际车展 2027
+LOCATION:广州琶洲广交会展馆（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：广州车展往年 11 月中下旬开幕，是年度收官展。\
+ n· 预期看点：年终冲量新车、年度车盘点\n· 对做内容
+ 的意义：「年度最值得买」类盘点视频的最佳素材场\n\n
+ 来源：官方未公布 2027 展期；往年 11 月中下旬
+CATEGORIES:汽车
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

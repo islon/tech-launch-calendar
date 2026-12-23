@@ -32,8 +32,10 @@ CATEGORIES = {
     "ai": "AI",
     "auto": "汽车",
     "internet": "互联网",
+    "chip": "芯片 / 半导体",
     "event": "综合展会",
 }
+REGIONS = {"cn": "国内", "global": "海外"}
 STATUSES = {"confirmed": "已定档", "unconfirmed": "待官方确认", "ended": "已举办"}
 ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -47,7 +49,7 @@ def load() -> list[dict]:
     for i, ev in enumerate(events):
         tag = f"[{i}] {ev.get('id', '?')}"
 
-        for field in ("id", "title", "category", "company", "start", "end", "all_day", "status"):
+        for field in ("id", "title", "category", "company", "start", "end", "all_day", "status", "region"):
             if field not in ev:
                 errors.append(f"{tag} 缺少字段 {field}")
 
@@ -60,6 +62,8 @@ def load() -> list[dict]:
 
         if ev.get("category") not in CATEGORIES:
             errors.append(f"{tag} category 不在枚举内：{ev.get('category')}")
+        if ev.get("region") not in REGIONS:
+            errors.append(f"{tag} region 不在枚举内（cn/global）：{ev.get('region')}")
         if ev.get("status") not in STATUSES:
             errors.append(f"{tag} status 不在枚举内：{ev.get('status')}")
 
@@ -174,9 +178,9 @@ def build_ics(events: list[dict], cal_name: str, repo: str) -> str:
         f"PRODID:-//tech-launch-calendar//{repo}//CN",
         "CALSCALE:GREGORIAN",
         "METHOD:PUBLISH",
-        f"X-WR-CALNAME:{ics_escape(cal_name)}",
+        ics_fold(f"X-WR-CALNAME:{ics_escape(cal_name)}"),
         "X-WR-TIMEZONE:Asia/Shanghai",
-        "X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网",
+        ics_fold("X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网/芯片 · 国内+海外"),
         "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
         "X-PUBLISHED-TTL:PT12H",
         *VTIMEZONE_LINES,
@@ -227,13 +231,14 @@ def build_csv(events: list[dict]) -> str:
     w = csv.writer(buf, lineterminator="\n")
     w.writerow(
         ["id", "title", "category", "category_label", "company", "start", "end",
-         "all_day", "status", "location", "source_url", "source_note"]
+         "all_day", "status", "region", "location", "source_url", "source_note"]
     )
     for ev in events:
         w.writerow([
             ev["id"], ev["title"], ev["category"], CATEGORIES[ev["category"]],
             ev.get("company", ""), ev["start"], ev["end"],
             "true" if ev["all_day"] else "false", ev["status"],
+            ev.get("region", ""),
             ev.get("location", ""),
             ev["sources"][0]["url"] if ev.get("sources") else "",
             ev.get("source_note", ""),
@@ -248,6 +253,7 @@ def build_html(events: list[dict], repo: str) -> str:
         "generated_at": now.strftime("%Y-%m-%d %H:%M"),
         "repo": repo,
         "categories": CATEGORIES,
+        "regions": REGIONS,
         "statuses": STATUSES,
         "events": events,
     }
@@ -303,6 +309,8 @@ def main():
     books = [
         ("all", CAL_NAME, events),
         ("upcoming", f"{CAL_NAME} · 未举办", upcoming),
+        ("cn", f"{CAL_NAME} · 国内", [e for e in events if e["region"] == "cn"]),
+        ("global", f"{CAL_NAME} · 海外", [e for e in events if e["region"] == "global"]),
     ] + [
         (slug, f"{CAL_NAME} · {label}", [e for e in events if e["category"] == slug])
         for slug, label in CATEGORIES.items()

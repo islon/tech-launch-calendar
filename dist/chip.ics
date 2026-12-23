@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tech-launch-calendar//islon/tech-launch-calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:科技发布会日历 · 芯片 / 半导体
+X-WR-TIMEZONE:Asia/Shanghai
+X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网/
+ 芯片 · 国内+海外
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Asia/Shanghai
+X-LIC-LOCATION:Asia/Shanghai
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:isscc-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270219
+SUMMARY:ISSCC 2027 国际固态电路会议
+LOCATION:美国旧金山
+DESCRIPTION:芯片界「奥林匹克」，每年 2 月在旧金山举行，
+ 全球最顶尖的 ISSCC 论文在这里首发。\n· 官方日期：2027 
+ 年 2 月 14–18 日，旧金山\n· 看点：先进制程 SRAM、HBM4 
+ 之后的存储路线、存算一体、AI 加速器能效比\n· 对做内
+ 容的意义：这是「明年芯片长什么样」最早被公开的场
+ 合，比任何发布会都早半年\n选题角度\n· 「芯片界的奥
+ 运会，今年最猛的三篇论文」\n· 「HBM 之后，内存往哪
+ 走」\n\n来源：ISSCC 官网（isscc.org）公布 2027 年 2 月 14–1
+ 8 日\n\nhttps://isscc.org/
+CATEGORIES:芯片 / 半导体
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://isscc.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:semicon-china-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270320
+SUMMARY:SEMICON China 2027 中国国际半导体展
+LOCATION:上海新国际博览中心
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：SEMICON China 往年固定在 3 月中下旬、上海新国际博
+ 览中心。\n· 预期看点：国产设备与材料进展、先进封装
+ 、EDA\n· 对做内容的意义：国产替代叙事最集中的线下场
+ \n\n来源：官方未公布 2027 日程；SEMI 往年 3 月办展\n\nhttp
+ s://www.semiconchina.org/
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.semiconchina.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:tsmc-tech-symposium-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:台积电 2027 技术论坛（全球巡回首站）
+LOCATION:中国台湾新竹（首站）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：台积电技术论坛往年 4–6 月在全球巡回，新竹首
+ 站通常最早。\n· 预期看点：下一代制程路线（A16 之后
+ ）、先进封装 CoWoS 产能、客户名单\n· 对做内容的意义
+ ：判断「明年旗舰芯片什么时候能上」的最早信号\n\n来
+ 源：官方未公布 2027 日程；台积电往年 4–6 月巡回办论
+ 坛
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:computex-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:COMPUTEX 2027 台北国际电脑展
+LOCATION:中国台北南港展览馆
+DESCRIPTION:PC 与半导体产业链的年度主场，Intel / AMD / NVIDIA 
+ / 高通 / 联发科都在这发新品或定调。\n· 官方日期：2027
+  年 6 月 1–4 日（官网写明 June 1–4\, 2027）\n· 常规看点
+ ：AI PC 平台迭代、主板与散热、服务器与液冷、边缘 AI\n
+ · 对做内容的意义：装机 / 硬件向选题的富矿\n\n来源：C
+ OMPUTEX 官网（computextaipei.com.tw）写明 2027 年 6 月 1–4 日\n
+ \nhttps://www.computextaipei.com.tw/en/index.html
+CATEGORIES:芯片 / 半导体
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.computextaipei.com.tw/en/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:hot-chips-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270825
+SUMMARY:Hot Chips 2027 高性能芯片研讨会
+LOCATION:美国斯坦福大学（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Hot Chips 往年 8 月下旬在斯坦福。\n· 预期看点：
+ 各家 AI 加速器架构细节、CPU 新核、互连与封装\n· 对做
+ 内容的意义：芯片架构层面最硬核的信息源，适合做深
+ 度口播\n\n来源：官方未定档；Hot Chips 往年 8 月下旬\n\nht
+ tps://www.hotchips.org/
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.hotchips.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:snapdragon-summit-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:高通骁龙峰会 2027
+LOCATION:美国夏威夷（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：骁龙峰会往年 9 月下旬在夏威夷，发布下一代骁
+ 龙 8 系。\n· 预期看点：新一代骁龙 8 系、端侧 AI 算力
+ 、PC 级芯片\n· 对做内容的意义：安卓旗舰芯片的年度起
+ 点，比手机发布早 1–2 个月\n\n来源：官方未定档；骁龙
+ 峰会往年 9 月下旬
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:mediatek-summit-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:联发科天玑旗舰平台发布会 2027
+LOCATION:深圳或线上（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：天玑旗舰平台往年 11 月在国内发布。\n· 预期看
+ 点：新一代天玑 9 系、端侧 AI、能效\n· 对做内容的意义
+ ：国产旗舰「第二芯片方案」的年度节点\n\n来源：官方
+ 未定档；天玑旗舰往年 11 月发布
+CATEGORIES:芯片 / 半导体
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

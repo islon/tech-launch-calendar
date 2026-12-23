@@ -5,7 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:科技发布会日历 · AI
 X-WR-TIMEZONE:Asia/Shanghai
-X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网
+X-WR-CALDESC:中文科技发布会日历 手机/数码/AI/汽车/互联网/
+ 芯片 · 国内+海外
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VTIMEZONE
@@ -20,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:gdf-2026-shanghai@tech-launch-calendar
-DTSTAMP:20261223T090940Z
+DTSTAMP:20261223T092400Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:2026 全球开发者先锋大会（上海）
@@ -38,7 +39,7 @@ URL:http://sh.people.com.cn/n2/2026/1113/c134768-41750241.html
 END:VEVENT
 BEGIN:VEVENT
 UID:baidu-world-2026@tech-launch-calendar
-DTSTAMP:20261223T090940Z
+DTSTAMP:20261223T092400Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:百度世界 2026（北京）
@@ -55,5 +56,161 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
 URL:http://www.cnr.cn/bj/sijh/20261112/t20261112\_527870324.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:gtc-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:NVIDIA GTC 2027（圣何塞）
+LOCATION:美国圣何塞
+DESCRIPTION:英伟达年度技术大会，黄仁勋主题演讲固定在这
+ 里。过去两年 AI 硬件的方向基本都由这场定调。\n· 官
+ 方日期：2027 年 3 月 15–18 日，圣何塞（官网明确写 March
+  15–18\, 2027）\n· 常规看点：下一代 GPU 架构、机架级方
+ 案、推理成本、CUDA 生态与机器人\n· 对做内容的意义：
+ 这是全年 AI 硬件叙事起点，做科技号的必蹲\n\n来源：NVI
+ DIA GTC 官网（nvidia.com/gtc）写明 2027 年 3 月 15–18 日\n\nhtt
+ ps://www.nvidia.com/gtc/
+CATEGORIES:AI
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.nvidia.com/gtc/
+END:VEVENT
+BEGIN:VEVENT
+UID:google-io-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270521
+SUMMARY:Google I/O 2027 开发者大会
+LOCATION:美国山景城 Shoreline（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Google I/O 往年 5 月中下旬，多为两天。\n· 预期看
+ 点：Gemini 新版本、Android 新特性、AI 搜索与端侧模型\n· 
+ 对做内容的意义：安卓生态年度风向标\n\n来源：官方未
+ 定档；Google I/O 往年 5 月中下旬
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:microsoft-build-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270529
+SUMMARY:微软 Build 2027 开发者大会
+LOCATION:美国西雅图（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：Build 往年 5 月下旬在西雅图。\n· 预期看点：Copilo
+ t 与 Windows 的 AI 整合、Azure AI 基础设施、Agent 平台\n· 对
+ 做内容的意义：企业级 AI 落地的最佳观察窗\n\n来源：官
+ 方未定档；Build 往年 5 月下旬\n\nhttps://build.microsoft.com/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://build.microsoft.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:waic-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270726
+SUMMARY:世界人工智能大会 WAIC 2027
+LOCATION:上海（场馆待定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：WAIC 往年 7 月在上海举办。\n· 预期看点：国产大
+ 模型与算力、具身智能整机、政策口径\n· 对做内容的意
+ 义：国内 AI 政策与技术的最集中展示\n\n来源：官方未公
+ 布 2027 日程；WAIC 往年 7 月\n\nhttps://www.worldaic.com.cn/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.worldaic.com.cn/
+END:VEVENT
+BEGIN:VEVENT
+UID:world-robot-conference-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270824
+SUMMARY:世界机器人大会 2027
+LOCATION:北京亦创国际会展中心（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：世界机器人大会往年 8 月在北京举行。\n· 预期看
+ 点：人形机器人整机、灵巧手、具身智能大模型\n· 对做
+ 内容的意义：国内机器人最集中的实机展示场，短视频
+ 素材极佳\n\n来源：官方未公布 2027 日程；往年 8 月北京\
+ n\nhttps://www.worldrobotconference.com/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.worldrobotconference.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:yunqi-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270919
+SUMMARY:云栖大会 2027
+LOCATION:浙江杭州云栖小镇（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：云栖大会往年 9 月在杭州云栖小镇。\n· 预期看点
+ ：阿里云与通义新进展、算力基础设施、开源模型\n· 对
+ 做内容的意义：国内云与开源模型的主场之一\n\n来源：
+ 官方未公布 2027 日程；往年 9 月杭州\n\nhttps://yunqi.aliyun.c
+ om/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://yunqi.aliyun.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:aws-reinvent-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271203
+SUMMARY:AWS re:Invent 2027
+LOCATION:美国拉斯维加斯（未定）
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：re:Invent 往年 11 月末–12 月初在拉斯维加斯。\n· 
+ 预期看点：自研芯片（Trainium / Inferentia）、模型平台、
+ 企业 Agent\n· 对做内容的意义：看云厂商怎么把 AI 卖成
+ 「水电」\n\n来源：官方未定档；re:Invent 往年 11 月末–12
+  月初\n\nhttps://reinvent.awsevents.com/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://reinvent.awsevents.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:neurips-2027@tech-launch-calendar
+DTSTAMP:20261223T092400Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271212
+SUMMARY:NeurIPS 2027
+LOCATION:待定
+DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
+ 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
+ 参照：NeurIPS 往年 12 月上中旬。\n· 预期看点：年度最重
+ 要论文、Agent 与推理、评测基准\n· 对做内容的意义：偏
+ 硬核，适合做「今年 AI 到底进步了什么」年度总结\n\n来
+ 源：官方未定档；NeurIPS 往年 12 月\n\nhttps://neurips.cc/
+CATEGORIES:AI
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://neurips.cc/
 END:VEVENT
 END:VCALENDAR
