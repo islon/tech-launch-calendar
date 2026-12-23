@@ -1000,7 +1000,7 @@ document.querySelectorAll('.lang button').forEach(b => {
 });
 
 /* ---------------- 日程新闻 ---------------- */
-let NEWS = null, newsAt = 0, newsBusy = false, nfOpen = false, nfCat = 'all', nfFocus = null, pageY = 0;
+let NEWS = null, newsAt = 0, newsBusy = false, nfOpen = false, nfCat = 'all', nfFocus = null, pageY = 0, nfHist = false;
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
   .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -1164,14 +1164,28 @@ function openFeed(idx){
   document.documentElement.style.overflow = 'hidden';
   renderNewsFeed(nfFocus);
   document.getElementById('nf-back').focus({ preventScroll: true });
+  // 让系统返回键 / 侧滑返回 / 浏览器后退先关掉新闻页，而不是离开站点
+  if (!nfHist) {
+    nfHist = true;
+    try { if (location.hash !== '#news') history.pushState({ nf: 1 }, '', '#news'); } catch (e) {}
+  }
 }
-function closeFeed(){
+function closeFeed(o){
+  o = o || {};
   if (!nfOpen) return;
+  const had = nfHist;
+  nfHist = false;
   nfOpen = false;
   nfFocus = null;
   document.getElementById('nfeed').classList.remove('on');
   document.documentElement.style.overflow = '';
-  scrollTo(0, pageY);
+  if (!o.keepScroll) scrollTo(0, pageY);
+  if (had && !o.noHistory) {
+    try {
+      if (o.replace) history.replaceState(null, '', location.pathname + location.search);
+      else history.back();
+    } catch (e) {}
+  }
 }
 
 async function loadNews(){
@@ -1186,6 +1200,7 @@ async function loadNews(){
     applyNewsStatic();
     document.getElementById('sec-news').hidden = false;
     if (nfOpen) renderNewsFeed(nfFocus);
+    else if (location.hash === '#news') openFeed(0);
   } catch (err) {
     if (!NEWS) document.getElementById('sec-news').hidden = true;
   } finally {
@@ -1196,7 +1211,7 @@ async function loadNews(){
 function jumpToEvent(id){
   const e = evById(id);
   if (!e) return;
-  closeFeed();
+  closeFeed({ replace: true, keepScroll: true });
   activeCat = 'all'; activeRegion = 'all'; keyword = ''; activeTime = e.start.slice(0, 7);
   buildCatChips(); buildRegionChips(); buildTimeChips(); syncFilterCount(); render();
   requestAnimationFrame(() => {
@@ -1220,7 +1235,7 @@ document.getElementById('newslist').addEventListener('keydown', e => {
 });
 document.getElementById('news-full').addEventListener('click', () => openFeed(0));
 document.getElementById('news-refresh').addEventListener('click', loadNews);
-document.getElementById('nf-back').addEventListener('click', closeFeed);
+document.getElementById('nf-back').addEventListener('click', () => closeFeed());
 document.getElementById('nf-tabs').addEventListener('click', e => {
   const b = e.target.closest('[data-nfcat]');
   if (!b) return;
@@ -1233,6 +1248,10 @@ document.getElementById('nf-list').addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && nfOpen) closeFeed();
+});
+// 系统返回键 / 侧滑返回 / 浏览器后退：先关新闻页回到日历，多次返回才离开站点
+addEventListener('popstate', () => {
+  if (nfOpen) closeFeed({ noHistory: true });
 });
 
 loadNews();
