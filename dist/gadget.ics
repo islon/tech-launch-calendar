@@ -1,6 +1,6 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//tech-launch-calendar//demo/x//CN
+PRODID:-//tech-launch-calendar//islon/tech-launch-calendar//CN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:科技发布会日历 · 数码 / 消费电子

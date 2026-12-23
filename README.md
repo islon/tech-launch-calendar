@@ -6,8 +6,8 @@
 大多数人做科技内容，卡的不是「不会讲」，而是「不知道明天有什么」。
 这个仓库把发布会时间线变成一份可以订阅的 `.ics`，加一次，之后自动更新。
 
-- 🗓 **在线浏览**：`https://__OWNER__.github.io/tech-launch-calendar/`
-- 📥 **订阅（全部）**：`https://raw.githubusercontent.com/__REPO__/main/dist/all.ics`
+- 🗓 **在线浏览**：<https://islon.github.io/tech-launch-calendar/>
+- 📥 **订阅（全部）**：`https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/all.ics`
 - 📊 **表格版**：[`data/events.csv`](data/events.csv)
 - 🧾 **原始数据**：[`data/events.json`](data/events.json)
 
@@ -15,14 +15,14 @@
 
 | 订阅源 | 内容 | 链接 |
 | --- | --- | --- |
-| `all.ics` | 全部场次（含已举办，作归档） | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/all.ics) |
-| `upcoming.ics` | 只含尚未举办的场次 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/upcoming.ics) |
-| `phone.ics` | 手机 / 终端 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/phone.ics) |
-| `gadget.ics` | 数码 / 消费电子 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/gadget.ics) |
-| `ai.ics` | AI | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/ai.ics) |
-| `auto.ics` | 汽车 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/auto.ics) |
-| `internet.ics` | 互联网 | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/internet.ics) |
-| `event.ics` | 综合展会（CES 等） | [订阅](https://raw.githubusercontent.com/__REPO__/main/dist/event.ics) |
+| `all.ics` | 全部场次（含已举办，作归档） | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/all.ics) |
+| `upcoming.ics` | 只含尚未举办的场次 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/upcoming.ics) |
+| `phone.ics` | 手机 / 终端 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/phone.ics) |
+| `gadget.ics` | 数码 / 消费电子 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/gadget.ics) |
+| `ai.ics` | AI | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/ai.ics) |
+| `auto.ics` | 汽车 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/auto.ics) |
+| `internet.ics` | 互联网 | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/internet.ics) |
+| `event.ics` | 综合展会（CES 等） | [订阅](https://raw.githubusercontent.com/islon/tech-launch-calendar/main/dist/event.ics) |
 
 ### 怎么加进自己的日历
 

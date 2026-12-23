@@ -179,15 +179,18 @@ document.getElementById('s-soon').textContent =
   upcoming.filter(e => daysBetween(today, e.start) <= 30).length;
 
 // 订阅卡片
+const catFeeds = Object.entries(DATA.categories).map(([k, label]) => ({
+  slug: k, label, count: evs.filter(e => e.category === k).length
+}));
 const feeds = [
-  ['all', '全部（推荐）'],
-  ...Object.entries(DATA.categories)
-].filter(([slug]) => slug === 'all' || evs.some(e => e.category === slug));
+  { slug: 'all', label: '全部（含已举办）', count: evs.length },
+  { slug: 'upcoming', label: '只看未举办 ⭐', count: upcoming.length },
+  ...catFeeds.filter(f => f.count > 0)
+];
 const base = `https://raw.githubusercontent.com/${DATA.repo}/main/dist/`;
 const feedBox = document.getElementById('feeds');
-feeds.forEach(([slug, label]) => {
+feeds.forEach(({slug, label, count}) => {
   const url = base + slug + '.ics';
-  const count = slug === 'all' ? evs.length : evs.filter(e => e.category === slug).length;
   const el = document.createElement('div');
   el.className = 'feed';
   el.innerHTML = `
