@@ -56,6 +56,27 @@
 2. 不想依赖 Google：装开源 App [ICSx⁵](https://icsx5.bitfire.at/)（F-Droid / Play 均有）→「+」→ 粘贴 `.ics` 链接 → Next → 命名 → 完成，事件会同步进系统日历。已知坑：日历里含一年以上的远期事件时，ICSx⁵ 可能把个别事件时间显示成 01:00，日期正确。
 3. 小米 / 华为 / 荣耀 / OPPO / vivo 自带日历多数不支持 URL 订阅，用上面任一条。
 
+## 国内访问慢怎么办
+
+先明确瓶颈：页面 181 KB，GitHub Pages 会 gzip 到 ~51 KB，所以**慢的不是体积，是 github.io 在大陆的边缘节点**（常见表现是首包 3–5 秒，或直接 503，重试即好）。同一条 CDN 也影响日历客户端拉取 `.ics`，那更要紧——拉取失败等于订阅不更新。
+
+已经内置的缓解：
+
+- 每张订阅卡上的 **「⇄ 镜像」** 复制 jsDelivr 备用地址（`cdn.jsdelivr.net/gh/islon/tech-launch-calendar@main/dist/*.ics`）。实测可用、`Content-Type: text/calendar` 正确，代价是缓存 `s-maxage=12h`，最多滞后半天。
+- 页面 `<link rel="preload">` 预加载头图，减少首屏等待。
+
+还想更快，只能换承载：
+
+| 方案 | 大陆速度 | 成本 | 前提/坑 |
+| --- | --- | --- | --- |
+| jsDelivr 镜像（已内置） | 中上 | 0 | 只能加速静态文件；HTML 会被当成 `text/plain` 返回，**不能当网页用** |
+| 自定义域名 + Cloudflare 代理 | 中 | 域名钱 | 免费版海外节点快，大陆一般；需在仓库 Settings → Pages 绑域名 |
+| 腾讯云 EdgeOne Pages / 阿里云 OSS+COS+CDN | 快 | 几元/月起 | 大陆节点**必须 ICP 备案**；EdgeOne 选「全球（不含中国大陆）」可免备案但大陆走境外节点 |
+| Gitee Pages | — | — | **已于 2024 年下线**，官方回复「不可抗原因，暂无恢复计划」，别再考虑 |
+| Netlify / Vercel | 慢 | 0 | Vercel 默认域名在大陆有 DNS 污染，必须绑自定义域名 |
+
+最省事的长期方案：买个域名（几十元/年）→ 大陆线路解析到国内 CDN/OSS，海外线路 CNAME 到 `islon.github.io`，按线路分流；订阅链接同时保留 github.io 与 jsDelivr 两条。
+
 ## 访问量怎么看
 
 GitHub Pages **不提供**访问统计；仓库 `Insights → Traffic` 只统计仓库页面（代码页）的浏览，不包含 Pages 站点，所以那里常年是 0，不代表没人看。

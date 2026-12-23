@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#05070f">
+<link rel="preload" as="image" href="assets/hero.jpg">
 <title>科技发布会日历 · 手机 / 数码 / AI / 汽车 / 互联网 / 芯片</title>
 <meta name="description" content="中文科技发布会日历，覆盖手机、数码、AI、汽车、互联网、芯片，国内 + 海外。可按时间切换查看，可订阅到飞书 / Google / Apple / Outlook 日历。">
 <meta property="og:title" content="科技发布会日历">
@@ -270,6 +271,10 @@
   .guide code{background:rgba(255,255,255,.09);padding:1px 5px;border-radius:4px;font-size:11.5px}
   .views{margin-top:10px !important;font-size:11px;color:var(--ink-3)}
   .views b{color:var(--ink-2);font-weight:600;font-variant-numeric:tabular-nums}
+  .feed .alt{margin-left:6px;border:1px solid var(--line-2);background:transparent;
+    color:var(--ink-3);font-size:10.5px;padding:1px 6px;border-radius:6px;cursor:pointer;font-family:inherit}
+  .feed .alt:hover{color:#fff;border-color:var(--line)}
+  .line{margin:10px 0 0;font-size:11.5px;line-height:1.7;color:var(--ink-3)}
   /* 折叠块 + 手机端优先日程 */
   main.wrap{display:flex;flex-direction:column}
   .sec-sub{order:1} .sec-browse{order:2} .sec-guides{order:3}
@@ -315,6 +320,7 @@
       <summary><h2><span id="t-h-sub">订阅到日历</span> <small id="t-h-subnote">选中后自动更新，无需重复添加</small></h2></summary>
       <div class="fold-body">
         <div class="feeds" id="feeds"></div>
+        <p class="line" id="t-line"></p>
         <details class="how">
           <summary id="t-how">怎么订阅？（飞书 / Google / Apple / Outlook）</summary>
           <ol id="t-how-body"></ol>
@@ -409,6 +415,7 @@ const T = {
     s_total:'收录场次', s_up:'待举办', s_end:'已举办', s_global:'海外场次',
     h_sub:'订阅到日历', h_subnote:'选中后自动更新，无需重复添加',
     h_browse:'浏览', browsenote:(n,ts) => `共 ${n} 场 · 更新于 ${ts}`,
+    line:'国内网络偶尔会卡（GitHub Pages 的 CDN 抖动）。每张卡片上的「⇄ 镜像」会复制 jsDelivr 的备用地址，适合日历客户端拉取，代价是可能滞后最多 12 小时；页面本身打不开就稍后重试或换网络。',
     h_mobile:'手机上怎么订阅', h_mobile_note:'iPhone / Android 两条路，设置一次长期自动更新',
     how:'怎么订阅？（飞书 / Google / Apple / Outlook）',
     how_body:[
@@ -446,6 +453,7 @@ const T = {
     s_total:'Events', s_up:'Upcoming', s_end:'Past', s_global:'Global',
     h_sub:'Subscribe', h_subnote:'auto-updates, no need to re-add',
     h_browse:'Browse', browsenote:(n,ts) => `${n} events · updated ${ts} (UTC+8)`,
+    line:'GitHub Pages can be flaky from mainland China. The “⇄ mirror” button on each card copies a jsDelivr fallback URL — good for calendar clients, but it may lag up to 12 hours. If the page itself fails, retry later or switch networks.',
     h_mobile:'Subscribe on your phone', h_mobile_note:'Two paths for iPhone / Android — set once, updates forever',
     how:'How to subscribe (Lark / Google / Apple / Outlook)',
     how_body:[
@@ -525,6 +533,8 @@ const upcoming = evs.filter(e => e.end >= today && e.status !== 'ended');
 // 订阅源基址：走 GitHub Pages 域名，fork 后自动跟随
 const [OWNER, REPO_NAME] = REPO.split('/');
 const base = `https://${OWNER}.github.io/${REPO_NAME}/dist/`;
+// 国内线路不稳时的备用 CDN（jsDelivr，缓存最多 12 小时，适合日历客户端拉取）
+const mirrorBase = `https://cdn.jsdelivr.net/gh/${OWNER}/${REPO_NAME}@main/dist/`;
 
 let activeCat = 'all', activeRegion = 'all', activeTime = 'all', keyword = '';
 
@@ -552,6 +562,7 @@ function applyStatic(){
   document.getElementById('t-browsenote').textContent = L().browsenote(TOTAL, TS);
   document.getElementById('t-how').textContent = L().how;
   document.getElementById('t-how-body').innerHTML = L().how_body.map(x => `<li>${x}</li>`).join('');
+  document.getElementById('t-line').textContent = L().line;
   document.getElementById('t-h-mobile').textContent = L().h_mobile;
   document.getElementById('t-h-mobile-note').textContent = L().h_mobile_note;
   document.getElementById('guides').innerHTML = L().guides.map(g => `
@@ -591,7 +602,9 @@ function buildFeeds(){
     const url = base + slug + '.ics';
     return `<div class="feed">
       <div class="nm"><span>${ICON[slug] || '✦'}</span>${label}</div>
-      <div class="cnt">${count} ${LANG === 'en' ? 'events' : '场'} · ${slug}.ics</div>
+      <div class="cnt">${count} ${LANG === 'en' ? 'events' : '场'} · ${slug}.ics
+        <button class="alt" data-copy="${mirrorBase}${slug}.ics" title="${LANG === 'en' ? 'Copy mirror feed (jsDelivr, may lag up to 12h)' : '复制镜像线路（jsDelivr，可能滞后最多 12 小时）'}">⇄ ${LANG === 'en' ? 'mirror' : '镜像'}</button>
+      </div>
       <div class="acts">
         <button class="btn primary" data-copy="${url}">${L().copy}</button>
         <button class="btn" data-open="${url.replace('https://','webcal://')}">${L().addcal}</button>
