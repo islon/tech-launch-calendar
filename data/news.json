@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 19:45",
+  "updated_at": "2026-12-23 23:07",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -56,28 +56,124 @@
       "img": "phone"
     },
     {
-      "id": "xiaomi-ultra-night-1226",
-      "event_id": "xiaomi-ultra-night-2026",
-      "category": "auto",
-      "title": "小米“Ultra 年度之夜”12 月 26 日上赛见，新车是否登场官方没说",
-      "title_en": "Xiaomi ‘Ultra Night’ hits Shanghai circuit on 26 Dec — no new-car promise",
-      "lead": "活动面向车主定向招募 100 名 SU7 Ultra 车主，含赛道体验、落日巡游与车聚；官方未确认新款 SU7 Ultra 会在此发布。",
-      "lead_en": "Xiaomi invites 100 SU7 Ultra owners for track driving, a sunset parade and a meet-up. It has not confirmed a new SU7 Ultra debut.",
+      "id": "jd-dreame-capital",
+      "event_id": null,
+      "category": "internet",
+      "title": "京东注资追觅：上万员工、数千供应商，海外营收占比近八成",
+      "title_en": "JD.com to inject capital into Dreame as cash-flow pressure mounts",
+      "lead": "京东 12 月 22 日发布纾困声明，称将向追觅注资以恢复经营连续性，并点明其海外营收占比近八成、覆盖 120+ 国家。",
+      "lead_en": "JD.com said on 22 Dec it will inject capital into Dreame to restore continuity, noting overseas revenue is near 80% across 120+ markets.",
       "points": [
-        "新一代 SU7 Ultra 已于 11 月 25 日工信部第 414 批申报：三电机 288+425+425kW，综合 1138kW，极速 318km/h",
-        "申报信息显示更宽的轮胎（前 295 / 后 325）与更激进的空力套件",
-        "现款 SU7 Ultra 纽北成绩 7 分 04 秒 957，新款是否再战纽北未知"
+        "追觅称将优先支付小微供应商、个体经营者及涉农民工工资款项",
+        "追觅否认“200 亿元欠款”传闻；此前春光科技就 1651.9 万元货款起诉",
+        "关注点：出海品牌的现金流风险，而非单纯的销量问题"
       ],
       "points_en": [
-        "The facelifted SU7 Ultra was filed with MIIT on 25 Nov: three motors (288+425+425 kW), 1,138 kW total, 318 km/h",
-        "Filings show wider tyres (295 front / 325 rear) and a more aggressive aero package",
-        "The current car lapped the Nürburgring in 7:04.957; a new attempt is unconfirmed"
+        "Dreame says small suppliers, sole traders and migrant-worker wages will be paid first",
+        "Dreame denies a rumoured RMB 20bn debt; ChunGuang Technology sued over RMB 16.5m",
+        "The real story is cash flow risk for overseas-heavy brands, not just sales"
+      ],
+      "source": "界面新闻（东方财富转载）",
+      "source_kind": "media",
+      "url": "https://finance.eastmoney.com/a/202612223961319417.html",
+      "published_at": "2026-12-22T17:16+08:00",
+      "img": "internet"
+    },
+    {
+      "id": "kimi-k32-flash",
+      "event_id": null,
+      "category": "ai",
+      "title": "Kimi K3.2 Flash：输出价只有旗舰的 12%，一天内被五个平台接入",
+      "title_en": "Kimi K3.2 Flash prices output at 12% of the flagship",
+      "lead": "12 月 22 日月之暗面发布首款 Flash 模型：100 万 tokens 上下文、原生图文视频输入，输出价 8 元/百万 tokens。",
+      "lead_en": "Moonshot released its first Flash model on 22 Dec: 1M-token context, native image/video input, output at RMB 8 per million tokens.",
+      "points": [
+        "输出价约为 K3.1 Pro 的 12%；已在昇腾 950DT、平头哥真武 890 完成无损适配",
+        "官方演示：Pro 带 10 个 Flash 子 Agent，任务耗时 3.5h→1.8h、token −65%",
+        "12 月 23 日 WorkBuddy、Qoder、TRAE、豆包工作、千问办公相继宣布接入"
+      ],
+      "points_en": [
+        "Output is about 12% of K3.1 Pro; runs unmodified on Ascend 950DT and T-Head Zhenwu 890",
+        "Demo: Pro orchestrating 10 Flash sub-agents cut a 72-scene build from 3.5 h to 1.8 h, −65% tokens",
+        "On 23 Dec, WorkBuddy, Qoder, TRAE, Doubao Work and Qwen Office all announced support"
+      ],
+      "source": "财联社 · 科创板日报",
+      "source_kind": "media",
+      "url": "https://www.cls.cn/detail/2569107",
+      "published_at": "2026-12-22T17:14+08:00",
+      "img": "ai"
+    },
+    {
+      "id": "aion-n60-510-pro-listing",
+      "event_id": "aion-n60-510-pro-2026",
+      "category": "auto",
+      "title": "埃安 N60 新增 510 Pro 版 12 月 25 日上市：入门配置，续航 510km",
+      "title_en": "GAC Aion N60 adds 510 Pro trim on 25 December: entry spec, 510 km range",
+      "lead": "广汽埃安宣布 N60 510 Pro 于 12 月 25 日上市，为首次出现的入门配置版本，现款 Ultra 售价 10.98–12.98 万元。",
+      "lead_en": "GAC Aion will list the N60 510 Pro on 25 December as its first entry-level trim; the current Ultra versions sell for 109,800–129,800 yuan.",
+      "points": [
+        "官方已确认 12 月 25 日上市与 CLTC 510km 续航，配置表与价格尚未公布，起售价有望低于现款 Ultra 的 10.98 万元",
+        "现款 N60 为紧凑型纯电 SUV，车长 4615mm、轴距 2775mm，15.6 英寸 2.5K 中控屏 + ADiGO 6.0，全系标配激光雷达与 4D 毫米波雷达",
+        "参考现款动力：单电机 165kW / 205N·m，30%–80% 充电约 23 分钟"
+      ],
+      "points_en": [
+        "GAC has confirmed the 25 December date and 510 km CLTC range; pricing and the full spec sheet are still unpublished, with the entry price expected below the current 109,800 yuan",
+        "Current N60 is a compact electric SUV: 4,615 mm long, 2,775 mm wheelbase, 15.6-inch 2.5K screen with ADiGO 6.0, lidar and 4D radar as standard",
+        "Existing drivetrain reference: single motor 165 kW / 205 Nm, 30–80% charge in about 23 minutes"
+      ],
+      "source": "凤凰网汽车（网通社）",
+      "source_kind": "media",
+      "url": "https://auto.ifeng.com/c/8z40uHx0iRD",
+      "published_at": "2026-12-22T14:48+08:00",
+      "img": "auto-4"
+    },
+    {
+      "id": "exynos-2700-official",
+      "event_id": "galaxy-unpacked-s27-2027",
+      "category": "chip",
+      "title": "三星 Exynos 2700 官宣量产：二代 2nm、10 核、GPU +33%",
+      "title_en": "Samsung Exynos 2700 goes official: 2nd-gen 2nm, 10 cores",
+      "lead": "三星半导体官网 12 月 22 日上线规格页并标注量产，预计随 2027 年初的 Galaxy S27 系列首发（中国与北美除外）。",
+      "lead_en": "Samsung’s semiconductor site listed the chip as in mass production on 22 Dec; it is expected to debut with Galaxy S27 in early 2027, outside China and North America.",
+      "points": [
+        "CPU 性能 +19%、能效 +38%；GPU（Xclipse 970）+33%、能效 +40%",
+        "仅支持 LPDDR5X 与 UFS 5.0，NPU 提升至 40K MAC，8K30 编码",
+        "对国产旗舰的意义：2nm 阵营再添一家，2027 年的制程竞争提前开打"
+      ],
+      "points_en": [
+        "CPU +19% performance, +38% efficiency; Xclipse 970 GPU +33% / +40% efficiency",
+        "LPDDR5X and UFS 5.0 only; NPU raised to 40K MAC; 8K30 encoding",
+        "Why it matters: another 2nm player, with 2027’s process race starting early"
+      ],
+      "source": "三星半导体官网",
+      "source_kind": "official",
+      "url": "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2700/",
+      "published_at": "2026-12-22T10:00+08:00",
+      "img": "chip"
+    },
+    {
+      "id": "moto-razr-x-wide-fold",
+      "event_id": "moto-razr-x-ces-2027",
+      "category": "phone",
+      "title": "摩托罗拉首款“阔折叠”razr X：1 月 7 日开售",
+      "title_en": "Motorola’s first wide foldable, razr X, goes on sale 7 Jan",
+      "lead": "moto razr X 主打的不是更薄，而是“能一手把握的阔”：外屏与背板以微弧玻璃过渡，按键集中在机身右侧。",
+      "lead_en": "moto razr X sells ‘wide but still one-hand friendly’: curved glass flowing into the cover display, buttons clustered on the right edge.",
+      "points": [
+        "中国发布会 1 月 7 日，爆料称首发骁龙 8 Gen5 增强版",
+        "CES 2027 期间同步亮相（1 月 6 日）",
+        "阔折叠正在成为 2027 年的形态关键词，与三星/苹果的缩单形成对照"
+      ],
+      "points_en": [
+        "China launch 7 Jan; leaks point to a Snapdragon 8 Gen5 enhanced edition",
+        "Also shown at CES 2027 from 6 Jan",
+        "Wide foldables are shaping up as the 2027 form-factor story, against Samsung/Apple shipment cuts"
       ],
       "source": "IT之家",
       "source_kind": "media",
-      "url": "https://view.inews.qq.com/k/20261208A06YEO00?no-redirect=1",
-      "published_at": "2026-12-08T10:45+08:00",
-      "img": "auto-2"
+      "url": "https://m.ithome.com/html/1045454.htm",
+      "published_at": "2026-12-22T09:14+08:00",
+      "img": "phone-2"
     },
     {
       "id": "denza-z-launch-1229",
@@ -102,30 +198,6 @@
       "url": "https://m.ithome.com/html/1045202.htm",
       "published_at": "2026-12-21T17:33+08:00",
       "img": "auto-3"
-    },
-    {
-      "id": "samsung-first-look-ces27",
-      "event_id": "samsung-first-look-2027",
-      "category": "event",
-      "title": "三星 The First Look 提前一天开场：1 月 4 日晚，CES 前的第一枪",
-      "title_en": "Samsung The First Look opens a day early: 4 Jan, 7 pm Las Vegas",
-      "lead": "三星确认在 CES 2027 正式开幕前举行 The First Look，发布 Device eXperience 部门的新愿景与新硬件。",
-      "lead_en": "Samsung confirmed its pre-CES The First Look event to present the Device eXperience division’s new vision and products.",
-      "points": [
-        "拉斯维加斯时间 1 月 4 日 19:00（北京时间 1 月 5 日 11:00）",
-        "看点集中在显示技术、智能家居与 AI 生态整合",
-        "韩媒称三星可能展示面向工业场景的人形机器人"
-      ],
-      "points_en": [
-        "4 Jan, 19:00 Las Vegas time (= 11:00 Beijing, 5 Jan)",
-        "Focus expected on displays, connected appliances and AI ecosystem",
-        "Korean media suggest an industrial humanoid robot may appear"
-      ],
-      "source": "Roastbrief（引三星确认）",
-      "source_kind": "media",
-      "url": "https://roastbrief.us/ces-las-vegas-2027-artificial-intelligence-the-future-of-brands-and-the-technology-that-will-redefine-the-years-ahead/",
-      "published_at": "2026-12-10T00:00+08:00",
-      "img": "event"
     },
     {
       "id": "ces-2027-60th",
@@ -176,28 +248,28 @@
       "img": "event-3"
     },
     {
-      "id": "moto-razr-x-wide-fold",
-      "event_id": "moto-razr-x-ces-2027",
-      "category": "phone",
-      "title": "摩托罗拉首款“阔折叠”razr X：1 月 7 日开售",
-      "title_en": "Motorola’s first wide foldable, razr X, goes on sale 7 Jan",
-      "lead": "moto razr X 主打的不是更薄，而是“能一手把握的阔”：外屏与背板以微弧玻璃过渡，按键集中在机身右侧。",
-      "lead_en": "moto razr X sells ‘wide but still one-hand friendly’: curved glass flowing into the cover display, buttons clustered on the right edge.",
+      "id": "omdia-2027-smartphone",
+      "event_id": null,
+      "category": "chip",
+      "title": "Omdia：2027 全球手机出货将跌破 10 亿台，2013 年来首次",
+      "title_en": "Omdia: 2027 smartphone shipments to fall below 1bn, first since 2013",
+      "lead": "内存涨价正在改写整机价格体系：Omdia 预计 2027 年出货 9.825 亿台（−8.4%），2026 年平均售价涨 27.5% 至 596 美元。",
+      "lead_en": "Memory prices are rewriting device economics: Omdia expects 982.5m units in 2027 (−8.4%), with 2026 ASP up 27.5% to $596.",
       "points": [
-        "中国发布会 1 月 7 日，爆料称首发骁龙 8 Gen5 增强版",
-        "CES 2027 期间同步亮相（1 月 6 日）",
-        "阔折叠正在成为 2027 年的形态关键词，与三星/苹果的缩单形成对照"
+        "2027 年 ASP 预计 636 美元（+6.7%）；低于 200 美元的机型份额从 40.6% 降至 25.1%",
+        "4GB+64GB 内存成本已超 80 美元，入门机被迫涨价或减配",
+        "对发布会的直接影响：中低端新机可能缩配置、推迟档期"
       ],
       "points_en": [
-        "China launch 7 Jan; leaks point to a Snapdragon 8 Gen5 enhanced edition",
-        "Also shown at CES 2027 from 6 Jan",
-        "Wide foldables are shaping up as the 2027 form-factor story, against Samsung/Apple shipment cuts"
+        "2027 ASP forecast at $636 (+6.7%); sub-$200 share falls from 40.6% to 25.1%",
+        "4 GB + 64 GB memory now costs over $80, forcing entry phones to raise prices or cut specs",
+        "Implication for launches: budget models may ship with fewer specs or slip dates"
       ],
-      "source": "IT之家",
+      "source": "Omdia（新浪财经）",
       "source_kind": "media",
-      "url": "https://m.ithome.com/html/1045454.htm",
-      "published_at": "2026-12-22T09:14+08:00",
-      "img": "phone-2"
+      "url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkemqfn6489063.shtml",
+      "published_at": "2026-12-17T10:00+08:00",
+      "img": "chip-2"
     },
     {
       "id": "honor-power3-reserve",
@@ -224,100 +296,76 @@
       "img": "phone-3"
     },
     {
-      "id": "exynos-2700-official",
-      "event_id": "galaxy-unpacked-s27-2027",
-      "category": "chip",
-      "title": "三星 Exynos 2700 官宣量产：二代 2nm、10 核、GPU +33%",
-      "title_en": "Samsung Exynos 2700 goes official: 2nd-gen 2nm, 10 cores",
-      "lead": "三星半导体官网 12 月 22 日上线规格页并标注量产，预计随 2027 年初的 Galaxy S27 系列首发（中国与北美除外）。",
-      "lead_en": "Samsung’s semiconductor site listed the chip as in mass production on 22 Dec; it is expected to debut with Galaxy S27 in early 2027, outside China and North America.",
+      "id": "bmw-m3-ev-ces27-premiere",
+      "event_id": "ces-2027-opening",
+      "category": "auto",
+      "title": "宝马纯电 M3 定档 1 月 6 日 CES 全球首发：850 马力四电机",
+      "title_en": "Electric BMW M3 to debut at CES on 6 January: 850 hp, four motors",
+      "lead": "第七代 M3、也是 M 部门首款纯电 M3，官方已给出四电机 850 马力、1200 N·m、100kWh+ 800V 电池与约 650km WLTP 的初版数据。",
+      "lead_en": "The seventh-generation M3 — and BMW M’s first all-electric M3 — is confirmed with a quad-motor 850 hp setup, 1,200 Nm, a 100 kWh+ 800V pack and ~650 km WLTP.",
       "points": [
-        "CPU 性能 +19%、能效 +38%；GPU（Xclipse 970）+33%、能效 +40%",
-        "仅支持 LPDDR5X 与 UFS 5.0，NPU 提升至 40K MAC，8K30 编码",
-        "对国产旗舰的意义：2nm 阵营再添一家，2027 年的制程竞争提前开打"
+        "发布会在 2027 年 1 月 6 日 07:15 拉斯维加斯当地时间举行，换算北京时间为 1 月 6 日 23:15，BMW 展台位于 LVCC 南馆正前 Silver Lot，BMW Group YouTube 直播",
+        "四电机独立驱动，系统约 625kW（850 马力）/1200 N·m，配 800V Gen6 高压电池，容量超 100kWh，直流快充约 420kW，WLTP 预估约 650km",
+        "1 月 6 日至 9 日展台每日演示并开放试乘，1 月 5 日起可报名；同期展示 M Experience Simulator"
       ],
       "points_en": [
-        "CPU +19% performance, +38% efficiency; Xclipse 970 GPU +33% / +40% efficiency",
-        "LPDDR5X and UFS 5.0 only; NPU raised to 40K MAC; 8K30 encoding",
-        "Why it matters: another 2nm player, with 2027’s process race starting early"
+        "Press conference: 6 Jan 2027, 07:15 Las Vegas time (23:15 Beijing), BMW stand on the Silver Lot in front of the LVCC South Hall, streamed on BMW Group’s YouTube channel",
+        "Quad-motor all-wheel drive, ~625 kW (850 hp) and 1,200 Nm, 800V Gen6 pack over 100 kWh, ~420 kW DC charging, ~650 km WLTP (preliminary)",
+        "Daily stand presentations and passenger rides 6–9 Jan, sign-ups from 5 Jan; M Experience Simulator also on show"
       ],
-      "source": "三星半导体官网",
-      "source_kind": "official",
-      "url": "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2700/",
-      "published_at": "2026-12-22T10:00+08:00",
-      "img": "chip"
+      "source": "中关村在线（宝马官方新闻稿）",
+      "source_kind": "media",
+      "url": "https://auto.zol.com.cn/1284/12845400.html",
+      "published_at": "2026-12-15T17:25+08:00",
+      "img": "auto-3"
     },
     {
-      "id": "kimi-k32-flash",
-      "event_id": null,
-      "category": "ai",
-      "title": "Kimi K3.2 Flash：输出价只有旗舰的 12%，一天内被五个平台接入",
-      "title_en": "Kimi K3.2 Flash prices output at 12% of the flagship",
-      "lead": "12 月 22 日月之暗面发布首款 Flash 模型：100 万 tokens 上下文、原生图文视频输入，输出价 8 元/百万 tokens。",
-      "lead_en": "Moonshot released its first Flash model on 22 Dec: 1M-token context, native image/video input, output at RMB 8 per million tokens.",
+      "id": "samsung-first-look-ces27",
+      "event_id": "samsung-first-look-2027",
+      "category": "event",
+      "title": "三星 The First Look 提前一天开场：1 月 4 日晚，CES 前的第一枪",
+      "title_en": "Samsung The First Look opens a day early: 4 Jan, 7 pm Las Vegas",
+      "lead": "三星确认在 CES 2027 正式开幕前举行 The First Look，发布 Device eXperience 部门的新愿景与新硬件。",
+      "lead_en": "Samsung confirmed its pre-CES The First Look event to present the Device eXperience division’s new vision and products.",
       "points": [
-        "输出价约为 K3.1 Pro 的 12%；已在昇腾 950DT、平头哥真武 890 完成无损适配",
-        "官方演示：Pro 带 10 个 Flash 子 Agent，任务耗时 3.5h→1.8h、token −65%",
-        "12 月 23 日 WorkBuddy、Qoder、TRAE、豆包工作、千问办公相继宣布接入"
+        "拉斯维加斯时间 1 月 4 日 19:00（北京时间 1 月 5 日 11:00）",
+        "看点集中在显示技术、智能家居与 AI 生态整合",
+        "韩媒称三星可能展示面向工业场景的人形机器人"
       ],
       "points_en": [
-        "Output is about 12% of K3.1 Pro; runs unmodified on Ascend 950DT and T-Head Zhenwu 890",
-        "Demo: Pro orchestrating 10 Flash sub-agents cut a 72-scene build from 3.5 h to 1.8 h, −65% tokens",
-        "On 23 Dec, WorkBuddy, Qoder, TRAE, Doubao Work and Qwen Office all announced support"
+        "4 Jan, 19:00 Las Vegas time (= 11:00 Beijing, 5 Jan)",
+        "Focus expected on displays, connected appliances and AI ecosystem",
+        "Korean media suggest an industrial humanoid robot may appear"
       ],
-      "source": "财联社 · 科创板日报",
+      "source": "Roastbrief（引三星确认）",
       "source_kind": "media",
-      "url": "https://www.cls.cn/detail/2569107",
-      "published_at": "2026-12-22T17:14+08:00",
-      "img": "ai"
+      "url": "https://roastbrief.us/ces-las-vegas-2027-artificial-intelligence-the-future-of-brands-and-the-technology-that-will-redefine-the-years-ahead/",
+      "published_at": "2026-12-10T00:00+08:00",
+      "img": "event"
     },
     {
-      "id": "omdia-2027-smartphone",
-      "event_id": null,
-      "category": "chip",
-      "title": "Omdia：2027 全球手机出货将跌破 10 亿台，2013 年来首次",
-      "title_en": "Omdia: 2027 smartphone shipments to fall below 1bn, first since 2013",
-      "lead": "内存涨价正在改写整机价格体系：Omdia 预计 2027 年出货 9.825 亿台（−8.4%），2026 年平均售价涨 27.5% 至 596 美元。",
-      "lead_en": "Memory prices are rewriting device economics: Omdia expects 982.5m units in 2027 (−8.4%), with 2026 ASP up 27.5% to $596.",
+      "id": "xiaomi-ultra-night-1226",
+      "event_id": "xiaomi-ultra-night-2026",
+      "category": "auto",
+      "title": "小米“Ultra 年度之夜”12 月 26 日上赛见，新车是否登场官方没说",
+      "title_en": "Xiaomi ‘Ultra Night’ hits Shanghai circuit on 26 Dec — no new-car promise",
+      "lead": "活动面向车主定向招募 100 名 SU7 Ultra 车主，含赛道体验、落日巡游与车聚；官方未确认新款 SU7 Ultra 会在此发布。",
+      "lead_en": "Xiaomi invites 100 SU7 Ultra owners for track driving, a sunset parade and a meet-up. It has not confirmed a new SU7 Ultra debut.",
       "points": [
-        "2027 年 ASP 预计 636 美元（+6.7%）；低于 200 美元的机型份额从 40.6% 降至 25.1%",
-        "4GB+64GB 内存成本已超 80 美元，入门机被迫涨价或减配",
-        "对发布会的直接影响：中低端新机可能缩配置、推迟档期"
+        "新一代 SU7 Ultra 已于 11 月 25 日工信部第 414 批申报：三电机 288+425+425kW，综合 1138kW，极速 318km/h",
+        "申报信息显示更宽的轮胎（前 295 / 后 325）与更激进的空力套件",
+        "现款 SU7 Ultra 纽北成绩 7 分 04 秒 957，新款是否再战纽北未知"
       ],
       "points_en": [
-        "2027 ASP forecast at $636 (+6.7%); sub-$200 share falls from 40.6% to 25.1%",
-        "4 GB + 64 GB memory now costs over $80, forcing entry phones to raise prices or cut specs",
-        "Implication for launches: budget models may ship with fewer specs or slip dates"
+        "The facelifted SU7 Ultra was filed with MIIT on 25 Nov: three motors (288+425+425 kW), 1,138 kW total, 318 km/h",
+        "Filings show wider tyres (295 front / 325 rear) and a more aggressive aero package",
+        "The current car lapped the Nürburgring in 7:04.957; a new attempt is unconfirmed"
       ],
-      "source": "Omdia（新浪财经）",
+      "source": "IT之家",
       "source_kind": "media",
-      "url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkemqfn6489063.shtml",
-      "published_at": "2026-12-17T10:00+08:00",
-      "img": "chip-2"
-    },
-    {
-      "id": "jd-dreame-capital",
-      "event_id": null,
-      "category": "internet",
-      "title": "京东注资追觅：上万员工、数千供应商，海外营收占比近八成",
-      "title_en": "JD.com to inject capital into Dreame as cash-flow pressure mounts",
-      "lead": "京东 12 月 22 日发布纾困声明，称将向追觅注资以恢复经营连续性，并点明其海外营收占比近八成、覆盖 120+ 国家。",
-      "lead_en": "JD.com said on 22 Dec it will inject capital into Dreame to restore continuity, noting overseas revenue is near 80% across 120+ markets.",
-      "points": [
-        "追觅称将优先支付小微供应商、个体经营者及涉农民工工资款项",
-        "追觅否认“200 亿元欠款”传闻；此前春光科技就 1651.9 万元货款起诉",
-        "关注点：出海品牌的现金流风险，而非单纯的销量问题"
-      ],
-      "points_en": [
-        "Dreame says small suppliers, sole traders and migrant-worker wages will be paid first",
-        "Dreame denies a rumoured RMB 20bn debt; ChunGuang Technology sued over RMB 16.5m",
-        "The real story is cash flow risk for overseas-heavy brands, not just sales"
-      ],
-      "source": "界面新闻（东方财富转载）",
-      "source_kind": "media",
-      "url": "https://finance.eastmoney.com/a/202612223961319417.html",
-      "published_at": "2026-12-22T17:16+08:00",
-      "img": "internet"
+      "url": "https://view.inews.qq.com/k/20261208A06YEO00?no-redirect=1",
+      "published_at": "2026-12-08T10:45+08:00",
+      "img": "auto-2"
     }
   ]
 }
