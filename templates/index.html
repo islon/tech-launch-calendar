@@ -76,6 +76,13 @@
 
   /* ---------- 订阅卡 ---------- */
   .feeds{display:grid;grid-template-columns:repeat(auto-fill,minmax(206px,1fr));gap:11px}
+  /* 桌面端默认只露一行，其余收进「展开全部」 */
+  .more{display:none;margin:9px 0 0;width:100%;padding:9px;border-radius:11px;cursor:pointer;
+    font-family:inherit;font-size:12.5px;color:var(--ink-2);letter-spacing:.01em;
+    border:1px dashed var(--line-2);background:rgba(255,255,255,.025);transition:.18s}
+  .more:hover{color:#fff;border-color:rgba(34,211,238,.5);background:rgba(34,211,238,.07)}
+  .more .k{color:var(--cyan);font-weight:650;margin-left:4px}
+  @media (min-width:701px){ .more{display:block} }
   .feed{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
     padding:14px;display:flex;flex-direction:column;gap:7px;overflow:hidden;
     transition:border-color .2s,transform .2s,background .2s}
@@ -327,6 +334,7 @@
       <summary><h2><span id="t-h-sub">订阅到日历</span> <small id="t-h-subnote">选中后自动更新，无需重复添加</small></h2></summary>
       <div class="fold-body">
         <div class="feeds" id="feeds"></div>
+        <button class="more" id="feedsmore" aria-expanded="false" aria-controls="feeds"></button>
         <p class="line" id="t-line"></p>
         <details class="how">
           <summary id="t-how">怎么订阅？（飞书 / Google / Apple / Outlook）</summary>
@@ -434,6 +442,7 @@ const T = {
     ],
     f_cat:'方向', f_region:'地区', f_filter:'筛选', search:'搜索机型、车企、关键词…',
     all:'全部', future:'未举办', ended:'已举办', all_region:'全部地区', this_month:'本月',
+    more:'展开全部 {n} 个订阅源', less:'收起，只看常用',
     copy:'复制订阅链接', copied:'已复制 ✓', addcal:'添加到日历', prompt:'复制这个订阅链接：',
     detail:'看详情', official:'官方', srcpending:'待补可点击来源', all_day:'全天',
     empty:'该条件下没有场次，换个时间或地区试试',
@@ -472,6 +481,7 @@ const T = {
     ],
     f_cat:'Type', f_region:'Region', f_filter:'Filter', search:'Search model, brand, keyword…',
     all:'All', future:'Upcoming', ended:'Past', all_region:'All regions', this_month:'This month',
+    more:'Show all {n} feeds', less:'Show fewer',
     copy:'Copy feed URL', copied:'Copied ✓', addcal:'Add to calendar', prompt:'Copy this feed URL:',
     detail:'Details', official:'Official', srcpending:'clickable source pending', all_day:'All day',
     empty:'Nothing matches these filters — try another month or region.',
@@ -618,6 +628,13 @@ function buildFeeds(){
       </div>
     </div>`;
   }).join('');
+  requestAnimationFrame(() => {
+    bindFeedsMore(); applyFeedClip();
+    // 字体/图片加载会改变行高，布局稳定后再裁一次
+    setTimeout(applyFeedClip, 250);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(applyFeedClip);
+    if (window.ResizeObserver) new ResizeObserver(applyFeedClip).observe(document.getElementById('feeds'));
+  });
 }
 
 /* ---------------- 三行筛选 ---------------- */
@@ -661,6 +678,41 @@ function buildTimeChips(){
     const on = el.querySelector('[aria-pressed="true"]');
     if (on) on.scrollIntoView({ inline:'center', block:'nearest' });
   });
+}
+
+/* ---------------- 订阅源：一行优先，可展开 ---------------- */
+let feedsOpen = false, clipping = false;
+function applyFeedClip(){
+  if (clipping) return;
+  clipping = true;
+  const box = document.getElementById('feeds'), btn = document.getElementById('feedsmore');
+  if (!box || !btn) return;
+  const narrow = window.matchMedia('(max-width:700px)').matches;
+  const cards = [...box.children];
+  if (!cards.length) return;
+  if (narrow){ cards.forEach(c => c.style.display = ''); btn.hidden = true; return; }
+  btn.hidden = false;
+  cards.forEach(c => { c.style.display = ''; });   // 先复原，避免隐藏后 offsetTop 全为 0
+  const top = cards[0].offsetTop;
+  cards.forEach(c => { if (!feedsOpen && c.offsetTop > top + 2) c.style.display = 'none'; });
+  const hidden = cards.filter(c => c.style.display === 'none').length;
+  btn.setAttribute('aria-expanded', String(feedsOpen));
+  btn.innerHTML = feedsOpen
+    ? `${L().less} <span class="k">▴</span>`
+    : `${L().more.replace('{n}', cards.length)} <span class="k">+${hidden} ▾</span>`;
+  btn.style.display = hidden === 0 && !feedsOpen ? 'none' : 'block';
+  clipping = false;
+}
+function bindFeedsMore(){
+  const btn = document.getElementById('feedsmore');
+  if (!btn || btn.dataset.bound) return;
+  btn.dataset.bound = '1';
+  btn.addEventListener('click', () => {
+    feedsOpen = !feedsOpen;
+    applyFeedClip();
+    if (feedsOpen) document.getElementById('feeds').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(applyFeedClip, 120); });
 }
 
 /* ---------------- 列表 ---------------- */
