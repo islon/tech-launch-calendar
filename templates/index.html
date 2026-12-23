@@ -281,13 +281,28 @@ const timeDefs = [
     n: evs.filter(e => e.start.slice(0,7) === k).length
   }))
 ];
+// 默认选中「本月」：本月有场次就选本月；本月没有则选最近的未来月份；都没有才回到全部
+const thisMonth = today.slice(0,7);
+if (monthKeys.includes(thisMonth)) activeTime = thisMonth;
+else {
+  const nextM = monthKeys.filter(k => k > thisMonth).sort()[0];
+  activeTime = nextM || 'all';
+}
+
 const timeEl = document.getElementById('times');
 timeEl.innerHTML = timeDefs.map(d => {
   const isMonth = /^\d{4}-\d{2}$/.test(d.k);
   const dim = isMonth && d.n === 0 ? ' dim' : '';
   const n = d.n != null ? `<span class="n">${d.n}</span>` : '';
-  return `<button class="chip${dim}" data-time="${d.k}" aria-pressed="${d.k==='all'}">${d.label}${n}</button>`;
+  const isNow = d.k === thisMonth;
+  const label = isNow ? `${d.label} · 本月` : d.label;
+  return `<button class="chip${dim}" data-time="${d.k}" aria-pressed="${d.k===activeTime}">${label}${n}</button>`;
 }).join('');
+// 让「本月 / 当前选中」的 chip 自动滚到可视区
+requestAnimationFrame(() => {
+  const on = timeEl.querySelector('[aria-pressed="true"]');
+  if (on) on.scrollIntoView({ inline:'center', block:'nearest' });
+});
 timeEl.addEventListener('click', e => {
   const b = e.target.closest('[data-time]');
   if (!b) return;
