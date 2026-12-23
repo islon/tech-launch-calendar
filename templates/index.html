@@ -188,8 +188,17 @@
     .hero .wrap{padding-top:40px;padding-bottom:28px}
     h1{font-size:29px}
     section > h2 small{display:block;margin-top:3px;font-size:11px}
+    .hero .wrap{padding-top:26px;padding-bottom:20px}
+    .stat{padding:8px 7px;border-radius:11px}
+    .stat b{font-size:17px}
+    .stat span{font-size:9.5px;letter-spacing:0;opacity:.75}
+    .sec-browse{margin-top:4px}
+    .sec-sub,.sec-guides{margin:14px 0}
+    .fold > summary{padding:12px 13px}
+    .fold > summary h2 small{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .fold-body{padding:0 13px 13px}
     .sub{font-size:13px}
-    .stats{grid-template-columns:repeat(2,1fr);gap:8px;margin-top:20px}
+    .stats{grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
     .stat{padding:10px 12px;border-radius:12px}
     .stat b{font-size:20px}
     section{margin:26px 0}
@@ -261,6 +270,20 @@
   .guide code{background:rgba(255,255,255,.09);padding:1px 5px;border-radius:4px;font-size:11.5px}
   .views{margin-top:10px !important;font-size:11px;color:var(--ink-3)}
   .views b{color:var(--ink-2);font-weight:600;font-variant-numeric:tabular-nums}
+  /* 折叠块 + 手机端优先日程 */
+  main.wrap{display:flex;flex-direction:column}
+  .sec-sub{order:1} .sec-browse{order:2} .sec-guides{order:3}
+  .fold{border:1px solid var(--line);border-radius:16px;overflow:hidden;
+    background:rgba(255,255,255,.04);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .fold > summary{list-style:none;cursor:pointer;padding:13px 16px;display:flex;align-items:center;gap:10px}
+  .fold > summary::-webkit-details-marker{display:none}
+  .fold > summary h2{margin:0;flex:1;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .fold > summary:hover h2{color:#fff}
+  .fold > summary::after{content:"";width:8px;height:8px;flex:none;
+    border-right:1.6px solid var(--ink-2);border-bottom:1.6px solid var(--ink-2);
+    transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+  .fold[open] > summary::after{transform:rotate(-135deg) translateY(-2px)}
+  .fold-body{padding:0 16px 15px}
 </style>
 </head>
 <body>
@@ -287,23 +310,28 @@
 
 <main class="wrap">
 
-  <section>
-    <h2><span id="t-h-sub">订阅到日历</span> <small id="t-h-subnote">选中后自动更新，无需重复添加</small></h2>
-    <div class="feeds" id="feeds"></div>
-    <details class="how">
-      <summary id="t-how">怎么订阅？（飞书 / Google / Apple / Outlook）</summary>
-      <ol id="t-how-body"></ol>
+  <section class="sec-sub">
+    <details class="fold" id="fold-sub" open>
+      <summary><h2><span id="t-h-sub">订阅到日历</span> <small id="t-h-subnote">选中后自动更新，无需重复添加</small></h2></summary>
+      <div class="fold-body">
+        <div class="feeds" id="feeds"></div>
+        <details class="how">
+          <summary id="t-how">怎么订阅？（飞书 / Google / Apple / Outlook）</summary>
+          <ol id="t-how-body"></ol>
+        </details>
+      </div>
     </details>
   </section>
 
-  <section>
-    <h2><span id="t-h-mobile">手机上怎么订阅</span> <small id="t-h-mobile-note">iPhone / Android 两条路，设置一次长期自动更新</small></h2>
-    <div class="guides" id="guides"></div>
+  <section class="sec-guides">
+    <details class="fold" id="fold-guides" open>
+      <summary><h2><span id="t-h-mobile">手机上怎么订阅</span> <small id="t-h-mobile-note">iPhone / Android 两条路，设置一次长期自动更新</small></h2></summary>
+      <div class="fold-body"><div class="guides" id="guides"></div></div>
+    </details>
   </section>
 
-  <section style="margin-bottom:0">
-    <h2><span id="t-h-browse">浏览</span> <small id="t-browsenote"></small></h2>
-  </section>
+  <section class="sec-browse" style="margin-bottom:0">
+  <h2><span id="t-h-browse">浏览</span> <small id="t-browsenote"></small></h2>
 
   <div class="filters" id="filters">
     <div class="fbar">
@@ -318,6 +346,7 @@
   </div>
 
   <div id="list" style="margin-top:6px"></div>
+  </section>
 
 </main>
 
@@ -743,6 +772,20 @@ function applyAll(){
 }
 activeTime = defaultTime();
 applyAll();
+
+// 手机端默认收起「订阅 / 手机订阅」两块，让时间轴一进页面就在首屏
+const foldSub = document.getElementById('fold-sub');
+const foldGuides = document.getElementById('fold-guides');
+let wasMobile = null;
+function syncFolds(force) {
+  const m = innerWidth <= 700;
+  if (!force && m === wasMobile) return;
+  wasMobile = m;
+  foldSub.open = !m;
+  foldGuides.open = !m;
+}
+syncFolds(true);
+addEventListener('resize', () => syncFolds(false));
 
 // 访问量：不蒜子（第三方计数，失败不影响页面；不想用可删这三行）
 (function () {
