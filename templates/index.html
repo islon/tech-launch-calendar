@@ -214,7 +214,10 @@
     .btn{padding:6px 9px;font-size:11px;min-height:30px}
 
     /* 筛选：吸顶只留一行「筛选 + 时间」，其余收进抽屉 */
-    .filters{margin:0 -15px;padding:8px 15px;position:sticky;top:0}
+    .filters{margin:0 -15px;padding:8px 15px;position:sticky;top:0;z-index:9;
+      background:rgba(7,10,20,.97);
+      box-shadow:0 12px 24px -18px #000;
+      backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
     .fbar{display:flex;gap:8px;align-items:center}
     .fbtn{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;
       border:1px solid var(--line-2);background:rgba(255,255,255,.06);color:#fff;
@@ -222,7 +225,10 @@
     .fbtn .fcount{background:linear-gradient(135deg,var(--cyan),var(--violet));color:#04121a;
       font-size:10px;font-weight:800;border-radius:999px;min-width:16px;height:16px;line-height:16px;text-align:center;padding:0 4px}
     .fbar > .frow.time{order:0;flex:1;min-width:0;margin:0}
-    .fbar > .frow.time > .chips{padding-bottom:2px}
+    .fbar > .frow.time > .chips{padding-bottom:2px;scroll-padding-inline:6px;
+      -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9px,#000 calc(100% - 9px),transparent 100%);
+      mask-image:linear-gradient(90deg,transparent 0,#000 9px,#000 calc(100% - 9px),transparent 100%)}
+    .feed .alt{width:17px;height:17px;font-size:10px;margin-left:5px}
     .panel{display:none}
     .filters.open .panel{display:block;position:absolute;left:0;right:0;top:100%;
       padding:12px 15px 6px;background:rgba(7,10,20,.985);
@@ -271,9 +277,10 @@
   .guide code{background:rgba(255,255,255,.09);padding:1px 5px;border-radius:4px;font-size:11.5px}
   .views{margin-top:10px !important;font-size:11px;color:var(--ink-3)}
   .views b{color:var(--ink-2);font-weight:600;font-variant-numeric:tabular-nums}
-  .feed .alt{margin-left:6px;border:1px solid var(--line-2);background:transparent;
-    color:var(--ink-3);font-size:10.5px;padding:1px 6px;border-radius:6px;cursor:pointer;font-family:inherit}
-  .feed .alt:hover{color:#fff;border-color:var(--line)}
+  .feed .alt{margin-left:7px;width:19px;height:19px;line-height:1;display:inline-flex;align-items:center;
+    justify-content:center;border:1px solid var(--line-2);background:transparent;color:var(--ink-3);
+    font-size:11px;border-radius:50%;cursor:pointer;font-family:inherit;vertical-align:1px;transition:.15s}
+  .feed .alt:hover{color:#fff;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(34,211,238,.12)}
   .line{margin:10px 0 0;font-size:11.5px;line-height:1.7;color:var(--ink-3)}
   /* 折叠块 + 手机端优先日程 */
   main.wrap{display:flex;flex-direction:column}
@@ -603,7 +610,7 @@ function buildFeeds(){
     return `<div class="feed">
       <div class="nm"><span>${ICON[slug] || '✦'}</span>${label}</div>
       <div class="cnt">${count} ${LANG === 'en' ? 'events' : '场'} · ${slug}.ics
-        <button class="alt" data-copy="${mirrorBase}${slug}.ics" title="${LANG === 'en' ? 'Copy mirror feed (jsDelivr, may lag up to 12h)' : '复制镜像线路（jsDelivr，可能滞后最多 12 小时）'}">⇄ ${LANG === 'en' ? 'mirror' : '镜像'}</button>
+        <button class="alt" data-copy="${mirrorBase}${slug}.ics" aria-label="${LANG === 'en' ? 'Copy jsDelivr mirror' : '复制 jsDelivr 镜像线路'}" title="${LANG === 'en' ? 'Backup line (jsDelivr), may lag up to 12h' : '备用线路（jsDelivr），可能滞后最多 12 小时'}">⇄</button>
       </div>
       <div class="acts">
         <button class="btn primary" data-copy="${url}">${L().copy}</button>
@@ -639,10 +646,14 @@ function buildTimeChips(){
     ...monthKeys.map(k => ({ k, label: monthLabel(k), n: evs.filter(e => e.start.slice(0,7) === k).length }))
   ];
   const el = document.getElementById('times');
+  const narrow = window.matchMedia('(max-width:700px)').matches;
   el.innerHTML = defs.map(d => {
     const isMonth = /^\d{4}-\d{2}$/.test(d.k);
     const isNow = d.k === thisMonth;
-    const label = isNow ? `${d.label} · ${L().this_month}` : d.label;
+    const shortM = narrow && isMonth
+      ? (LANG === 'en' ? MONTH_EN[Number(d.k.slice(5))-1] : `${Number(d.k.slice(5))} 月`)
+      : d.label;
+    const label = isNow ? `${shortM} · ${L().this_month}` : shortM;
     const n = d.n != null ? `<span class="n">${d.n}</span>` : '';
     return `<button class="chip${isMonth && d.n === 0 ? ' dim' : ''}" data-time="${d.k}" aria-pressed="${d.k === activeTime}">${label}${n}</button>`;
   }).join('');
