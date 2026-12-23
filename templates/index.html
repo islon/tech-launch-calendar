@@ -308,6 +308,122 @@
     transform:rotate(45deg) translateY(-2px);transition:transform .2s}
   .fold[open] > summary::after{transform:rotate(-135deg) translateY(-2px)}
   .fold-body{padding:0 16px 15px}
+
+  /* ================= 日程新闻 ================= */
+  .sec-news{order:2} .sec-browse{order:3}
+  .news-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+  .news-head h2{margin:0;flex:1;min-width:0}
+  .news-head h2 small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+  .news-tools{display:flex;align-items:center;gap:6px;flex:none}
+  .nstat{display:inline-flex;align-items:center;gap:6px;font-size:10.5px;color:var(--ink-3);
+    border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:rgba(255,255,255,.03);
+    font-variant-numeric:tabular-nums;white-space:nowrap}
+  .nstat i{width:5px;height:5px;border-radius:50%;background:#34d399;box-shadow:0 0 8px #34d399;display:block;
+    animation:npulse 2.6s ease-in-out infinite}
+  @keyframes npulse{0%,100%{opacity:1}50%{opacity:.3}}
+  .nbtn{width:27px;height:27px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;
+    border:1px solid var(--line-2);background:rgba(255,255,255,.05);color:var(--ink-2);font-size:12px;
+    cursor:pointer;font-family:inherit;transition:.16s;flex:none}
+  .nbtn:hover{color:#fff;border-color:var(--cyan);background:rgba(34,211,238,.1)}
+  .nbtn.wide{width:auto;padding:0 10px;gap:5px;border-radius:999px;font-size:10.5px}
+  .news{display:grid;grid-template-columns:repeat(auto-fill,minmax(242px,1fr));gap:12px}
+  .ncard{position:relative;display:flex;flex-direction:column;overflow:hidden;cursor:pointer;outline:none;
+    border:1px solid var(--line);border-radius:14px;background:var(--card);
+    transition:transform .2s,border-color .2s,box-shadow .25s}
+  .ncard:hover,.ncard:focus-visible{transform:translateY(-3px);border-color:var(--line-2);
+    box-shadow:0 20px 44px -26px var(--c,var(--cyan))}
+  .ncard .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#080b16}
+  .ncard .thumb img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:transform .5s,opacity .3s}
+  .ncard:hover .thumb img{transform:scale(1.05);opacity:1}
+  .ncard .thumb::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(5,7,15,.05) 22%,rgba(5,7,15,.94) 100%)}
+  .ncard .tcat{position:absolute;z-index:2;left:10px;top:10px;font-size:10.5px;font-weight:700;
+    padding:2px 8px;border-radius:999px;background:var(--c,var(--cyan));color:#04121a;letter-spacing:.02em}
+  .ncard .zoom{position:absolute;z-index:2;right:10px;top:10px;width:22px;height:22px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-size:10px;color:#dbeafe;
+    border:1px solid rgba(255,255,255,.28);background:rgba(5,7,15,.55)}
+  .ncard .txt{position:relative;z-index:2;padding:0 12px 11px;margin-top:-24px;flex:1;
+    display:flex;flex-direction:column;gap:5px}
+  .ncard .rel{font-size:10.5px;line-height:1.3;color:#8ff3ff;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .ncard .rel b{font-weight:650;color:#d7fbff}
+  .ncard .h{font-size:13.5px;font-weight:650;line-height:1.45;color:#fff;
+    display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .ncard .foot{display:flex;align-items:center;gap:6px;margin-top:auto;padding-top:4px;
+    font-size:10.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+  .ncard .sk{margin-left:auto;padding:1px 6px;border-radius:5px;border:1px solid var(--line);
+    color:var(--ink-2);font-size:10px;white-space:nowrap}
+  .ncard .sk.official{color:#6ee7b7;border-color:rgba(110,231,183,.35);background:rgba(52,211,153,.1)}
+  .news-empty{color:var(--ink-3);font-size:12px;padding:16px 0;margin:0}
+
+  /* 全屏新闻阅读 */
+  #nmodal{position:fixed;inset:0;z-index:120;display:none;
+    background:rgba(3,5,12,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+  #nmodal.on{display:block}
+  .nm-sheet{position:relative;width:min(860px,calc(100% - 28px));max-height:94vh;margin:3vh auto;
+    overflow:hidden;border-radius:20px;border:1px solid var(--line-2);
+    background:linear-gradient(180deg,#0b1020,#070a13);box-shadow:0 50px 130px -50px #000}
+  .nm-sheet:fullscreen{height:100vh;width:100vw;border-radius:0;margin:0;border:0}
+  .nm-scroll{max-height:94vh;overflow-y:auto;overscroll-behavior:contain}
+  .nm-x,.nm-fs{position:absolute;z-index:8;top:12px;width:30px;height:30px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.25);background:rgba(5,7,15,.62);color:#eef2ff;font-size:13px;
+    cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-family:inherit;
+    display:flex;align-items:center;justify-content:center}
+  .nm-x{right:12px} .nm-fs{right:50px;width:auto;padding:0 10px;border-radius:999px;font-size:10.5px;gap:4px}
+  .nm-x:hover,.nm-fs:hover{background:rgba(34,211,238,.2);border-color:var(--cyan)}
+  .nm-hero{position:relative;aspect-ratio:16/8;max-height:44vh;overflow:hidden;background:#080b16}
+  .nm-hero img{width:100%;height:100%;object-fit:cover}
+  .nm-hero::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(7,10,19,.2) 38%,#0b1020 100%)}
+  .nm-hero .hm{position:absolute;z-index:2;left:28px;bottom:16px;display:flex;gap:8px;align-items:center;
+    font-size:11px;color:var(--ink-2);flex-wrap:wrap}
+  .nm-hero .hm .tcat{font-size:10.5px;font-weight:700;padding:2px 9px;border-radius:999px;
+    background:var(--c,var(--cyan));color:#04121a}
+  .nm-hero .hm .sk{padding:1px 7px;border-radius:5px;border:1px solid var(--line-2);color:var(--ink-2)}
+  .nm-hero .hm .sk.official{color:#6ee7b7;border-color:rgba(110,231,183,.35);background:rgba(52,211,153,.1)}
+  .nm-body{padding:0 28px 26px;position:relative;z-index:2;margin-top:-20px}
+  .nm-body h3{margin:8px 0 10px;font-size:clamp(19px,2.5vw,26px);line-height:1.32;color:#fff;letter-spacing:-.01em}
+  .nm-lead{margin:0 0 16px;font-size:14px;line-height:1.78;color:#c9d3ea}
+  .nm-points{margin:0 0 18px;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px}
+  .nm-points li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.75;color:var(--ink-2)}
+  .nm-points li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:2px;
+    background:var(--c,var(--cyan));box-shadow:0 0 10px var(--c,var(--cyan))}
+  .nm-rel{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .nm-rel .lb2{font-size:11px;color:var(--ink-3);letter-spacing:.04em}
+  .nm-rel button{font-family:inherit;cursor:pointer;font-size:12px;color:#c9f7ff;padding:5px 11px;
+    border-radius:9px;border:1px solid rgba(34,211,238,.35);background:rgba(34,211,238,.09);
+    text-align:left;max-width:100%;white-space:normal;line-height:1.5}
+  .nm-rel button:hover{background:rgba(34,211,238,.18)}
+  .nm-src{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--ink-3);
+    border-top:1px dashed var(--line);padding-top:12px}
+  .nm-src a{color:#7dd3fc;font-weight:600}
+  .nm-nav{display:flex;gap:10px;margin-top:16px}
+  .nm-nav button{flex:1;font-family:inherit;cursor:pointer;padding:9px;border-radius:11px;font-size:12px;
+    border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:var(--ink-2)}
+  .nm-nav button:hover{color:#fff;border-color:var(--cyan);background:rgba(34,211,238,.08)}
+  .nm-nav button:disabled{opacity:.32;cursor:default}
+  .ev.flash{box-shadow:0 0 0 2px rgba(34,211,238,.6),0 22px 50px -24px var(--c,var(--cyan));
+    border-color:rgba(34,211,238,.6);transition:box-shadow .3s,border-color .3s}
+
+  @media (max-width:700px){
+    .news{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;
+      margin:0 -15px;padding:2px 15px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    .news::-webkit-scrollbar{display:none}
+    .ncard{flex:0 0 78%;scroll-snap-align:start}
+    .ncard .h{font-size:13px;-webkit-line-clamp:2}
+    .news-head{gap:7px;margin-bottom:9px}
+    .news-head h2 small{display:none}
+    .nstat{padding:2px 7px;font-size:10px}
+    .nbtn{width:25px;height:25px}
+    .nm-sheet{width:100%;height:100vh;max-height:none;margin:0;border-radius:0;border:0}
+    .nm-scroll{height:100vh;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+    .nm-hero{aspect-ratio:4/3;max-height:38vh}
+    .nm-hero .hm{left:16px;bottom:14px}
+    .nm-body{padding:0 18px 20px}
+    .nm-body h3{font-size:19px}
+    .nm-points li{font-size:13px}
+    .nm-fs{right:48px}
+  }
 </style>
 </head>
 <body>
@@ -352,6 +468,19 @@
     </details>
   </section>
 
+  <section class="sec-news" id="sec-news" hidden>
+    <div class="news-head">
+      <h2><span id="t-h-news">日程新闻</span> <small id="t-h-newsnote">只收与即将举办场次相关的新闻</small></h2>
+      <div class="news-tools">
+        <span class="nstat"><i></i><span id="news-upd">–</span></span>
+        <button class="nbtn" id="news-refresh" aria-label="刷新">↻</button>
+        <button class="nbtn wide" id="news-full" aria-label="全屏"><span>⤢</span><span id="news-full-t">全屏</span></button>
+      </div>
+    </div>
+    <div class="news" id="newslist"></div>
+    <p class="news-empty" id="newsempty" hidden></p>
+  </section>
+
   <section class="sec-browse" style="margin-bottom:0">
   <h2><span id="t-h-browse">浏览</span> <small id="t-browsenote"></small></h2>
 
@@ -371,6 +500,14 @@
   </section>
 
 </main>
+
+<div class="nm" id="nmodal" role="dialog" aria-modal="true" aria-labelledby="nm-title" hidden>
+  <div class="nm-sheet" id="nmsheet">
+    <button class="nm-fs" id="nm-fs"><span id="nm-fs-label">⛶</span></button>
+    <button class="nm-x" id="nm-close" aria-label="关闭">✕</button>
+    <div class="nm-scroll" id="nm-scroll"></div>
+  </div>
+</div>
 
 <footer>
   <p id="t-footer"></p>
@@ -431,6 +568,12 @@ const T = {
     s_total:'收录场次', s_up:'待举办', s_end:'已举办', s_global:'海外场次',
     h_sub:'订阅到日历', h_subnote:'选中后自动更新，无需重复添加',
     h_browse:'浏览', browsenote:(n,ts) => `共 ${n} 场 · 更新于 ${ts}`,
+    h_news:'日程新闻', h_newsnote:'只收与即将举办场次相关的新闻',
+    news_upd:t => `更新于 ${t}`, news_empty:'暂无关联新闻，稍后会自动刷新',
+    news_rel:'关联日程', news_industry:'行业动态', news_official:'官方', news_media:'媒体',
+    news_full:'全屏', news_close:'关闭', news_prev:'‹ 上一条', news_next:'下一条 ›',
+    news_jump:'在日历里看', news_src:'查看原文', news_pub:'发布于', news_points:'关键信息',
+    news_ago_min:n => `${n} 分钟前`, news_ago_hr:n => `${n} 小时前`, news_ago_day:n => `${n} 天前`,
     line:'国内网络偶尔会卡（GitHub Pages 的 CDN 抖动）。每张卡片上的「⇄ 镜像」会复制 jsDelivr 的备用地址，适合日历客户端拉取，代价是可能滞后最多 12 小时；页面本身打不开就稍后重试或换网络。',
     h_mobile:'手机上怎么订阅', h_mobile_note:'iPhone / Android 两条路，设置一次长期自动更新',
     how:'怎么订阅？（iPhone / Android / 飞书 / Google / Apple / Outlook）',
@@ -471,6 +614,12 @@ const T = {
     s_total:'Events', s_up:'Upcoming', s_end:'Past', s_global:'Global',
     h_sub:'Subscribe', h_subnote:'auto-updates, no need to re-add',
     h_browse:'Browse', browsenote:(n,ts) => `${n} events · updated ${ts} (UTC+8)`,
+    h_news:'Event news', h_newsnote:'Only news tied to upcoming events',
+    news_upd:t => `updated ${t}`, news_empty:'No linked news yet — it will refresh automatically.',
+    news_rel:'Linked event', news_industry:'Industry', news_official:'Official', news_media:'Media',
+    news_full:'Fullscreen', news_close:'Close', news_prev:'‹ Previous', news_next:'Next ›',
+    news_jump:'Open in calendar', news_src:'Read source', news_pub:'Published', news_points:'Key facts',
+    news_ago_min:n => `${n} min ago`, news_ago_hr:n => `${n} h ago`, news_ago_day:n => `${n} d ago`,
     line:'GitHub Pages can be flaky from mainland China. The “⇄ mirror” button on each card copies a jsDelivr fallback URL — good for calendar clients, but it may lag up to 12 hours. If the page itself fails, retry later or switch networks.',
     h_mobile:'Subscribe on your phone', h_mobile_note:'Two paths for iPhone / Android — set once, updates forever',
     how:'How to subscribe (iPhone / Android / Lark / Google / Apple / Outlook)',
@@ -577,6 +726,14 @@ function applyStatic(){
   document.getElementById('t-h-sub').textContent = L().h_sub;
   document.getElementById('t-h-subnote').textContent = L().h_subnote;
   document.getElementById('t-h-browse').textContent = L().h_browse;
+  document.getElementById('t-h-news').textContent = L().h_news;
+  document.getElementById('t-h-newsnote').textContent = L().h_newsnote;
+  document.getElementById('news-refresh').setAttribute('aria-label', LANG === 'en' ? 'Refresh' : '刷新');
+  document.getElementById('news-full').setAttribute('aria-label', L().news_full);
+  document.getElementById('news-full-t').textContent = L().news_full;
+  document.getElementById('news-full').title = L().news_full;
+  document.getElementById('nm-close').setAttribute('aria-label', L().news_close);
+  applyNewsStatic();
 
   document.getElementById('t-browsenote').textContent = L().browsenote(TOTAL, TS);
   document.getElementById('t-how').textContent = L().how;
@@ -769,7 +926,7 @@ function render(){
     }).join(' · ');
     const tags = (e.tags || []).filter(t => t !== '海外').map(t => `<span class="tag">${tagLabel(t)}</span>`).join('');
     html += `
-    <div class="ev" style="--c:var(--${e.category})">
+    <div class="ev" data-eid="${e.id}" style="--c:var(--${e.category})">
       <div class="d"><div class="day">${d}</div><div class="wd">${week[date.getDay()]}</div></div>
       <div class="body">
         <div class="t">${evTitle(e)}</div>
@@ -840,6 +997,231 @@ document.querySelectorAll('.lang button').forEach(b => {
   });
 });
 
+/* ---------------- 日程新闻 ---------------- */
+let NEWS = null, newsAt = 0, nmIdx = 0, newsBusy = false;
+const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+function newsTitle(n){ return (LANG === 'en' && n.title_en) ? n.title_en : n.title; }
+function newsLead(n){ return (LANG === 'en' && n.lead_en) ? n.lead_en : n.lead; }
+function newsPoints(n){
+  const p = (LANG === 'en' && n.points_en && n.points_en.length) ? n.points_en : (n.points || []);
+  return p;
+}
+function evById(id){ return id ? DATA.events.find(x => x.id === id) : null; }
+function relLabel(n){
+  const e = evById(n.event_id);
+  if (e){
+    const d = parseDay(e.start);
+    return `${d.m}/${d.d} ${evTitle(e)}`;
+  }
+  return `${catLabel(n.category)} · ${L().news_industry}`;
+}
+function agoLabel(iso){
+  const m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+  if (!isFinite(m) || m < 1) return LANG === 'en' ? 'just now' : '刚刚';
+  if (m < 60) return L().news_ago_min(m);
+  const h = Math.round(m / 60);
+  if (h < 24) return L().news_ago_hr(h);
+  const d = Math.round(h / 24);
+  if (d <= 30) return L().news_ago_day(d);
+  return iso.slice(5, 10).replace('-', '/');
+}
+function pubLabel(iso){
+  return iso.slice(5, 10).replace('-', '/') + ' ' + iso.slice(11, 16);
+}
+function newsIntervalMs(){
+  const r = (NEWS && NEWS.refresh) || { day_minutes: 120, night_minutes: 240, night_from: 23, night_to: 7 };
+  const h = new Date().getHours();
+  const night = (r.night_from <= r.night_to)
+    ? (h >= r.night_from && h < r.night_to)
+    : (h >= r.night_from || h < r.night_to);
+  return (night ? r.night_minutes : r.day_minutes) * 60000;
+}
+
+function renderNews(){
+  const box = document.getElementById('newslist');
+  if (!box) return;
+  if (!NEWS || !(NEWS.items || []).length){
+    box.innerHTML = '';
+    document.getElementById('newsempty').hidden = false;
+    document.getElementById('newsempty').textContent = L().news_empty;
+    return;
+  }
+  document.getElementById('newsempty').hidden = true;
+  box.innerHTML = NEWS.items.map((n, i) => {
+    const sk = n.source_kind === 'official'
+      ? `<span class="sk official">${L().news_official}</span>`
+      : `<span class="sk">${L().news_media}</span>`;
+    return `<article class="ncard" style="--c:var(--${n.category})" data-i="${i}" tabindex="0"
+      role="button" aria-label="${esc(newsTitle(n))}">
+      <div class="thumb">
+        <img loading="lazy" src="assets/news/${n.img || n.category}-thumb.jpg" alt="">
+        <span class="tcat">${catLabel(n.category)}</span><span class="zoom">⤢</span>
+      </div>
+      <div class="txt">
+        <div class="rel">${L().news_rel} · <b>${esc(relLabel(n))}</b></div>
+        <div class="h">${esc(newsTitle(n))}</div>
+        <div class="foot"><span>${agoLabel(n.published_at)}</span>${sk}</div>
+      </div>
+    </article>`;
+  }).join('');
+}
+
+function applyNewsStatic(){
+  const sec = document.getElementById('sec-news');
+  if (!sec) return;
+  const upd = NEWS && NEWS.updated_at ? NEWS.updated_at.slice(11, 16) : '–';
+  document.getElementById('news-upd').textContent = L().news_upd(upd);
+}
+
+function newsModalHTML(n){
+  const e = evById(n.event_id);
+  const sk = n.source_kind === 'official'
+    ? `<span class="sk official">${L().news_official}</span>`
+    : `<span class="sk">${L().news_media}</span>`;
+  const pts = newsPoints(n).map(p => `<li>${esc(p)}</li>`).join('');
+  const rel = e
+    ? `<div class="nm-rel"><span class="lb2">${L().news_rel}</span>
+        <button data-jump="${esc(e.id)}">${pubDayLite(e)} ${esc(evTitle(e))} · ${L().news_jump} →</button></div>`
+    : `<div class="nm-rel"><span class="lb2">${L().news_rel}</span>
+        <span class="lb2">${esc(catLabel(n.category))} · ${L().news_industry}</span></div>`;
+  return `
+  <div class="nm-hero">
+    <img src="assets/news/${n.img || n.category}.jpg" alt="">
+    <div class="hm"><span class="tcat">${catLabel(n.category)}</span>${sk}<span>${L().news_pub} ${pubLabel(n.published_at)}</span></div>
+  </div>
+  <div class="nm-body" style="--c:var(--${n.category})">
+    <h3 id="nm-title">${esc(newsTitle(n))}</h3>
+    <p class="nm-lead">${esc(newsLead(n))}</p>
+    <ul class="nm-points">${pts}</ul>
+    ${rel}
+    <div class="nm-src">
+      <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.source)} · ${L().news_src} ↗</a>
+    </div>
+    <div class="nm-nav">
+      <button data-nav="-1"${nmIdx <= 0 ? ' disabled' : ''}>${L().news_prev}</button>
+      <button data-nav="1"${nmIdx >= NEWS.items.length - 1 ? ' disabled' : ''}>${L().news_next}</button>
+    </div>
+  </div>`;
+}
+function pubDayLite(e){
+  const d = parseDay(e.start);
+  return `${d.m}/${d.d}`;
+}
+
+function paintNewsModal(){
+  const n = NEWS && NEWS.items[nmIdx];
+  if (!n) return;
+  document.getElementById('nm-scroll').innerHTML = newsModalHTML(n);
+  document.getElementById('nm-scroll').scrollTop = 0;
+  document.getElementById('nm-fs-label').textContent =
+    document.fullscreenElement ? (LANG === 'en' ? 'Exit' : '退出全屏') : L().news_full;
+}
+
+function openNews(i){
+  if (!NEWS || !NEWS.items[i]) return;
+  nmIdx = i;
+  paintNewsModal();
+  const m = document.getElementById('nmodal');
+  m.hidden = false;
+  m.classList.add('on');
+  document.documentElement.style.overflow = 'hidden';
+  document.getElementById('nm-close').focus({ preventScroll:true });
+}
+function closeNews(){
+  const m = document.getElementById('nmodal');
+  m.classList.remove('on');
+  m.hidden = true;
+  document.documentElement.style.overflow = '';
+  if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+}
+
+async function loadNews(){
+  if (newsBusy) return;
+  newsBusy = true;
+  try {
+    const res = await fetch(`data/news.json?v=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error(res.status);
+    const data = await res.json();
+    NEWS = data;
+    newsAt = Date.now();
+    renderNews();
+    applyNewsStatic();
+    document.getElementById('sec-news').hidden = false;
+    if (document.getElementById('nmodal').classList.contains('on')) paintNewsModal();
+  } catch (err) {
+    if (!NEWS) document.getElementById('sec-news').hidden = true;
+  } finally {
+    newsBusy = false;
+  }
+}
+
+function jumpToEvent(id){
+  const e = evById(id);
+  if (!e) return;
+  closeNews();
+  activeCat = 'all'; activeRegion = 'all'; keyword = ''; activeTime = e.start.slice(0, 7);
+  buildCatChips(); buildRegionChips(); buildTimeChips(); syncFilterCount(); render();
+  requestAnimationFrame(() => {
+    const card = document.querySelector(`#list [data-eid="${id}"]`);
+    if (!card) return;
+    card.classList.add('flash');
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setTimeout(() => card.classList.remove('flash'), 2600);
+  });
+}
+
+document.getElementById('newslist').addEventListener('click', e => {
+  const c = e.target.closest('.ncard');
+  if (c) openNews(Number(c.dataset.i));
+});
+document.getElementById('newslist').addEventListener('keydown', e => {
+  if (e.key !== 'Enter' && e.key !== ' ') return;
+  const c = e.target.closest('.ncard');
+  if (!c) return;
+  e.preventDefault(); openNews(Number(c.dataset.i));
+});
+document.getElementById('news-full').addEventListener('click', () => openNews(nmIdx || 0));
+document.getElementById('news-refresh').addEventListener('click', loadNews);
+document.getElementById('nm-close').addEventListener('click', closeNews);
+document.getElementById('nm-fs').addEventListener('click', () => {
+  const el = document.getElementById('nmsheet');
+  if (!document.fullscreenElement){
+    if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
+  } else {
+    document.exitFullscreen().catch(() => {});
+  }
+});
+document.addEventListener('fullscreenchange', () => {
+  document.getElementById('nm-fs-label').textContent =
+    document.fullscreenElement ? (LANG === 'en' ? 'Exit' : '退出全屏') : L().news_full;
+});
+document.getElementById('nmodal').addEventListener('click', e => {
+  if (e.target.id === 'nmodal') { closeNews(); return; }
+  const jump = e.target.closest('[data-jump]');
+  if (jump) { jumpToEvent(jump.dataset.jump); return; }
+  const nav = e.target.closest('[data-nav]');
+  if (nav){
+    const next = nmIdx + Number(nav.dataset.nav);
+    if (next >= 0 && next < NEWS.items.length){ nmIdx = next; paintNewsModal(); }
+    return;
+  }
+});
+document.addEventListener('keydown', e => {
+  const open = document.getElementById('nmodal').classList.contains('on');
+  if (!open) return;
+  if (e.key === 'Escape') closeNews();
+  if (e.key === 'ArrowLeft' && nmIdx > 0){ nmIdx--; paintNewsModal(); }
+  if (e.key === 'ArrowRight' && nmIdx < (NEWS ? NEWS.items.length - 1 : 0)){ nmIdx++; paintNewsModal(); }
+});
+
+loadNews();
+setInterval(() => { if (Date.now() - newsAt >= newsIntervalMs()) loadNews(); }, 60000);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && Date.now() - newsAt >= newsIntervalMs()) loadNews();
+});
+
 function applyAll(){
   applyStatic();
   buildFeeds();
@@ -848,6 +1230,10 @@ function applyAll(){
   buildTimeChips();
   syncFilterCount();
   render();
+  if (NEWS){
+    renderNews(); applyNewsStatic();
+    if (document.getElementById('nmodal').classList.contains('on')) paintNewsModal();
+  }
 }
 activeTime = defaultTime();
 applyAll();
