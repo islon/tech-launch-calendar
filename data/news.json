@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:05",
+  "updated_at": "2026-12-24 15:12",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "oppo-a7-ultra-launch",
+      "event_id": "oppo-a7-ultra-2026",
+      "category": "phone",
+      "title": "OPPO A7 Ultra 发布：12000mAh + 80W，3299 元起、国补后 2549.15 元起",
+      "title_en": "OPPO A7 Ultra launches: 12,000 mAh and 80 W, from RMB 3,299 (RMB 2,549.15 with subsidy)",
+      "lead": "12 月 24 日 14:30 发布会，主打“OPPO 史上最抗摔的 A”：50 倍超抗摔晶钻玻璃（万米高空投落吉尼斯纪录）、晶纤背板与天穹架构，IP68/IP69/IP69K；12000mAh 电池 + 80W 快充 + 27W 反向充电，12 月 26 日开售。",
+      "lead_en": "Launched at 14:30 on 24 Dec as “the toughest A series phone OPPO has made”: 50x shatter-resistant crystal glass (Guinness record for a 10,000 m high drop), fibre back panel and ‘sky dome’ frame, IP68/IP69/IP69K; 12,000 mAh with 80 W wired and 27 W reverse charging, on sale 26 Dec.",
+      "points": [
+        "五档定价：6+256 3099 元（国补后 2379.15，发布会未提、已上架）、8+256 3299 元（2549.15）、12+256 3599 元（2804.15）、8+512 3799 元（2999）、12+512 3999 元（3199）；12 月 26 日开售",
+        "电池典型 12000mAh/44.88Wh、额定 11640mAh/43.54Wh，80W 有线、27W 反向充电；官方按 1500 次循环容量保有率 ≥80% 测算约可用 7 年",
+        "6.78 英寸 1.5K 直屏 + 天玑 7400 Max，瑞雪白/凝光红/沙月灰三色；前置 50MP、后置 50MP OIS 主摄 + 2MP 虚化；支持边框免费个性化镌刻"
+      ],
+      "points_en": [
+        "Five SKUs: 6+256 GB RMB 3,099 (RMB 2,379.15 with subsidy, not mentioned on stage), 8+256 GB RMB 3,299 (2,549.15), 12+256 GB RMB 3,599 (2,804.15), 8+512 GB RMB 3,799 (2,999), 12+512 GB RMB 3,999 (3,199); on sale 26 Dec",
+        "Battery: 12,000 mAh typical / 44.88 Wh (11,640 mAh / 43.54 Wh rated), 80 W wired, 27 W reverse; OPPO rates about seven years at 1,500 cycles with ≥80% capacity",
+        "6.78-inch 1.5K flat screen with Dimensity 7400 Max; Snow White, Crimson and Moon Grey; 50 MP front, 50 MP OIS main + 2 MP depth; free custom engraving on the frame"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://m.ithome.com/html/1046870.htm",
+      "published_at": "2026-12-24T14:59+08:00",
+      "img": "phone"
+    },
     {
       "id": "zeekr-001-batman-presale",
       "event_id": "zeekr-001-2027-presale",
@@ -54,30 +78,6 @@
       "url": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkfezqr7696085.shtml",
       "published_at": "2026-12-24T11:50+08:00",
       "img": "phone-2"
-    },
-    {
-      "id": "oppo-a7-ultra-launch",
-      "event_id": "oppo-a7-ultra-2026",
-      "category": "phone",
-      "title": "OPPO A7 Ultra 今日 14:30 发布：超抗摔晶钻玻璃抗摔提升 50 倍，12000mAh 电池管七年",
-      "title_en": "OPPO A7 Ultra launches today at 14:30: 50x tougher crystal glass and a seven-year 12,000 mAh battery",
-      "lead": "OPPO 把“耐用”做成本代主打：首发超抗摔晶钻玻璃与晶纤背板、正反双面抗摔，官方称极限跌落次数为普通玻璃的 50 倍，并获吉尼斯万米高空投落纪录认证。",
-      "lead_en": "OPPO is selling durability this generation: first-time ultra drop-resistant crystal glass plus a crystal-fibre back panel, claimed 50x the drop cycles of ordinary glass and a Guinness record for the highest drop.",
-      "points": [
-        "OPPO 首席产品官刘作虎 12 月 22 日宣布首发超抗摔晶钻玻璃（纳米微晶材料）+ 天穹架构，正反双面抗摔；官方数据：极限跌落次数为普通玻璃 50 倍，通过 15 项 SGS 极限测试（1.22m 连续跌落钢板 26 次、4 万次微跌、25km/h 带壳滚落柏油路）",
-        "大电池为 12000mAh 典型值 / 11640mAh 额定（44.88Wh）、80W 有线，官方称 1500 次循环后容量≥80%，按两天一充约可用 7 年；另配 IP69K 满级防水与划痕自修复",
-        "12 月 24 日 14:30 发布（OPPO 官网活动页），1 元预约锁 2 年电池保（12 月 18–25 日），首销购机送 2 年屏碎保；屏幕 6.78 英寸 1.5K 直屏、天玑 7400 Max、三色瑞雪白/凝光红/沙月灰"
-      ],
-      "points_en": [
-        "OPPO CPO Liu Zuohu announced the ultra drop-resistant crystal glass (nano-crystal material) plus the Tianqiong structure on 22 December: 50x the drop cycles of ordinary glass, passing 15 SGS tests (26 consecutive 1.22 m steel drops, 40,000 micro-drops, 25 km/h case-on tumbling)",
-        "Battery: 12,000 mAh typical / 11,640 mAh rated (44.88 Wh) with 80W wired charging; OPPO claims ≥80% capacity after 1,500 cycles, roughly seven years at one charge every two days, plus IP69K and scratch self-healing",
-        "Launch 24 December, 14:30 (OPPO official event page); 1-yuan reservation locks a two-year battery warranty, first-sale buyers get two-year screen protection; 6.78-inch 1.5K flat display, Dimensity 7400 Max, three colours"
-      ],
-      "source": "PChome 科技（发布会邀请函）",
-      "source_kind": "media",
-      "url": "https://article.pchome.net/content-2198638.html",
-      "published_at": "2026-12-23T14:30+08:00",
-      "img": "phone"
     },
     {
       "id": "starship-flight16-double-catch",
