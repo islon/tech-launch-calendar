@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 07:21",
+  "updated_at": "2026-12-24 09:30",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -56,6 +56,30 @@
       "img": "phone"
     },
     {
+      "id": "starship-flight16-double-catch",
+      "event_id": "starship-2027-window",
+      "category": "event",
+      "title": "星舰第 16 次试飞实现史上首次“双回收”，2027 年佛罗里达首飞进入地面测试",
+      "title_en": "Starship Flight 16 nails first full-stack recovery; Florida debut enters ground tests",
+      "lead": "12 月 21–22 日，星舰第 16 次试飞在约 22.5 小时内完成 V3 助推器与飞船的连续塔臂捕获，首次实现整枚轨道级火箭两级完整回收，并在轨部署 24 颗星链 V3 卫星。",
+      "lead_en": "Over roughly 22.5 hours on 21–22 Dec, Starship Flight 16 caught both its V3 booster and the ship with the tower chopsticks — the first full recovery of an orbital launch system — after deploying 24 Starlink V3 satellites.",
+      "points": [
+        "北京时间 12 月 22 日 5:14 自得州 Starbase 2 号台升空，V3 版 Super Heavy 助推器约 6 分半后被塔臂捕获；飞船在轨约 21 小时后于 12 月 23 日 3:46 返回同一发射场被捕获，全程约 22.5 小时",
+        "在轨部署 24 颗星链 V3 卫星，SpaceX 称已全部建立联系并开始抬升轨道；官方称“人类现在拥有完全可复用的火箭”，马斯克称这是史上首次完整回收一整枚轨道级火箭",
+        "下一步转向佛罗里达：Booster 24 已于 12 月 18 日在肯尼迪航天中心 39A 台完成首次低温推进剂加注测试，1 月进行静态点火；Ars Technica 引述消息称佛州首飞最早在 2027 年 1 月下旬，SpaceX 尚未公布第 17 次试飞日期与窗口"
+      ],
+      "points_en": [
+        "Lifted off from Starbase Pad 2 at 05:14 Beijing time on 22 Dec; the V3 Super Heavy was caught about 6.5 minutes later, and the ship was caught back at the same site at 03:46 Beijing time on 23 Dec after ~21 hours in orbit — a 22.5-hour mission",
+        "24 Starlink V3 satellites were deployed and all have made contact and begun raising orbit; SpaceX says “humanity now has a fully reusable rocket”",
+        "Attention moves to Florida: Booster 24 completed its first cryogenic propellant load at LC-39A on 18 Dec, with a static fire due in January; Ars Technica reports the first Florida launch could come as early as late January 2027, with no Flight 17 date announced"
+      ],
+      "source": "新华网（新华社）",
+      "source_kind": "media",
+      "url": "http://www3.xinhuanet.com/20261223/3da00c0e54bc44e3af187c16d5c5fc63/c.html",
+      "published_at": "2026-12-23T11:36+08:00",
+      "img": "event-4"
+    },
+    {
       "id": "jd-dreame-capital",
       "event_id": null,
       "category": "internet",
@@ -78,30 +102,6 @@
       "url": "https://finance.eastmoney.com/a/202612223961319417.html",
       "published_at": "2026-12-22T17:16+08:00",
       "img": "internet"
-    },
-    {
-      "id": "kimi-k32-flash",
-      "event_id": null,
-      "category": "ai",
-      "title": "Kimi K3.2 Flash：输出价只有旗舰的 12%，一天内被五个平台接入",
-      "title_en": "Kimi K3.2 Flash prices output at 12% of the flagship",
-      "lead": "12 月 22 日月之暗面发布首款 Flash 模型：100 万 tokens 上下文、原生图文视频输入，输出价 8 元/百万 tokens。",
-      "lead_en": "Moonshot released its first Flash model on 22 Dec: 1M-token context, native image/video input, output at RMB 8 per million tokens.",
-      "points": [
-        "输出价约为 K3.1 Pro 的 12%；已在昇腾 950DT、平头哥真武 890 完成无损适配",
-        "官方演示：Pro 带 10 个 Flash 子 Agent，任务耗时 3.5h→1.8h、token −65%",
-        "12 月 23 日 WorkBuddy、Qoder、TRAE、豆包工作、千问办公相继宣布接入"
-      ],
-      "points_en": [
-        "Output is about 12% of K3.1 Pro; runs unmodified on Ascend 950DT and T-Head Zhenwu 890",
-        "Demo: Pro orchestrating 10 Flash sub-agents cut a 72-scene build from 3.5 h to 1.8 h, −65% tokens",
-        "On 23 Dec, WorkBuddy, Qoder, TRAE, Doubao Work and Qwen Office all announced support"
-      ],
-      "source": "财联社 · 科创板日报",
-      "source_kind": "media",
-      "url": "https://www.cls.cn/detail/2569107",
-      "published_at": "2026-12-22T17:14+08:00",
-      "img": "ai"
     },
     {
       "id": "aion-n60-510-pro-listing",
