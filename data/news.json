@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 17:40",
+  "updated_at": "2026-12-24 21:36",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "dreame-ces27-return",
+      "event_id": "ces-2027-opening",
+      "category": "event",
+      "title": "追觅退展 5 天后重返 CES 2027：展位从 2453㎡ 中央展厅改为一间会议室，且不设独立展台",
+      "title_en": "Dreame returns to CES 2027 five days after pulling out: from a 2,453 sqm Central Hall booth to a single meeting room, with no standalone stand",
+      "lead": "12 月 24 日，追觅创新科技（苏州）重新出现在 CES 2027 官方展商名录，展位改为威尼斯人会展中心三层 Murano 3201A（一间会议室）；追觅回应称本届不设独立展台，只派团队赴现场做商务对接。",
+      "lead_en": "On 24 December Dreame reappeared in the official CES 2027 exhibitor list, with its booth changed to Murano 3201A, a single meeting room on Level 3 of the Venetian. Dreame says it will not operate a standalone stand and will only send a team for business meetings.",
+      "points": [
+        "CES 官网 12 月 24 日显示，追觅创新科技（苏州）登记展位为威尼斯人会展中心三层 Murano 3201A，仅为一间会议室；其原展位是拉斯维加斯会展中心中央展厅 24108 号、约 2453 平方米，为该厅最大展位之一，退展后主办方已将该位置改标石头科技",
+        "追觅 12 月 24 日回应：本届 CES 不设独立展台，安排团队赴现场与全球合作伙伴开展商务交流与业务对接，“更希望把有限资源投入到产品、经营和客户服务中”；距其 12 月 19 日确认退展仅 5 天",
+        "背景：12 月 18 日国际金融公司（IFC）董事会批准向追觅提供 6000 万美元贷款（约 4 亿元人民币，状态为待签约）；12 月 22 日京东集团宣布注资。CES 2027 于 2027 年 1 月 6—9 日在拉斯维加斯举行"
+      ],
+      "points_en": [
+        "The CES official exhibitor list on 24 December shows Dreame Innovation Technology (Suzhou) at Murano 3201A, Level 3 of the Venetian — a single meeting room. Its original booth was No. 24108 in the LVCC Central Hall, about 2,453 sqm and among the largest there; after the withdrawal the organiser reassigned it to Roborock",
+        "Dreame said on 24 December it will not have a standalone stand at CES this year and will send a team for business meetings, preferring to put limited resources into products, operations and customer service — just five days after confirming its withdrawal on 19 December",
+        "Background: on 18 December the IFC board approved a US$60 million loan to Dreame (about RMB 400 million, pending signature), and on 22 December JD.com announced an investment. CES 2027 runs 6—9 January 2027 in Las Vegas"
+      ],
+      "source": "观察者网（经新浪财经转载）",
+      "source_kind": "media",
+      "url": "http://finance.sina.cn/2026-12-24/detail-inkffwtw7347946.d.html",
+      "published_at": "2026-12-24T19:22+08:00",
+      "img": "event-2"
+    },
     {
       "id": "oppo-a7-ultra-launch",
       "event_id": "oppo-a7-ultra-2026",
@@ -126,30 +150,6 @@
       "url": "https://news.samsung.com/uk/the-first-look-2027",
       "published_at": "2026-12-23T00:00+08:00",
       "img": "event"
-    },
-    {
-      "id": "jd-dreame-capital",
-      "event_id": null,
-      "category": "internet",
-      "title": "京东注资追觅：上万员工、数千供应商，海外营收占比近八成",
-      "title_en": "JD.com to inject capital into Dreame as cash-flow pressure mounts",
-      "lead": "京东 12 月 22 日发布纾困声明，称将向追觅注资以恢复经营连续性，并点明其海外营收占比近八成、覆盖 120+ 国家。",
-      "lead_en": "JD.com said on 22 Dec it will inject capital into Dreame to restore continuity, noting overseas revenue is near 80% across 120+ markets.",
-      "points": [
-        "追觅称将优先支付小微供应商、个体经营者及涉农民工工资款项",
-        "追觅否认“200 亿元欠款”传闻；此前春光科技就 1651.9 万元货款起诉",
-        "关注点：出海品牌的现金流风险，而非单纯的销量问题"
-      ],
-      "points_en": [
-        "Dreame says small suppliers, sole traders and migrant-worker wages will be paid first",
-        "Dreame denies a rumoured RMB 20bn debt; ChunGuang Technology sued over RMB 16.5m",
-        "The real story is cash flow risk for overseas-heavy brands, not just sales"
-      ],
-      "source": "界面新闻（东方财富转载）",
-      "source_kind": "media",
-      "url": "https://finance.eastmoney.com/a/202612223961319417.html",
-      "published_at": "2026-12-22T17:16+08:00",
-      "img": "internet"
     },
     {
       "id": "aion-n60-510-pro-listing",
