@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 09:30",
+  "updated_at": "2026-12-24 13:05",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -11,25 +11,49 @@
       "id": "zeekr-001-batman-presale",
       "event_id": "zeekr-001-2027-presale",
       "category": "auto",
-      "title": "极氪 001“蝙蝠战车”套装明天预售，全系可选、1 月 8 日交付",
-      "title_en": "Zeekr 001 ‘Batmobile’ kit: presale 24 Dec, deliveries 8 Jan",
-      "lead": "2027 款极氪 001 的《蝙蝠侠》联名套装全球限量、全系可选，12 月 24 日预售并展车到店，2027 年 1 月 8 日上市交付。",
-      "lead_en": "The Batman limited kit is optional on every 2027 Zeekr 001 trim. Presale starts 24 Dec with demo cars in stores; deliveries begin 8 Jan 2027.",
+      "title": "2027 款极氪 001 今日开启预售：2000 元抵 7000 元，全系 900V、最远 810km",
+      "title_en": "2027 Zeekr 001 presale opens: RMB 2,000 deposit offsets RMB 7,000, up to 810 km CLTC",
+      "lead": "12 月 24 日预售开启但售价仍未公布：2000 元意向金可抵 7000 元购车尾款，2027 年 1 月 8 日上市即交付。全系标配 95 度神盾金砖电池、CLTC 最远 760km，可选 103 度麒麟电池升至 810km。",
+      "lead_en": "Presale opened on 24 Dec with pricing still unpublished: a RMB 2,000 deposit offsets RMB 7,000 of the final price, with launch and deliveries on 8 Jan 2027. Every trim gets the 95 kWh Shenxing battery (up to 760 km CLTC); the optional 103 kWh Qilin pack raises range to 810 km.",
       "points": [
-        "锻造碳纤维尾翼与后视镜壳、暗夜黄内饰、Dinamica 麂皮包覆，车机含专属开机/迎宾动画与蝙蝠侠主题仪表",
-        "全系标配 900V 兆瓦智充，官方称 10%→80% 最快 5.5 分钟；后驱版电机 370kW（约 503 马力）",
-        "套装限量数量与选装价格尚未公布"
+        "12 月 24 日开启预售，展车同步到店；官方仍未公布售价，2000 元意向金抵 7000 元尾款，2027 年 1 月 8 日上市即交付",
+        "全系标配 95 度神盾金砖电池，CLTC 最远 760km、12C 充电倍率，10%→80% 最快 5.5 分钟；可选 103 度宁德时代麒麟电池，续航 810km、6C 下 10 分钟补能",
+        "车身 4977/1999/1545mm、轴距 3005mm，9 种车色（新增哑光岩灰）、新增冰川灰内饰与副驾零重力座椅；蝙蝠侠限量套装含极夜黑车漆、黄色饰条、锻造碳纤维后视镜壳与 Brembo 四/六活塞卡钳"
       ],
       "points_en": [
-        "Forged-carbon wing and mirror shells, Night Yellow cabin, Dinamica suede; custom boot/welcome animations and Batman-themed cluster",
-        "All trims get 900V megawatt charging — 10–80% in as little as 5.5 min; RWD motor 370 kW (≈503 hp)",
-        "Production volume and option price not announced yet"
+        "Presale opened 24 Dec with demo cars in stores; pricing still unpublished — RMB 2,000 deposit offsets RMB 7,000, launch with immediate deliveries on 8 Jan 2027",
+        "95 kWh Shenxing battery standard: up to 760 km CLTC, 12C rate, 10–80% in as little as 5.5 min; optional 103 kWh CATL Qilin pack reaches 810 km and 10 min 10–80% at 6C",
+        "4977/1999/1545 mm, 3005 mm wheelbase; nine paints (new matte rock grey), new glacier grey cabin and zero-gravity passenger seat; Batman kit adds yellow accents, forged-carbon mirror shells and Brembo calipers"
       ],
-      "source": "新浪科技 / 快科技",
+      "source": "快科技",
       "source_kind": "media",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkfciem6682860.shtml",
-      "published_at": "2026-12-23T16:03+08:00",
+      "url": "https://news.mydrivers.com/1/1175/1175730.htm",
+      "published_at": "2026-12-24T12:02+08:00",
       "img": "auto"
+    },
+    {
+      "id": "moto-razr-x-wide-fold",
+      "event_id": "moto-razr-x-ces-2027",
+      "category": "phone",
+      "title": "moto razr X 今日开启预约：1 月 7 日上市，2027 年首款安卓阔折叠",
+      "title_en": "moto razr X reservations open: on sale 7 Jan, first 2027 Android wide foldable",
+      "lead": "12 月 24 日京东开启预约，2027 年 1 月 7 日正式上市，成为 2027 年首个明确发售日的安卓阔折叠。折叠后 110×76×12.6mm、约 219g，主打单手可握的短宽比例。",
+      "lead_en": "Reservations opened on JD.com on 24 Dec, with the phone going on sale 7 Jan 2027 — the first Android wide foldable with a firm 2027 date. Folded it measures 110×76×12.6 mm at about 219 g, built around a short, wide, one-hand-friendly shape.",
+      "points": [
+        "12 月 24 日开启预约、1 月 7 日上市；展开 110×149×5.8mm、折叠 110×76×12.6mm、约 219g",
+        "内屏 6.92 英寸 OLED（2364×1728、165Hz、杜比视界），外屏 4.97 英寸；支持铰链悬停，可任意角度立于平面",
+        "第五代骁龙 8 平台、5000mAh 电池、支持无线充电，后置 5000 万主摄 + 5000 万超广角；首发价尚未公布"
+      ],
+      "points_en": [
+        "Reservations opened 24 Dec, on sale 7 Jan; 110×149×5.8 mm unfolded, 110×76×12.6 mm folded, about 219 g",
+        "6.92-inch OLED inner panel (2364×1728, 165 Hz, Dolby Vision) with a 4.97-inch cover screen; hinge holds any angle for tabletop use",
+        "Snapdragon 8 Gen 5, 5000 mAh battery with wireless charging, 50 MP main + 50 MP ultrawide; launch price not announced"
+      ],
+      "source": "新浪财经 / 中关村在线",
+      "source_kind": "media",
+      "url": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkfezqr7696085.shtml",
+      "published_at": "2026-12-24T11:50+08:00",
+      "img": "phone-2"
     },
     {
       "id": "oppo-a7-ultra-launch",
@@ -150,30 +174,6 @@
       "url": "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2700/",
       "published_at": "2026-12-22T10:00+08:00",
       "img": "chip"
-    },
-    {
-      "id": "moto-razr-x-wide-fold",
-      "event_id": "moto-razr-x-ces-2027",
-      "category": "phone",
-      "title": "摩托罗拉首款“阔折叠”razr X：1 月 7 日开售",
-      "title_en": "Motorola’s first wide foldable, razr X, goes on sale 7 Jan",
-      "lead": "moto razr X 主打的不是更薄，而是“能一手把握的阔”：外屏与背板以微弧玻璃过渡，按键集中在机身右侧。",
-      "lead_en": "moto razr X sells ‘wide but still one-hand friendly’: curved glass flowing into the cover display, buttons clustered on the right edge.",
-      "points": [
-        "中国发布会 1 月 7 日，爆料称首发骁龙 8 Gen5 增强版",
-        "CES 2027 期间同步亮相（1 月 6 日）",
-        "阔折叠正在成为 2027 年的形态关键词，与三星/苹果的缩单形成对照"
-      ],
-      "points_en": [
-        "China launch 7 Jan; leaks point to a Snapdragon 8 Gen5 enhanced edition",
-        "Also shown at CES 2027 from 6 Jan",
-        "Wide foldables are shaping up as the 2027 form-factor story, against Samsung/Apple shipment cuts"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://m.ithome.com/html/1045454.htm",
-      "published_at": "2026-12-22T09:14+08:00",
-      "img": "phone-2"
     },
     {
       "id": "denza-z-launch-1229",
