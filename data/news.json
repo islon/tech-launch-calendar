@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:12",
+  "updated_at": "2026-12-24 17:40",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -35,24 +35,24 @@
       "id": "zeekr-001-batman-presale",
       "event_id": "zeekr-001-2027-presale",
       "category": "auto",
-      "title": "2027 款极氪 001 今日开启预售：2000 元抵 7000 元，全系 900V、最远 810km",
-      "title_en": "2027 Zeekr 001 presale opens: RMB 2,000 deposit offsets RMB 7,000, up to 810 km CLTC",
-      "lead": "12 月 24 日预售开启但售价仍未公布：2000 元意向金可抵 7000 元购车尾款，2027 年 1 月 8 日上市即交付。全系标配 95 度神盾金砖电池、CLTC 最远 760km，可选 103 度麒麟电池升至 810km。",
-      "lead_en": "Presale opened on 24 Dec with pricing still unpublished: a RMB 2,000 deposit offsets RMB 7,000 of the final price, with launch and deliveries on 8 Jan 2027. Every trim gets the 95 kWh Shenxing battery (up to 760 km CLTC); the optional 103 kWh Qilin pack raises range to 810 km.",
+      "title": "2027 款极氪 001 三版型开启预售：2000 元抵 7000 元，1 月 8 日上市即交付",
+      "title_en": "2027 Zeekr 001 opens presale in three trims: RMB 2,000 offsets RMB 7,000, launch 8 January",
+      "lead": "12 月 24 日预售开启但售价仍未公布：2000 元意向金抵 7000 元尾款，2027 年 1 月 8 日上市即交付，展车已到店；参考 2026 款指导价 26.98–32.98 万元。",
+      "lead_en": "Presale opened on 24 Dec with pricing still unpublished: a RMB 2,000 deposit offsets RMB 7,000, launch and deliveries on 8 Jan 2027 with demo cars already in stores; the 2026 model listed at RMB 269,800-329,800.",
       "points": [
-        "12 月 24 日开启预售，展车同步到店；官方仍未公布售价，2000 元意向金抵 7000 元尾款，2027 年 1 月 8 日上市即交付",
-        "全系标配 95 度神盾金砖电池，CLTC 最远 760km、12C 充电倍率，10%→80% 最快 5.5 分钟；可选 103 度宁德时代麒麟电池，续航 810km、6C 下 10 分钟补能",
-        "车身 4977/1999/1545mm、轴距 3005mm，9 种车色（新增哑光岩灰）、新增冰川灰内饰与副驾零重力座椅；蝙蝠侠限量套装含极夜黑车漆、黄色饰条、锻造碳纤维后视镜壳与 Brembo 四/六活塞卡钳"
+        "12 月 24 日开启预售，全国展车同步到店；2000 元意向金抵 7000 元尾款，2027 年 1 月 8 日上市即交付，参考 2026 款指导价 26.98–32.98 万元",
+        "三个常规版型：Max 单电机后驱 503 匹（370kW），CLTC 760/810km；Ultra、Ultra+ 双电机四驱 925 匹（680kW），CLTC 710/762km 与 690/730km，103kWh 版 Ultra 零百最快 2.83 秒",
+        "全系标配 900V 碳化硅电驱与 95 度神盾金砖电池（12C，10%→80% 最快 5.5 分钟），可选 103 度麒麟电池（6C、约 10 分钟）；预售期 Max/Ultra 赠 21 英寸轮毂 + Brembo 四活塞，Ultra+ 赠 22 英寸锻造轮毂 + 六活塞"
       ],
       "points_en": [
-        "Presale opened 24 Dec with demo cars in stores; pricing still unpublished — RMB 2,000 deposit offsets RMB 7,000, launch with immediate deliveries on 8 Jan 2027",
-        "95 kWh Shenxing battery standard: up to 760 km CLTC, 12C rate, 10–80% in as little as 5.5 min; optional 103 kWh CATL Qilin pack reaches 810 km and 10 min 10–80% at 6C",
-        "4977/1999/1545 mm, 3005 mm wheelbase; nine paints (new matte rock grey), new glacier grey cabin and zero-gravity passenger seat; Batman kit adds yellow accents, forged-carbon mirror shells and Brembo calipers"
+        "Presale opened 24 Dec with demo cars in stores nationwide; RMB 2,000 deposit offsets RMB 7,000, launch with immediate deliveries 8 Jan 2027; 2026 model listed at RMB 269,800-329,800",
+        "Three regular trims: Max rear-drive single motor, 503 hp (370 kW), 760/810 km CLTC; Ultra and Ultra+ dual-motor, 925 hp (680 kW), 710/762 km and 690/730 km, with the 103 kWh Ultra hitting 100 km/h in 2.83 s",
+        "900V silicon-carbide drive and 95 kWh Shenxing battery standard (12C, 10-80% in as little as 5.5 min), optional 103 kWh Qilin pack (6C, about 10 min); presale buyers of Max/Ultra get 21-inch wheels with four-piston Brembo, Ultra+ gets 22-inch forged wheels with six-piston"
       ],
-      "source": "快科技",
+      "source": "网上车市",
       "source_kind": "media",
-      "url": "https://news.mydrivers.com/1/1175/1175730.htm",
-      "published_at": "2026-12-24T12:02+08:00",
+      "url": "https://a.cheshi.com/news/3426541.html",
+      "published_at": "2026-12-24T14:45+08:00",
       "img": "auto"
     },
     {
@@ -102,6 +102,30 @@
       "url": "http://www3.xinhuanet.com/20261223/3da00c0e54bc44e3af187c16d5c5fc63/c.html",
       "published_at": "2026-12-23T11:36+08:00",
       "img": "event-4"
+    },
+    {
+      "id": "samsung-first-look-ces27",
+      "event_id": "samsung-first-look-2027",
+      "category": "event",
+      "title": "三星 The First Look 定在 1 月 4 日永利酒店：主题「电视新纪元」，新 AI 电视与新「AI 伙伴」待揭",
+      "title_en": "Samsung The First Look set for 4 Jan at Wynn: 'The Next Era of TV Begins', with a new AI TV and a 'new companion'",
+      "lead": "三星官方页面确认 The First Look 2027 于拉斯维加斯时间 1 月 4 日 19:00 在永利酒店举行，主题为「The Next Era of TV Begins」，将公布 Device eXperience 部门新愿景与多款新品。",
+      "lead_en": "Samsung's official page confirms The First Look 2027 for 19:00 Las Vegas time on 4 January at the Wynn, under the theme 'The Next Era of TV Begins', presenting the Device eXperience division's new vision and a wide range of new products.",
+      "points": [
+        "三星官方页面（2026-12-23 更新）：发布会为拉斯维加斯时间 1 月 4 日 19:00（北京时间 1 月 5 日 11:00），地点永利拉斯维加斯，早于 CES 2027 开幕",
+        "官方新闻稿（12-22）：2027 款条形音响旗舰 HW-Q1000J 将在会上首秀，同族 HW-S800J、HW-S60J 年内上市；12-23 官方再发「从智能电视到 AI 屏幕」图解与 Bespoke AI 家电预告",
+        "三星 DX 部门负责人 TM Roh 12-21 署名文章《Trust: The Foundation of a True AI Companion》称会上将公布「一款全新的伙伴」，未给名称、形态与价格；CES 主办方 CTA 称三星将展示全新 AI 电视"
+      ],
+      "points_en": [
+        "Official page (updated 23 Dec 2026): press conference on 4 January at 19:00 Las Vegas time (11:00 Beijing, 5 Jan) at Wynn Las Vegas, ahead of CES 2027 opening",
+        "Official release (22 Dec): the 2027 flagship soundbar HW-Q1000J debuts at the event, with HW-S800J and HW-S60J following this year; on 23 Dec Samsung added a 'From Smart TV to AI Screens' infographic and Bespoke AI appliance teasers",
+        "TM Roh, head of Samsung's DX division, wrote on 21 Dec that the event will unveil 'a new companion', without a name, form factor or price; CES organiser CTA says Samsung will show an all-new AI TV"
+      ],
+      "source": "三星电子官方新闻室（Samsung Newsroom）",
+      "source_kind": "official",
+      "url": "https://news.samsung.com/uk/the-first-look-2027",
+      "published_at": "2026-12-23T00:00+08:00",
+      "img": "event"
     },
     {
       "id": "jd-dreame-capital",
@@ -342,30 +366,6 @@
       "url": "https://auto.zol.com.cn/1284/12845400.html",
       "published_at": "2026-12-15T17:25+08:00",
       "img": "auto-3"
-    },
-    {
-      "id": "samsung-first-look-ces27",
-      "event_id": "samsung-first-look-2027",
-      "category": "event",
-      "title": "三星 The First Look 提前一天开场：1 月 4 日晚，CES 前的第一枪",
-      "title_en": "Samsung The First Look opens a day early: 4 Jan, 7 pm Las Vegas",
-      "lead": "三星确认在 CES 2027 正式开幕前举行 The First Look，发布 Device eXperience 部门的新愿景与新硬件。",
-      "lead_en": "Samsung confirmed its pre-CES The First Look event to present the Device eXperience division’s new vision and products.",
-      "points": [
-        "拉斯维加斯时间 1 月 4 日 19:00（北京时间 1 月 5 日 11:00）",
-        "看点集中在显示技术、智能家居与 AI 生态整合",
-        "韩媒称三星可能展示面向工业场景的人形机器人"
-      ],
-      "points_en": [
-        "4 Jan, 19:00 Las Vegas time (= 11:00 Beijing, 5 Jan)",
-        "Focus expected on displays, connected appliances and AI ecosystem",
-        "Korean media suggest an industrial humanoid robot may appear"
-      ],
-      "source": "Roastbrief（引三星确认）",
-      "source_kind": "media",
-      "url": "https://roastbrief.us/ces-las-vegas-2027-artificial-intelligence-the-future-of-brands-and-the-technology-that-will-redefine-the-years-ahead/",
-      "published_at": "2026-12-10T00:00+08:00",
-      "img": "event"
     },
     {
       "id": "xiaomi-ultra-night-1226",
