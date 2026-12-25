@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:28",
+  "updated_at": "2026-12-25 13:06",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "baic-xingtan-5x-ice-1225",
+      "event_id": "baic-xingtan-5x-ice-2026",
+      "category": "auto",
+      "title": "北汽星钽 5X 燃油版上市：指导价 10.99 万元起，限时焕新价 10.69 万元起",
+      "title_en": "BAIC Xintan 5X petrol launched: from 109,900 yuan, promo price 106,900 yuan",
+      "lead": "12 月 25 日正式上市，推出 2.0T 标准版与 2.0T 四驱版，指导价 10.99 万 / 12.49 万元，叠加 3000 元置换补贴后限时焕新价 10.69 万元起，是星钽 5X 继纯电、插混之后的第三套动力。",
+      "lead_en": "Launched on 25 December in 2.0T standard and 2.0T AWD trims at 109,900 and 124,900 yuan, or from 106,900 yuan after a 3,000 yuan trade-in subsidy — the third powertrain for the Xintan 5X after BEV and PHEV.",
+      "points": [
+        "价格：2.0T 标准版指导价 10.99 万元、2.0T 四驱版 12.49 万元，叠加 3000 元置换补贴后限时焕新价 10.69 万元起（12-25 12:16 官微公布，权益截至 2027-01-31）",
+        "五重上市礼遇：免费升级价值 5000 元镜湖银车漆、0 首付 5 年超长贷、整车 5 年/15 万公里质保 + 终身免费 OTA、基础流量终身免费 + 3 年不限量娱乐流量、600 元交车礼盒",
+        "动力与空间：2.0T + 8AT，最大功率 187kW、峰值扭矩 390N·m、加 92 号汽油，博格华纳智能四驱；车长超 5 米、舱内有效长度 2193mm、二排腿部空间超 70cm、得房率 88.6%，后备厢可放 4 个 24 英寸行李箱"
+      ],
+      "points_en": [
+        "Pricing: 2.0T standard 109,900 yuan, 2.0T AWD 124,900 yuan, or from 106,900 yuan with a 3,000 yuan trade-in subsidy (announced 25 December 12:16 CST; perks valid until 31 January 2027)",
+        "Five launch perks: free 5,000-yuan Silver Lake paint, zero-down five-year loan, 5-year/150,000 km warranty with lifetime free OTA, lifetime free basic data plus three years unlimited entertainment data, and a 600-yuan delivery gift box",
+        "Powertrain and space: 2.0T with 8AT, 187 kW / 390 Nm, 92-octane fuel, BorgWarner intelligent AWD; over 5 m long, 2,193 mm cabin length, second-row legroom over 70 cm, 88.6% cabin-utilisation rate, boot fits four 24-inch suitcases"
+      ],
+      "source": "新浪汽车",
+      "source_kind": "media",
+      "url": "http://auto.sina.com.cn/newcar/2026-12-25/detail-inkfikvm6602518.shtml",
+      "published_at": "2026-12-25T13:01+08:00",
+      "img": "auto-5"
+    },
     {
       "id": "aion-n60-510-pro-listing",
       "event_id": "aion-n60-510-pro-2026",
@@ -30,6 +54,30 @@
       "url": "https://www.autohome.com.cn/news/202612/1319195.html",
       "published_at": "2026-12-25T10:20+08:00",
       "img": "auto-4"
+    },
+    {
+      "id": "exynos-2700-official",
+      "event_id": "galaxy-unpacked-s27-2027",
+      "category": "chip",
+      "title": "三星 Exynos 2700 进入量产：第二代 2nm GAA、双 4.24GHz 核心，NPU 能效提升 50%",
+      "title_en": "Samsung Exynos 2700 enters mass production: 2nm GAA, dual 4.24 GHz cores, 50% better NPU efficiency",
+      "lead": "三星官网 12 月 25 日披露 Exynos 2700 详细规格并确认已进入量产：第二代 2nm GAA 工艺，改用 AP 与 DRAM 并排封装（SbS）改善散热，双 C2-Ultra 核心最高 4.24GHz，NPU 支持智能体 AI，预计搭载 2027 年初的 Galaxy S27 系列。",
+      "lead_en": "Samsung detailed the Exynos 2700 on 25 December and confirmed mass production: second-generation 2nm GAA, side-by-side AP/DRAM packaging for better cooling, two C2-Ultra cores at up to 4.24 GHz, an NPU that supports agentic AI, expected in the Galaxy S27 series in early 2027.",
+      "points": [
+        "工艺与封装：第二代 2nm GAA 制程，AP 与 DRAM 由垂直堆叠改为并排封装（SbS），三星内部测试热阻最高降低 20%（2026-12-25 披露，已量产）",
+        "CPU 与 NPU：两颗 C2-Ultra 核心，主频由前代 3.8GHz 升至 4.24GHz，CPU 性能最高 +19%、能效 +38%；NPU 计算性能 +33%、能效 +50%，并支持智能体 AI 控制多应用",
+        "GPU 与影像：Xclipse 970 图形性能 +33%、能效 +40%，矩阵计算吞吐为前代 4 倍；APV 编解码由 4K 60fps 升至 8K 30fps，AI 视频合成功耗最高降低 80%"
+      ],
+      "points_en": [
+        "Process and packaging: second-generation 2nm GAA; AP and DRAM move from vertical stacking to side-by-side packaging, cutting thermal resistance by up to 20% in Samsung internal tests (disclosed 25 December 2026, mass production confirmed)",
+        "CPU and NPU: two C2-Ultra cores clocked up to 4.24 GHz versus 3.8 GHz previously; CPU up to 19% faster and 38% more efficient, NPU up to 33% faster and 50% more efficient, with agentic AI able to drive multiple apps",
+        "GPU and video: Xclipse 970 is up to 33% faster and 40% more efficient with 4x matrix throughput; APV encode/decode rises from 4K 60fps to 8K 30fps, and AI video compositing power drops by up to 80%"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://m.ithome.com/html/1047304.htm",
+      "published_at": "2026-12-25T10:12+08:00",
+      "img": "chip"
     },
     {
       "id": "dreame-ces27-return",
@@ -176,30 +224,6 @@
       "img": "event"
     },
     {
-      "id": "exynos-2700-official",
-      "event_id": "galaxy-unpacked-s27-2027",
-      "category": "chip",
-      "title": "三星 Exynos 2700 官宣量产：二代 2nm、10 核、GPU +33%",
-      "title_en": "Samsung Exynos 2700 goes official: 2nd-gen 2nm, 10 cores",
-      "lead": "三星半导体官网 12 月 22 日上线规格页并标注量产，预计随 2027 年初的 Galaxy S27 系列首发（中国与北美除外）。",
-      "lead_en": "Samsung’s semiconductor site listed the chip as in mass production on 22 Dec; it is expected to debut with Galaxy S27 in early 2027, outside China and North America.",
-      "points": [
-        "CPU 性能 +19%、能效 +38%；GPU（Xclipse 970）+33%、能效 +40%",
-        "仅支持 LPDDR5X 与 UFS 5.0，NPU 提升至 40K MAC，8K30 编码",
-        "对国产旗舰的意义：2nm 阵营再添一家，2027 年的制程竞争提前开打"
-      ],
-      "points_en": [
-        "CPU +19% performance, +38% efficiency; Xclipse 970 GPU +33% / +40% efficiency",
-        "LPDDR5X and UFS 5.0 only; NPU raised to 40K MAC; 8K30 encoding",
-        "Why it matters: another 2nm player, with 2027’s process race starting early"
-      ],
-      "source": "三星半导体官网",
-      "source_kind": "official",
-      "url": "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2700/",
-      "published_at": "2026-12-22T10:00+08:00",
-      "img": "chip"
-    },
-    {
       "id": "denza-z-launch-1229",
       "event_id": "denza-z-2026",
       "category": "auto",
@@ -222,30 +246,6 @@
       "url": "https://m.ithome.com/html/1045202.htm",
       "published_at": "2026-12-21T17:33+08:00",
       "img": "auto-3"
-    },
-    {
-      "id": "baic-xingtan-5x-ice-1225",
-      "event_id": "baic-xingtan-5x-ice-2026",
-      "category": "auto",
-      "title": "北京越野星钽 5X 燃油版 12 月 25 日上市：2.0T 187kW，方盒子补上燃油版",
-      "title_en": "Beijing Off-Road Xingtan 5X petrol debuts 25 December: 2.0T, 187 kW",
-      "lead": "北京越野宣布星钽 5X 燃油版 12 月 25 日上市，搭载 2.0T 发动机、最大功率 187kW，燃油/插混/纯电三条动力路线就此集齐。",
-      "lead_en": "Beijing Off-Road has confirmed the Xingtan 5X petrol version for 25 December, powered by a 2.0T engine making 187 kW, completing petrol, PHEV and EV line-ups.",
-      "points": [
-        "官方口径 12 月 25 日上市，2.0T 最大功率 187kW；燃油版换装直瀑式格栅与纯电/插混版区分（2026-12-19 汽车之家、12-20 易车报道，均称来自北京越野官方）",
-        "参考 11 月 12 日已上市的纯电/插混版 7 款车型，指导价 12.99–17.49 万元、限时焕新价 12.69–17.19 万元，燃油版价格尚未公布",
-        "车身 4865/2000/1910mm、轴距 2875mm，离地间隙 228mm、涉水 600mm、可选 1.6 吨拖挂，四驱版带能量中锁与后桥差速锁"
-      ],
-      "points_en": [
-        "Official date 25 December, 2.0T engine rated 187 kW; the petrol car swaps in a vertical-slat grille to differentiate it from the EV and PHEV (Auto Home 19 Dec, Yiche 20 Dec, both citing Beijing Off-Road)",
-        "Reference: the EV and PHEV versions launched 12 November with seven trims at 129,900–174,900 yuan (limited-time 126,900–171,900); petrol pricing is still unannounced",
-        "Body 4,865/2,000/1,910 mm, wheelbase 2,875 mm, 228 mm ground clearance, 600 mm wading depth, optional 1.6 t towing, locking rear diff on 4WD"
-      ],
-      "source": "凤凰网科技（IT之家）",
-      "source_kind": "media",
-      "url": "https://tech.ifeng.com/c/8yz3yep3JH7",
-      "published_at": "2026-12-19T15:30+08:00",
-      "img": "auto-5"
     },
     {
       "id": "ces-2027-60th",
