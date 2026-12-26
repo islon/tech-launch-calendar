@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:06",
+  "updated_at": "2026-12-26 09:13",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "xiaomi-ultra-night-1226",
+      "event_id": "xiaomi-ultra-night-2026",
+      "category": "auto",
+      "title": "小米「Ultra 年度之夜」今晚在上赛举行：雷军称新一代 SU7 拿下 20 万元以上轿车销量第一，新车仍无官方确认",
+      "title_en": "Xiaomi Ultra Night runs tonight at Shanghai circuit: Lei Jun says the new SU7 tops the 200k-plus sedan chart, new car still unconfirmed",
+      "lead": "活动 12 月 26 日在上海国际赛车场举行，面向 100 名 SU7 Ultra 车主，含赛道体验、落日巡游与车聚；雷军 12 月 25 日长微博回顾 2026 年小米汽车，但官方仍未确认新款 SU7 Ultra 会在今晚登场。",
+      "lead_en": "The event takes place on 26 December at the Shanghai International Circuit for 100 SU7 Ultra owners, with track driving, a sunset parade and a meet-up. Lei Jun reviewed Xiaomi Auto’s 2026 in a long Weibo post on 25 December, but a debut of the new SU7 Ultra tonight remains unconfirmed.",
+      "points": [
+        "雷军 12-25 长微博回顾 2026 年小米汽车：新一代 SU7 拿下今年 20 万元以上轿车销量第一，YU7 GT 成为纽北最速 SUV，N90 在大型 SUV、N70 系列在中大型增程 SUV 中销量第一（IT之家 12-26 08:51）",
+        "交付与测试：过去两个月小米汽车单月交付量连续超过 5 万辆；累计投入 2940 辆测试车、路测里程超 4200 万公里，黑河冬测基地测试车超 200 辆、工程师超 300 人、每年冬测持续 5 个月（2022 年首次仅 24 辆）",
+        "新一代 SU7 Ultra 已于 11 月 25 日工信部第 414 批申报：三电机 288+425+425kW、综合 1138kW、极速 318km/h，配前 295 / 后 325 宽胎与更激进空力套件；现款纽北成绩 7 分 04 秒 957，今晚是否发布官方仍未表态"
+      ],
+      "points_en": [
+        "Lei Jun’s 25 Dec Weibo review: the new SU7 is the year’s best-selling sedan above RMB 200,000, the YU7 GT is the fastest SUV at the Nürburgring, and the N90 leads large SUVs while the N70 line leads mid-large extended-range SUVs (IT Home, 26 Dec 08:51)",
+        "Deliveries and testing: monthly deliveries have topped 50,000 for two consecutive months; 2,940 test cars and over 42 million km of road testing, with more than 200 test cars and 300+ engineers at the Heihe winter base for five months a year (24 cars on the first visit in 2022)",
+        "The facelifted SU7 Ultra was filed with MIIT on 25 Nov: three motors (288+425+425 kW), 1,138 kW total, 318 km/h, 295 front / 325 rear tyres and a more aggressive aero package; the current car lapped the Nürburgring in 7:04.957 and a debut tonight is still unconfirmed"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/047/787.htm",
+      "published_at": "2026-12-26T08:51+08:00",
+      "img": "auto-2"
+    },
     {
       "id": "baic-xingtan-5x-ice-1225",
       "event_id": "baic-xingtan-5x-ice-2026",
@@ -210,12 +234,14 @@
       "points": [
         "三星官方页面（2026-12-23 更新）：发布会为拉斯维加斯时间 1 月 4 日 19:00（北京时间 1 月 5 日 11:00），地点永利拉斯维加斯，早于 CES 2027 开幕",
         "官方新闻稿（12-22）：2027 款条形音响旗舰 HW-Q1000J 将在会上首秀；12-23 官方再确认 The First Look 展区（1 月 5—7 日，永利拉斯维加斯）：SpaceMax 冰箱容量由 640L 提升至 702L 并新增可拆可调 FlexMove 层架，2027 款洗烘一体机新增羊毛/亚麻 Home Wet Cleaning 与户外防水护理程序，新嵌入式烤箱用摄像头识别食材并推荐菜谱、Air Fry Max 使炸物时间缩短 20%（30→24 分钟）、屏幕由 4.3 英寸升至 6.8 英寸",
-        "三星 DX 部门负责人 TM Roh 12-21 署名文章《Trust: The Foundation of a True AI Companion》称会上将公布「一款全新的伙伴」，未给名称、形态与价格；CES 主办方 CTA 称三星将展示全新 AI 电视"
+        "三星 DX 部门负责人 TM Roh 12-21 署名文章《Trust: The Foundation of a True AI Companion》称会上将公布「一款全新的伙伴」，未给名称、形态与价格；CES 主办方 CTA 称三星将展示全新 AI 电视",
+        "三星美国新闻室 12-23 稿补充北美厨房线：三门法式冰箱用 AI Vision 云端识别食材并自动更新清单、新增 6.8 英寸 LCD 与 Food Showcase Door；新款嵌入式电磁炉内置 Boil Sensor，靠振动变化判断水将沸腾并自动降火力防溢锅，另配 Sync Burner 双区联动与防刮玻璃面板"
       ],
       "points_en": [
         "Official page (updated 23 Dec 2026): press conference on 4 January at 19:00 Las Vegas time (11:00 Beijing, 5 Jan) at Wynn Las Vegas, ahead of CES 2027 opening",
         "Official release (22 Dec): the 2027 flagship soundbar HW-Q1000J debuts at the event; on 23 Dec Samsung confirmed The First Look exhibition zone (5-7 January at Wynn Las Vegas): the SpaceMax refrigerator grows from 640 L to 702 L with removable, height-adjustable FlexMove shelving, the 2027 Laundry Combo adds Home Wet Cleaning and Outdoor Water-Repellent Care cycles, and the new built-in oven recognises ingredients by camera, recommends recipes, cuts air-fry time by 20% (30 to 24 minutes) and moves from a 4.3-inch to a 6.8-inch screen",
-        "TM Roh, head of Samsung's DX division, wrote on 21 Dec that the event will unveil 'a new companion', without a name, form factor or price; CES organiser CTA says Samsung will show an all-new AI TV"
+        "TM Roh, head of Samsung's DX division, wrote on 21 Dec that the event will unveil 'a new companion', without a name, form factor or price; CES organiser CTA says Samsung will show an all-new AI TV",
+        "Samsung U.S. newsroom (23 Dec) added the North American kitchen line: a 3-door French Door refrigerator that uses cloud-based AI Vision to recognise food and update the list automatically, a new 6.8-inch LCD and a Food Showcase Door; a new built-in induction cooktop with a Boil Sensor that detects vibration changes as water nears boiling and lowers the heat to prevent boil-overs, plus a Sync Burner that pairs two zones and anti-scratch glass"
       ],
       "source": "三星电子官方新闻室（Samsung Newsroom）",
       "source_kind": "official",
@@ -366,30 +392,6 @@
       "url": "https://auto.zol.com.cn/1284/12845400.html",
       "published_at": "2026-12-15T17:25+08:00",
       "img": "auto-3"
-    },
-    {
-      "id": "xiaomi-ultra-night-1226",
-      "event_id": "xiaomi-ultra-night-2026",
-      "category": "auto",
-      "title": "小米“Ultra 年度之夜”12 月 26 日上赛见，新车是否登场官方没说",
-      "title_en": "Xiaomi ‘Ultra Night’ hits Shanghai circuit on 26 Dec — no new-car promise",
-      "lead": "活动面向车主定向招募 100 名 SU7 Ultra 车主，含赛道体验、落日巡游与车聚；官方未确认新款 SU7 Ultra 会在此发布。",
-      "lead_en": "Xiaomi invites 100 SU7 Ultra owners for track driving, a sunset parade and a meet-up. It has not confirmed a new SU7 Ultra debut.",
-      "points": [
-        "新一代 SU7 Ultra 已于 11 月 25 日工信部第 414 批申报：三电机 288+425+425kW，综合 1138kW，极速 318km/h",
-        "申报信息显示更宽的轮胎（前 295 / 后 325）与更激进的空力套件",
-        "现款 SU7 Ultra 纽北成绩 7 分 04 秒 957，新款是否再战纽北未知"
-      ],
-      "points_en": [
-        "The facelifted SU7 Ultra was filed with MIIT on 25 Nov: three motors (288+425+425 kW), 1,138 kW total, 318 km/h",
-        "Filings show wider tyres (295 front / 325 rear) and a more aggressive aero package",
-        "The current car lapped the Nürburgring in 7:04.957; a new attempt is unconfirmed"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://view.inews.qq.com/k/20261208A06YEO00?no-redirect=1",
-      "published_at": "2026-12-08T10:45+08:00",
-      "img": "auto-2"
     }
   ]
 }
