@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 13:08",
+  "updated_at": "2026-12-26 19:15",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "xiaomi-ultra-night-1226",
+      "event_id": "xiaomi-ultra-night-2026",
+      "category": "auto",
+      "title": "小米 Ultra 年度之夜今晚启幕：百辆 SU7 Ultra 完成上赛落日巡游，官方仍未公布新一代定价",
+      "title_en": "Xiaomi Ultra Night opens at Shanghai circuit: 100 SU7 Ultras complete sunset parade, new-car pricing still unpublished",
+      "lead": "小米汽车官方 12 月 26 日 18:53 发布：Ultra Club 年度之夜在上海国际赛车场正式开启，落日时分百辆小米 SU7 Ultra 集结出发完成赛道巡游。活动面向 100 名 SU7 Ultra 车主，含赛道体验、落日巡游与车聚，截至今晚官方仍未公布新一代 SU7 Ultra 的价格与上市时间。",
+      "lead_en": "Xiaomi Auto said at 18:53 on 26 December that the Ultra Club annual night had opened at the Shanghai International Circuit, with about 100 SU7 Ultras setting off at sunset for a track parade. The event is open to 100 SU7 Ultra owners with track driving, a sunset parade and a meet-up, and as of tonight Xiaomi has still not published pricing or a launch date for the new SU7 Ultra.",
+      "points": [
+        "官方 12-26 18:53：Ultra Club 年度之夜在上赛正式开启，落日时分百辆小米 SU7 Ultra 集结出发完成赛道巡游；活动 12-08 官宣，仅邀 100 名 SU7 Ultra 车主，含赛道体验、落日巡游、车聚",
+        "雷军 12-25 年度回顾：新一代 SU7 拿下今年 20 万元以上轿车销量第一，YU7 GT 为纽北最速 SUV，N90 在大型 SUV、N70 在中大型增程 SUV 中销量第一；近两个月单月交付连续超 5 万辆，累计 2940 辆测试车、路测超 4200 万公里",
+        "新一代 SU7 Ultra 已进工信部第 414 批：三电机 288+425+425kW、综合 1138kW、极速 318km/h、前 295 / 后 325 宽胎；现款纽北 7 分 04 秒 957，活动当晚官方仍未公布价格或上市时间"
+      ],
+      "points_en": [
+        "Official post at 18:53 on 26 Dec: the Ultra Club annual night opened at the Shanghai circuit, with about 100 SU7 Ultras setting off at sunset for a track parade; announced on 8 Dec for 100 SU7 Ultra owners, with track driving, sunset parade and a meet-up",
+        "Lei Jun’s 25 Dec review: the new SU7 is the year’s best-selling sedan above RMB 200,000, the YU7 GT is the fastest SUV at the Nürburgring, the N90 leads large SUVs and the N70 line leads mid-large extended-range SUVs; monthly deliveries topped 50,000 for two straight months, with 2,940 test cars and over 42 million km of testing",
+        "The facelifted SU7 Ultra is in MIIT batch 414: three motors (288+425+425 kW), 1,138 kW total, 318 km/h, 295 front / 325 rear tyres; the current car lapped the Nürburgring in 7:04.957, and no price or launch date was published during the event"
+      ],
+      "source": "小米汽车官方微博（新浪新闻同步页）",
+      "source_kind": "official",
+      "url": "https://www.sina.cn/media/7871239944",
+      "published_at": "2026-12-26T18:53+08:00",
+      "img": "auto-2"
+    },
+    {
+      "id": "denza-z-launch-1229",
+      "event_id": "denza-z-2026",
+      "category": "auto",
+      "title": "腾势 Z 展车已抵 26 城 36 家门店：12 月 27 日七大媒体直播，12 月 29 日 19:30 上市",
+      "title_en": "Denza Z show cars reach 36 stores across 26 cities; seven-outlet livestream on 27 Dec ahead of 29 Dec 19:30 launch",
+      "lead": "腾势官方 12 月 26 日 16:00 宣布腾势 Z 首批展车已抵达全国 26 城 36 家门店，18:00 预告 12 月 27 日七大媒体多平台直播继续解锁三大版本；12 月 29 日 19:30 上市发布会，品牌全球代言人王力宏到场，三版本预售 68/78/118 万元。",
+      "lead_en": "Denza said at 16:00 on 26 December that the first Z show cars have reached 36 stores in 26 cities, and at 18:00 teased a seven-outlet livestream on 27 December that will keep revealing the three variants. The launch is on 29 December at 19:30 with global ambassador Leehom Wang; presale is RMB 680k / 780k / 1.18m.",
+      "points": [
+        "官方 12-26 16:00：腾势 Z 首批展车已抵达全国 26 城 36 家门店；18:00 预告 12-27 七大媒体多平台直播「继续解锁三大版本」，12-29 19:30 上市",
+        "官方 12-26 14:00：RACING 赛道版挑战厦门国际赛车场圈速，「12 月 29 日榜上见」；12-25 14:00 确认王力宏出席、主题「不破不立｜不凡Z作」，12-26 09:00 另公布同日 N8 / Z9S 王力宏交付盛典",
+        "预售 68/78/118 万元（Coupe / Spider / Racing）；三电机 1180kW，Racing 零百 1.96 秒、极速 350km/h，纽北 6:50.964"
+      ],
+      "points_en": [
+        "Official post at 16:00 on 26 Dec: first Z show cars have arrived at 36 stores in 26 cities; at 18:00 a seven-outlet livestream on 27 Dec was teased to keep revealing the three variants, with the launch on 29 Dec at 19:30",
+        "At 14:00 on 26 Dec the Racing version was shown attacking a lap time at the Xiamen circuit for a 29 Dec reveal; on 25 Dec Denza confirmed Leehom Wang for the launch under the theme “Break to Build”, and on 26 Dec at 09:00 announced a same-day N8 / Z9S Wang delivery ceremony",
+        "Presale RMB 680k / 780k / 1.18m (Coupé / Spider / Racing); three motors, 1,180 kW, Racing 0-100 km/h in 1.96 s, 350 km/h, Nürburgring 6:50.964"
+      ],
+      "source": "腾势汽车官方微博（新浪新闻同步页）",
+      "source_kind": "official",
+      "url": "https://www.sina.cn/media/2664689831",
+      "published_at": "2026-12-26T18:00+08:00",
+      "img": "auto-3"
+    },
     {
       "id": "oppo-a7-ultra-launch",
       "event_id": "oppo-a7-ultra-2026",
@@ -30,54 +78,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/047/807.htm",
       "published_at": "2026-12-26T10:19+08:00"
-    },
-    {
-      "id": "denza-z-launch-1229",
-      "event_id": "denza-z-2026",
-      "category": "auto",
-      "title": "腾势 Z 今日九大媒体抢先品鉴：12 月 29 日 19:30 上市，王力宏到场",
-      "title_en": "Denza Z gets a 26 Dec media first-look; 29 Dec 19:30 launch with Leehom Wang",
-      "lead": "腾势官方 12 月 25 日宣布，12 月 26 日九大媒体多平台同步直播「腾势 Z 三大版本抢先品鉴」；12 月 29 日 19:30 上市发布会，品牌全球代言人王力宏将到场。三版本预售 68/78/118 万元。",
-      "lead_en": "Denza said on 25 Dec that nine outlets will livestream a first look at all three Z variants on 26 Dec, ahead of the 29 Dec 19:30 launch where global ambassador Leehom Wang will appear. Presale is RMB 680k / 780k / 1.18m.",
-      "points": [
-        "官方 12-25 17:55 预告：12-26 九大媒体多平台同步直播「三大版本抢先品鉴」，12-29 上市；12-26 10:00 再发 12-29 19:30 发布会直播预告",
-        "官方 12-25 14:00 确认品牌全球代言人王力宏出席 12-29 发布会，主题「不破不立｜不凡Z作」；12-26 09:00 另公布同日的腾势 N8、Z9S 王力宏交付盛典",
-        "预售 68/78/118 万元（Coupe / Spider / Racing）；三电机 1180kW，Racing 零百 1.96 秒、极速 350km/h，纽北 6:50.964"
-      ],
-      "points_en": [
-        "Official teaser at 17:55 on 25 Dec: nine outlets livestream a first look at all three variants on 26 Dec, launch on 29 Dec; a 19:30 launch livestream teaser followed at 10:00 on 26 Dec",
-        "At 14:00 on 25 Dec Denza confirmed ambassador Leehom Wang for the 29 Dec launch under the theme “Break to Build”; a same-day N8 / Z9S Wang delivery ceremony was announced at 09:00 on 26 Dec",
-        "Presale RMB 680k / 780k / 1.18m (Coupé / Spider / Racing); three motors, 1,180 kW, Racing 0-100 km/h in 1.96 s, 350 km/h, Nürburgring 6:50.964"
-      ],
-      "source": "腾势汽车官方微博（新浪新闻同步页）",
-      "source_kind": "official",
-      "url": "https://www.sina.cn/media/2664689831",
-      "published_at": "2026-12-26T10:00+08:00",
-      "img": "auto-3"
-    },
-    {
-      "id": "xiaomi-ultra-night-1226",
-      "event_id": "xiaomi-ultra-night-2026",
-      "category": "auto",
-      "title": "小米「Ultra 年度之夜」今晚在上赛举行：雷军称新一代 SU7 拿下 20 万元以上轿车销量第一，新车仍无官方确认",
-      "title_en": "Xiaomi Ultra Night runs tonight at Shanghai circuit: Lei Jun says the new SU7 tops the 200k-plus sedan chart, new car still unconfirmed",
-      "lead": "活动 12 月 26 日在上海国际赛车场举行，面向 100 名 SU7 Ultra 车主，含赛道体验、落日巡游与车聚；雷军 12 月 25 日长微博回顾 2026 年小米汽车，但官方仍未确认新款 SU7 Ultra 会在今晚登场。",
-      "lead_en": "The event takes place on 26 December at the Shanghai International Circuit for 100 SU7 Ultra owners, with track driving, a sunset parade and a meet-up. Lei Jun reviewed Xiaomi Auto’s 2026 in a long Weibo post on 25 December, but a debut of the new SU7 Ultra tonight remains unconfirmed.",
-      "points": [
-        "雷军 12-25 长微博回顾 2026 年小米汽车：新一代 SU7 拿下今年 20 万元以上轿车销量第一，YU7 GT 成为纽北最速 SUV，N90 在大型 SUV、N70 系列在中大型增程 SUV 中销量第一（IT之家 12-26 08:51）",
-        "交付与测试：过去两个月小米汽车单月交付量连续超过 5 万辆；累计投入 2940 辆测试车、路测里程超 4200 万公里，黑河冬测基地测试车超 200 辆、工程师超 300 人、每年冬测持续 5 个月（2022 年首次仅 24 辆）",
-        "新一代 SU7 Ultra 已于 11 月 25 日工信部第 414 批申报：三电机 288+425+425kW、综合 1138kW、极速 318km/h，配前 295 / 后 325 宽胎与更激进空力套件；现款纽北成绩 7 分 04 秒 957，今晚是否发布官方仍未表态"
-      ],
-      "points_en": [
-        "Lei Jun’s 25 Dec Weibo review: the new SU7 is the year’s best-selling sedan above RMB 200,000, the YU7 GT is the fastest SUV at the Nürburgring, and the N90 leads large SUVs while the N70 line leads mid-large extended-range SUVs (IT Home, 26 Dec 08:51)",
-        "Deliveries and testing: monthly deliveries have topped 50,000 for two consecutive months; 2,940 test cars and over 42 million km of road testing, with more than 200 test cars and 300+ engineers at the Heihe winter base for five months a year (24 cars on the first visit in 2022)",
-        "The facelifted SU7 Ultra was filed with MIIT on 25 Nov: three motors (288+425+425 kW), 1,138 kW total, 318 km/h, 295 front / 325 rear tyres and a more aggressive aero package; the current car lapped the Nürburgring in 7:04.957 and a debut tonight is still unconfirmed"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/047/787.htm",
-      "published_at": "2026-12-26T08:51+08:00",
-      "img": "auto-2"
     },
     {
       "id": "baic-xingtan-5x-ice-1225",
