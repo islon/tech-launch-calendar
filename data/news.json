@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 11:06",
+  "updated_at": "2026-12-26 13:08",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -30,6 +30,30 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/047/807.htm",
       "published_at": "2026-12-26T10:19+08:00"
+    },
+    {
+      "id": "denza-z-launch-1229",
+      "event_id": "denza-z-2026",
+      "category": "auto",
+      "title": "腾势 Z 今日九大媒体抢先品鉴：12 月 29 日 19:30 上市，王力宏到场",
+      "title_en": "Denza Z gets a 26 Dec media first-look; 29 Dec 19:30 launch with Leehom Wang",
+      "lead": "腾势官方 12 月 25 日宣布，12 月 26 日九大媒体多平台同步直播「腾势 Z 三大版本抢先品鉴」；12 月 29 日 19:30 上市发布会，品牌全球代言人王力宏将到场。三版本预售 68/78/118 万元。",
+      "lead_en": "Denza said on 25 Dec that nine outlets will livestream a first look at all three Z variants on 26 Dec, ahead of the 29 Dec 19:30 launch where global ambassador Leehom Wang will appear. Presale is RMB 680k / 780k / 1.18m.",
+      "points": [
+        "官方 12-25 17:55 预告：12-26 九大媒体多平台同步直播「三大版本抢先品鉴」，12-29 上市；12-26 10:00 再发 12-29 19:30 发布会直播预告",
+        "官方 12-25 14:00 确认品牌全球代言人王力宏出席 12-29 发布会，主题「不破不立｜不凡Z作」；12-26 09:00 另公布同日的腾势 N8、Z9S 王力宏交付盛典",
+        "预售 68/78/118 万元（Coupe / Spider / Racing）；三电机 1180kW，Racing 零百 1.96 秒、极速 350km/h，纽北 6:50.964"
+      ],
+      "points_en": [
+        "Official teaser at 17:55 on 25 Dec: nine outlets livestream a first look at all three variants on 26 Dec, launch on 29 Dec; a 19:30 launch livestream teaser followed at 10:00 on 26 Dec",
+        "At 14:00 on 25 Dec Denza confirmed ambassador Leehom Wang for the 29 Dec launch under the theme “Break to Build”; a same-day N8 / Z9S Wang delivery ceremony was announced at 09:00 on 26 Dec",
+        "Presale RMB 680k / 780k / 1.18m (Coupé / Spider / Racing); three motors, 1,180 kW, Racing 0-100 km/h in 1.96 s, 350 km/h, Nürburgring 6:50.964"
+      ],
+      "source": "腾势汽车官方微博（新浪新闻同步页）",
+      "source_kind": "official",
+      "url": "https://www.sina.cn/media/2664689831",
+      "published_at": "2026-12-26T10:00+08:00",
+      "img": "auto-3"
     },
     {
       "id": "xiaomi-ultra-night-1226",
@@ -248,30 +272,6 @@
       "url": "https://news.samsung.com/uk/the-first-look-2027",
       "published_at": "2026-12-23T00:00+08:00",
       "img": "event"
-    },
-    {
-      "id": "denza-z-launch-1229",
-      "event_id": "denza-z-2026",
-      "category": "auto",
-      "title": "腾势 Z 定档 12 月 29 日：纽北 6:50.964，量产电车第一",
-      "title_en": "Denza Z launches 29 Dec after a 6:50.964 Nürburgring lap",
-      "lead": "比亚迪高端品牌腾势将在 12 月 29 日 19:30 发布 Z 电动超跑，预售 68 万元起；纽北成绩已于 12 月 17 日获官方确认。",
-      "lead_en": "BYD’s premium brand will launch the Z electric supercar on 29 Dec at 19:30, from RMB 680,000 presale. Its Nürburgring time was certified on 17 Dec.",
-      "points": [
-        "三电机四驱，综合 1180kW / 1605Ps；Racing 版零百 1.96 秒，极速 350km/h",
-        "预售：Coupe 68 万、Spider 78 万、Racing 118 万元",
-        "6:50.964 比保时捷 Taycan Turbo GT（带 Manthey 套件）快 4.569 秒"
-      ],
-      "points_en": [
-        "Three-motor AWD, 1,180 kW / 1,605 PS; Racing hits 100 km/h in 1.96 s, 350 km/h top speed",
-        "Presale: Coupé RMB 680k, Spider 780k, Racing 1.18m",
-        "6:50.964 is 4.569 s quicker than the Porsche Taycan Turbo GT with Manthey kit"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://m.ithome.com/html/1045202.htm",
-      "published_at": "2026-12-21T17:33+08:00",
-      "img": "auto-3"
     },
     {
       "id": "ces-2027-60th",
