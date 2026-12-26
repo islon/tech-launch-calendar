@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 21:14",
+  "updated_at": "2026-12-27 03:04",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "chery-arrizo7-launch-1228",
+      "event_id": "chery-arrizo7-2026",
+      "category": "auto",
+      "title": "奇瑞艾瑞泽 7 明日重庆上市：官方公布 80% 高强度钢、全系 6 气囊与 5.33L 实测油耗",
+      "title_en": "Chery Arrizo 7 launches in Chongqing on 28 December with 80% high-strength steel, six airbags and 5.33 L/100 km measured economy",
+      "lead": "奇瑞官方 12 月 26 日晚公布全新艾瑞泽 7 部分规格，新车将于 12 月 28 日在重庆上市；广州车展预售的尊贵型、旗舰型分别为 8.39 万与 9.29 万元。全系 1.5T 鲲鹏动力 115kW/235N·m，官方实测百公里综合油耗 5.33L。",
+      "lead_en": "Chery released part of the new Arrizo 7's specification on the evening of 26 December ahead of its 28 December launch in Chongqing; the Noble and Flagship petrol trims presold at Auto Guangzhou cost 83,900 and 92,900 yuan. All versions use a 1.5T Kunpeng engine rated 115 kW/235 Nm, with 5.33 L/100 km measured combined consumption.",
+      "points": [
+        "官方 12-26：12 月 28 日在山城重庆上市；自然力量美学设计，80% 高强度钢车身、全系标配 6 安全气囊，2770mm 轴距、88.4% 得房率",
+        "全系 1.5T 鲲鹏动力 115kW/235N·m，官方实测百公里综合油耗 5.33L；座舱用高通骁龙 8155 车规芯片 + 15.6 英寸 2.5K 大屏，支持多种手机互联",
+        "广州车展已开启预售：尊贵型 8.39 万元、旗舰型 9.29 万元；燃油版 4739/1850/1491mm（插混高 1498mm）、轴距 2770mm，定位介于艾瑞泽 5 与艾瑞泽 8 之间，C-DM 插混版价格待上市公布"
+      ],
+      "points_en": [
+        "Official on 26 Dec: launch in Chongqing on 28 December; 80% high-strength steel body, six airbags standard, 2,770 mm wheelbase and 88.4% cabin-to-footprint ratio",
+        "1.5T Kunpeng engine across the range at 115 kW/235 Nm, 5.33 L/100 km measured combined consumption; Snapdragon 8155 chip with a 15.6-inch 2.5K screen and multi-brand phone connectivity",
+        "Presale opened at Auto Guangzhou: Noble 83,900 yuan, Flagship 92,900 yuan; petrol version 4,739/1,850/1,491 mm (PHEV 1,498 mm tall), 2,770 mm wheelbase, positioned between the Arrizo 5 and Arrizo 8, with C-DM PHEV pricing to come"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/047/985.htm",
+      "published_at": "2026-12-26T22:31+08:00",
+      "img": "auto-2"
+    },
     {
       "id": "xiaomi-ultra-night-1226",
       "event_id": "xiaomi-ultra-night-2026",
@@ -320,30 +344,6 @@
       "url": "https://www.ces.tech/articles/unlocking-ai-at-ces-2027-a-sample-itinerary/",
       "published_at": "2026-12-18T00:00+08:00",
       "img": "event-3"
-    },
-    {
-      "id": "chery-arrizo7-launch-1228",
-      "event_id": "chery-arrizo7-2026",
-      "category": "auto",
-      "title": "奇瑞全新艾瑞泽 7 定档 12 月 28 日：8.39 万元起预售，A+ 级家轿复活",
-      "title_en": "Chery revives the Arrizo 7: launch on 28 December from 83,900 yuan",
-      "lead": "奇瑞官方确认全新艾瑞泽 7 于 12 月 28 日上市，广州车展开启预售的两款燃油版为 8.39 万与 9.29 万元，定位介于艾瑞泽 5 与艾瑞泽 8 之间。",
-      "lead_en": "Chery has confirmed the new Arrizo 7 for 28 December; the two petrol trims presold at Auto Guangzhou start at 83,900 and 92,900 yuan, slotting between the Arrizo 5 and Arrizo 8.",
-      "points": [
-        "奇瑞官方 12 月 17 日确认上市日期，预售 1.5T 尊贵型 8.39 万元、旗舰型 9.29 万元，77 元下订享 2 年 4 次保养、3000 元置换补贴、终身质保等权益",
-        "车身 4739/1850/1491mm、轴距 2770mm，15.6 英寸 2.5K 中控屏 + 高通 8155，入门即配全景影像与双电动座椅；1.5T 115kW/235N·m，WLTC 6.2L/100km",
-        "另有 C-DM 插混版（1.5L + DHT，亏电综合油耗 0.65L、综合续航超 1700km），插混价格待上市公布"
-      ],
-      "points_en": [
-        "Chery confirmed the date on 17 December; presale prices 83,900 / 92,900 yuan with a 77-yuan deposit unlocking four services in two years, a 3,000-yuan trade-in subsidy and lifetime warranty",
-        "4,739/1,850/1,491 mm, 2,770 mm wheelbase, 15.6-inch 2.5K screen with Snapdragon 8155, panoramic camera and powered front seats standard; 1.5T 115 kW/235 Nm, 6.2 L/100km WLTC",
-        "A C-DM PHEV variant (1.5L + DHT, 0.65 L/100km combined, 1,700 km+ range) follows, with pricing still to come"
-      ],
-      "source": "PChome 科技",
-      "source_kind": "media",
-      "url": "https://www.pchome.tech/article/news/chery-arrizo-7-presale-launch",
-      "published_at": "2026-12-17T16:30+08:00",
-      "img": "auto-2"
     },
     {
       "id": "honor-power3-reserve",
