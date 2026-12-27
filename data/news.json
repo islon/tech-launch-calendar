@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 17:07",
+  "updated_at": "2026-12-27 19:16",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "byd-horizon-strategic-deal",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-4",
+      "title": "比亚迪追加投资地平线：潜在总额约 1 亿美元，双方签五年战略合作框架协议",
+      "title_en": "BYD to invest up to about $100M in Horizon Robotics under a five-year strategic deal",
+      "lead": "地平线 12 月 27 日在港交所公告，公司已于 2026 年 12 月 25 日与比亚迪签署战略合作框架协议，双方把智能驾驶、智能座舱与车规级半导体合作升级为全方位战略关系；比亚迪在已有持股基础上追加认购，含权证在内潜在投资总金额约 7.8 亿港元（约 1 亿美元）。",
+      "lead_en": "Horizon Robotics said in a 27 December Hong Kong exchange filing that it signed a strategic cooperation framework agreement with BYD on 25 December 2026, upgrading their work on smart driving, smart cockpits and automotive-grade semiconductors; BYD's additional subscription, including warrants, could reach about HK$780 million (around $100 million).",
+      "points": [
+        "地平线 2026 年 12 月 27 日港交所公告：协议签署于 12 月 25 日，期限五年，覆盖先进技术研发、供应链安全与合规、全球供应链协同，并把合作延伸至具身智能等新兴领域",
+        "投资结构：比亚迪以每股 3.439 港元认购约 1.134 亿股 B 类普通股，约 3.9 亿港元（约 3.33 亿元人民币）；另发约 0.929 亿份非上市认股权证，行权价 4.20 港元、较认购价溢价约 22.1%，悉数行使后潜在总额约 7.8 亿港元（约 1 亿美元），认购股份有一年禁售承诺",
+        "同日（12 月 27 日 19:00）比亚迪举行智能化发布会，此前披露天神之眼 C 搭载车辆已超 300 万辆、将分批推送智驾 OTA"
+      ],
+      "points_en": [
+        "Horizon's 27 December 2026 HKEX filing: the agreement was signed on 25 December for a five-year term, covering advanced R&D, supply-chain security and compliance, global supply-chain coordination, and expansion into embodied AI",
+        "Deal structure: BYD subscribes about 113.4 million Class B shares at HK$3.439 apiece, roughly HK$390 million (about RMB 333 million); Horizon also issues about 92.9 million unlisted warrants at HK$4.20, a 22.1% premium, taking the potential total to about HK$780 million (around $100 million), with a one-year lock-up",
+        "On the same day BYD holds its intelligent-tech launch event at 19:00, having said its God's Eye C system already equips more than 3 million vehicles with a staged OTA rollout"
+      ],
+      "source": "IT之家（引地平线港交所公告）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/217.htm",
+      "published_at": "2026-12-27T18:39+08:00"
+    },
     {
       "id": "samsung-display-ces27-1100hz",
       "event_id": "ces-2027-opening",
@@ -200,30 +224,6 @@
       "url": "http://finance.sina.cn/2026-12-24/detail-inkffwtw7347946.d.html",
       "published_at": "2026-12-24T19:22+08:00",
       "img": "event-2"
-    },
-    {
-      "id": "zeekr-001-batman-presale",
-      "event_id": "zeekr-001-2027-presale",
-      "category": "auto",
-      "title": "2027 款极氪 001 三版型开启预售：2000 元抵 7000 元，1 月 8 日上市即交付",
-      "title_en": "2027 Zeekr 001 opens presale in three trims: RMB 2,000 offsets RMB 7,000, launch 8 January",
-      "lead": "12 月 24 日预售开启但售价仍未公布：2000 元意向金抵 7000 元尾款，2027 年 1 月 8 日上市即交付，展车已到店；参考 2026 款指导价 26.98–32.98 万元。",
-      "lead_en": "Presale opened on 24 Dec with pricing still unpublished: a RMB 2,000 deposit offsets RMB 7,000, launch and deliveries on 8 Jan 2027 with demo cars already in stores; the 2026 model listed at RMB 269,800-329,800.",
-      "points": [
-        "12 月 24 日开启预售，全国展车同步到店；2000 元意向金抵 7000 元尾款，2027 年 1 月 8 日上市即交付，参考 2026 款指导价 26.98–32.98 万元",
-        "三个常规版型：Max 单电机后驱 503 匹（370kW），CLTC 760/810km；Ultra、Ultra+ 双电机四驱 925 匹（680kW），CLTC 710/762km 与 690/730km，103kWh 版 Ultra 零百最快 2.83 秒",
-        "全系标配 900V 碳化硅电驱与 95 度神盾金砖电池（12C，10%→80% 最快 5.5 分钟），可选 103 度麒麟电池（6C、约 10 分钟）；预售期 Max/Ultra 赠 21 英寸轮毂 + Brembo 四活塞，Ultra+ 赠 22 英寸锻造轮毂 + 六活塞"
-      ],
-      "points_en": [
-        "Presale opened 24 Dec with demo cars in stores nationwide; RMB 2,000 deposit offsets RMB 7,000, launch with immediate deliveries 8 Jan 2027; 2026 model listed at RMB 269,800-329,800",
-        "Three regular trims: Max rear-drive single motor, 503 hp (370 kW), 760/810 km CLTC; Ultra and Ultra+ dual-motor, 925 hp (680 kW), 710/762 km and 690/730 km, with the 103 kWh Ultra hitting 100 km/h in 2.83 s",
-        "900V silicon-carbide drive and 95 kWh Shenxing battery standard (12C, 10-80% in as little as 5.5 min), optional 103 kWh Qilin pack (6C, about 10 min); presale buyers of Max/Ultra get 21-inch wheels with four-piston Brembo, Ultra+ gets 22-inch forged wheels with six-piston"
-      ],
-      "source": "网上车市",
-      "source_kind": "media",
-      "url": "https://a.cheshi.com/news/3426541.html",
-      "published_at": "2026-12-24T14:45+08:00",
-      "img": "auto"
     },
     {
       "id": "moto-razr-x-wide-fold",
