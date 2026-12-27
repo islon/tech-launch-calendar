@@ -65,6 +65,11 @@
     background:linear-gradient(180deg,var(--cyan),var(--violet));box-shadow:0 0 12px rgba(34,211,238,.7);
     align-self:center;transform:translateY(-1px)}
   h2 small{font-weight:400;color:var(--ink-3);font-size:12px}
+  /* 日程标题右侧：下一场速览 */
+  h2 small.nxt{color:#8ff3ff;border:1px solid rgba(34,211,238,.28);border-radius:999px;
+    padding:2px 9px;background:rgba(34,211,238,.08);font-variant-numeric:tabular-nums;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+  @media (max-width:700px){ h2 small.nxt{display:none} }
 
   /* ---------- 订阅卡 ---------- */
   .feeds{display:grid;grid-template-columns:repeat(auto-fill,minmax(206px,1fr));gap:11px}
@@ -482,11 +487,12 @@
       </div>
     </div>
     <div class="news" id="newslist"></div>
+    <button class="more" id="newsmore" aria-expanded="false" aria-controls="newslist"></button>
     <p class="news-empty" id="newsempty" hidden></p>
   </section>
 
   <section class="sec-browse" style="margin-bottom:0">
-  <h2><span id="t-h-browse">浏览</span> <small id="t-browsenote"></small></h2>
+  <h2><span id="t-h-browse">浏览</span> <small id="t-browsenote"></small> <small class="nxt" id="t-next" hidden></small></h2>
 
   <div class="filters" id="filters">
     <div class="fbar">
@@ -573,12 +579,14 @@ const T = {
     sub:'手机 / 数码 / AI / 汽车 / 互联网 / 芯片 —— <b>国内 + 海外</b>，可订阅，不只可浏览。',
     s_total:'收录场次', s_up:'待举办', s_end:'已举办', s_global:'海外场次',
     h_sub:'订阅到日历', h_subnote:'选中后自动更新，无需重复添加',
-    h_browse:'浏览', browsenote:(n,ts) => `共 ${n} 场 · 更新于 ${ts}`,
+    h_browse:'日程', browsenote:(n,ts) => `共 ${n} 场 · 更新于 ${ts}`,
+    next_ev:(d,t) => `下一场 · ${d} ${t}`,
     h_news:'日程新闻', h_newsnote:'只收与即将举办场次相关的新闻',
     news_upd:t => `更新于 ${t}`, news_empty:'暂无关联新闻，稍后会自动刷新',
     news_rel:'关联日程', news_industry:'行业动态', news_official:'官方', news_media:'媒体',
     news_full:'全屏', news_close:'关闭', news_prev:'‹ 上一条', news_next:'下一条 ›',
     news_all:'全部新闻', news_back:'返回日历', news_norel:'暂无对应日程',
+    news_more:'展开全部新闻', news_less:'收起，只看一行',
     news_jump:'在日历里看', news_src:'查看原文', news_pub:'发布于', news_points:'关键信息',
     news_ago_min:n => `${n} 分钟前`, news_ago_hr:n => `${n} 小时前`, news_ago_day:n => `${n} 天前`,
     line:'国内网络偶尔会卡（GitHub Pages 的 CDN 抖动）。每张卡片上的「⇄ 镜像」会复制 jsDelivr 的备用地址，适合日历客户端拉取，代价是可能滞后最多 12 小时；页面本身打不开就稍后重试或换网络。',
@@ -620,12 +628,14 @@ const T = {
     sub:'Phones / gadgets / AI / cars / internet / chips — <b>China + global</b>. Subscribe it, not just read it.',
     s_total:'Events', s_up:'Upcoming', s_end:'Past', s_global:'Global',
     h_sub:'Subscribe', h_subnote:'auto-updates, no need to re-add',
-    h_browse:'Browse', browsenote:(n,ts) => `${n} events · updated ${ts} (UTC+8)`,
+    h_browse:'Schedule', browsenote:(n,ts) => `${n} events · updated ${ts} (UTC+8)`,
+    next_ev:(d,t) => `Next up · ${d} ${t}`,
     h_news:'Event news', h_newsnote:'Only news tied to upcoming events',
     news_upd:t => `updated ${t}`, news_empty:'No linked news yet — it will refresh automatically.',
     news_rel:'Linked event', news_industry:'Industry', news_official:'Official', news_media:'Media',
     news_full:'Fullscreen', news_close:'Close', news_prev:'‹ Previous', news_next:'Next ›',
     news_all:'All news', news_back:'Back to calendar', news_norel:'No linked event yet',
+    news_more:'Show all news', news_less:'Collapse to one row',
     news_jump:'Open in calendar', news_src:'Read source', news_pub:'Published', news_points:'Key facts',
     news_ago_min:n => `${n} min ago`, news_ago_hr:n => `${n} h ago`, news_ago_day:n => `${n} d ago`,
     line:'GitHub Pages can be flaky from mainland China. The “⇄ mirror” button on each card copies a jsDelivr fallback URL — good for calendar clients, but it may lag up to 12 hours. If the page itself fails, retry later or switch networks.',
@@ -740,6 +750,20 @@ function applyStatic(){
   applyNewsStatic();
 
   document.getElementById('t-browsenote').textContent = L().browsenote(TOTAL, TS);
+  // 下一场速览：标题右侧直接露出最近的未举办场次
+  (function(){
+    const el = document.getElementById('t-next');
+    if (!el) return;
+    const now = new Date();
+    const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+    const nxt = DATA.events
+      .filter(e => e.start && e.start.slice(0, 10) >= today)
+      .sort((a, b) => String(a.start).localeCompare(String(b.start)))[0];
+    if (!nxt){ el.hidden = true; return; }
+    const p = parseDay(nxt.start);
+    el.hidden = false;
+    el.textContent = L().next_ev(`${p.m}/${p.d}`, evTitle(nxt));
+  })();
   document.getElementById('t-how').textContent = L().how;
   document.getElementById('t-how-body').innerHTML = L().how_body.map(x => `<li>${x}</li>`).join('');
   document.getElementById('t-how-pc').textContent = L().how_pc;
@@ -1044,8 +1068,10 @@ function newsIntervalMs(){
 function renderNews(){
   const box = document.getElementById('newslist');
   if (!box) return;
+  const btn = document.getElementById('newsmore');
   if (!NEWS || !(NEWS.items || []).length){
     box.innerHTML = '';
+    if (btn) btn.style.display = 'none';
     const emp = document.getElementById('newsempty');
     emp.hidden = false;
     emp.textContent = L().news_empty;
@@ -1069,6 +1095,42 @@ function renderNews(){
       </div>
     </article>`;
   }).join('');
+  applyNewsClip();
+  requestAnimationFrame(applyNewsClip);
+}
+
+/* 首页新闻默认只露一行，可展开；手机端本来就是一行横滑，全部展示 */
+let newsOpen = false, nclipping = false;
+function applyNewsClip(){
+  if (nclipping) return;
+  const box = document.getElementById('newslist'), btn = document.getElementById('newsmore');
+  if (!box || !btn) return;
+  const cards = [...box.querySelectorAll('.ncard')];
+  if (!cards.length){ btn.style.display = 'none'; return; }
+  nclipping = true;
+  const narrow = window.matchMedia('(max-width:700px)').matches;
+  cards.forEach(c => { c.style.display = ''; });   // 先复原，避免隐藏后 offsetTop 全为 0
+  if (narrow){ btn.style.display = 'none'; nclipping = false; return; }
+  const top = cards[0].offsetTop;
+  if (!newsOpen) cards.forEach(c => { if (c.offsetTop > top + 2) c.style.display = 'none'; });
+  const hidden = cards.filter(c => c.style.display === 'none').length;
+  btn.setAttribute('aria-expanded', String(newsOpen));
+  btn.innerHTML = newsOpen
+    ? `${L().news_less} <span class="k">▴</span>`
+    : `${L().news_more} <span class="k">+${hidden} ▾</span>`;
+  btn.style.display = (hidden === 0 && !newsOpen) ? 'none' : 'block';
+  nclipping = false;
+}
+function bindNewsMore(){
+  const btn = document.getElementById('newsmore');
+  if (!btn || btn.dataset.bound) return;
+  btn.dataset.bound = '1';
+  btn.addEventListener('click', () => {
+    newsOpen = !newsOpen;
+    applyNewsClip();
+  });
+  let t;
+  addEventListener('resize', () => { clearTimeout(t); t = setTimeout(applyNewsClip, 120); });
 }
 
 function applyNewsStatic(){
@@ -1154,7 +1216,7 @@ function renderNewsFeed(focusId){
 }
 function openFeed(idx){
   if (!NEWS || !NEWS.items.length) return;
-  const n = NEWS.items[idx];
+  const n = (idx == null) ? null : NEWS.items[idx];
   nfFocus = n ? n.id : null;
   nfCat = 'all';
   if (!nfOpen) pageY = scrollY;
@@ -1163,7 +1225,11 @@ function openFeed(idx){
   el.classList.add('on');
   document.documentElement.style.overflow = 'hidden';
   renderNewsFeed(nfFocus);
-  document.getElementById('nf-back').focus({ preventScroll: true });
+  if (n){ document.getElementById('nf-back').focus({ preventScroll: true }); }
+  else {
+    document.getElementById('nf-scroll').scrollTop = 0;
+    document.getElementById('nf-list').scrollIntoView({ block: 'start' });
+  }
   // 让系统返回键 / 侧滑返回 / 浏览器后退先关掉新闻页，而不是离开站点
   if (!nfHist) {
     nfHist = true;
@@ -1233,7 +1299,8 @@ document.getElementById('newslist').addEventListener('keydown', e => {
   if (!c) return;
   e.preventDefault(); openFeed(Number(c.dataset.i));
 });
-document.getElementById('news-full').addEventListener('click', () => openFeed(0));
+document.getElementById('news-full').addEventListener('click', () => openFeed(null));
+bindNewsMore();
 document.getElementById('news-refresh').addEventListener('click', loadNews);
 document.getElementById('nf-back').addEventListener('click', () => closeFeed());
 document.getElementById('nf-tabs').addEventListener('click', e => {
@@ -1276,14 +1343,14 @@ function applyAll(){
 activeTime = defaultTime();
 applyAll();
 
-// 手机端默认收起「订阅 / 手机订阅」两块，让时间轴一进页面就在首屏
+// 订阅区默认收成一行（首页以日程为准，点一下再展开订阅源与教程）
 const foldSub = document.getElementById('fold-sub');
 let wasMobile = null;
 function syncFolds(force) {
   const m = innerWidth <= 700;
   if (!force && m === wasMobile) return;
   wasMobile = m;
-  foldSub.open = !m;
+  foldSub.open = false;
 }
 syncFolds(true);
 addEventListener('resize', () => syncFolds(false));
