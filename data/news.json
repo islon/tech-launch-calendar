@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 13:06",
+  "updated_at": "2026-12-27 15:04",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "honor-x90-promax-0104",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-3",
+      "title": "荣耀 X90 Pro Max 定档 1 月 4 日 14:30，官方称“史上最强荣耀 X 系列”",
+      "title_en": "Honor X90 Pro Max set for 4 January 14:30, billed as the strongest X-series phone yet",
+      "lead": "荣耀手机 12 月 27 日官宣，荣耀 X90 Pro Max 将于 2027 年 1 月 4 日 14:30 发布；官方给出年年有鱼、月影白、幻夜黑三款配色，并称其为“史上最强荣耀 X 系列”。",
+      "lead_en": "Honor announced on 27 December that the X90 Pro Max will launch at 14:30 on 4 January 2027, with three colourways — Niannian Youyu, Moon Shadow White and Phantom Night Black — and billed as the strongest X-series phone to date.",
+      "points": [
+        "发布时间由荣耀手机官方于 2026 年 12 月 27 日宣布：2027 年 1 月 4 日 14:30 发布，官方定位“史上最强荣耀 X 系列”",
+        "官方预热信息：年年有鱼、月影白、幻夜黑三款配色，新配色采用微透镜悬浮成像工艺",
+        "博主爆料（未经官方确认）：微阔屏 18.8:9、6.96 英寸 2760×1320、13500mAh 电池 + 90W 快充、天玑 7550 Elite"
+      ],
+      "points_en": [
+        "Honor announced the date officially on 27 December 2026: launch on 4 January 2027 at 14:30, positioned as the strongest X-series phone yet",
+        "Official teasers: three colourways (Niannian Youyu, Moon Shadow White, Phantom Night Black), with a micro-lens floating imaging process on the new finishes",
+        "Tipster leaks (unconfirmed): 18.8:9 wide display at 6.96 inches and 2760x1320, a 13,500mAh battery with 90W charging, and a Dimensity 7550 Elite chip"
+      ],
+      "source": "IT之家（引荣耀手机官方）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/104.htm",
+      "published_at": "2026-12-27T13:25+08:00"
+    },
     {
       "id": "byd-intelligence-night-1227",
       "event_id": null,
@@ -126,30 +150,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/047/807.htm",
       "published_at": "2026-12-26T10:19+08:00"
-    },
-    {
-      "id": "aion-n60-510-pro-listing",
-      "event_id": "aion-n60-510-pro-2026",
-      "category": "auto",
-      "title": "埃安 N60 510 Pro 上市：限时焕新价 9.98 万元，取消车顶激光雷达",
-      "title_en": "GAC Aion N60 510 Pro launched: 99,800 yuan promo price, roof lidar removed",
-      "lead": "12 月 25 日 10:00 上市，指导价 10.98 万元、上市焕新价 9.98 万元，成为 N60 车系首个进入 10 万元以内的版本；最大变化是取消车顶激光雷达，辅助驾驶降为 1 个 4D 毫米波雷达 + 5 个摄像头 + 12 个超声波雷达。",
-      "lead_en": "Launched on 25 December at 10:00 Beijing time at a list price of 109,800 yuan and a promotional 99,800 yuan, making it the first N60 trim under 100,000 yuan. The biggest change is the removal of the roof lidar; driver assistance now relies on one 4D radar, five cameras and twelve ultrasonic sensors.",
-      "points": [
-        "上市指导价 10.98 万元、限时焕新价 9.98 万元，另享 8 重限时礼遇（定金膨胀、置换、金融贴息、充电桩等），并限时赠送 5 年或 45 万公里电池延保（2026-12-25 10:16–10:20 公布）",
-        "配置变化：取消车顶激光雷达，改为 1 个 4D 毫米波雷达 + 5 个摄像头 + 12 个超声波雷达，支持 ACC、360° 全景影像与融合泊车 FAPA；座舱仍为 15.6 英寸 2.5K 屏 + ADiGO 6.0",
-        "动力与尺寸：单电机 165kW / 205N·m、57.433kWh 电池，CLTC 510km、零百 7.9 秒；车长 4615mm、轴距 2775mm，二排靠背 117°–137° 可调，车内得房率 75.3%"
-      ],
-      "points_en": [
-        "List price 109,800 yuan, promotional price 99,800 yuan, plus eight limited-time perks (deposit bonus, trade-in, finance subsidy, home charger) and a limited 5-year or 450,000 km battery warranty extension (announced 25 December, 10:16–10:20 CST)",
-        "Spec change: roof lidar removed, replaced by one 4D radar, five cameras and twelve ultrasonic sensors supporting ACC, 360-degree camera and FAPA parking; cabin keeps the 15.6-inch 2.5K screen with ADiGO 6.0",
-        "Drivetrain and size: single motor 165 kW / 205 Nm, 57.433 kWh battery, 510 km CLTC, 0–100 km/h in 7.9 s; 4,615 mm long, 2,775 mm wheelbase, second-row backrest adjustable 117–137 degrees, 75.3% cabin-utilisation rate"
-      ],
-      "source": "汽车之家",
-      "source_kind": "media",
-      "url": "https://www.autohome.com.cn/news/202612/1319195.html",
-      "published_at": "2026-12-25T10:20+08:00",
-      "img": "auto-4"
     },
     {
       "id": "exynos-2700-official",
