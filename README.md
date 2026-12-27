@@ -120,13 +120,17 @@
 
 GitHub Pages **不提供**访问统计；仓库 `Insights → Traffic` 只统计仓库页面（代码页）的浏览，不包含 Pages 站点，所以那里常年是 0，不代表没人看。
 
-想看到真实访问量，三条路：
+想看到真实访问量，用**百度统计**（已接好埋点，只差一个站点 ID）：
 
-| 方式 | 成本 | 能看到什么 | 说明 |
-| --- | --- | --- | --- |
-| 页面底部的计数（已内置） | 零配置 | 站点 PV / UV | 用 [不蒜子](https://busuanzi.ibruce.info) 的公开脚本，`templates/index.html` 末尾三行，不想用直接删掉即可 |
-| [GoatCounter](https://www.goatcounter.com/) | 免费（非商业） | PV/UV、来源、页面、国家 | 注册后拿一段脚本贴进模板，自带后台看板，无 Cookie |
-| Google Analytics 4 / Umami / Plausible | 免费到付费 | 全量行为分析 | 需要自己配置，适合以后想认真运营时接 |
+1. 打开 https://tongji.baidu.com 注册（百度账号即可）→「管理」→「网站列表」→ 新增站点，域名填 `islon.github.io`（有自有域名就填自己的）。
+2. 站点建好后进「代码获取」，复制 `hm.js?` 后面那串 **32 位站点 ID**。
+3. 打开 `templates/index.html`，搜索 `BAIDU_TONGJI_ID`，把 ID 填进引号，然后 `python3 scripts/build.py --repo islon/tech-launch-calendar` 并提交推送。
+4. 之后在 https://tongji.baidu.com 后台看：PV/UV、实时访客、来源、地域、设备、热门页面。打开全屏新闻页会额外记一次虚拟 PV（`/news/<条目 id>` 或 `/news/all`），可以直接看「有多少人在读新闻」。
+5. 页脚「百度统计后台 ↗」是快捷入口；ID 留空时页面完全不上报。
+
+> 旧的「不蒜子」公开计数已停用：它按 `github.io` 域名汇总，返回的是全网加总的数字（曾显示 1100 万 PV），不能代表本站真实访问。
+
+其他可选：[GoatCounter](https://www.goatcounter.com/)（免费非商业、无 Cookie）、Google Analytics 4 / Umami / Plausible（要更全的行为分析时再接）。
 
 ## 数据长什么样
 

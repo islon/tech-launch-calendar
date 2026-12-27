@@ -280,6 +280,8 @@
   .guide code{background:rgba(255,255,255,.09);padding:1px 5px;border-radius:4px;font-size:11.5px}
   .views{margin-top:10px !important;font-size:11px;color:var(--ink-3)}
   .views b{color:var(--ink-2);font-weight:600;font-variant-numeric:tabular-nums}
+  .views .tj{margin-left:10px;color:#7dd3fc;border-bottom:1px dotted rgba(125,211,252,.5)}
+  .views .tj:hover{color:#c9f7ff}
   .feed .alt{margin-left:7px;width:19px;height:19px;line-height:1;display:inline-flex;align-items:center;
     justify-content:center;border:1px solid var(--line-2);background:transparent;color:var(--ink-3);
     font-size:11px;border-radius:50%;cursor:pointer;font-family:inherit;vertical-align:1px;transition:.15s}
@@ -523,7 +525,8 @@
 
 <footer>
   <p id="t-footer"></p>
-  <p class="views"><span id="t-views-label">本站访问</span> · PV <b id="busuanzi_value_site_pv">–</b> · UV <b id="busuanzi_value_site_uv">–</b></p>
+  <p class="views"><span id="t-views-label">访问统计</span> ·
+    <a class="tj" id="t-tj" href="https://tongji.baidu.com/" target="_blank" rel="noopener">百度统计后台 ↗</a></p>
 </footer>
 
 <script>
@@ -532,6 +535,28 @@ const EN = (DATA.en && DATA.en.events) || {};
 const TOTAL = DATA.events.length;
 const TS = DATA.generated_at;
 const REPO = DATA.repo;
+
+/* ===== 访问量统计（百度统计）=====
+   1) 到 https://tongji.baidu.com 注册 → 「网站列表」新增站点，域名填 islon.github.io（或你自己的域名）
+   2) 复制「代码获取」里 hm.js 后面那串站点 ID，粘到下面引号里，保存后跑一次 build 推送即生效
+   3) 看板：https://tongji.baidu.com（页脚也挂了「统计后台」入口）
+   留空则完全不上报，不影响页面。 */
+const BAIDU_TONGJI_ID = '';
+function tjInit(){
+  if (!BAIDU_TONGJI_ID || location.protocol === 'file:') return;
+  window._hmt = window._hmt || [];
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://hm.baidu.com/hm.js?' + BAIDU_TONGJI_ID;
+  (document.head || document.body).appendChild(s);
+  // hm.js 自带首屏 PV 上报（ID 由 URL 携带），这里不再手动补一次，避免双计
+}
+tjInit();
+// 全屏新闻页当成一次虚拟 PV，方便在后台看「有多少人在读新闻」
+function tjNewsView(id){
+  if (!BAIDU_TONGJI_ID || !window._hmt) return;
+  try { _hmt.push(['_trackPageview', '/news/' + (id || 'all')]); } catch (e) {}
+}
 
 const WEEK_ZH = ['周日','周一','周二','周三','周四','周五','周六'];
 const WEEK_EN = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
@@ -776,7 +801,9 @@ function applyStatic(){
       <ol>${g.steps.map(x => `<li>${x}</li>`).join('')}</ol>
       <div class="tip">${g.tip}</div>
     </div>`).join('');
-  document.getElementById('t-views-label').textContent = LANG === 'en' ? 'Visits' : '本站访问';
+  document.getElementById('t-views-label').textContent = LANG === 'en' ? 'Traffic' : '访问统计';
+  const tj = document.getElementById('t-tj');
+  if (tj) tj.textContent = LANG === 'en' ? 'Baidu Analytics dashboard ↗' : '百度统计后台 ↗';
   document.getElementById('t-f-cat').textContent = L().f_cat;
   document.getElementById('t-f-region').textContent = L().f_region;
   document.getElementById('t-filter').textContent = L().f_filter;
@@ -1225,6 +1252,7 @@ function openFeed(idx){
   el.classList.add('on');
   document.documentElement.style.overflow = 'hidden';
   renderNewsFeed(nfFocus);
+  tjNewsView(n ? n.id : 'all');
   if (n){ document.getElementById('nf-back').focus({ preventScroll: true }); }
   else {
     document.getElementById('nf-scroll').scrollTop = 0;
@@ -1355,14 +1383,8 @@ function syncFolds(force) {
 syncFolds(true);
 addEventListener('resize', () => syncFolds(false));
 
-// 访问量：不蒜子（第三方计数，失败不影响页面；不想用可删这三行）
-(function () {
-  if (location.protocol === 'file:') return;
-  const s = document.createElement('script');
-  s.async = true;
-  s.src = 'https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js';
-  document.body.appendChild(s);
-})();
+// 旧的「不蒜子」按 GitHub Pages 域名会汇总全网数据（数字失真），已停用；
+// 访问量统一以百度统计后台为准（上面 BAIDU_TONGJI_ID 填写即开始记录）。
 </script>
 </body>
 </html>
