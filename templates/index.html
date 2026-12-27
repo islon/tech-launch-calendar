@@ -184,6 +184,15 @@
     background:rgba(255,255,255,.03);border-radius:11px;padding:11px 13px;border:1px solid var(--line)}
   .ev .src{margin-top:9px;font-size:11.5px;color:var(--ink-3)}
   .ev .src a{color:#7dd3fc;border-bottom:1px dotted rgba(125,211,252,.45)}
+  /* 品牌徽标：圆角方块 + 品牌主色，扫一眼就知道是哪家 */
+  .blg{flex:none;align-self:center;width:40px;height:40px;border-radius:11px;
+    display:flex;align-items:center;justify-content:center;font-weight:800;
+    font-size:12px;line-height:1;letter-spacing:.02em;color:#fff;white-space:nowrap;
+    background:var(--bc,#334155);border:1px solid rgba(255,255,255,.16);
+    box-shadow:0 8px 18px -10px var(--bc,#334155),inset 0 1px 0 rgba(255,255,255,.18);
+    text-shadow:0 1px 2px rgba(0,0,0,.4)}
+  .blg.b3{font-size:10.5px;letter-spacing:0}
+  .blg.b4{font-size:9px}
   .empty{color:var(--ink-3);text-align:center;padding:56px 0;font-size:13.5px}
   .empty::before{content:"◎";display:block;font-size:26px;margin-bottom:10px;opacity:.5}
 
@@ -250,6 +259,9 @@
     .ev .d .day{font-size:13.5px;color:var(--c);text-shadow:none;letter-spacing:0}
     .ev .d .wd{font-size:10.5px;margin:0}
     .ev .t{font-size:14.5px;margin-bottom:6px}
+    .ev .blg{position:absolute;right:11px;top:11px;width:26px;height:26px;border-radius:8px;
+      font-size:10px;box-shadow:none}
+    .ev .t{padding-right:34px}
     .ev .meta{font-size:11px;gap:5px}
     .ev .detail-body{font-size:12.5px}
     footer{padding:26px 15px 44px}
@@ -288,6 +300,50 @@
   .feed .alt:hover{color:#fff;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(34,211,238,.12)}
   .line{margin:10px 0 0;font-size:11.5px;line-height:1.7;color:var(--ink-3)}
   /* 折叠块 + 手机端优先日程 */
+  /* ============ 侧边栏（快速定位）============ */
+  .rail{position:fixed;left:12px;top:104px;z-index:58;width:138px;
+    border:1px solid var(--line);border-radius:14px;padding:9px 7px 10px;
+    background:rgba(9,13,24,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    box-shadow:0 22px 46px -28px #000;font-size:11.5px;max-height:calc(100vh - 140px);overflow:auto;
+    scrollbar-width:none}
+  .rail::-webkit-scrollbar{display:none}
+  .rail .rt{margin:1px 0 7px;padding-left:7px;font-size:9.5px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--ink-3)}
+  .rail .ri{display:flex;align-items:center;gap:6px;padding:5px 7px;border-radius:8px;
+    color:var(--ink-2);cursor:pointer;font-family:inherit;background:transparent;border:0;
+    width:100%;text-align:left;font-size:11.5px;line-height:1.35}
+  .rail .ri:hover,.rail .ri:focus-visible{background:rgba(34,211,238,.12);color:#fff;outline:none}
+  .rail .ri .g{width:14px;flex:none;text-align:center;opacity:.85;font-size:11px}
+  .rail .ri .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .rail .ri .c{flex:none;font-size:10px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+  .rail .ri.on{color:#fff;background:rgba(34,211,238,.16)}
+  .rail .ri.on .c{color:#9bf7ff}
+  .rail .rs{height:1px;background:var(--line);margin:6px 4px}
+  .rail .mts{display:flex;flex-wrap:wrap;gap:4px;padding:0 4px}
+  .rail .mt{font-size:10px;padding:3px 6px;border-radius:7px;border:1px solid var(--line);
+    background:rgba(255,255,255,.04);color:var(--ink-2);cursor:pointer;font-family:inherit}
+  .rail .mt:hover{color:#fff;border-color:rgba(34,211,238,.4)}
+  .rail .mt.on{background:linear-gradient(135deg,var(--cyan),#67e8f9);color:#04121a;font-weight:700;border-color:transparent}
+  .railbtn{display:none}
+  @media (max-width:1239px){
+    .rail{left:0;top:0;bottom:0;width:268px;max-height:none;border-radius:0;border:0;
+      border-right:1px solid var(--line);padding:18px 14px calc(24px + env(safe-area-inset-bottom));
+      transform:translateX(-104%);transition:transform .26s cubic-bezier(.3,.7,.2,1);z-index:112;font-size:13px}
+    .rail .ri{font-size:13px;padding:9px 9px}
+    .rail .mt{font-size:11.5px;padding:5px 9px}
+    .rail .rt{font-size:10.5px;margin-bottom:9px}
+    body.railon{overflow:hidden}
+    body.railon .rail{transform:none}
+    .railmask{position:fixed;inset:0;z-index:108;background:rgba(3,6,14,.64);opacity:0;
+      pointer-events:none;transition:opacity .2s}
+    body.railon .railmask{opacity:1;pointer-events:auto}
+    .railbtn{display:inline-flex;position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));
+      z-index:70;width:46px;height:46px;align-items:center;justify-content:center;border-radius:15px;
+      border:1px solid rgba(34,211,238,.55);background:rgba(10,16,28,.92);color:#fff;font-size:16px;
+      box-shadow:0 16px 32px -16px #000;cursor:pointer;font-family:inherit;
+      backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+    .railbtn:hover{border-color:var(--cyan);background:rgba(34,211,238,.18)}
+  }
   main.wrap{display:flex;flex-direction:column}
   .sec-news{order:1} .sec-sub{order:2} .sec-browse{order:3} .sec-guides{order:4}
   .fold{border:1px solid var(--line);border-radius:16px;overflow:hidden;
@@ -458,6 +514,10 @@
     <p class="sub" id="t-sub">手机 / 数码 / AI / 汽车 / 互联网 / 芯片 —— <b>国内 + 海外</b>，可订阅，不只可浏览。</p>
   </div>
 </header>
+
+<nav class="rail" id="rail" aria-label="快速定位"></nav>
+<div class="railmask" id="railmask"></div>
+<button class="railbtn" id="railbtn" aria-label="快速定位" aria-expanded="false">☰</button>
 
 <main class="wrap">
 
@@ -701,6 +761,75 @@ const T = {
 const L = () => T[LANG];
 
 function catLabel(k){ return LANG === 'en' ? (CAT_EN[k] || k) : (DATA.categories[k] || k); }
+
+/* ---------------- 品牌徽标 ---------------- */
+const BRAND_COLOR = {
+  '小米':'#ff6900','REDMI':'#ff3b30','荣耀':'#0a84ff','华为':'#c8102e','苹果':'#5b6470','三星':'#1428a0',
+  'OPPO':'#0f7b6c','vivo':'#3f5efb','一加':'#eb0029','iQOO':'#ff8a00','谷歌':'#4285f4','微软':'#0078d4',
+  '高通':'#2b52d8','英伟达':'#76b900','NVIDIA':'#76b900','联发科':'#1557ff','台积电':'#c8102e',
+  '特斯拉':'#e82127','比亚迪':'#c31b25','腾势':'#1a73e8','极氪':'#0057ff','蔚来':'#0087d8','智己汽车':'#4361ee',
+  '广汽埃安':'#00a0e9','北京越野':'#7a5230','宝马':'#0066b1','奇瑞':'#e4002b','小米汽车':'#ff6900',
+  '问界':'#00a6a6','联想':'#e2231a','摩托罗拉':'#0057b8','字节跳动':'#1e6fff','阿里巴巴':'#ff6a00',
+  '百度':'#2932e1','京东':'#e1251b','Meta':'#1877f2','SpaceX':'#0ea5e9','IEEE':'#00629b','CCF':'#0a5c8f',
+  'GSMA':'#e6007e','InfoQ 中国':'#0b7285','CTA':'#1b4f72','SEMI':'#2f6f8f','AAAI':'#34495e',
+  'ICLR':'#2c3e50','ICML':'#2c3e50','ACL':'#2c3e50','国家网信办':'#7f1d1d','Messe München':'#12507b'
+};
+function brandMain(company){
+  const raw = String(company || '').split('/')[0].replace(/等$/, '').trim();
+  return raw || '其他';
+}
+const BRAND_SHORT = {
+  // 车 / 手机 / 大厂
+  '特斯拉':'特斯拉','广汽埃安':'埃安','北京越野':'北汽','小米汽车':'小米','智己汽车':'智己',
+  'vivo':'VIVO','iQOO':'iQOO','SpaceX':'SPX','Meta':'META','亚马逊云科技':'AWS','字节跳动':'字节',
+  // 榜单 / 展会 / 机构（避免都缩成「中国」）
+  '中国汽车工业协会等':'中汽协','中国汽车工业协会':'中汽协','中国图象图形学学会 CSIG':'CSIG','中国化学与物理电源行业协会':'电源',
+  '中国电子学会等':'CIE','中国电子学会':'CIE','中国电子音响行业协会':'音响','中国人类工效学学会':'人因',
+  '中国计算机学会 CCF':'CCF','国家网信办':'网信','国家网信办等':'网信','国家发改委 / 工信部等':'发改委',
+  '国家发改委':'发改委','工信部 / 地方政府':'工信部','商务部 / 上海市政府':'商务部',
+  '上海市政府':'上海','上海市政府等':'上海','广州市政府 / 中汽协':'广州','广州市政府等':'广州',
+  '成都市政府等':'成都','重庆市政府等':'重庆','德国汽车工业协会 VDA':'VDA','日本自动车工业会 JAMA':'JAMA',
+  'Messe München':'Messe','Koelnmesse / game':'Koeln','gfu / Messe Berlin':'GFU','LA Auto Show':'LAAS',
+  "Mondial de l'Auto":'Mondial','The Game Awards':'TGA','Black Hat':'BH','ChinaJoy 组委会':'CJ',
+  'ICGIP 组委会':'ICGIP','IEEE / CVF':'IEEE','IEEE / 斯坦福':'IEEE','NeurIPS Foundation':'NIPS',
+  'NeurIPS 基金会':'NIPS','ACM SIGGRAPH':'SIGG','Linux 内核社区 / 国内主办方':'Linux',
+  'openvela 开源社区':'OPEN','eBPF 社区':'EBPF','msup':'MSUP','QECon':'QECON','SECon':'SECON',
+  '人人都是产品经理等':'人人','看雪学院':'看雪','极客公园':'极客','开放原子开源基金会':'开放原子'
+};
+function brandShortWords(name){
+  // 名称里出现英文词时优先用英文缩写：「中国图象图形学学会 CSIG」→ CSIG、「Web Summit」→ WS
+  const words = name.replace(/[^A-Za-z0-9 ]/g, ' ').trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return '';
+  const allCap = words.find(w => /^[A-Z0-9]{2,5}$/.test(w));
+  if (allCap) return allCap;
+  if (words.length >= 2){
+    const first = words[0];
+    if (first.length >= 4) return first.replace(/[^A-Za-z0-9]/g, '').slice(0, 5).toUpperCase();
+    return (first[0] + words[1][0]).toUpperCase();
+  }
+  const w = words[0];
+  const caps = w.match(/[A-Z]/g) || [];
+  if (caps.length >= 2 && w.length > 5) return caps[0] + caps[1];
+  return w.replace(/[^A-Za-z0-9]/g, '').slice(0, 5).toUpperCase();
+}
+function brandInitials(name){
+  if (BRAND_SHORT[name]) return BRAND_SHORT[name];
+  if (/[A-Za-z]/.test(name)) return brandShortWords(name);
+  const zh = name.replace(/[^\u4e00-\u9fa5]/g, '');
+  return zh.slice(0, 2) || name.slice(0, 2);
+}
+function brandColor(name){
+  if (BRAND_COLOR[name]) return BRAND_COLOR[name];
+  let h = 0;
+  for (const ch of name) h = (h * 31 + ch.codePointAt(0)) % 360;
+  return `hsl(${h} 52% 40%)`;
+}
+function brandBadge(e){
+  const name = brandMain(e.company);
+  const txt = brandInitials(name);
+  const cls = txt.length >= 4 ? ' b4' : (txt.length === 3 ? ' b3' : '');
+  return `<div class="blg${cls}" style="--bc:${brandColor(name)}" title="${esc(name)}" aria-hidden="true">${esc(txt)}</div>`;
+}
 function regLabel(k){ return LANG === 'en' ? (REG_EN[k] || k) : (DATA.regions[k] || k); }
 function stLabel(k){ return LANG === 'en' ? (ST_EN[k] || k) : (DATA.statuses[k] || k); }
 function tagLabel(t){ return LANG === 'en' ? (TAG_EN[t] || t) : t; }
@@ -997,6 +1126,7 @@ function render(){
         ${detail ? `<details><summary>${L().detail}</summary><div class="detail-body">${detail}</div></details>` : ''}
         ${(srcs || e.source_note) ? `<div class="src">${srcs}${srcs && e.source_note && LANG !== 'en' ? ' · ' : ''}${LANG === 'en' ? (srcs ? '' : 'Official schedule not yet published') : (e.source_note || '')}${e.source_pending ? ` <span class="tag">${L().srcpending}</span>` : ''}</div>` : ''}
       </div>
+      ${brandBadge(e)}
     </div>`;
   }
   box.innerHTML = html;
@@ -1292,6 +1422,7 @@ async function loadNews(){
     newsAt = Date.now();
     renderNews();
     applyNewsStatic();
+    railBuild();
     document.getElementById('sec-news').hidden = false;
     if (nfOpen) renderNewsFeed(nfFocus);
     else if (location.hash === '#news') openFeed(0);
@@ -1357,6 +1488,7 @@ document.addEventListener('visibilitychange', () => {
 
 function applyAll(){
   applyStatic();
+  railBuild();
   buildFeeds();
   buildCatChips();
   buildRegionChips();
@@ -1368,6 +1500,58 @@ function applyAll(){
     if (nfOpen) renderNewsFeed(nfFocus);
   }
 }
+
+/* ---------------- 侧边栏：快速定位 ---------------- */
+function railScroll(el){
+  if (!el) return;
+  const off = innerWidth <= 1239 ? 10 : 66;
+  const y = el.getBoundingClientRect().top + scrollY - off;
+  scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+}
+function railClose(){
+  document.body.classList.remove('railon');
+  const b = document.getElementById('railbtn');
+  if (b) b.setAttribute('aria-expanded', 'false');
+}
+function railBuild(){
+  const box = document.getElementById('rail');
+  if (!box) return;
+  const fut = evs.filter(e => e.end >= today);
+  const months = [...new Set(fut.map(e => e.start.slice(0, 7)))].sort().slice(0, 6);
+  const cats = Object.keys(DATA.categories).filter(k => evs.some(e => e.category === k));
+  box.innerHTML = `
+    <div class="rt">${LANG === 'en' ? 'Jump to' : '快速定位'}</div>
+    <button class="ri" data-act="news"><span class="g">◈</span><span class="n">${L().h_news}</span><span class="c" id="railnews">${(NEWS && NEWS.items || []).length || '–'}</span></button>
+    <button class="ri" data-act="list"><span class="g">▤</span><span class="n">${L().h_browse}</span><span class="c">${fut.length}</span></button>
+    <button class="ri" data-act="sub"><span class="g">⤓</span><span class="n">${L().h_sub}</span></button>
+    <div class="rs"></div>
+    <div class="rt">${LANG === 'en' ? 'Months' : '按月'}</div>
+    <div class="mts">${months.map(mk => `<button class="mt${activeTime === mk ? ' on' : ''}" data-act="month" data-v="${mk}">${monthLabel(mk)}</button>`).join('')}</div>
+    <div class="rs"></div>
+    <div class="rt">${LANG === 'en' ? 'Category' : '按方向'}</div>
+    ${cats.map(k => `<button class="ri${activeCat === k ? ' on' : ''}" data-act="cat" data-v="${k}"><span class="g">${ICON[k] || '·'}</span><span class="n">${catLabel(k)}</span><span class="c">${evs.filter(e => e.category === k).length}</span></button>`).join('')}
+    <div class="rs"></div>
+    <button class="ri" data-act="top"><span class="g">↑</span><span class="n">${LANG === 'en' ? 'Back to top' : '回到顶部'}</span></button>`;
+}
+document.getElementById('rail').addEventListener('click', ev => {
+  const b = ev.target.closest('[data-act]');
+  if (!b) return;
+  const act = b.dataset.act, v = b.dataset.v;
+  if (act === 'news') railScroll(document.getElementById('sec-news'));
+  else if (act === 'list') railScroll(document.querySelector('.sec-browse'));
+  else if (act === 'sub'){ const f = document.getElementById('fold-sub'); f.open = true; railScroll(f); }
+  else if (act === 'top') scrollTo({ top: 0, behavior: 'smooth' });
+  else if (act === 'month'){ activeTime = v; buildTimeChips(); buildCatChips(); syncFilterCount(); render(); railBuild(); railScroll(document.querySelector('.sec-browse')); }
+  else if (act === 'cat'){ activeCat = v; buildCatChips(); syncFilterCount(); render(); railBuild(); railScroll(document.querySelector('.sec-browse')); }
+  railClose();
+});
+document.getElementById('railbtn').addEventListener('click', () => {
+  const on = document.body.classList.toggle('railon');
+  document.getElementById('railbtn').setAttribute('aria-expanded', String(on));
+});
+document.getElementById('railmask').addEventListener('click', railClose);
+addEventListener('keydown', e => { if (e.key === 'Escape') railClose(); });
+
 activeTime = defaultTime();
 applyAll();
 
