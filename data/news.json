@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 19:16",
+  "updated_at": "2026-12-27 21:14",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "agibot-nora-1229",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "智元机器人 12 月 29 日 14:30 首发超拟人机器人 NORA，号称“全球首个具身偶像”",
+      "title_en": "Agibot to unveil humanoid NORA on 29 December, billed as the world's first embodied idol",
+      "lead": "智元机器人 12 月 27 日发布预告，将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首个具身偶像”；具体硬件参数、交互能力、售价与商业化计划尚未公布。",
+      "lead_en": "Agibot teased on 27 December that it will unveil NORA, a super-humanoid high-end robot, at 14:30 on 29 December, calling it the world's first embodied idol. Hardware specs, interaction capabilities, pricing and commercial plans are not yet disclosed.",
+      "points": [
+        "时间与定位：智元机器人 2026 年 12 月 27 日官方发布预告，12 月 29 日 14:30 首发 NORA，官方文案称“刚柔并济、身手矫健”“优雅于外、精密于内”，定位为面向人机共生的具身偶像",
+        "信息缺口：官方未公布硬件参数、交互能力、售价与商业化计划，也未说明首发形态（整机、演出 IP 或限定产品）",
+        "背景：智元 2026 年 2 月 8 日办《机器人奇妙夜》，200 余台机器人演出 12 个节目，24 台灵犀 X2 完成群控开场舞；灵犀 X2 青春焕新版支持视觉/语音/触觉多模态、30 多种表情、20 多种语言与多机群控"
+      ],
+      "points_en": [
+        "Timing and positioning: Agibot announced on 27 December 2026 that NORA debuts at 14:30 on 29 December, described as agile yet graceful, elegant outside and precise inside, positioned as an embodied idol for human-machine coexistence",
+        "Information gap: no hardware specs, interaction capabilities, pricing or commercial plans were disclosed, nor whether the debut is a full robot, a performance IP or a limited product",
+        "Background: Agibot staged the AGIBOT NIGHT 2026 on 8 February with 200-plus robots across 12 acts, including a 24-unit Lingxi X2 synchronised opening dance; the Lingxi X2 refresh supports vision, voice and touch interaction, 30-plus expressions, 20-plus languages and multi-robot control"
+      ],
+      "source": "IT之家（引智元机器人官方预告）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/237.htm",
+      "published_at": "2026-12-27T20:11+08:00"
+    },
+    {
+      "id": "byd-intelligence-night-1227",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-2",
+      "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起分批 OTA，300 万用户终身免费",
+      "title_en": "BYD launches God's Eye C urban navigation (vision edition) with staged OTA and lifetime free access for 3 million users",
+      "lead": "比亚迪 12 月 27 日晚智能化发布会正式发布天神之眼 C 城市领航（视觉版），即日起分批 OTA 推送、覆盖 300 万用户并承诺终身免费；首批覆盖钛 7、汉、宋 Pro、海豚、海狮 06，2027 年 1 月底覆盖海鸥等车型，2 月底开启第三批（含腾势 D9 等）。",
+      "lead_en": "At its intelligence event on the evening of 27 December, BYD launched God's Eye C urban navigation (vision edition), rolling out in staged OTA batches to 3 million users with lifetime free access. The first batch covers the Titan 7, Han, Song Pro, Dolphin and Seal 06; a second batch adds the Seagull and others by end-January 2027, with a third from end-February covering models such as the Denza D9.",
+      "points": [
+        "推送节奏（2026-12-27 发布会口径）：即日起分批 OTA，首批为钛 7、汉、宋 Pro、海豚、海狮 06；第二批 2027 年 1 月底覆盖海鸥等；第三批 2 月底开启，覆盖腾势 D9 等车型；官方称这是行业史上规模最大的一次辅助驾驶 OTA",
+        "技术底座：天神之眼 C 采用专属 MoE（混合专家）模型实现全域城市领航，官方称复杂路况毫秒级响应；500 名资深路测工程师在 100 多座城市实地测试，累计里程超 350 万公里；天神之眼 A、B 平台正训练 30B（300 亿参数）大模型，2027 年第二季度起全面升级并新增“车位到车位”“漫游模式”",
+        "同一场发布会：比亚迪称面向消费者的 L3 需等法规配套，2027 年 7 月 1 日《智能网联汽车自动驾驶系统安全要求》实施后方可开展合规测试，产品公告与上路预计 2028 年才就绪，现售 L3 架构车型无法通过 OTA 获得 L3"
+      ],
+      "points_en": [
+        "Rollout (as stated at the 27 December 2026 event): staged OTA starting immediately, first for the Titan 7, Han, Song Pro, Dolphin and Seal 06; a second batch for the Seagull and others by end-January 2027; a third from end-February covering models such as the Denza D9. BYD calls it the largest driver-assistance OTA in industry history",
+        "Technology: God's Eye C uses a dedicated MoE model for all-domain urban navigation with millisecond-level response, per BYD; 500 senior road-test engineers covered more than 100 cities and over 3.5 million km; God's Eye A and B platforms are training a 30B-parameter model for a full upgrade from Q2 2027, adding park-to-park and roaming modes",
+        "Same event: BYD said consumer L3 must wait for regulation, with compliance testing possible once the safety standard takes effect on 1 July 2027 and product approval and on-road use only expected in 2028; L3-architecture cars sold today cannot gain L3 via OTA"
+      ],
+      "source": "IT之家（比亚迪智能化发布会）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/226.htm",
+      "published_at": "2026-12-27T19:52+08:00"
+    },
     {
       "id": "byd-horizon-strategic-deal",
       "event_id": null,
@@ -82,30 +130,6 @@
       "published_at": "2026-12-27T13:25+08:00"
     },
     {
-      "id": "byd-intelligence-night-1227",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto-2",
-      "title": "比亚迪智能化发布会今晚 19:00 举行，天神之眼 C 将分批 OTA 覆盖超 300 万辆",
-      "title_en": "BYD holds intelligence update event at 19:00 tonight; God's Eye C OTA to cover over 3 million cars",
-      "lead": "比亚迪 12 月 25 日上午官宣智能化发布会定于 12 月 27 日 19 时，主打“智能化技术的焕新与进化”；据财联社援引消息人士，今晚将发布一系列智能化成果，其中包含对天神之眼 C 的 OTA 升级，搭载该系统的车辆已超过 300 万辆。",
-      "lead_en": "BYD announced on the morning of 25 December that its intelligence event is set for 19:00 on 27 December, themed around a renewal of intelligent technology; Caixin-backed Cailianshe reports that the event will include an OTA upgrade for God's Eye C, already fitted to more than 3 million vehicles.",
-      "points": [
-        "发布会时间：比亚迪汽车 2026 年 12 月 25 日上午官宣，智能化发布会定于 12 月 27 日 19 时举行，官方口径为“智能化技术的焕新与进化”",
-        "据财联社 12 月 27 日报道，消息人士称今晚将发布智能化领域一系列重要成果，包括对天神之眼 C 智驾系统进行 OTA 升级，目前搭载该系统的车辆已超过 300 万辆，将分批次推送",
-        "背景数据：截至 2026 年 12 月 15 日，比亚迪辅助驾驶车型累计保有量突破 441 万辆，天神之眼日均数据里程超 2.7 亿公里；11 月搭载辅助驾驶的车型单月销售 221,683 辆"
-      ],
-      "points_en": [
-        "Timing: BYD announced on the morning of 25 December 2026 that the intelligence event is scheduled for 19:00 on 27 December, officially framed as a renewal and evolution of its intelligent technology",
-        "Cailianshe reported on 27 December, citing sources, that the event will unveil a series of intelligence achievements including an OTA upgrade for the God's Eye C driver-assistance system, now on more than 3 million vehicles, to be rolled out in batches",
-        "Context: as of 15 December 2026 BYD's cumulative installed base of driver-assistance vehicles passed 4.41 million, with God's Eye generating over 270 million km of data per day; 221,683 assisted-driving vehicles were sold in November alone"
-      ],
-      "source": "IT之家（引财联社）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/078.htm",
-      "published_at": "2026-12-27T11:53+08:00"
-    },
-    {
       "id": "chery-arrizo7-launch-1228",
       "event_id": "chery-arrizo7-2026",
       "category": "auto",
@@ -127,30 +151,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/047/985.htm",
       "published_at": "2026-12-26T22:31+08:00",
-      "img": "auto-2"
-    },
-    {
-      "id": "xiaomi-ultra-night-1226",
-      "event_id": "xiaomi-ultra-night-2026",
-      "category": "auto",
-      "title": "小米 Ultra 年度之夜收官：官方宣布新款 SU7 Ultra 预计 2027 年第二季度发布",
-      "title_en": "Xiaomi Ultra Night wraps up: new SU7 Ultra now slated for Q2 2027",
-      "lead": "小米汽车副总裁李肖爽 12 月 26 日晚在「Ultra Club 年度之夜」上宣布，新款小米 SU7 Ultra 预计 2027 年第二季度发布（IT之家 20:24 报道）；官方微博 20:30 称 100 多位 SU7 Ultra 车主齐聚上海国际赛车场，赛道体验后共聚晚宴。价格与具体上市日期仍未公布。",
-      "lead_en": "Xiaomi Auto vice-president Li Xiaoshuang said at the Ultra Club annual night on the evening of 26 December that the new SU7 Ultra is expected to launch in the second quarter of 2027 (IT Home, 20:24). An official post at 20:30 said more than 100 SU7 Ultra owners gathered at the Shanghai International Circuit for track driving and a dinner. Pricing and an exact launch date are still unpublished.",
-      "points": [
-        "IT之家 12-26 20:24：小米汽车副总裁李肖爽在 Ultra Club 年度之夜现场宣布，新款小米 SU7 Ultra 预计 2027 年第二季度发布；同场官方微博 20:30 称 100 多位 SU7 Ultra 车主齐聚上赛，赛道体验后共聚晚宴，18:53 落日时分百辆 SU7 Ultra 完成赛道巡游",
-        "已进工信部第 414 批：93.7kWh 电池包，CLTC 申报 475/506/530/555/616/630km 六个版本，整备质量 2375/2380kg；车长 5086–5315mm、车宽 1970/2014mm、车高 1465/1509mm、轴距 3000mm",
-        "三电机四驱 288+425+425kW、综合 1138kW、极速 318km/h，前 295 后 325 宽胎，可选前舱盖、电动尾翼、车身拉花、制动钳颜色等；现款纽北 7 分 04 秒 957，价格与具体上市日期仍未公布"
-      ],
-      "points_en": [
-        "IT Home, 26 Dec 20:24: vice-president Li Xiaoshuang announced on stage at the Ultra Club annual night that the new SU7 Ultra is expected to launch in Q2 2027; an official post at 20:30 said more than 100 owners gathered at the circuit for track driving and a dinner, after about 100 SU7 Ultras completed a sunset parade at 18:53",
-        "Filed in MIIT batch 414: 93.7 kWh pack, CLTC ranges of 475/506/530/555/616/630 km, kerb weight 2,375/2,380 kg; length 5,086–5,315 mm, width 1,970/2,014 mm, height 1,465/1,509 mm, wheelbase 3,000 mm",
-        "Three-motor AWD at 288+425+425 kW (1,138 kW combined), 318 km/h top speed, 295 front / 325 rear tyres, with optional bonnet, active rear wing, decals and brake-caliper colours; the current car lapped the Nürburgring in 7:04.957, and pricing and an exact launch date remain unpublished"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/047/972.htm",
-      "published_at": "2026-12-26T20:24+08:00",
       "img": "auto-2"
     },
     {
