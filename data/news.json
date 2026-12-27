@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 21:14",
+  "updated_at": "2026-12-28 03:12",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "huawei-2b-units-target",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone",
+      "title": "何刚称华为手机目标重返 2 亿台发货量，2019 年峰值曾超 2.4 亿台",
+      "title_en": "He Gang says Huawei aims to return to 200 million phone shipments, after a 2019 peak above 240 million",
+      "lead": "华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》中称，手机发货是其最重要的度量标准，过去定的目标是一亿到两亿台；受换机周期拉长与内存涨价影响，他坦言“两亿可能是一个虚值”，但心里仍想挑战两亿，前提是鸿蒙走向全球。",
+      "lead_en": "He Gang, Huawei's director and CEO of the terminal business group, said on the talk show Changtan that phone shipments are his most important metric and that his earlier target was 100–200 million units. With longer replacement cycles and memory price hikes, he conceded 200 million may be a stretch figure but still wants to chase it, on condition that HarmonyOS goes global.",
+      "points": [
+        "节目口径（IT之家 2026-12-27 22:30 报道）：何刚称现有业务最重要的指标就是手机发货，过去目标为一亿至两亿台；因大家换机周期拉长、近一年内存涨价导致整体市场下滑，两亿“可能是一个虚值”，但至少落在一亿到两亿之间，自己仍想挑战两亿",
+        "参照数据：华为 2019 年智能手机发货量超 2.4 亿台（2020 年 3 月年报口径，全年营收 8588 亿元、净利润 627 亿元）；2026 年 3 月春季全场景新品发布会随畅享 90 系列回归，何刚宣布华为手机全面回归",
+        "关联目标：何刚称两亿台是阶段性证明产业链竞争力重回行业领先，这个量级才能支撑第二目标——鸿蒙走向全球；不解决生态与全球化就到不了两亿。同日他另称鸿蒙生态自评“七到八分”，终端破亿离成功还远"
+      ],
+      "points_en": [
+        "As aired (IT Home, 27 December 2026, 22:30): He Gang said phone shipments are the most important metric, with an earlier target of 100–200 million units; longer replacement cycles and a year of memory price rises have shrunk the market, so 200 million may be a stretch figure, though he still wants to chase it and sees the realistic range as 100–200 million",
+        "Reference: Huawei shipped more than 240 million smartphones in 2019 (2020 annual report: revenue RMB 858.8 billion, net profit RMB 62.7 billion); in March 2026 the Enjoy 90 series returned and He Gang declared Huawei phones fully back",
+        "Related goal: he framed 200 million units as proof that the supply chain is back at industry-leading competitiveness, and as the volume needed to support a second goal, taking HarmonyOS global; without solving the ecosystem and globalisation, 200 million is unreachable. In the same interview he rated the HarmonyOS ecosystem seven to eight out of ten, saying one billion devices is far from success"
+      ],
+      "source": "IT之家（引《长谈》节目）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/259.htm",
+      "published_at": "2026-12-27T22:30+08:00"
+    },
     {
       "id": "agibot-nora-1229",
       "event_id": null,
@@ -370,30 +394,6 @@
       "url": "http://finance.sina.cn/tech/2026-12-16/detail-inkeimhs1259076.d.html",
       "published_at": "2026-12-16T16:25+08:00",
       "img": "phone-3"
-    },
-    {
-      "id": "bmw-m3-ev-ces27-premiere",
-      "event_id": "ces-2027-opening",
-      "category": "auto",
-      "title": "宝马纯电 M3 定档 1 月 6 日 CES 全球首发：850 马力四电机",
-      "title_en": "Electric BMW M3 to debut at CES on 6 January: 850 hp, four motors",
-      "lead": "第七代 M3、也是 M 部门首款纯电 M3，官方已给出四电机 850 马力、1200 N·m、100kWh+ 800V 电池与约 650km WLTP 的初版数据。",
-      "lead_en": "The seventh-generation M3 — and BMW M’s first all-electric M3 — is confirmed with a quad-motor 850 hp setup, 1,200 Nm, a 100 kWh+ 800V pack and ~650 km WLTP.",
-      "points": [
-        "发布会在 2027 年 1 月 6 日 07:15 拉斯维加斯当地时间举行，换算北京时间为 1 月 6 日 23:15，BMW 展台位于 LVCC 南馆正前 Silver Lot，BMW Group YouTube 直播",
-        "四电机独立驱动，系统约 625kW（850 马力）/1200 N·m，配 800V Gen6 高压电池，容量超 100kWh，直流快充约 420kW，WLTP 预估约 650km",
-        "1 月 6 日至 9 日展台每日演示并开放试乘，1 月 5 日起可报名；同期展示 M Experience Simulator"
-      ],
-      "points_en": [
-        "Press conference: 6 Jan 2027, 07:15 Las Vegas time (23:15 Beijing), BMW stand on the Silver Lot in front of the LVCC South Hall, streamed on BMW Group’s YouTube channel",
-        "Quad-motor all-wheel drive, ~625 kW (850 hp) and 1,200 Nm, 800V Gen6 pack over 100 kWh, ~420 kW DC charging, ~650 km WLTP (preliminary)",
-        "Daily stand presentations and passenger rides 6–9 Jan, sign-ups from 5 Jan; M Experience Simulator also on show"
-      ],
-      "source": "中关村在线（宝马官方新闻稿）",
-      "source_kind": "media",
-      "url": "https://auto.zol.com.cn/1284/12845400.html",
-      "published_at": "2026-12-15T17:25+08:00",
-      "img": "auto-3"
     }
   ]
 }
