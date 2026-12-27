@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 15:04",
+  "updated_at": "2026-12-27 17:07",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,32 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "samsung-display-ces27-1100hz",
+      "event_id": "ces-2027-opening",
+      "category": "gadget",
+      "img": "gadget",
+      "title": "三星显示预告 CES 2027：全球首款 1100Hz QD-OLED 显示器面板亮相",
+      "title_en": "Samsung Display teases CES 2027: world's first 1100Hz QD-OLED monitor panel",
+      "lead": "三星显示 12 月 27 日在首尔发布公告，宣布将在 CES 2027 展出多款 QD-OLED 显示器面板，含全球首款 1100Hz 的 27 英寸型号与 31.5 英寸 5K 型号，把 OLED 显示器刷新率纪录从 720Hz 推过四位数门槛。",
+      "lead_en": "Samsung Display said in a 27 December announcement from Seoul that it will show several QD-OLED monitor panels at CES 2027, including the world's first 1100Hz 27-inch panel and a 31.5-inch 5K model, pushing the OLED monitor refresh-rate record past 720Hz into four digits.",
+      "points": [
+        "三星显示 2026 年 12 月 27 日（首尔时间）公告：CES 2027（2027 年 1 月，拉斯维加斯）展出 27 英寸 QD-OLED 双模式面板，高分辨率模式 600Hz、高刷模式最高 1100Hz",
+        "同期登台：31.5 英寸 4K 三模式面板（4K 360Hz / 520Hz / 680Hz）、31.5 英寸 5K（5120×2880，1475 万像素、180 PPI，计划 2027 年下半年商用）、24.5 英寸 560Hz 电竞面板",
+        "24.5/27/31.5 英寸电竞 QD-OLED 将成为全球首批支持 VESA DisplayHDR True Black 600 的自发光面板；另推 49 英寸 DQHD 32:9 与 31.5 英寸 4K 办公型号",
+        "公告援引 Omdia 数据：显示器用 OLED 面板出货量预计四年增长八倍以上，从 2023 年 82 万片增至 2027 年 694 万片"
+      ],
+      "points_en": [
+        "Samsung Display's 27 December 2026 announcement (Seoul time): at CES 2027 (Las Vegas, January 2027) it will show a 27-inch dual-mode QD-OLED panel — 600Hz in high-resolution mode, up to 1100Hz in high-refresh mode",
+        "Also on show: a 31.5-inch 4K triple-mode panel (4K 360Hz / 520Hz / 680Hz), a 31.5-inch 5K (5120x2880, 14.75 million pixels, 180 PPI, commercial launch planned for H2 2027) and a 24.5-inch 560Hz esports panel",
+        "The 24.5/27/31.5-inch esports QD-OLED panels are set to be the first self-emissive panels certified VESA DisplayHDR True Black 600, alongside a 49-inch DQHD 32:9 and a 31.5-inch 4K office model",
+        "Citing Omdia, the release says OLED panel shipments for monitors will grow more than eightfold in four years, from 820,000 units in 2023 to 6.94 million in 2027"
+      ],
+      "source": "IT之家（引三星显示官方公告）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/170.htm",
+      "published_at": "2026-12-27T15:39+08:00"
+    },
     {
       "id": "honor-x90-promax-0104",
       "event_id": null,
@@ -126,30 +152,6 @@
       "url": "https://www.sina.cn/media/2664689831",
       "published_at": "2026-12-26T18:00+08:00",
       "img": "auto-3"
-    },
-    {
-      "id": "oppo-a7-ultra-launch",
-      "event_id": "oppo-a7-ultra-2026",
-      "category": "phone",
-      "img": "phone",
-      "title": "OPPO A7 Ultra 今日首销：12000mAh 大电池、80W 快充，官方 3099 元起、国补到手 2379.15 元起",
-      "title_en": "OPPO A7 Ultra goes on sale in China: 12,000mAh battery and 80W charging, from 3,099 yuan (2,379.15 yuan after subsidy)",
-      "lead": "12 月 26 日 OPPO A7 Ultra 正式开启首销（IT之家 12 月 26 日 10:19 报道）：官方零售价 3099 元起，首销回馈叠加国家补贴后到手 2379.15 元起，主打「OPPO 史上最抗摔的 A」与 12000mAh 超大电池。",
-      "lead_en": "OPPO's A7 Ultra opened for first sale in China on December 26 (ITHome, Dec 26, 10:19): list prices start at 3,099 yuan, with first-sale promotions plus the national subsidy bringing the entry price to 2,379.15 yuan. It is pitched as OPPO's most drop-resistant A-series phone with a 12,000mAh battery.",
-      "points": [
-        "五档官方零售价：6+256 3099 元、8+256 3299 元、12+256 3599 元、8+512 3799 元、12+512 3999 元；首销回馈叠加国补后到手分别为 2379.15 / 2549.15 / 2804.15 / 2999 / 3199 元（12 月 26 日首销）",
-        "12000mAh 典型容量 + 80W 有线快充 + 27W 反向充电，配冰川电池聚能芯片缓解低温锁容；天玑 7400 Max，6.78 英寸 1.5K 直屏（峰值亮度 1800 尼特）",
-        "IP68 + IP69 + IP69K 防尘防水；天穹架构 + 晶钻玻璃（抗摔提升 50 倍、万米高空投落吉尼斯世界纪录）+ 晶纤背板；前置 50MP，后置 50MP OIS 主摄 + 2MP 虚化；瑞雪白/凝光红/沙月灰三色，支持边框免费个性化镌刻"
-      ],
-      "points_en": [
-        "Five SKUs at list price: 6+256GB 3,099 yuan, 8+256GB 3,299, 12+256GB 3,599, 8+512GB 3,799, 12+512GB 3,999; after first-sale promotions and the national subsidy they come to 2,379.15 / 2,549.15 / 2,804.15 / 2,999 / 3,199 yuan (first sale December 26)",
-        "12,000mAh typical battery with 80W wired and 27W reverse charging, plus a dedicated battery chip against low-temperature capacity loss; Dimensity 7400 Max and a 6.78-inch 1.5K flat display at 1,800 nits peak",
-        "IP68 + IP69 + IP69K dust and water resistance; Sky Dome structure, diamond glass rated 50x more drop-resistant and holder of a Guinness record for a 10,000-meter drop, and a fiber back panel; 50MP front camera, 50MP OIS main + 2MP depth rear; three colors and free frame engraving"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/047/807.htm",
-      "published_at": "2026-12-26T10:19+08:00"
     },
     {
       "id": "exynos-2700-official",
