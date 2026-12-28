@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 09:29",
+  "updated_at": "2026-12-28 11:51",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -8,8 +8,80 @@
   },
   "items": [
     {
-      "id": "vivo-y700-promax-0105",
+      "id": "honor-x90-promax-0104",
+      "event_id": "honor-x90-promax-2027",
+      "category": "phone",
+      "img": "phone-3",
+      "title": "荣耀 X90 Pro Max 官宣 7 英寸 18.8:9 大阔屏 + 13500mAh 青海湖电池，1 月 4 日发布",
+      "title_en": "Honor X90 Pro Max confirmed with 7-inch 18.8:9 wide screen and 13,500mAh battery, launching 4 January",
+      "lead": "荣耀 12 月 28 日正式官宣首款 7 英寸超窄边框大阔屏直板机荣耀 X90 Pro Max，并确认搭载 13500mAh 青海湖电池，号称行业最大；官方称其为“史上最强荣耀 X 系列”，定档 2027 年 1 月 4 日发布，官网已放出 12GB+512GB 等配置版本。",
+      "lead_en": "Honor confirmed on 28 December that its X90 Pro Max is the brand’s first 7-inch ultra-narrow-bezel wide-screen slab phone and will carry a 13,500mAh Qinghai Lake battery, billed as the largest in the industry; the phone launches on 4 January 2027, with 12GB+512GB variants already listed on Honor’s site.",
+      "points": [
+        "官方屏幕规格（2026-12-28 荣耀官宣）：7 英寸 1.5K 绿洲护眼大阔屏，屏占比 94%，独有 18.8:9 比例，120Hz 刷新、局部峰值亮度 5000nits，配 3840Hz PWM 调光与 AI 动态离焦护眼",
+        "续航：官方 12 月 28 日确认 13500mAh 青海湖电池，称“行业最大”，主打“三天一充”",
+        "上市信息：定档 2027 年 1 月 4 日发布，官网已现身 12GB+512GB 等版本；年年有鱼／月影白／幻夜黑三配色；芯片与价格待发布会公布"
+      ],
+      "points_en": [
+        "Display (Honor official, 28 December 2026): 7-inch 1.5K Qinghai Lake eye-care wide screen, 94% screen-to-body ratio, a unique 18.8:9 aspect, 120Hz refresh, 5,000-nit peak brightness, 3,840Hz PWM dimming and AI defocus eye care",
+        "Battery: Honor confirmed a 13,500mAh Qinghai Lake cell on 28 December, claiming it is the largest in the industry and pitching “one charge for three days”",
+        "Launch: set for 4 January 2027, with 12GB+512GB variants already on Honor’s site, three colourways and chip/pricing to be announced at the event"
+      ],
+      "source": "IT之家（引荣耀官方）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/333.htm",
+      "published_at": "2026-12-28T10:50+08:00"
+    },
+    {
+      "id": "ai-law-draft-review-1228",
       "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "《人工智能法（草案）》首次提请全国人大常委会审议：共 6 章 81 条，建立分级分类治理",
+      "title_en": "China’s draft AI Law tabled for first reading: six chapters, 81 articles, tiered and classified governance",
+      "lead": "据央视新闻，12 月 28 日《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，覆盖促进发展、分级分类治理、关键人工智能特别规定、国际合作与法律责任。",
+      "lead_en": "CCTV reported that China’s draft AI Law was submitted for its first reading at the 26th session of the 14th NPC Standing Committee on 28 December; the draft runs to six chapters and 81 articles covering development support, tiered and classified governance, special rules for critical AI, international cooperation and legal liability.",
+      "points": [
+        "立法进程（2026-12-28 央视新闻）：草案 12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，是我国人工智能领域基础性、综合性立法",
+        "条文结构：共 6 章 81 条，明确国家建立人工智能协调机制、覆盖全生命周期的安全风险防治体系",
+        "治理设计：建立分级分类治理机制与动态适应监管体系，对“关键人工智能”作特别规定，并明确不履行安全义务等行为的法律责任，同时为行业应用预留制度空间"
+      ],
+      "points_en": [
+        "Legislative stage (CCTV, 28 December 2026): the draft had its first reading at the 26th session of the 14th NPC Standing Committee, positioned as China’s foundational, comprehensive AI law",
+        "Structure: six chapters and 81 articles, establishing a national AI coordination mechanism and a whole-lifecycle safety risk prevention system",
+        "Governance: tiered and classified governance with an adaptive regulator, special provisions for “critical AI”, clear liability for failing safety duties, and room reserved for sector-specific applications"
+      ],
+      "source": "IT之家（引央视新闻）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/329.htm",
+      "published_at": "2026-12-28T10:34+08:00"
+    },
+    {
+      "id": "meizu-dreamgogo-0106",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-2",
+      "title": "魅族 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 14:30，预计推出 AI 小方块",
+      "title_en": "Meizu and DreamGoGo set spring AI launch for 6 January 14:30, AI Cube expected",
+      "lead": "魅族科技 12 月 28 日官宣，魅族科技 x DreamGoGo 春季 AI 新品发布会定档 2027 年 1 月 6 日 14:30 全网直播，预热海报暗示将推出魅族 AI 小方块。",
+      "lead_en": "Meizu announced on 28 December that its spring AI launch with DreamGoGo is set for 14:30 on 6 January 2027 with a live stream, with teaser posters pointing to the Meizu AI Cube.",
+      "points": [
+        "发布会信息（2026-12-28 魅族科技官宣）：2027 年 1 月 6 日 14:30 全网直播，与 DreamGoGo 联合举办，预热海报指向“魅族 AI 小方块”新品",
+        "产品线索：一款型号 M2621Q 的 4G 设备 11 月入网，魅族回应称并非传统手机而是端侧 AI 设备“AI 小方块”，处于系统端测试阶段",
+        "此前爆料（未经官方确认）：AI 小方块搭载 4 英寸屏幕与 Flyme AIOS、紫光展锐 T8200；另一款 5G 设备 12 月 16 日入网"
+      ],
+      "points_en": [
+        "Event details (Meizu official, 28 December 2026): live stream at 14:30 on 6 January 2027, co-hosted with DreamGoGo, teasers pointing to a new “Meizu AI Cube”",
+        "Product clues: a 4G device, model M2621Q, was certified in November; Meizu said it is not a conventional phone but an on-device AI product, the AI Cube, then in system testing",
+        "Earlier leaks (unconfirmed): a 4-inch screen with Flyme AIOS and a Unisoc T8200, plus a second, 5G device certified on 16 December"
+      ],
+      "source": "IT之家（引魅族科技官方）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/318.htm",
+      "published_at": "2026-12-28T10:08+08:00"
+    },
+    {
+      "id": "vivo-y700-promax-0105",
+      "event_id": "vivo-y700-promax-2027",
       "category": "phone",
       "img": "phone-2",
       "title": "vivo Y700 Pro Max 定名，1 月 5 日发布：超耐摔微晶玻璃 + 航空铝中框，自带手电筒",
@@ -202,30 +274,6 @@
       "published_at": "2026-12-27T15:39+08:00"
     },
     {
-      "id": "honor-x90-promax-0104",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-3",
-      "title": "荣耀 X90 Pro Max 定档 1 月 4 日 14:30，官方称“史上最强荣耀 X 系列”",
-      "title_en": "Honor X90 Pro Max set for 4 January 14:30, billed as the strongest X-series phone yet",
-      "lead": "荣耀手机 12 月 27 日官宣，荣耀 X90 Pro Max 将于 2027 年 1 月 4 日 14:30 发布；官方给出年年有鱼、月影白、幻夜黑三款配色，并称其为“史上最强荣耀 X 系列”。",
-      "lead_en": "Honor announced on 27 December that the X90 Pro Max will launch at 14:30 on 4 January 2027, with three colourways — Niannian Youyu, Moon Shadow White and Phantom Night Black — and billed as the strongest X-series phone to date.",
-      "points": [
-        "发布时间由荣耀手机官方于 2026 年 12 月 27 日宣布：2027 年 1 月 4 日 14:30 发布，官方定位“史上最强荣耀 X 系列”",
-        "官方预热信息：年年有鱼、月影白、幻夜黑三款配色，新配色采用微透镜悬浮成像工艺",
-        "博主爆料（未经官方确认）：微阔屏 18.8:9、6.96 英寸 2760×1320、13500mAh 电池 + 90W 快充、天玑 7550 Elite"
-      ],
-      "points_en": [
-        "Honor announced the date officially on 27 December 2026: launch on 4 January 2027 at 14:30, positioned as the strongest X-series phone yet",
-        "Official teasers: three colourways (Niannian Youyu, Moon Shadow White, Phantom Night Black), with a micro-lens floating imaging process on the new finishes",
-        "Tipster leaks (unconfirmed): 18.8:9 wide display at 6.96 inches and 2760x1320, a 13,500mAh battery with 90W charging, and a Dimensity 7550 Elite chip"
-      ],
-      "source": "IT之家（引荣耀手机官方）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/104.htm",
-      "published_at": "2026-12-27T13:25+08:00"
-    },
-    {
       "id": "chery-arrizo7-launch-1228",
       "event_id": "chery-arrizo7-2026",
       "category": "auto",
@@ -298,30 +346,6 @@
       "img": "phone-2"
     },
     {
-      "id": "starship-flight16-double-catch",
-      "event_id": "starship-2027-window",
-      "category": "event",
-      "title": "星舰第 16 次试飞实现史上首次“双回收”，2027 年佛罗里达首飞进入地面测试",
-      "title_en": "Starship Flight 16 nails first full-stack recovery; Florida debut enters ground tests",
-      "lead": "12 月 21–22 日，星舰第 16 次试飞在约 22.5 小时内完成 V3 助推器与飞船的连续塔臂捕获，首次实现整枚轨道级火箭两级完整回收，并在轨部署 24 颗星链 V3 卫星。",
-      "lead_en": "Over roughly 22.5 hours on 21–22 Dec, Starship Flight 16 caught both its V3 booster and the ship with the tower chopsticks — the first full recovery of an orbital launch system — after deploying 24 Starlink V3 satellites.",
-      "points": [
-        "北京时间 12 月 22 日 5:14 自得州 Starbase 2 号台升空，V3 版 Super Heavy 助推器约 6 分半后被塔臂捕获；飞船在轨约 21 小时后于 12 月 23 日 3:46 返回同一发射场被捕获，全程约 22.5 小时",
-        "在轨部署 24 颗星链 V3 卫星，SpaceX 称已全部建立联系并开始抬升轨道；官方称“人类现在拥有完全可复用的火箭”，马斯克称这是史上首次完整回收一整枚轨道级火箭",
-        "下一步转向佛罗里达：Booster 24 已于 12 月 18 日在肯尼迪航天中心 39A 台完成首次低温推进剂加注测试，1 月进行静态点火；Ars Technica 引述消息称佛州首飞最早在 2027 年 1 月下旬，SpaceX 尚未公布第 17 次试飞日期与窗口"
-      ],
-      "points_en": [
-        "Lifted off from Starbase Pad 2 at 05:14 Beijing time on 22 Dec; the V3 Super Heavy was caught about 6.5 minutes later, and the ship was caught back at the same site at 03:46 Beijing time on 23 Dec after ~21 hours in orbit — a 22.5-hour mission",
-        "24 Starlink V3 satellites were deployed and all have made contact and begun raising orbit; SpaceX says “humanity now has a fully reusable rocket”",
-        "Attention moves to Florida: Booster 24 completed its first cryogenic propellant load at LC-39A on 18 Dec, with a static fire due in January; Ars Technica reports the first Florida launch could come as early as late January 2027, with no Flight 17 date announced"
-      ],
-      "source": "新华网（新华社）",
-      "source_kind": "media",
-      "url": "http://www3.xinhuanet.com/20261223/3da00c0e54bc44e3af187c16d5c5fc63/c.html",
-      "published_at": "2026-12-23T11:36+08:00",
-      "img": "event-4"
-    },
-    {
       "id": "samsung-first-look-ces27",
       "event_id": "samsung-first-look-2027",
       "category": "event",
@@ -346,30 +370,6 @@
       "url": "https://news.samsung.com/uk/the-first-look-2027",
       "published_at": "2026-12-23T00:00+08:00",
       "img": "event"
-    },
-    {
-      "id": "lenovo-tech-world-sphere",
-      "event_id": "lenovo-tech-world-2027",
-      "category": "event",
-      "title": "联想 Tech World 搬进 Sphere：1 月 6 日 17:00，主打混合式 AI",
-      "title_en": "Lenovo Tech World moves to the Sphere on 6 Jan, 17:00",
-      "lead": "CES 官方日程显示，联想 Tech World @ CES 将于 1 月 6 日 17:00–18:30 在 Sphere 举行，杨元庆与多位 AI 领袖同台。",
-      "lead_en": "CES’s official agenda lists Lenovo Tech World @ CES on 6 Jan, 17:00–18:30 at the Sphere, with chairman Yang Yuanqing alongside AI leaders.",
-      "points": [
-        "主题为 Hybrid AI：人类 + AI 如何在真实场景中协作",
-        "Sphere 的沉浸式舞台是本次最大变量，往年联想多在常规会场",
-        "与三星、Waymo、WPP 的主题演讲构成 CES 2027 的头部日程"
-      ],
-      "points_en": [
-        "Theme: Hybrid AI — how humans and AI work together in real scenarios",
-        "The Sphere’s immersive stage is the big change versus past venues",
-        "Sits alongside Samsung, Waymo and WPP keynotes in the CES 2027 headline slate"
-      ],
-      "source": "CES 官方日程",
-      "source_kind": "official",
-      "url": "https://www.ces.tech/articles/unlocking-ai-at-ces-2027-a-sample-itinerary/",
-      "published_at": "2026-12-18T00:00+08:00",
-      "img": "event-3"
     },
     {
       "id": "honor-power3-reserve",
