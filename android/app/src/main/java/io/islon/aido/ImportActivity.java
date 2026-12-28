@@ -2,11 +2,14 @@ package io.islon.aido;
 
 import android.Manifest;
 import android.app.Activity;
+import android.app.AlertDialog;
+import android.content.ClipData;
+import android.content.ClipboardManager;
 import android.content.ContentValues;
 import android.content.Context;
+import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.pm.PackageManager;
-import android.graphics.Color;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.net.Uri;
@@ -15,6 +18,7 @@ import android.os.Bundle;
 import android.os.Environment;
 import android.os.Handler;
 import android.os.Looper;
+import android.provider.CalendarContract;
 import android.provider.MediaStore;
 import android.text.TextUtils;
 import android.util.TypedValue;
@@ -28,7 +32,6 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import java.io.File;
-import java.io.FileOutputStream;
 import java.io.OutputStream;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
@@ -36,17 +39,30 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
-/** 导入页：一键写入手机日历 / 导出 .ics / 复制订阅链接。 */
+/**
+ * 导入页（v1.1）：一屏只做一件事——把未来日程写进手机日历。
+ * 其余能力（全部导入 / 订阅链接 / 导出 / 分享 / 同步）收进「其他导入方式」；
+ * 即将导入的清单默认折叠，需要时才展开预览。
+ */
 public class ImportActivity extends Activity {
 
     private static final int REQ_PERM = 1001;
+    private static final int SCOPE_90 = 1;
+    private static final int SCOPE_ALL = 2;
 
-    private LinearLayout listBox;
-    private TextView statusView, dataView;
+    private TextView statusView;
+    private Button mainBtn;
+    private TextView hintView;
+    private TextView previewToggle;
+    private LinearLayout previewBox;
+    private boolean previewOpen = false;
+
     private List<EventRepo.Ev> all = new ArrayList<>();
     private List<EventRepo.Ev> upcoming = new ArrayList<>();
+    private List<EventRepo.Ev> batch90 = new ArrayList<>();
     private final Handler ui = new Handler(Looper.getMainLooper());
-    private int pendingScope = 0; // 1 = 90 天，2 = 全部
+    private int pendingScope = 0;
+    private int busy = 0; // 0 空闲 / 1 导入中 / 2 已导入
 
     private int dp(int v) {
         return (int) TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, getResources().getDisplayMetrics());
@@ -62,12 +78,16 @@ public class ImportActivity extends Activity {
         }
     }
 
+    // ------------------------------------------------------------ UI
+
     private View buildUi() {
         ScrollView sc = new ScrollView(this);
         sc.setBackgroundColor(getResources().getColor(R.color.bg));
+        sc.setFillViewport(true);
+
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
-        root.setPadding(dp(16), dp(18), dp(16), dp(28));
+        root.setPadding(dp(18), dp(20), dp(18), dp(24));
         sc.addView(root);
 
         TextView title = new TextView(this);
@@ -77,170 +97,123 @@ public class ImportActivity extends Activity {
         title.setTextColor(getResources().getColor(R.color.text));
         root.addView(title);
 
-        TextView sub = new TextView(this);
-        sub.setText("把「科技发布会日历」里的发布会、展会、开发者大会一次性写进手机自带日历，带提醒、可离线查看。");
-        sub.setTextSize(13f);
-        sub.setTextColor(getResources().getColor(R.color.text_dim));
-        sub.setPadding(0, dp(6), 0, dp(14));
-        root.addView(sub);
-
         statusView = new TextView(this);
-        statusView.setTextSize(13f);
-        statusView.setTextColor(getResources().getColor(R.color.accent));
-        statusView.setPadding(0, 0, 0, dp(12));
-        statusView.setText("准备就绪");
+        statusView.setTextSize(12.5f);
+        statusView.setTextColor(getResources().getColor(R.color.text_dim));
+        statusView.setPadding(0, dp(5), 0, dp(18));
+        statusView.setText("读取中…");
         root.addView(statusView);
 
-        // 卡片一：一键导入
-        LinearLayout c1 = card("一键写入手机日历");
-        final Button b90 = makeButton("导入未来 90 天的日程", true);
-        b90.setOnClickListener(new View.OnClickListener() {
+        // ——— 主操作：全屏唯一一个实心按钮
+        LinearLayout card = new LinearLayout(this);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setPadding(dp(16), dp(16), dp(16), dp(16));
+        GradientDrawable g = new GradientDrawable();
+        g.setColor(getResources().getColor(R.color.card));
+        g.setCornerRadius(dp(16));
+        g.setStroke(dp(1), getResources().getColor(R.color.line));
+        card.setBackground(g);
+        root.addView(card, wrapLp(0));
+
+        mainBtn = new Button(this);
+        mainBtn.setAllCaps(false);
+        mainBtn.setTextSize(16f);
+        mainBtn.setTypeface(Typeface.DEFAULT_BOLD);
+        mainBtn.setText("导入日程");
+        GradientDrawable bgBtn = new GradientDrawable();
+        bgBtn.setColor(getResources().getColor(R.color.accent));
+        bgBtn.setCornerRadius(dp(12));
+        mainBtn.setBackground(bgBtn);
+        mainBtn.setTextColor(0xFF04222A);
+        mainBtn.setMinHeight(dp(52));
+        mainBtn.setPadding(dp(10), dp(10), dp(10), dp(10));
+        mainBtn.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startImport(1);
+                if (busy == 2) {
+                    openCalendarApp();
+                } else {
+                    startImport(SCOPE_90);
+                }
             }
         });
-        c1.addView(b90, lp());
+        card.addView(mainBtn, wrapLp(0));
 
-        Button ball = makeButton("导入全部未来日程（含 2027 全年）", false);
-        ball.setOnClickListener(new View.OnClickListener() {
+        hintView = new TextView(this);
+        hintView.setTextSize(12.5f);
+        hintView.setTextColor(getResources().getColor(R.color.text_dim));
+        hintView.setGravity(Gravity.CENTER);
+        hintView.setPadding(0, dp(10), 0, 0);
+        hintView.setText("写入手机自带日历，附带提醒；重复导入会自动跳过，导入后可随时删除");
+        card.addView(hintView);
+
+        // ——— 其他方式：次级文本入口
+        TextView more = new TextView(this);
+        more.setText("其他导入方式  ›");
+        more.setTextSize(13.5f);
+        more.setTextColor(getResources().getColor(R.color.accent));
+        more.setGravity(Gravity.CENTER);
+        more.setPadding(0, dp(16), 0, dp(16));
+        more.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                startImport(2);
+                showMoreDialog();
             }
         });
-        LinearLayout.LayoutParams lp2 = lp();
-        lp2.topMargin = dp(8);
-        c1.addView(ball, lp2);
-        root.addView(c1);
+        root.addView(more);
 
-        // 卡片二：订阅与导出
-        LinearLayout c2 = card("订阅 / 导出");
-        Button bcopy = makeButton("复制 ICS 订阅链接", false);
-        bcopy.setOnClickListener(new View.OnClickListener() {
+        // ——— 折叠预览
+        LinearLayout pcard = new LinearLayout(this);
+        pcard.setOrientation(LinearLayout.VERTICAL);
+        pcard.setPadding(dp(16), dp(4), dp(16), dp(12));
+        GradientDrawable g2 = new GradientDrawable();
+        g2.setColor(getResources().getColor(R.color.bg_soft));
+        g2.setCornerRadius(dp(14));
+        g2.setStroke(dp(1), getResources().getColor(R.color.line));
+        pcard.setBackground(g2);
+        root.addView(pcard, wrapLp(0));
+
+        previewToggle = new TextView(this);
+        previewToggle.setTextSize(13.5f);
+        previewToggle.setTextColor(getResources().getColor(R.color.text));
+        previewToggle.setPadding(0, dp(12), 0, dp(8));
+        previewToggle.setText("看看会导入哪些日程  ▾");
+        previewToggle.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                copyLink();
+                previewOpen = !previewOpen;
+                renderPreview();
             }
         });
-        c2.addView(bcopy, lp());
+        pcard.addView(previewToggle);
 
-        Button bsav = makeButton("保存 .ics 到「下载」目录", false);
-        bsav.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                saveIcs();
-            }
-        });
-        LinearLayout.LayoutParams lp3 = lp();
-        lp3.topMargin = dp(8);
-        c2.addView(bsav, lp3);
-
-        Button bshare = makeButton("分享 .ics 文件（微信 / 钉钉 / 邮件）", false);
-        bshare.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                shareIcs();
-            }
-        });
-        LinearLayout.LayoutParams lp4 = lp();
-        lp4.topMargin = dp(8);
-        c2.addView(bshare, lp4);
-        root.addView(c2);
-
-        // 卡片三：数据
-        LinearLayout c3 = card("数据");
-        dataView = new TextView(this);
-        dataView.setTextSize(13f);
-        dataView.setTextColor(getResources().getColor(R.color.text_dim));
-        dataView.setText("正在读取…");
-        c3.addView(dataView);
-
-        Button bref = makeButton("从线上刷新日程数据", false);
-        bref.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                loadData(true);
-            }
-        });
-        LinearLayout.LayoutParams lp5 = lp();
-        lp5.topMargin = dp(8);
-        c3.addView(bref, lp5);
-        root.addView(c3);
-
-        // 卡片四：列表
-        LinearLayout c4 = card("未来日程（点「加入」可单独导入）");
-        listBox = new LinearLayout(this);
-        listBox.setOrientation(LinearLayout.VERTICAL);
-        c4.addView(listBox);
-        root.addView(c4);
+        previewBox = new LinearLayout(this);
+        previewBox.setOrientation(LinearLayout.VERTICAL);
+        previewBox.setVisibility(View.GONE);
+        pcard.addView(previewBox);
 
         TextView foot = new TextView(this);
-        foot.setText("数据来源：islon/tech-launch-calendar 开源项目，优先厂商与主办方官方发布口径。\n"
-                + "订阅链接可直接在手机日历「添加订阅日历」中粘贴使用；.ics 文件可用任何日历 App 打开导入。");
-        foot.setTextSize(12f);
+        foot.setText("数据来自 islon/tech-launch-calendar 开源项目，优先厂商与主办方官方发布口径。");
+        foot.setTextSize(11.5f);
         foot.setTextColor(getResources().getColor(R.color.text_dim));
-        foot.setPadding(0, dp(16), 0, 0);
+        foot.setPadding(dp(2), dp(22), dp(2), 0);
         root.addView(foot);
 
         return sc;
     }
 
-    private LinearLayout card(String heading) {
-        LinearLayout c = new LinearLayout(this);
-        c.setOrientation(LinearLayout.VERTICAL);
-        c.setPadding(dp(14), dp(14), dp(14), dp(14));
-        GradientDrawable g = new GradientDrawable();
-        g.setColor(getResources().getColor(R.color.card));
-        g.setCornerRadius(dp(14));
-        g.setStroke(dp(1), getResources().getColor(R.color.line));
-        c.setBackground(g);
+    private LinearLayout.LayoutParams wrapLp(int bottomMargin) {
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-        lp.bottomMargin = dp(12);
-        c.setLayoutParams(lp);
-
-        TextView h = new TextView(this);
-        h.setText(heading);
-        h.setTextSize(14f);
-        h.setTypeface(Typeface.DEFAULT_BOLD);
-        h.setTextColor(getResources().getColor(R.color.accent));
-        h.setPadding(0, 0, 0, dp(8));
-        c.addView(h);
-        return c;
+        lp.bottomMargin = bottomMargin;
+        return lp;
     }
 
-    private LinearLayout.LayoutParams lp() {
-        return new LinearLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-    }
-
-    private Button makeButton(String text, boolean filled) {
-        Button b = new Button(this);
-        b.setText(text);
-        b.setAllCaps(false);
-        b.setTextSize(14f);
-        b.setTypeface(Typeface.DEFAULT_BOLD);
-        GradientDrawable g = new GradientDrawable();
-        g.setCornerRadius(dp(10));
-        if (filled) {
-            g.setColor(getResources().getColor(R.color.accent));
-            b.setTextColor(0xFF04222A);
-        } else {
-            g.setColor(getResources().getColor(R.color.bg_soft));
-            g.setStroke(dp(1), getResources().getColor(R.color.line));
-            b.setTextColor(getResources().getColor(R.color.text));
-        }
-        b.setBackground(g);
-        b.setPadding(dp(10), dp(10), dp(10), dp(10));
-        b.setMinHeight(dp(46));
-        return b;
-    }
-
-    // ------------------------------------------------ 数据
+    // ------------------------------------------------------------ 数据
 
     private void loadData(final boolean fromNetwork) {
-        statusView.setText(fromNetwork ? "正在从线上刷新日程数据…" : "正在读取本地日程数据…");
+        if (busy == 1) return;
+        statusView.setText(fromNetwork ? "正在从线上同步最新日程…" : "读取日程数据…");
         new Thread(new Runnable() {
             @Override
             public void run() {
@@ -248,30 +221,123 @@ public class ImportActivity extends Activity {
                 if (fromNetwork) ok = EventRepo.refresh(ImportActivity.this);
                 all = EventRepo.load(ImportActivity.this);
                 upcoming = EventRepo.upcoming(all);
+                batch90 = EventRepo.within(all, 90);
                 final boolean okf = ok;
                 ui.post(new Runnable() {
                     @Override
                     public void run() {
-                        dataView.setText(describeData() + (okf ? "" : "\n线上刷新失败，已使用本地内置数据（检查网络后重试）"));
-                        statusView.setText(okf ? "准备就绪 · 共 " + upcoming.size() + " 场未来日程" : "使用内置数据 · " + upcoming.size() + " 场");
-                        renderList();
+                        refreshHeader(okf);
+                        renderPreview();
                     }
                 });
             }
         }).start();
     }
 
-    private String describeData() {
+    private void refreshHeader(boolean netOk) {
         long age = EventRepo.cacheAge(this);
-        if (age <= 0) return "当前使用 APK 内置快照（可联网刷新到最新）";
-        SimpleDateFormat f = new SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.CHINA);
-        return "上次同步：" + f.format(new Date(age)) + " · 共 " + all.size() + " 条日程记录";
+        String sync;
+        if (age <= 0) {
+            sync = "内置快照";
+        } else {
+            SimpleDateFormat f = new SimpleDateFormat("MM-dd HH:mm", Locale.CHINA);
+            sync = "同步于 " + f.format(new Date(age));
+        }
+        if (!netOk) sync += " · 离线";
+        String near = "";
+        if (!upcoming.isEmpty()) {
+            EventRepo.Ev e0 = upcoming.get(0);
+            near = " · 下一场 " + shortDate(e0) + " " + clip(e0.title, 14);
+        }
+        statusView.setText(sync + " · 未来 " + upcoming.size() + " 场" + near);
+
+        if (busy != 2) {
+            mainBtn.setText("导入未来 90 天的 " + batch90.size() + " 场日程");
+            mainBtn.setEnabled(true);
+            hintView.setVisibility(View.VISIBLE);
+            hintView.setText("写入手机自带日历，附带提醒；重复导入会自动跳过，导入后可随时删除");
+        }
+        previewToggle.setText(previewOpen
+                ? "收起清单  ▴"
+                : "看看会导入哪些日程（未来 90 天 " + batch90.size() + " 场）  ▾");
     }
 
-    private String fmt(EventRepo.Ev e) {
+    private String shortDate(EventRepo.Ev e) {
         String s = e.start;
-        if (e.allDay) return s.length() >= 10 ? s.substring(0, 10) + " 全天" : s;
-        return s.length() >= 16 ? s.substring(0, 10) + " " + s.substring(11, 16) : s;
+        if (s.length() < 10) return s;
+        return s.substring(5, 10).replace("-", "/");
+    }
+
+    private String clip(String s, int n) {
+        if (s == null) return "";
+        return s.length() <= n ? s : s.substring(0, n) + "…";
+    }
+
+    private void renderPreview() {
+        previewBox.removeAllViews();
+        previewBox.setVisibility(previewOpen ? View.VISIBLE : View.GONE);
+        if (!previewOpen) return;
+        if (batch90.isEmpty()) {
+            TextView t = new TextView(this);
+            t.setText("未来 90 天内暂无日程，可在「其他导入方式」里同步线上数据。");
+            t.setTextSize(13f);
+            t.setTextColor(getResources().getColor(R.color.text_dim));
+            t.setPadding(0, dp(6), 0, dp(6));
+            previewBox.addView(t);
+            return;
+        }
+        for (int i = 0; i < batch90.size(); i++) {
+            final EventRepo.Ev e = batch90.get(i);
+            LinearLayout row = new LinearLayout(this);
+            row.setOrientation(LinearLayout.HORIZONTAL);
+            row.setGravity(Gravity.CENTER_VERTICAL);
+            row.setPadding(0, dp(9), 0, dp(9));
+
+            TextView dot = new TextView(this);
+            dot.setText("·");
+            dot.setTextSize(13f);
+            dot.setTextColor(getResources().getColor(R.color.accent_dim));
+            dot.setPadding(0, 0, dp(8), 0);
+            row.addView(dot);
+
+            LinearLayout col = new LinearLayout(this);
+            col.setOrientation(LinearLayout.VERTICAL);
+            TextView nm = new TextView(this);
+            nm.setText(e.title);
+            nm.setTextSize(13.5f);
+            nm.setTextColor(getResources().getColor(R.color.text));
+            nm.setMaxLines(2);
+            nm.setEllipsize(TextUtils.TruncateAt.END);
+            col.addView(nm);
+            TextView meta = new TextView(this);
+            meta.setText(shortDate(e) + " · " + catLabel(e.category)
+                    + (TextUtils.isEmpty(e.location) ? "" : " · " + clip(e.location, 16)));
+            meta.setTextSize(11.5f);
+            meta.setTextColor(getResources().getColor(R.color.text_dim));
+            col.addView(meta);
+            row.addView(col, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+
+            row.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    importOne(e);
+                }
+            });
+            previewBox.addView(row);
+
+            if (i < batch90.size() - 1) {
+                View div = new View(this);
+                div.setBackgroundColor(getResources().getColor(R.color.line));
+                previewBox.addView(div, new LinearLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT, dp(1)));
+            }
+        }
+        TextView tip = new TextView(this);
+        tip.setText("点任意一条可只导入这一场");
+        tip.setTextSize(11.5f);
+        tip.setTextColor(getResources().getColor(R.color.text_dim));
+        tip.setPadding(0, dp(10), 0, 0);
+        previewBox.addView(tip);
     }
 
     private String catLabel(String c) {
@@ -284,77 +350,56 @@ public class ImportActivity extends Activity {
         return "活动";
     }
 
-    private void renderList() {
-        listBox.removeAllViews();
-        int limit = Math.min(upcoming.size(), 80);
-        for (int i = 0; i < limit; i++) {
-            final EventRepo.Ev e = upcoming.get(i);
-            LinearLayout row = new LinearLayout(this);
-            row.setOrientation(LinearLayout.HORIZONTAL);
-            row.setPadding(0, dp(8), 0, dp(8));
-            row.setGravity(Gravity.CENTER_VERTICAL);
+    // ------------------------------------------------------------ 其他方式
 
-            LinearLayout txt = new LinearLayout(this);
-            txt.setOrientation(LinearLayout.VERTICAL);
-            TextView t = new TextView(this);
-            t.setText(e.title);
-            t.setTextSize(14f);
-            t.setTextColor(getResources().getColor(R.color.text));
-            t.setMaxLines(2);
-            t.setEllipsize(TextUtils.TruncateAt.END);
-            txt.addView(t);
-
-            TextView meta = new TextView(this);
-            meta.setText(fmt(e) + " · " + catLabel(e.category) + (TextUtils.isEmpty(e.location) ? "" : " · " + e.location));
-            meta.setTextSize(12f);
-            meta.setTextColor(getResources().getColor(R.color.text_dim));
-            meta.setMaxLines(2);
-            meta.setEllipsize(TextUtils.TruncateAt.END);
-            txt.addView(meta);
-
-            row.addView(txt, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
-
-            Button add = makeButton("加入", false);
-            LinearLayout.LayoutParams blp = new LinearLayout.LayoutParams(dp(64), dp(38));
-            blp.leftMargin = dp(8);
-            add.setMinHeight(dp(38));
-            add.setTextSize(13f);
-            add.setPadding(dp(4), 0, dp(4), 0);
-            add.setOnClickListener(new View.OnClickListener() {
-                @Override
-                public void onClick(View v) {
-                    importOne(e);
+    private void showMoreDialog() {
+        final String[] items = new String[]{
+                "导入全部未来日程（" + upcoming.size() + " 场）",
+                "复制 ICS 订阅链接（长期自动同步）",
+                "保存 .ics 到「下载」目录",
+                "分享 .ics 文件（微信 / 钉钉 / 邮件）",
+                "从线上同步最新日程数据"
+        };
+        AlertDialog.Builder b = new AlertDialog.Builder(this);
+        b.setTitle("其他导入方式");
+        b.setItems(items, new DialogInterface.OnClickListener() {
+            @Override
+            public void onClick(DialogInterface d, int which) {
+                switch (which) {
+                    case 0:
+                        startImport(SCOPE_ALL);
+                        break;
+                    case 1:
+                        copyLink();
+                        break;
+                    case 2:
+                        saveIcs();
+                        break;
+                    case 3:
+                        shareIcs();
+                        break;
+                    default:
+                        loadData(true);
+                        break;
                 }
-            });
-            row.addView(add, blp);
-            listBox.addView(row);
-
-            if (i < limit - 1) {
-                View div = new View(this);
-                div.setBackgroundColor(getResources().getColor(R.color.line));
-                LinearLayout.LayoutParams dlp = new LinearLayout.LayoutParams(
-                        ViewGroup.LayoutParams.MATCH_PARENT, 1);
-                listBox.addView(div, dlp);
             }
-        }
-        if (upcoming.size() > limit) {
-            TextView more = new TextView(this);
-            more.setText("仅显示前 " + limit + " 条，其余可用上方「一键导入」批量写入。");
-            more.setTextSize(12f);
-            more.setTextColor(getResources().getColor(R.color.text_dim));
-            more.setPadding(0, dp(10), 0, 0);
-            listBox.addView(more);
-        }
-        if (upcoming.isEmpty()) {
-            TextView none = new TextView(this);
-            none.setText("暂无未来日程，试试从线上刷新数据。");
-            none.setTextSize(13f);
-            none.setTextColor(getResources().getColor(R.color.text_dim));
-            listBox.addView(none);
+        });
+        b.setNegativeButton("取消", null);
+        b.show();
+    }
+
+    private void copyLink() {
+        try {
+            ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
+            cm.setPrimaryClip(ClipData.newPlainText("AIDO 订阅链接", EventRepo.ICS_ALL));
+            statusView.setText("已复制订阅链接 · 手机日历「添加订阅日历」里粘贴即可长期同步");
+            Toast.makeText(this, "订阅链接已复制", Toast.LENGTH_SHORT).show();
+        } catch (Exception e) {
+            Toast.makeText(this, "复制失败：" + e.getMessage(), Toast.LENGTH_SHORT).show();
         }
     }
 
-    // ------------------------------------------------ 导入
+    // ------------------------------------------------------------ 导入
 
     private void startImport(int scope) {
         pendingScope = scope;
@@ -362,7 +407,7 @@ public class ImportActivity extends Activity {
                 && (checkSelfPermission(Manifest.permission.WRITE_CALENDAR) != PackageManager.PERMISSION_GRANTED
                 || checkSelfPermission(Manifest.permission.READ_CALENDAR) != PackageManager.PERMISSION_GRANTED)) {
             requestPermissions(new String[]{Manifest.permission.WRITE_CALENDAR, Manifest.permission.READ_CALENDAR}, REQ_PERM);
-            statusView.setText("等待日历权限…");
+            statusView.setText("需要日历权限才能写入，请在弹窗中允许");
             return;
         }
         doImport(scope);
@@ -376,20 +421,25 @@ public class ImportActivity extends Activity {
             if (ok) {
                 doImport(pendingScope);
             } else {
-                statusView.setText("未获得日历权限，无法写入。请到「设置 → 应用 → AIDO 科技日程 → 权限」手动开启日历权限。");
+                statusView.setText("未获得日历权限。可到「设置 → 应用 → AIDO 科技日程 → 权限」开启后重试");
             }
-        } else {
-            super.onRequestPermissionsResult(requestCode, permissions, grantResults);
+            return;
         }
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults);
     }
 
     private void doImport(final int scope) {
-        final List<EventRepo.Ev> batch = scope == 1 ? EventRepo.within(all, 90) : new ArrayList<>(upcoming);
+        final List<EventRepo.Ev> batch = scope == SCOPE_90 ? new ArrayList<>(batch90) : new ArrayList<>(upcoming);
         if (batch.isEmpty()) {
-            statusView.setText("没有可导入的日程");
+            statusView.setText("没有可导入的日程，试试在「其他导入方式」里同步线上数据");
             return;
         }
-        statusView.setText("正在写入手机日历（0/" + batch.size() + "）…");
+        busy = 1;
+        mainBtn.setEnabled(false);
+        mainBtn.setText("正在写入… " + batch.size() + " 场");
+        hintView.setVisibility(View.GONE);
+        statusView.setText("正在写入手机日历…");
+
         new Thread(new Runnable() {
             @Override
             public void run() {
@@ -398,7 +448,11 @@ public class ImportActivity extends Activity {
                     ui.post(new Runnable() {
                         @Override
                         public void run() {
-                            statusView.setText("没有找到可写入的日历账户，请先在手机日历里添加一个本地或账号日历。");
+                            busy = 0;
+                            mainBtn.setEnabled(true);
+                            mainBtn.setText("导入日程");
+                            hintView.setVisibility(View.VISIBLE);
+                            statusView.setText("没有可写入的日历账户：请先在手机日历里新建一个本地日历");
                         }
                     });
                     return;
@@ -407,12 +461,12 @@ public class ImportActivity extends Activity {
                         new CalendarWriter.Progress() {
                             @Override
                             public void onTick(int done, int total, int ins, boolean last) {
-                                if (done % 5 == 0 || last) {
-                                    final String s = "正在写入手机日历（" + done + "/" + total + "）…";
+                                if (last || done % 10 == 0) {
+                                    final int d = done, t = total;
                                     ui.post(new Runnable() {
                                         @Override
                                         public void run() {
-                                            statusView.setText(s);
+                                            mainBtn.setText("正在写入… " + d + "/" + t);
                                         }
                                     });
                                 }
@@ -421,8 +475,15 @@ public class ImportActivity extends Activity {
                 ui.post(new Runnable() {
                     @Override
                     public void run() {
-                        statusView.setText("完成：新增 " + inserted + " 场（共检查 " + batch.size() + " 场，重复的已跳过）。打开手机日历即可看到。");
-                        Toast.makeText(ImportActivity.this, "已导入 " + inserted + " 场日程", Toast.LENGTH_SHORT).show();
+                        busy = 2;
+                        mainBtn.setEnabled(true);
+                        mainBtn.setText(inserted > 0
+                                ? "已导入 " + inserted + " 场 · 打开日历查看"
+                                : "已是最新 · 打开日历查看");
+                        hintView.setVisibility(View.VISIBLE);
+                        hintView.setText("点上方按钮打开日历；重复导入不会产生重复日程");
+                        statusView.setText("完成 · 新增 " + inserted + " 场（共检查 " + batch.size() + " 场，重复已跳过）");
+                        Toast.makeText(ImportActivity.this, "已写入 " + inserted + " 场日程", Toast.LENGTH_SHORT).show();
                     }
                 });
             }
@@ -434,7 +495,7 @@ public class ImportActivity extends Activity {
         if (Build.VERSION.SDK_INT >= 23
                 && checkSelfPermission(Manifest.permission.WRITE_CALENDAR) != PackageManager.PERMISSION_GRANTED) {
             requestPermissions(new String[]{Manifest.permission.WRITE_CALENDAR, Manifest.permission.READ_CALENDAR}, REQ_PERM);
-            statusView.setText("等待日历权限…（授权后可再点一次「加入」）");
+            statusView.setText("需要日历权限；授权后再点一次该日程即可");
             return;
         }
         final List<EventRepo.Ev> one = new ArrayList<>();
@@ -447,7 +508,7 @@ public class ImportActivity extends Activity {
                     ui.post(new Runnable() {
                         @Override
                         public void run() {
-                            statusView.setText("没有找到可写入的日历账户。");
+                            statusView.setText("没有可写入的日历账户");
                         }
                     });
                     return;
@@ -456,29 +517,33 @@ public class ImportActivity extends Activity {
                 ui.post(new Runnable() {
                     @Override
                     public void run() {
-                        statusView.setText(ins > 0 ? "已加入：「" + e.title + "」" : "该日程已在日历里，无需重复导入");
+                        Toast.makeText(ImportActivity.this,
+                                ins > 0 ? "已加入：" + clip(e.title, 18) : "这场已在日历里了",
+                                Toast.LENGTH_SHORT).show();
                     }
                 });
             }
         }).start();
     }
 
-    // ------------------------------------------------ 订阅 / 导出
-
-    private void copyLink() {
+    private void openCalendarApp() {
         try {
-            android.content.ClipboardManager cm = (android.content.ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
-            cm.setPrimaryClip(android.content.ClipData.newPlainText("AIDO 订阅链接", EventRepo.ICS_ALL));
-            statusView.setText("已复制订阅链接：手机日历「添加日历订阅」→ 粘贴即可长期自动同步。\n" + EventRepo.ICS_ALL);
+            Uri.Builder b = CalendarContract.CONTENT_URI.buildUpon().appendPath("time");
+            startActivity(new Intent(Intent.ACTION_VIEW).setData(b.build()));
         } catch (Exception e) {
-            statusView.setText("复制失败：" + e.getMessage());
+            try {
+                startActivity(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_APP_CALENDAR));
+            } catch (Exception e2) {
+                Toast.makeText(this, "未找到系统日历应用", Toast.LENGTH_SHORT).show();
+            }
         }
     }
 
+    // ------------------------------------------------------------ 导出
+
     private void saveIcs() {
         if (Build.VERSION.SDK_INT < 29) {
-            // Android 9 及以下写公共下载目录需额外存储权限，直接走分享更稳
-            statusView.setText("该机型请使用下方「分享 .ics 文件」，用日历 App 打开即可导入。");
+            statusView.setText("该机型改为分享 .ics，用日历 App 打开即可导入");
             shareIcs();
             return;
         }
@@ -491,39 +556,27 @@ public class ImportActivity extends Activity {
                 String where = "";
                 try {
                     String name = "AIDO-tech-calendar-" + EventRepo.today() + ".ics";
-                    if (Build.VERSION.SDK_INT >= 29) {
-                        ContentValues v = new ContentValues();
-                        v.put(MediaStore.MediaColumns.DISPLAY_NAME, name);
-                        v.put(MediaStore.MediaColumns.MIME_TYPE, "text/calendar");
-                        v.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS);
-                        Uri u = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
-                        if (u != null) {
-                            OutputStream os = getContentResolver().openOutputStream(u);
-                            os.write(ics.getBytes("UTF-8"));
-                            os.close();
-                            ok = true;
-                            where = "下载/" + name;
-                        }
-                    }
-                    if (!ok) {
-                        File dir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
-                        File f = new File(dir, name);
-                        FileOutputStream fos = new FileOutputStream(f);
-                        fos.write(ics.getBytes("UTF-8"));
-                        fos.close();
+                    ContentValues v = new ContentValues();
+                    v.put(MediaStore.MediaColumns.DISPLAY_NAME, name);
+                    v.put(MediaStore.MediaColumns.MIME_TYPE, "text/calendar");
+                    v.put(MediaStore.MediaColumns.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS);
+                    Uri u = getContentResolver().insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, v);
+                    if (u != null) {
+                        OutputStream os = getContentResolver().openOutputStream(u);
+                        os.write(ics.getBytes("UTF-8"));
+                        os.close();
                         ok = true;
-                        where = f.getAbsolutePath();
+                        where = "下载/" + name;
                     }
                 } catch (Exception ignored) {
                 }
                 final boolean okf = ok;
-                final String wheref = where;
+                final String wf = where;
                 ui.post(new Runnable() {
                     @Override
                     public void run() {
-                        statusView.setText(okf
-                                ? "已保存 " + batch.size() + " 场日程到「" + wheref + "」，用任意日历 App 打开即可导入。"
-                                : "保存失败，可改用「分享 .ics 文件」。");
+                        statusView.setText(okf ? "已保存 " + batch.size() + " 场到「" + wf + "」，用日历 App 打开即可导入"
+                                : "保存失败，可改用分享方式");
                     }
                 });
             }

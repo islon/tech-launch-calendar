@@ -95,10 +95,10 @@ if [ ! -f "$KS" ]; then
 fi
 "$BT/apksigner" sign --ks "$KS" --ks-pass "pass:$KS_PASS" --key-pass "pass:$KS_PASS" \
   --ks-key-alias "$KS_ALIAS" \
-  --out "$OUT/AIDO-TechCalendar-1.0.0.apk" "$BUILD/app-aligned.apk"
+  --out "$OUT/AIDO-TechCalendar-1.1.0.apk" "$BUILD/app-aligned.apk"
 
 echo "== 9. 校验 =="
-"$BT/apksigner" verify --print-certs "$OUT/AIDO-TechCalendar-1.0.0.apk" | head -4
-"$BT/aapt2" dump badging "$OUT/AIDO-TechCalendar-1.0.0.apk" | head -4
-ls -lh "$OUT/AIDO-TechCalendar-1.0.0.apk"
+"$BT/apksigner" verify --print-certs "$OUT/AIDO-TechCalendar-1.1.0.apk" | head -4
+"$BT/aapt2" dump badging "$OUT/AIDO-TechCalendar-1.1.0.apk" | head -4
+ls -lh "$OUT/AIDO-TechCalendar-1.1.0.apk"
 echo "== done =="
