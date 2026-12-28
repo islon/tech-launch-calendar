@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:51",
+  "updated_at": "2026-12-28 15:10",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "tsmc-2027-price-hike",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip",
+      "title": "消息称台积电 2027 年涨价方案敲定，先进制程涨幅约 5-10%",
+      "title_en": "TSMC 2027 price rises reported settled at 5-10% for advanced nodes",
+      "lead": "台媒《经济日报》12 月 28 日援引业界消息称，台积电 2027 年涨价方案已确定，按客户采用的制程与投片量差别定价，先进制程定案涨幅约 5-10%；台积电重申不评论价格。",
+      "lead_en": "Taiwan’s Economic Daily reported on 28 December, citing industry sources, that TSMC’s 2027 price increases are settled at roughly 5-10% for advanced nodes, varying by customer node and volume; TSMC reiterated it does not comment on pricing.",
+      "points": [
+        "涨价方案（2026-12-28 台媒《经济日报》引业界消息）：依客户采用制程与用量差别定价，先进制程定案涨幅约 5-10%；台积电多次表示不评论价格，强调定价以策略导向为主",
+        "官方口径参照：董事长魏哲家 2026 年 6 月股东会后称晶圆价格需回收应有价值，但不会像存储芯片厂那样短期暴涨",
+        "供需背景（DigiTimes 上周报道）：受 AI 数据中心扩张带动，台积电整体产能利用率升至 97%；2nm、3nm、5nm 需求持续超过供给，2nm 与 3nm 产能已被 AI 加速器及旗舰手机客户提前预订，部分订单排至 2027 年"
+      ],
+      "points_en": [
+        "Pricing plan (Economic Daily citing industry sources, 28 December 2026): increases vary by node and volume, about 5-10% for advanced nodes; TSMC has repeatedly declined to comment on pricing, saying pricing is strategy-led",
+        "Official reference: chairman C.C. Wei said after the June 2026 shareholder meeting that wafer prices must recover their value, but would not spike like memory prices",
+        "Supply backdrop (DigiTimes last week): AI data-centre expansion lifted TSMC utilisation to 97%; 2 nm, 3 nm and 5 nm demand keeps exceeding supply, with 2 nm and 3 nm capacity pre-booked by AI accelerator and flagship phone customers and some orders booked into 2027"
+      ],
+      "source": "IT之家（引台媒《经济日报》、DigiTimes）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/453.htm",
+      "published_at": "2026-12-28T14:56+08:00"
+    },
+    {
+      "id": "meizu-dreamgogo-0106",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-2",
+      "title": "魅族 AI 小方块京东开启预约，1 月 6 日 14:30 发布，定价仍未公布",
+      "title_en": "Meizu AI Cube opens reservations on JD.com ahead of 6 January 14:30 launch, price still unannounced",
+      "lead": "魅族 AI 小方块 12 月 28 日已在京东开启预约，1 月 6 日 14:30 正式发布，定价暂未公布；魅族强调该设备并非传统手机，而是端侧 AI 设备。",
+      "lead_en": "The Meizu AI Cube opened for reservations on JD.com on 28 December and will launch at 14:30 on 6 January, with pricing still unannounced; Meizu stresses the device is an on-device AI product rather than a conventional phone.",
+      "points": [
+        "预约与发布（2026-12-28 京东页面 / 魅族科技）：已在京东开启预约，1 月 6 日 14:30 发布，定价暂未公布",
+        "产品定位：非传统手机，而是端侧 AI 设备“AI 小方块”；2026 年 9 月 2 日腾讯 WorkBuddy 生态发布会上曾以概念机亮相，搭载基于原生 AI 的 Flyme AIOS，融合 WorkBuddy 云端 AI 工作台",
+        "博主爆料（未经官方确认）：4 英寸屏幕、Flyme AIOS，或搭载紫光展锐 T8200 处理器"
+      ],
+      "points_en": [
+        "Reservations and launch (JD listing and Meizu official, 28 December 2026): reservations live on JD.com, launch at 14:30 on 6 January, price not yet disclosed",
+        "Positioning: not a conventional phone but an on-device AI product, the AI Cube; it appeared as a concept device at Tencent WorkBuddy’s ecosystem event on 2 September 2026 running a native-AI Flyme AIOS integrated with WorkBuddy’s cloud AI workspace",
+        "Leaks (unconfirmed): a 4-inch display, Flyme AIOS and possibly a Unisoc T8200 chip"
+      ],
+      "source": "IT之家（引魅族科技官方、京东预约页）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/428.htm",
+      "published_at": "2026-12-28T14:36+08:00"
+    },
+    {
+      "id": "moto-razr-x-wide-fold",
+      "event_id": "moto-razr-x-china-2027",
+      "category": "phone",
+      "img": "phone-2",
+      "title": "moto razr X 折叠态支持微信平板登录，1 月 7 日正式开售",
+      "title_en": "moto razr X supports WeChat tablet login when folded, on sale 7 January",
+      "lead": "摩托罗拉首款阔折叠 moto razr X 已官宣 1 月 7 日开售，官方预告强调“能一手把握的‘阔’”；博主实测线索显示，该机折叠态同样支持微信平板登录。",
+      "lead_en": "Motorola’s first wide foldable, the moto razr X, is officially set to go on sale on 7 January with a teaser stressing a wide shape you can still hold one-handed; a tipster notes it also supports WeChat’s tablet login while folded.",
+      "points": [
+        "开售信息（2026-12-28 联想 moto 官方预告）：1 月 7 日正式开售，官方话术为“能一手把握的‘阔’”；此前 12 月 24 日已在京东开启预约",
+        "新功能线索（博主 @肥威）：折叠态同样支持微信平板登录，小折叠也能用平板版微信的多设备能力",
+        "外观与配置（渲染图与爆料，未官宣）：外屏边缘微弧玻璃过渡、实体按键集中排布于机身右侧；骁龙 8 Gen5、5000mAh 电池、支持无线充电"
+      ],
+      "points_en": [
+        "Sales info (Lenovo moto official teaser, 28 December 2026): on sale 7 January, teased as a wide shape you can hold one-handed; reservations opened on JD.com on 24 December",
+        "New capability (tipster @肥威): WeChat tablet login also works in the folded state, giving the small foldable the multi-device tablet experience",
+        "Design and specs (renders and leaks, not official): micro-curved glass at the cover-screen edges, side buttons clustered on the right; Snapdragon 8 Gen 5, 5,000 mAh battery and wireless charging"
+      ],
+      "source": "IT之家（引联想 moto 官方预告）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/399.htm",
+      "published_at": "2026-12-28T12:17+08:00"
+    },
     {
       "id": "honor-x90-promax-0104",
       "event_id": "honor-x90-promax-2027",
@@ -54,30 +126,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/329.htm",
       "published_at": "2026-12-28T10:34+08:00"
-    },
-    {
-      "id": "meizu-dreamgogo-0106",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-2",
-      "title": "魅族 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 14:30，预计推出 AI 小方块",
-      "title_en": "Meizu and DreamGoGo set spring AI launch for 6 January 14:30, AI Cube expected",
-      "lead": "魅族科技 12 月 28 日官宣，魅族科技 x DreamGoGo 春季 AI 新品发布会定档 2027 年 1 月 6 日 14:30 全网直播，预热海报暗示将推出魅族 AI 小方块。",
-      "lead_en": "Meizu announced on 28 December that its spring AI launch with DreamGoGo is set for 14:30 on 6 January 2027 with a live stream, with teaser posters pointing to the Meizu AI Cube.",
-      "points": [
-        "发布会信息（2026-12-28 魅族科技官宣）：2027 年 1 月 6 日 14:30 全网直播，与 DreamGoGo 联合举办，预热海报指向“魅族 AI 小方块”新品",
-        "产品线索：一款型号 M2621Q 的 4G 设备 11 月入网，魅族回应称并非传统手机而是端侧 AI 设备“AI 小方块”，处于系统端测试阶段",
-        "此前爆料（未经官方确认）：AI 小方块搭载 4 英寸屏幕与 Flyme AIOS、紫光展锐 T8200；另一款 5G 设备 12 月 16 日入网"
-      ],
-      "points_en": [
-        "Event details (Meizu official, 28 December 2026): live stream at 14:30 on 6 January 2027, co-hosted with DreamGoGo, teasers pointing to a new “Meizu AI Cube”",
-        "Product clues: a 4G device, model M2621Q, was certified in November; Meizu said it is not a conventional phone but an on-device AI product, the AI Cube, then in system testing",
-        "Earlier leaks (unconfirmed): a 4-inch screen with Flyme AIOS and a Unisoc T8200, plus a second, 5G device certified on 16 December"
-      ],
-      "source": "IT之家（引魅族科技官方）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/318.htm",
-      "published_at": "2026-12-28T10:08+08:00"
     },
     {
       "id": "vivo-y700-promax-0105",
@@ -274,30 +322,6 @@
       "published_at": "2026-12-27T15:39+08:00"
     },
     {
-      "id": "chery-arrizo7-launch-1228",
-      "event_id": "chery-arrizo7-2026",
-      "category": "auto",
-      "title": "奇瑞艾瑞泽 7 明日重庆上市：官方公布 80% 高强度钢、全系 6 气囊与 5.33L 实测油耗",
-      "title_en": "Chery Arrizo 7 launches in Chongqing on 28 December with 80% high-strength steel, six airbags and 5.33 L/100 km measured economy",
-      "lead": "奇瑞官方 12 月 26 日晚公布全新艾瑞泽 7 部分规格，新车将于 12 月 28 日在重庆上市；广州车展预售的尊贵型、旗舰型分别为 8.39 万与 9.29 万元。全系 1.5T 鲲鹏动力 115kW/235N·m，官方实测百公里综合油耗 5.33L。",
-      "lead_en": "Chery released part of the new Arrizo 7's specification on the evening of 26 December ahead of its 28 December launch in Chongqing; the Noble and Flagship petrol trims presold at Auto Guangzhou cost 83,900 and 92,900 yuan. All versions use a 1.5T Kunpeng engine rated 115 kW/235 Nm, with 5.33 L/100 km measured combined consumption.",
-      "points": [
-        "官方 12-26：12 月 28 日在山城重庆上市；自然力量美学设计，80% 高强度钢车身、全系标配 6 安全气囊，2770mm 轴距、88.4% 得房率",
-        "全系 1.5T 鲲鹏动力 115kW/235N·m，官方实测百公里综合油耗 5.33L；座舱用高通骁龙 8155 车规芯片 + 15.6 英寸 2.5K 大屏，支持多种手机互联",
-        "广州车展已开启预售：尊贵型 8.39 万元、旗舰型 9.29 万元；燃油版 4739/1850/1491mm（插混高 1498mm）、轴距 2770mm，定位介于艾瑞泽 5 与艾瑞泽 8 之间，C-DM 插混版价格待上市公布"
-      ],
-      "points_en": [
-        "Official on 26 Dec: launch in Chongqing on 28 December; 80% high-strength steel body, six airbags standard, 2,770 mm wheelbase and 88.4% cabin-to-footprint ratio",
-        "1.5T Kunpeng engine across the range at 115 kW/235 Nm, 5.33 L/100 km measured combined consumption; Snapdragon 8155 chip with a 15.6-inch 2.5K screen and multi-brand phone connectivity",
-        "Presale opened at Auto Guangzhou: Noble 83,900 yuan, Flagship 92,900 yuan; petrol version 4,739/1,850/1,491 mm (PHEV 1,498 mm tall), 2,770 mm wheelbase, positioned between the Arrizo 5 and Arrizo 8, with C-DM PHEV pricing to come"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/047/985.htm",
-      "published_at": "2026-12-26T22:31+08:00",
-      "img": "auto-2"
-    },
-    {
       "id": "denza-z-launch-1229",
       "event_id": "denza-z-2026",
       "category": "auto",
@@ -320,30 +344,6 @@
       "url": "https://www.sina.cn/media/2664689831",
       "published_at": "2026-12-26T18:00+08:00",
       "img": "auto-3"
-    },
-    {
-      "id": "moto-razr-x-wide-fold",
-      "event_id": "moto-razr-x-ces-2027",
-      "category": "phone",
-      "title": "moto razr X 今日开启预约：1 月 7 日上市，2027 年首款安卓阔折叠",
-      "title_en": "moto razr X reservations open: on sale 7 Jan, first 2027 Android wide foldable",
-      "lead": "12 月 24 日京东开启预约，2027 年 1 月 7 日正式上市，成为 2027 年首个明确发售日的安卓阔折叠。折叠后 110×76×12.6mm、约 219g，主打单手可握的短宽比例。",
-      "lead_en": "Reservations opened on JD.com on 24 Dec, with the phone going on sale 7 Jan 2027 — the first Android wide foldable with a firm 2027 date. Folded it measures 110×76×12.6 mm at about 219 g, built around a short, wide, one-hand-friendly shape.",
-      "points": [
-        "12 月 24 日开启预约、1 月 7 日上市；展开 110×149×5.8mm、折叠 110×76×12.6mm、约 219g",
-        "内屏 6.92 英寸 OLED（2364×1728、165Hz、杜比视界），外屏 4.97 英寸；支持铰链悬停，可任意角度立于平面",
-        "第五代骁龙 8 平台、5000mAh 电池、支持无线充电，后置 5000 万主摄 + 5000 万超广角；首发价尚未公布"
-      ],
-      "points_en": [
-        "Reservations opened 24 Dec, on sale 7 Jan; 110×149×5.8 mm unfolded, 110×76×12.6 mm folded, about 219 g",
-        "6.92-inch OLED inner panel (2364×1728, 165 Hz, Dolby Vision) with a 4.97-inch cover screen; hinge holds any angle for tabletop use",
-        "Snapdragon 8 Gen 5, 5000 mAh battery with wireless charging, 50 MP main + 50 MP ultrawide; launch price not announced"
-      ],
-      "source": "新浪财经 / 中关村在线",
-      "source_kind": "media",
-      "url": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkfezqr7696085.shtml",
-      "published_at": "2026-12-24T11:50+08:00",
-      "img": "phone-2"
     },
     {
       "id": "samsung-first-look-ces27",
