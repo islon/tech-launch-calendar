@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 07:01",
+  "updated_at": "2026-12-28 09:29",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "vivo-y700-promax-0105",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-2",
+      "title": "vivo Y700 Pro Max 定名，1 月 5 日发布：超耐摔微晶玻璃 + 航空铝中框，自带手电筒",
+      "title_en": "vivo names Y700 Pro Max, launching 5 January with shatter-resistant glass, aluminium frame and a built-in torch",
+      "lead": "vivo 12 月 28 日官宣，“耐用科技旗舰”新机定名 vivo Y700 Pro Max，将于 2027 年 1 月 5 日发布；官方给出天圆地方经典设计、超耐摔微晶玻璃、超可靠航空铝金属中框与 5 大耐用科技，背部除环状闪光灯外另有手电筒照明部件。",
+      "lead_en": "vivo said on 28 December that its durability flagship will be called the Y700 Pro Max and launch on 5 January 2027, teasing a classic squared-circle design, shatter-resistant micro-crystal glass, an aviation-grade aluminium frame, five durability technologies and a torch emitter beside the ring flash.",
+      "points": [
+        "发布时间与命名（2026-12-28 09:09 vivo 官方）：定名 vivo Y700 Pro Max，2027 年 1 月 5 日发布，官方定位“耐用科技旗舰”",
+        "官方预热：天圆地方经典设计、“超耐摔微晶玻璃”、“超可靠航空铝金属中框”与 5 大耐用科技，主打防尘防水、续航、抗摔、通信；背部除环状闪光灯外增加手电筒照明部件",
+        "博主 @数码闲聊站 12 月 23 日爆料（未经官方确认）：一款万级大电池新机主打抗摔耐用，配微晶玻璃与同档唯一金属中框，暂定 1 月发布，“可以预订同档最强外围配置”"
+      ],
+      "points_en": [
+        "Name and date (vivo official, 28 December 2026 at 09:09): the device is the vivo Y700 Pro Max, launching 5 January 2027 and positioned as a durability flagship",
+        "Official teasers: classic squared-circle design, shatter-resistant micro-crystal glass, aviation-grade aluminium frame and five durability technologies, with dust/water resistance, battery life, drop resistance and connectivity the headline claims; a torch emitter sits beside the ring flash",
+        "Tipster Digital Chat Station (23 December, unconfirmed): a five-digit mAh battery phone focused on drop resistance, with micro-crystal glass and the only metal frame in its tier, tentatively set for a January launch"
+      ],
+      "source": "IT之家（引 vivo 官方）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/297.htm",
+      "published_at": "2026-12-28T09:09+08:00"
+    },
+    {
+      "id": "ffr-ces27-robotdog-0105",
+      "event_id": "ces-2027-media-days",
+      "category": "ai",
+      "img": "ai",
+      "title": "法拉第未来 CES 2027 首秀“杀手级”机器狗：1 月 4 日开发布会，新工厂产能 1 万台",
+      "title_en": "Faraday Future to debut 'killer' robot dog at CES 2027 on 4 January, with new factory rated at 10,000 units",
+      "lead": "贾跃亭 12 月 28 日发布 FFR 周报第 87 期，预告美西时间 2027 年 1 月 4 日 14:00（北京时间 1 月 5 日 06:00）举办 FF Robotics CES 2027“四核全智”机器人生态发布会，首秀首款 BIU 版中大型四足机器人；FF Robotics 圣贝纳迪诺新工厂本周启动试生产，设计产能 1 万台。",
+      "lead_en": "Jia Yueting's weekly FFR report on 28 December set a 4 January 2027, 14:00 PT (06:00 Beijing time on 5 January) FF Robotics CES 2027 robotics ecosystem launch, headlined by the first BIU-edition mid-large quadruped robot; the new San Bernardino factory started trial production this week with a designed capacity of 10,000 units.",
+      "points": [
+        "发布会时间与三大发布（2026-12-28 公布的 FFR 周报第 87 期）：美西 2027-01-04 14:00，即北京时间 2027-01-05 06:00；内容为 Built in USA 机器人世界 3.0 与首款 BIU 版中大型四足机器人、FF OmniMind 教育大脑、安防巡检生态解决方案 1.0",
+        "产品口径：官方称该四足机器人以“两倍担当、一半价格”成为中大型四足机器人的颠覆者；FF OmniMind 此前拿下 RoboColiseum 全球具身智能仿真评测第二季总冠军；CES 期间 1 月 6-9 日在拉斯维加斯会展中心北厅 12110 号展位开放体验，并办八大主题专场",
+        "制造与落地：FF Robotics 圣贝纳迪诺新工厂本周启动试生产，设计产能 1 万台并将分阶段扩建；已与加州 Palos Verdes Peninsula 联合学区达成战略合作，该学区成为加州首个把 Physical AI 机器人教育引入 K-12 课堂的公立学区"
+      ],
+      "points_en": [
+        "Timing and contents (per the 28 December 2026 FFR weekly report No.87): 4 January 2027 at 14:00 PT, i.e. 06:00 Beijing time on 5 January — the Built in USA Robotics World 3.0 with the first BIU-edition mid-large quadruped, the FF OmniMind education brain, and a security-patrol ecosystem solution 1.0",
+        "Product claims: the quadruped is pitched as 'twice the capability at half the price' for the mid-large segment; FF OmniMind previously won season two of the RoboColiseum embodied-AI simulation ranking; the booth (North Hall 12110, Las Vegas Convention Center) is open 6-9 January with eight themed sessions",
+        "Manufacturing: FF Robotics' new San Bernardino plant began trial production this week with a designed capacity of 10,000 units and staged expansion; FFR also signed a partnership with California's Palos Verdes Peninsula Unified School District, the state's first public district to bring Physical AI robotics education into K-12 classrooms"
+      ],
+      "source": "IT之家（引法拉第未来 FFR 周报第 87 期）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/292.htm",
+      "published_at": "2026-12-28T08:47+08:00"
+    },
     {
       "id": "cn-payment-ai-breach-1227",
       "event_id": null,
@@ -226,30 +274,6 @@
       "img": "auto-3"
     },
     {
-      "id": "exynos-2700-official",
-      "event_id": "galaxy-unpacked-s27-2027",
-      "category": "chip",
-      "title": "三星 Exynos 2700 进入量产：第二代 2nm GAA、双 4.24GHz 核心，NPU 能效提升 50%",
-      "title_en": "Samsung Exynos 2700 enters mass production: 2nm GAA, dual 4.24 GHz cores, 50% better NPU efficiency",
-      "lead": "三星官网 12 月 25 日披露 Exynos 2700 详细规格并确认已进入量产：第二代 2nm GAA 工艺，改用 AP 与 DRAM 并排封装（SbS）改善散热，双 C2-Ultra 核心最高 4.24GHz，NPU 支持智能体 AI，预计搭载 2027 年初的 Galaxy S27 系列。",
-      "lead_en": "Samsung detailed the Exynos 2700 on 25 December and confirmed mass production: second-generation 2nm GAA, side-by-side AP/DRAM packaging for better cooling, two C2-Ultra cores at up to 4.24 GHz, an NPU that supports agentic AI, expected in the Galaxy S27 series in early 2027.",
-      "points": [
-        "工艺与封装：第二代 2nm GAA 制程，AP 与 DRAM 由垂直堆叠改为并排封装（SbS），三星内部测试热阻最高降低 20%（2026-12-25 披露，已量产）",
-        "CPU 与 NPU：两颗 C2-Ultra 核心，主频由前代 3.8GHz 升至 4.24GHz，CPU 性能最高 +19%、能效 +38%；NPU 计算性能 +33%、能效 +50%，并支持智能体 AI 控制多应用",
-        "GPU 与影像：Xclipse 970 图形性能 +33%、能效 +40%，矩阵计算吞吐为前代 4 倍；APV 编解码由 4K 60fps 升至 8K 30fps，AI 视频合成功耗最高降低 80%"
-      ],
-      "points_en": [
-        "Process and packaging: second-generation 2nm GAA; AP and DRAM move from vertical stacking to side-by-side packaging, cutting thermal resistance by up to 20% in Samsung internal tests (disclosed 25 December 2026, mass production confirmed)",
-        "CPU and NPU: two C2-Ultra cores clocked up to 4.24 GHz versus 3.8 GHz previously; CPU up to 19% faster and 38% more efficient, NPU up to 33% faster and 50% more efficient, with agentic AI able to drive multiple apps",
-        "GPU and video: Xclipse 970 is up to 33% faster and 40% more efficient with 4x matrix throughput; APV encode/decode rises from 4K 60fps to 8K 30fps, and AI video compositing power drops by up to 80%"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://m.ithome.com/html/1047304.htm",
-      "published_at": "2026-12-25T10:12+08:00",
-      "img": "chip"
-    },
-    {
       "id": "moto-razr-x-wide-fold",
       "event_id": "moto-razr-x-ces-2027",
       "category": "phone",
@@ -322,30 +346,6 @@
       "url": "https://news.samsung.com/uk/the-first-look-2027",
       "published_at": "2026-12-23T00:00+08:00",
       "img": "event"
-    },
-    {
-      "id": "ces-2027-60th",
-      "event_id": "ces-2027-media-days",
-      "category": "event",
-      "title": "CES 2027 六十周年：口号 Next Starts Here，移动出行展区史上最大",
-      "title_en": "CES 2027 turns 60: ‘Next Starts Here’, largest mobility floor ever",
-      "lead": "CES 2027 于 1 月 6–9 日在拉斯维加斯举行，媒体日 1 月 4–5 日；CTA 称移动出行展区超过 35 万平方英尺，为历年最大。",
-      "lead_en": "CES 2027 runs 6–9 Jan in Las Vegas with media days on 4–5 Jan. CTA says the mobility floor exceeds 350,000 sq ft, the largest ever.",
-      "points": [
-        "开幕日 1 月 6 日 8:30 由 CTA 产业现状演讲与华纳音乐 CEO 主题演讲开场",
-        "高通 CEO 安蒙 1 月 6 日 10:40 主持首场 CES Foundry 对谈",
-        "宝马、博世、福特、吉利、起亚、Waymo、Uber 等确认参展移动出行展区"
-      ],
-      "points_en": [
-        "Opening day 6 Jan starts 8:30 with CTA’s State of the Industry and Warner Music CEO keynote",
-        "Qualcomm CEO Cristiano Amon headlines the first CES Foundry keynote, 6 Jan 10:40",
-        "BMW, Bosch, Ford, Geely, Kia, Waymo and Uber confirmed on the mobility floor"
-      ],
-      "source": "CES 官方",
-      "source_kind": "official",
-      "url": "https://www.ces.tech/articles/unlocking-ai-at-ces-2027-a-sample-itinerary/",
-      "published_at": "2026-12-18T00:00+08:00",
-      "img": "event-2"
     },
     {
       "id": "lenovo-tech-world-sphere",
