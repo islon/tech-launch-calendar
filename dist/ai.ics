@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:gdf-2026-shanghai@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:2026 全球开发者先锋大会（上海）
@@ -39,7 +39,7 @@ URL:http://sh.people.com.cn/n2/2026/1113/c134768-41750241.html
 END:VEVENT
 BEGIN:VEVENT
 UID:baidu-world-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:百度世界 2026（北京）
@@ -58,25 +58,51 @@ SEQUENCE:0
 URL:http://www.cnr.cn/bj/sijh/20261112/t20261112\_527870324.shtml
 END:VEVENT
 BEGIN:VEVENT
-UID:aaai-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:AAAI 2027（国际人工智能促进协会年会）
-LOCATION:待定（往年北美轮办）
-DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 2 月举
- 办。本条落在该月 1 日，仅用于标记月份，不代表真实
- 举办日期。\n往年与关注点\n· AAAI 是历史最久的 AI 综合
- 会议，往年 2 月举办\n关注点\n· 传统 AI 与 LLM 融合、评
- 测基准\n\n来源：官方未公布 2027 年档期；AAAI 往年 2 月
+UID:neurips-2026@tech-launch-calendar
+DTSTAMP:20261228T030831Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261214
+SUMMARY:NeurIPS 2026（悉尼 / 亚特兰大 / 巴黎三地）
+LOCATION:澳大利亚 悉尼 ICC（卫星：美国亚特兰大、法国巴
+ 黎）
+DESCRIPTION:· 史上首次三地举办：悉尼 12 月 6–12 日（主会
+ 场），亚特兰大与巴黎 12 月 9–13 日\n· 主会 12 月 8–10 
+ 日（悉尼）/ 12 月 9–11 日（亚特兰大、巴黎），workshop 1
+ 2 月 11–13 日\n· 收到 224 篇入选论文（168 主 track + 51 data
+ sets & benchmarks + 5 position），19 场 tutorial\n\n来源：NeurIPS 
+ 官方博客（2026-11-08）+ 伯克利 BAIR（2026-12-04）\n\nhttps://bl
+ og.neurips.cc/category/2026-conference/\n\nhttps://bair.berkeley.edu/blog/
+ 2026/12/04/bair-at-neurips-2026/
 CATEGORIES:AI
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://blog.neurips.cc/category/2026-conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:aaai-2027@tech-launch-calendar
+DTSTAMP:20261228T030831Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270224
+SUMMARY:AAAI 2027（国际人工智能促进协会年会）
+LOCATION:加拿大蒙特利尔（Montréal）
+DESCRIPTION:AAAI-27 官网已写明会期与地点：2027 年 2 月 16–23
+  日，加拿大蒙特利尔。\n· 官方口径：会期 2027-02-16 至 2
+ 027-02-23，同期设有 EAAI-27、IAAI-27 等分论坛\n· 看点：传
+ 统 AI 与 LLM 融合、评测基准、产业应用落地\n· 对做内容
+ 的意义：AI 学术圈开年第一场大会，适合做「顶会风向/
+ 录用名单」口播\n\n来源：AAAI 官网 AAAI-27 页面（aaai.org）
+ ：2027 年 2 月 16–23 日，蒙特利尔\n\nhttps://aaai.org/conferenc
+ e/aaai/aaai-27/
+CATEGORIES:AI
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://aaai.org/conference/aaai/aaai-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:gtc-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:NVIDIA GTC 2027（圣何塞）
@@ -97,27 +123,27 @@ URL:https://www.nvidia.com/gtc/
 END:VEVENT
 BEGIN:VEVENT
 UID:iclr-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
-DTSTART;VALUE=DATE:20270401
-DTEND;VALUE=DATE:20270402
+DTSTAMP:20261228T030831Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
 SUMMARY:ICLR 2027（国际学习表征会议）
-LOCATION:待定（往年新加坡/维也纳等）
-DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 4 月举
- 办。本条落在该月 1 日，仅用于标记月份，不代表真实
- 举办日期。\n往年与关注点\n· 深度学习表征学习第一会
- ，OpenReview 公开评审，论文讨论热度高\n关注点\n· 大模
- 型训练与推理效率、Agent、世界模型\n· 中国团队录用情
- 况\n\n来源：官方未公布 2027 年档期；ICLR 往年 4–5 月\n\n
- https://iclr.cc/
+LOCATION:美国旧金山
+DESCRIPTION:ICLR 2027 官网已公布会期与地点：2027 年 4 月 26–
+ 30 日，美国旧金山。\n· 官网已开放注册与参展页面\n· 
+ 看点：大模型训练与推理效率、Agent、世界模型；OpenRevie
+ w 公开评审带来的论文讨论热度\n· 对做内容的意义：中
+ 国团队录用情况与「拒稿争议」是最容易出流量的切口\n
+ \n来源：ICLR 官网（iclr.cc）：2027 年 4 月 26–30 日，旧金
+ 山\n\nhttps://iclr.cc/Conferences/2027
 CATEGORIES:AI
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
-URL:https://iclr.cc/
+URL:https://iclr.cc/Conferences/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-rd-summit-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:AI+ 研发数字峰会 2027
@@ -136,7 +162,7 @@ URL:https://www.msup.com.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:google-io-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270521
 SUMMARY:Google I/O 2027 开发者大会
@@ -154,7 +180,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:microsoft-build-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270529
 SUMMARY:微软 Build 2027 开发者大会
@@ -173,7 +199,7 @@ URL:https://build.microsoft.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:aicon-2027-jun@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:AICon 全球人工智能与机器学习大会（2027 6 月场）
@@ -192,7 +218,7 @@ URL:https://aicon.infoq.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:cvpr-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270625
 SUMMARY:CVPR 2027（IEEE/CVF 计算机视觉与模式识别会议）
@@ -213,7 +239,7 @@ URL:https://www.thecvf.com/?cat=2
 END:VEVENT
 BEGIN:VEVENT
 UID:acl-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ACL 2027（国际计算语言学大会）
@@ -232,7 +258,7 @@ URL:https://www.aclweb.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:ICML 2027（国际机器学习大会）
@@ -251,7 +277,7 @@ URL:https://icml.cc/
 END:VEVENT
 BEGIN:VEVENT
 UID:waic-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270726
 SUMMARY:世界人工智能大会 WAIC 2027
@@ -270,7 +296,7 @@ URL:https://www.worldaic.com.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:aicon-2027-aug@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:AICon 全球人工智能与机器学习大会（2027 8 月场）
@@ -288,7 +314,7 @@ URL:https://aicon.infoq.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:world-robot-conference-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270824
 SUMMARY:世界机器人大会 2027
@@ -308,7 +334,7 @@ URL:https://www.worldrobotconference.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:yunqi-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270916
 DTEND;VALUE=DATE:20270919
 SUMMARY:云栖大会 2027
@@ -328,7 +354,7 @@ URL:https://yunqi.aliyun.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:iccv-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271009
 SUMMARY:ICCV 2027（国际计算机视觉大会·香港）
@@ -347,7 +373,7 @@ URL:https://www.thecvf.com/?cat=2
 END:VEVENT
 BEGIN:VEVENT
 UID:aidd-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:AiDD 研发数字峰会 2027
@@ -365,7 +391,7 @@ URL:https://www.msup.com.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:aws-reinvent-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20271129
 DTEND;VALUE=DATE:20271203
 SUMMARY:AWS re:Invent 2027
@@ -385,7 +411,7 @@ URL:https://reinvent.awsevents.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:aicon-2027-dec@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:AICon 全球人工智能与机器学习大会（2027 12 月场）
@@ -404,7 +430,7 @@ URL:https://aicon.infoq.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:neurips-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20271206
 DTEND;VALUE=DATE:20271212
 SUMMARY:NeurIPS 2027
@@ -420,27 +446,5 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
 URL:https://neurips.cc/
-END:VEVENT
-BEGIN:VEVENT
-UID:neurips-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261214
-SUMMARY:NeurIPS 2026（悉尼 / 亚特兰大 / 巴黎三地）
-LOCATION:澳大利亚 悉尼 ICC（卫星：美国亚特兰大、法国巴
- 黎）
-DESCRIPTION:· 史上首次三地举办：悉尼 12 月 6–12 日（主会
- 场），亚特兰大与巴黎 12 月 9–13 日\n· 主会 12 月 8–10 
- 日（悉尼）/ 12 月 9–11 日（亚特兰大、巴黎），workshop 1
- 2 月 11–13 日\n· 收到 224 篇入选论文（168 主 track + 51 data
- sets & benchmarks + 5 position），19 场 tutorial\n\n来源：NeurIPS 
- 官方博客（2026-11-08）+ 伯克利 BAIR（2026-12-04）\n\nhttps://bl
- og.neurips.cc/category/2026-conference/\n\nhttps://bair.berkeley.edu/blog/
- 2026/12/04/bair-at-neurips-2026/
-CATEGORIES:AI
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-URL:https://blog.neurips.cc/category/2026-conference/
 END:VEVENT
 END:VCALENDAR

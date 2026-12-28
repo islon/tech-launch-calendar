@@ -1,5 +1,36 @@
 [
   {
+    "id": "mondial-paris-2026",
+    "title": "2026 巴黎国际车展（Mondial de l'Auto）",
+    "category": "auto",
+    "region": "global",
+    "company": "Mondial de l'Auto",
+    "start": "2026-10-12",
+    "end": "2026-10-18",
+    "all_day": true,
+    "status": "ended",
+    "location": "法国 巴黎 凡尔赛门展览中心",
+    "tags": [
+      "已举办",
+      "欧洲最大车展"
+    ],
+    "details": "- 第 91 届，官方公布 6 天共 518,372 名观众、60+ 家整车厂、5,000 张媒体与创作者证\n- 首次向公众开放自动驾驶车辆试乘，5 个展馆 + 每晚激光秀\n- 官方已宣布下一届为 2028 年 10 月（双年展）",
+    "source_note": "Mondial de l'Auto 官网（2026-12-17 数据回顾）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://mondial.paris/",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "OICA 展会页",
+        "url": "https://oica.net/events/mondial-de-lauto-paris-2026/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
     "id": "oneplus-16-2026",
     "title": "一加 16 年度数字旗舰发布会",
     "category": "phone",
@@ -21,6 +52,32 @@
     ],
     "source_pending": false,
     "region": "cn"
+  },
+  {
+    "id": "nvidia-gtc-berlin-2026",
+    "title": "NVIDIA GTC Berlin 2026",
+    "category": "chip",
+    "region": "global",
+    "company": "NVIDIA",
+    "start": "2026-10-20",
+    "end": "2026-10-22",
+    "all_day": true,
+    "status": "ended",
+    "location": "德国 柏林",
+    "tags": [
+      "已举办",
+      "AI 基础设施"
+    ],
+    "details": "- NVIDIA 官方日程把 GTC Berlin 定在 10 月 20–22 日，面向欧洲开发者与政企客户\n- 主题延续 AI 工厂、开放模型、Physical AI 与高性能计算\n- 与 11 月底华盛顿 GTC、次年 3 月圣何塞 GTC 2027 构成全年三站",
+    "source_note": "NVIDIA GTC 官方日程（2026-10）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.nvidia.com/gtc/session-catalog/sessions/gtc26-s82052/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "honor-win2-2026",
@@ -119,6 +176,37 @@
     "region": "cn"
   },
   {
+    "id": "github-universe-2026",
+    "title": "GitHub Universe 2026",
+    "category": "internet",
+    "region": "global",
+    "company": "GitHub",
+    "start": "2026-10-28",
+    "end": "2026-10-29",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 旧金山 Fort Mason Center",
+    "tags": [
+      "已举办",
+      "开发者大会"
+    ],
+    "details": "- 官方定档 10 月 28–29 日，两天，Fort Mason Center，线上免费\n- 开幕 keynote 9:00，主推 Copilot 与 agentic 开发（Copilot Fusion 为主要发布）\n- 议题覆盖 MCP 服务器细粒度安全、企业级 AI 度量、Ship & Tell 现场演示",
+    "source_note": "GitHub Blog（2026-08-13 日程公布）+ githubuniverse.com",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched/",
+        "date": "2026-08-13"
+      },
+      {
+        "title": "GitHub Universe 官网",
+        "url": "https://githubuniverse.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
     "id": "samsung-w27-2026",
     "title": "心系天下三星 W27 发布会（与中国电信联合）",
     "category": "phone",
@@ -188,6 +276,63 @@
     "region": "cn"
   },
   {
+    "id": "web-summit-2026",
+    "title": "Web Summit 2026（里斯本）",
+    "category": "internet",
+    "region": "global",
+    "company": "Web Summit",
+    "start": "2026-11-09",
+    "end": "2026-11-12",
+    "all_day": true,
+    "status": "ended",
+    "location": "葡萄牙 里斯本 MEO Arena",
+    "tags": [
+      "已举办",
+      "创投"
+    ],
+    "details": "- 第 14 届，官方定档 11 月 9–12 日，MEO Arena，已售罄\n- 官方议程首日开场谈「the age of agents」，Cloudflare CEO Matthew Prince、Replit、MiniMax 等出席\n- 下一届：2027 年 11 月 8–11 日，同场地",
+    "source_note": "Web Summit 官网（2026-11）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://websummit.com/web-summit-2026/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "adobe-max-2026",
+    "title": "Adobe MAX 2026",
+    "category": "gadget",
+    "region": "global",
+    "company": "Adobe",
+    "start": "2026-11-10",
+    "end": "2026-11-12",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 迈阿密海滩会议中心",
+    "tags": [
+      "已举办",
+      "创意工具"
+    ],
+    "details": "- 会期 11 月 10–12 日（11 月 8–9 为会前课），线上 11 月 10–11 日免费\n- 发布 Adobe Creative Agent 扩展到 Creative Cloud / Firefly，并预览 Photoshop、Premiere、After Effects 的本地 MCP 集成\n- 宣布与微软合作推出 Arm 版 Windows 的 Photoshop / Premiere / After Effects / Substance 3D Painter（beta）",
+    "source_note": "Adobe 官方新闻稿（2026-11-10）+ max.adobe.com",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity",
+        "date": "2026-11-10"
+      },
+      {
+        "title": "Adobe MAX 官网 FAQ",
+        "url": "https://max.adobe.com/faq",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
     "id": "baidu-world-2026",
     "title": "百度世界 2026（北京）",
     "category": "ai",
@@ -232,6 +377,68 @@
     ],
     "source_pending": false,
     "region": "cn"
+  },
+  {
+    "id": "microsoft-ignite-2026",
+    "title": "Microsoft Ignite 2026",
+    "category": "internet",
+    "region": "global",
+    "company": "Microsoft",
+    "start": "2026-11-17",
+    "end": "2026-11-20",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 旧金山 Moscone Center",
+    "tags": [
+      "已举办",
+      "云与 AI"
+    ],
+    "details": "- 11 月 17–20 日，Moscone Center，11 月 16 日为可选会前日；线上 17–19 日\n- Satya Nadella 开幕 keynote 主题「Building the frontier ecosystem」，主线是 agent 时代的 Copilot 与 Azure\n- Book of News 覆盖 Azure、Foundry、GitHub、Copilot、Windows 等条目；下一届 2027 年 11 月 16–19 日",
+    "source_note": "Microsoft Ignite 官网（2026-11）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://ignite.microsoft.com/",
+        "date": ""
+      },
+      {
+        "title": "Microsoft 新闻中心",
+        "url": "https://news.microsoft.com/events/ignite/2026/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "la-auto-show-2026",
+    "title": "2026 洛杉矶车展（LA Auto Show）",
+    "category": "auto",
+    "region": "global",
+    "company": "LA Auto Show",
+    "start": "2026-11-20",
+    "end": "2026-11-29",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 洛杉矶会议中心",
+    "tags": [
+      "已举办",
+      "美国市场"
+    ],
+    "details": "- 公众日 11 月 20–29 日共 10 天，11 月 19 日为 AutoMobility LA 媒体与行业日\n- 官方口径近 24 个品牌参展，含 Tesla、Rivian、Lucid、现代、福特、大众等\n- AutoMobility LA 当天现代做全球首发，福特、大众跟进发布",
+    "source_note": "LA Auto Show 官方新闻稿（2026-10-15 / 11-10）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://laautoshow.com/press_releases/los-angeles-auto-show-brings-the-newest-vehicles-biggest-brands-and-more-ways-to-find-your-drive-in-southern-california/",
+        "date": "2026-10-15"
+      },
+      {
+        "title": "洛杉矶会议中心",
+        "url": "https://www.laconventioncenter.com/events/detail/la-auto-show-2026",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "honor-700-2026",
@@ -305,6 +512,121 @@
     "region": "cn"
   },
   {
+    "id": "aws-reinvent-2026",
+    "title": "AWS re:Invent 2026",
+    "category": "internet",
+    "region": "global",
+    "company": "AWS",
+    "start": "2026-11-30",
+    "end": "2026-12-04",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 拉斯维加斯（凯撒论坛 / 威尼斯人等）",
+    "tags": [
+      "已举办",
+      "云计算"
+    ],
+    "details": "- 11 月 30 日–12 月 4 日，第 15 届，官方预期 6 万+ 现场观众、2,200+ 场 session\n- 五场 keynote：开发者（11-30）、CEO Matt Garman（12-01）、数据与 AI（12-02）、合作伙伴（12-02）、技术与创新（12-03）\n- 主发布线：Amazon Ergo、Trainium3SR，以及 agent 治理 / 安全 / 成本控制；re:Invent 2027 定档 11 月 29 日–12 月 3 日",
+    "source_note": "AWS 官方页面 + Amazon 官方新闻（2026-11-13）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://aws.amazon.com/events/reinvent/",
+        "date": ""
+      },
+      {
+        "title": "About Amazon",
+        "url": "https://www.aboutamazon.com/news/aws/what-is-aws-reinvent",
+        "date": "2026-11-13"
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "nvidia-gtc-dc-2026",
+    "title": "NVIDIA GTC Washington, D.C. 2026",
+    "category": "chip",
+    "region": "global",
+    "company": "NVIDIA",
+    "start": "2026-11-30",
+    "end": "2026-12-03",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 华盛顿特区（里根大楼为主会场）",
+    "tags": [
+      "已举办",
+      "AI 工厂"
+    ],
+    "details": "- 11 月 30 日 workshops，12 月 1–3 日 sessions 与展区，多场馆「GTC campus」形式\n- 主题为开放模型、AI 工厂、Physical Super Intelligence 与美国科研\n- 与拉斯维加斯 re:Invent 同期，形成 11 月底美国双会拥挤档期",
+    "source_note": "NVIDIA GTC DC 官方 FAQ（2026）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://www.nvidia.com/gtc/dc/faq/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "neurips-2026",
+    "title": "NeurIPS 2026（悉尼 / 亚特兰大 / 巴黎三地）",
+    "category": "ai",
+    "region": "global",
+    "company": "NeurIPS Foundation",
+    "start": "2026-12-06",
+    "end": "2026-12-13",
+    "all_day": true,
+    "status": "ended",
+    "location": "澳大利亚 悉尼 ICC（卫星：美国亚特兰大、法国巴黎）",
+    "tags": [
+      "已举办",
+      "顶会",
+      "首次三地"
+    ],
+    "details": "- 史上首次三地举办：悉尼 12 月 6–12 日（主会场），亚特兰大与巴黎 12 月 9–13 日\n- 主会 12 月 8–10 日（悉尼）/ 12 月 9–11 日（亚特兰大、巴黎），workshop 12 月 11–13 日\n- 收到 224 篇入选论文（168 主 track + 51 datasets & benchmarks + 5 position），19 场 tutorial",
+    "source_note": "NeurIPS 官方博客（2026-11-08）+ 伯克利 BAIR（2026-12-04）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://blog.neurips.cc/category/2026-conference/",
+        "date": "2026-11-08"
+      },
+      {
+        "title": "BAIR 现场汇总",
+        "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+        "date": "2026-12-04"
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "blackhat-europe-2026",
+    "title": "Black Hat Europe 2026",
+    "category": "event",
+    "region": "global",
+    "company": "Black Hat",
+    "start": "2026-12-07",
+    "end": "2026-12-10",
+    "all_day": true,
+    "status": "ended",
+    "location": "英国 伦敦 ExCeL",
+    "tags": [
+      "已举办",
+      "安全"
+    ],
+    "details": "- 12 月 7–10 日，ExCeL London：7 日培训，8 日 Summit（含 AI Security Summit），9–10 日 Briefings\n- 四大主题：AI 与自主威胁、网络冲突与实战、系统承压、身份与信任\n- 议题含「用物理动作注入劫持机器狗」、多云凭证窃取链路追踪等",
+    "source_note": "Black Hat 官方新闻稿（2026-10-22 / 10-29）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://blackhat.com/html/press/2026-10-22.html",
+        "date": "2026-10-22"
+      }
+    ],
+    "source_pending": false
+  },
+  {
     "id": "im-ls9-2026",
     "title": "智己 LS9 亮相",
     "category": "auto",
@@ -349,6 +671,37 @@
     ],
     "source_pending": false,
     "region": "cn"
+  },
+  {
+    "id": "tga-2026",
+    "title": "The Game Awards 2026（TGA 年度游戏大奖）",
+    "category": "event",
+    "region": "global",
+    "company": "The Game Awards",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "all_day": true,
+    "status": "ended",
+    "location": "美国 洛杉矶 Peacock Theater",
+    "tags": [
+      "已举办",
+      "游戏"
+    ],
+    "details": "- 12 月 10 日举办，官方公布全球直播观看 2.05 亿次，同比 +20%，峰值同时在线 570 万+\n- 现场有 The Weeknd 惊喜演出、Lady Gaga 与 Keanu Reeves 露面；公布 BioShock、辛普森 Hit & Run 等新作\n- 2027 年档期未公布（官方仅确认今年场次结束）",
+    "source_note": "The Game Awards 官方新闻（2026-12-17）",
+    "sources": [
+      {
+        "title": "官方",
+        "url": "https://thegameawards.com/news/205-million-global-livestreams-the-biggest-tga-yet",
+        "date": "2026-12-17"
+      },
+      {
+        "title": "TGA 官网",
+        "url": "https://thegameawards.com/",
+        "date": ""
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "vivo-s70-2026",
@@ -631,6 +984,36 @@
     "source_pending": true
   },
   {
+    "id": "honor-x90-promax-2027",
+    "title": "荣耀 X90 Pro Max 发布会（2027-01-04 14:30）",
+    "category": "phone",
+    "company": "荣耀",
+    "start": "2027-01-04T14:30:00+08:00",
+    "end": "2027-01-04T14:30:00+08:00",
+    "all_day": false,
+    "status": "confirmed",
+    "location": "线上",
+    "region": "cn",
+    "tags": [
+      "手机"
+    ],
+    "details": "荣耀手机 2026-12-27 官宣：**荣耀 X90 Pro Max 于 2027 年 1 月 4 日 14:30 发布**，官方称其为「史上最强荣耀 X 系列」。\n\n- 官方配色：年年有鱼、月影白、幻夜黑，新配色采用微透镜悬浮成像工艺\n- 博主爆料（未经官方确认）：18.8:9 微阔屏、6.96 英寸 2760×1320、13500mAh 电池 + 90W 快充、天玑 7550 Elite\n- 关注点：Pro Max 首次出现在荣耀 X 系列，定价与续航规格是最大变量",
+    "source_note": "荣耀手机官方 2026-12-27 官宣；规格为博主爆料，未获官方确认",
+    "sources": [
+      {
+        "title": "荣耀官网",
+        "url": "https://www.honor.com/cn/",
+        "date": "2026-12"
+      },
+      {
+        "title": "IT之家（2026-12-27 定档报道）",
+        "url": "https://www.ithome.com/1/048/104.htm",
+        "date": "2026-12-27"
+      }
+    ],
+    "source_pending": false
+  },
+  {
     "id": "ces-2027-media-days",
     "title": "CES 2027 Media Days（AMD / LG / 起亚 / 海信等记者会）",
     "category": "event",
@@ -654,6 +1037,37 @@
     ],
     "source_pending": false,
     "region": "global"
+  },
+  {
+    "id": "vivo-y700-promax-2027",
+    "title": "vivo Y700 Pro Max 发布会（2027-01-05）",
+    "category": "phone",
+    "company": "vivo",
+    "start": "2027-01-05",
+    "end": "2027-01-05",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "线上",
+    "region": "cn",
+    "tags": [
+      "手机",
+      "耐用"
+    ],
+    "details": "vivo 2026-12-28 官宣：耐用科技旗舰新机定名 **vivo Y700 Pro Max，2027 年 1 月 5 日发布**（官方仅公布日期，未给具体时刻）。\n\n- 官方预热：天圆地方经典设计、「超耐摔微晶玻璃」、「超可靠航空铝金属中框」与 5 大耐用科技，主打防尘防水、续航、抗摔、通信\n- 背部除环状闪光灯外另有独立手电筒照明部件\n- 博主爆料（未经官方确认）：万级大电池、同档唯一金属中框",
+    "source_note": "vivo 官方 2026-12-28 官宣（定名与 1 月 5 日档期）；其余为官方预热与博主爆料",
+    "sources": [
+      {
+        "title": "vivo 官网",
+        "url": "https://www.vivo.com.cn/",
+        "date": "2026-12"
+      },
+      {
+        "title": "IT之家（2026-12-28 官宣报道）",
+        "url": "https://www.ithome.com/1/048/297.htm",
+        "date": "2026-12-28"
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "samsung-first-look-2027",
@@ -744,15 +1158,21 @@
     "start": "2027-01-07",
     "end": "2027-01-07",
     "all_day": true,
-    "status": "unconfirmed",
+    "status": "confirmed",
     "location": "国内",
     "tags": [
       "折叠屏"
     ],
-    "details": "**moto razr X 国内发布会**\n\n- 芯片：骁龙 8 Gen 5 增强版（SM8845 Pro，2×3.8GHz Oryon-L + 6×3.4GHz Oryon-M，Adreno 829）\n- 形态：阔折叠\n- 时间线：1/6 CES 全球亮相 → 1/7 国内发布",
-    "source_note": "",
-    "sources": [],
-    "source_pending": true,
+    "details": "**moto razr X 国内发布会（2027-01-07）**\n\n- 官方定档：联想 moto 2026-12-24 官宣「新品上市 1 月 7 日见」，京东同步开启预约\n- 芯片：骁龙 8 Gen 5 增强版（SM8845 Pro，2×3.8GHz Oryon-L + 6×3.4GHz Oryon-M，Adreno 829）\n- 形态：阔折叠；时间线：1/6 CES 全球亮相 → 1/7 国内发布",
+    "source_note": "联想 moto 官方微博（2026-12-24 官宣「1 月 7 日见」）；京东同步开启预约",
+    "sources": [
+      {
+        "title": "联想 moto 官方微博",
+        "url": "https://www.sina.cn/media/1645915085",
+        "date": "2026-12-24"
+      }
+    ],
+    "source_pending": false,
     "region": "cn"
   },
   {
@@ -798,13 +1218,24 @@
     "start": "2027-01-08",
     "end": "2027-01-08",
     "all_day": true,
-    "status": "unconfirmed",
+    "status": "confirmed",
     "location": "线上",
     "tags": [],
-    "details": "**节奏**：据易车/爱卡汽车 12-22 报道，2027 款极氪 001 将于 **12 月 25 日开启预售**，**2027 年 1 月 8 日正式上市**。\n\n**已知信息**\n- 现款极氪 001 已全系搭载全栈 900V 高压架构、具备兆瓦级快充能力；2027 款并非首次换 900V 平台（媒体特别提示这一点，避免误传为\"首次升级\"）。\n- 具体改款内容、价格、版型均未公布，以官方发布为准。\n\n**关注点**\n- 改款幅度与定价策略（现款所处价格带竞争激烈，小米 SU7 Ultra、腾势 Z 等陆续入场）。\n- 是否延续\"全栈 900V + 兆瓦快充\"作为核心卖点。",
-    "source_note": "",
-    "sources": [],
-    "source_pending": true,
+    "details": "**节奏（官方口径）**：2027 款极氪 001 于 2026-12-24 开启预售，**2027 年 1 月 8 日正式上市并同步交付**。\n\n- 版型：Max（单电机后驱，503 匹）、Ultra / Ultra+（双电机四驱，925 匹）\n- 三电：全系标配 900V 碳化硅电驱 + 95kWh 神盾金砖电池，可选 103kWh 麒麟电池；95kWh 10–80% 最快 5.5 分钟，103kWh 同区间 10 分钟（不同电池版本不能混用同一充电时间）\n- 预售权益：2000 元意向金抵 7000 元车款；价格尚未公布",
+    "source_note": "极氪官方 2026-12-21 公告（12-24 开启预售、2027-01-08 上市即交付）；预售权益见凤凰网汽车 12-24 报道",
+    "sources": [
+      {
+        "title": "极氪官网",
+        "url": "https://www.zeekr.com/",
+        "date": "2026-12"
+      },
+      {
+        "title": "凤凰网汽车（2026-12-24 预售报道）",
+        "url": "https://auto.ifeng.com/c/8z7C5PyQsnr",
+        "date": "2026-12-24"
+      }
+    ],
+    "source_pending": false,
     "region": "cn"
   },
   {
@@ -831,26 +1262,6 @@
     ],
     "source_pending": false,
     "region": "cn"
-  },
-  {
-    "id": "aaai-2027",
-    "title": "AAAI 2027（国际人工智能促进协会年会）",
-    "category": "ai",
-    "company": "AAAI",
-    "start": "2027-02-01",
-    "end": "2027-02-01",
-    "all_day": true,
-    "status": "unconfirmed",
-    "location": "待定（往年北美轮办）",
-    "region": "global",
-    "tags": [
-      "预估",
-      "月份待定"
-    ],
-    "details": "**具体日期尚未公布**，按往年档期在 2027 年 2 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- AAAI 是历史最久的 AI 综合会议，往年 2 月举办\n\n## 关注点\n- 传统 AI 与 LLM 融合、评测基准",
-    "source_note": "官方未公布 2027 年档期；AAAI 往年 2 月",
-    "sources": [],
-    "source_pending": true
   },
   {
     "id": "nvidia-earnings-q4fy27",
@@ -903,6 +1314,31 @@
       }
     ],
     "source_pending": false
+  },
+  {
+    "id": "aaai-2027",
+    "title": "AAAI 2027（国际人工智能促进协会年会）",
+    "category": "ai",
+    "company": "AAAI",
+    "start": "2027-02-16",
+    "end": "2027-02-23",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "加拿大蒙特利尔（Montréal）",
+    "region": "global",
+    "tags": [
+      "海外"
+    ],
+    "details": "AAAI-27 官网已写明会期与地点：**2027 年 2 月 16–23 日，加拿大蒙特利尔**。\n\n- 官方口径：会期 2027-02-16 至 2027-02-23，同期设有 EAAI-27、IAAI-27 等分论坛\n- 看点：传统 AI 与 LLM 融合、评测基准、产业应用落地\n- 对做内容的意义：AI 学术圈开年第一场大会，适合做「顶会风向/录用名单」口播",
+    "source_note": "AAAI 官网 AAAI-27 页面（aaai.org）：2027 年 2 月 16–23 日，蒙特利尔",
+    "sources": [
+      {
+        "title": "AAAI-27 官网",
+        "url": "https://aaai.org/conference/aaai/aaai-27/",
+        "date": "2026-12"
+      }
+    ],
+    "source_pending": true
   },
   {
     "id": "galaxy-unpacked-s27-2027",
@@ -1005,32 +1441,6 @@
       {
         "title": "官方",
         "url": "https://www.bydglobal.com/cn/",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "electronica-china-2027",
-    "title": "慕尼黑上海电子展（electronica China 2027）",
-    "category": "chip",
-    "company": "Messe München",
-    "start": "2027-03-01",
-    "end": "2027-03-01",
-    "all_day": true,
-    "status": "unconfirmed",
-    "location": "上海新国际博览中心",
-    "region": "cn",
-    "tags": [
-      "预估",
-      "月份待定"
-    ],
-    "details": "**具体日期尚未公布**，按往年档期在 2027 年 3 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 往年 3 月在上海举办，电子元器件与半导体产业链的国内主场\n- 国产芯片与元器件、汽车电子、功率器件",
-    "source_note": "官方未公布 2027 日程；往年 3 月",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://www.electronica-china.com/",
         "date": ""
       }
     ],
@@ -1201,32 +1611,6 @@
     "source_pending": true
   },
   {
-    "id": "iclr-2027",
-    "title": "ICLR 2027（国际学习表征会议）",
-    "category": "ai",
-    "company": "ICLR",
-    "start": "2027-04-01",
-    "end": "2027-04-01",
-    "all_day": true,
-    "status": "unconfirmed",
-    "location": "待定（往年新加坡/维也纳等）",
-    "region": "global",
-    "tags": [
-      "预估",
-      "月份待定"
-    ],
-    "details": "**具体日期尚未公布**，按往年档期在 2027 年 4 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 深度学习表征学习第一会，OpenReview 公开评审，论文讨论热度高\n\n## 关注点\n- 大模型训练与推理效率、Agent、世界模型\n- 中国团队录用情况",
-    "source_note": "官方未公布 2027 年档期；ICLR 往年 4–5 月",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://iclr.cc/",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
     "id": "mediatek-mddc-2027",
     "title": "MediaTek 天玑开发者大会（MDDC 2027）",
     "category": "chip",
@@ -1300,7 +1684,7 @@
   },
   {
     "id": "shanghai-auto-show-2027",
-    "title": "第 21 届上海国际汽车工业展览会",
+    "title": "第二十二届上海国际汽车工业展览会（Auto Shanghai 2027）",
     "category": "auto",
     "company": "中国汽车工业协会等",
     "start": "2027-04-21",
@@ -1313,13 +1697,13 @@
       "预估",
       "展会"
     ],
-    "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：上海车展为双年展（2025 年为 4 月 23 日–5 月 2 日），2027 年应回归。\n\n- 预期看点：新势力年度旗舰、智驾方案、外资品牌在华电动化反攻\n- 对做内容的意义：国内车圈全年最大流量场，提前一个月就要开始备选题",
-    "source_note": "官方未公布 2027 展期；上海车展双年举办",
+    "details": "**官方已启用 2027 站，但展期尚未公布**。上海车展官网（autoshanghai.org）已挂出「第二十二届上海国际汽车工业展览会（Auto Shanghai 2027）」相关通知（2026-11-10 发布），确认 2027 年办展与届数，**具体展期仍待官方公布**；本条日期为按往年档期预估，仅作提前规划提醒。\n\n- 参照：上海车展双年举办，2025 年（第二十一届）为 4 月 23 日–5 月 2 日\n- 预期看点：新势力年度旗舰、智驾方案、外资品牌在华电动化反攻\n- 对做内容的意义：国内车圈全年最大流量场，提前一个月就要开始备选题",
+    "source_note": "上海车展官网（autoshanghai.org）已确认 2027 年第二十二届办展，展期未公布；往年 4 月下旬",
     "sources": [
       {
-        "title": "上海车展官网",
+        "title": "上海车展官网（Auto Shanghai 2027 通知）",
         "url": "https://www.autoshanghai.org/",
-        "date": ""
+        "date": "2026-11"
       }
     ],
     "source_pending": false
@@ -1343,6 +1727,54 @@
     "source_note": "官方未公布 2027 日程；台积电往年 4–6 月巡回办论坛",
     "sources": [],
     "source_pending": true
+  },
+  {
+    "id": "iclr-2027",
+    "title": "ICLR 2027（国际学习表征会议）",
+    "category": "ai",
+    "company": "ICLR",
+    "start": "2027-04-26",
+    "end": "2027-04-30",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "美国旧金山",
+    "region": "global",
+    "tags": [
+      "海外"
+    ],
+    "details": "ICLR 2027 官网已公布会期与地点：**2027 年 4 月 26–30 日，美国旧金山**。\n\n- 官网已开放注册与参展页面\n- 看点：大模型训练与推理效率、Agent、世界模型；OpenReview 公开评审带来的论文讨论热度\n- 对做内容的意义：中国团队录用情况与「拒稿争议」是最容易出流量的切口",
+    "source_note": "ICLR 官网（iclr.cc）：2027 年 4 月 26–30 日，旧金山",
+    "sources": [
+      {
+        "title": "ICLR 2027 官网",
+        "url": "https://iclr.cc/Conferences/2027",
+        "date": "2026-12"
+      }
+    ],
+    "source_pending": false
+  },
+  {
+    "id": "electronica-china-2027",
+    "title": "慕尼黑上海电子展（electronica China 2027）",
+    "category": "chip",
+    "company": "Messe München",
+    "start": "2027-04-28",
+    "end": "2027-04-30",
+    "all_day": true,
+    "status": "confirmed",
+    "location": "上海新国际博览中心",
+    "region": "cn",
+    "tags": [],
+    "details": "electronica China 2027 官网已公布展期：**2027 年 4 月 28–30 日，上海新国际博览中心**。\n\n- 看点：国产芯片与元器件、汽车电子、功率器件\n- 对做内容的意义：电子元器件产业链的国内主场，涨价/缺货消息常在这里放风",
+    "source_note": "electronica China 官网（electronica-china.com）：2027 年 4 月 28–30 日",
+    "sources": [
+      {
+        "title": "electronica China 官网",
+        "url": "https://www.electronica-china.com/",
+        "date": "2026-12"
+      }
+    ],
+    "source_pending": false
   },
   {
     "id": "ai-rd-summit-2027",
@@ -1975,23 +2407,23 @@
     "title": "SIGGRAPH 2027",
     "category": "event",
     "company": "ACM SIGGRAPH",
-    "start": "2027-08-01",
-    "end": "2027-08-01",
+    "start": "2027-08-08",
+    "end": "2027-08-12",
     "all_day": true,
-    "status": "unconfirmed",
-    "location": "北美（城市待定）",
+    "status": "confirmed",
+    "location": "美国加州阿纳海姆（Anaheim）",
     "region": "global",
     "tags": [
-      "预估",
-      "月份待定"
+      "海外",
+      "展会"
     ],
-    "details": "**具体日期尚未公布**，按往年档期在 2027 年 8 月举办。本条落在该月 1 日，仅用于标记月份，**不代表真实举办日期**。\n\n## 往年与关注点\n- 图形学顶会，往年 8 月在北美的城市轮办\n- 实时渲染、神经渲染、3D 生成",
-    "source_note": "官网已上线（SIGGRAPH 2027 站点）；具体日程待公布，往年 8 月北美轮办",
+    "details": "SIGGRAPH 2027 官网已写明会期与举办城市：**2027 年 8 月 8–12 日，美国加州阿纳海姆**。\n\n- 看点：实时渲染、神经渲染、3D 生成、数字人\n- 对做内容的意义：图形学与「AI 生成 3D」方向的技术源头，适合做技术科普",
+    "source_note": "SIGGRAPH 2027 官网（s2027.siggraph.org）：2027 年 8 月 8–12 日，阿纳海姆",
     "sources": [
       {
-        "title": "官方",
+        "title": "SIGGRAPH 2027 官网",
         "url": "https://s2027.siggraph.org/",
-        "date": ""
+        "date": "2026-12"
       }
     ],
     "source_pending": false
@@ -2050,20 +2482,19 @@
     "start": "2027-08-22",
     "end": "2027-08-24",
     "all_day": true,
-    "status": "unconfirmed",
-    "location": "美国斯坦福大学（未定）",
+    "status": "confirmed",
+    "location": "美国斯坦福大学 Memorial Auditorium",
     "region": "global",
     "tags": [
-      "海外",
-      "预估"
+      "海外"
     ],
-    "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：Hot Chips 往年 8 月下旬在斯坦福。\n\n- 预期看点：各家 AI 加速器架构细节、CPU 新核、互连与封装\n- 对做内容的意义：芯片架构层面最硬核的信息源，适合做深度口播",
-    "source_note": "官方未定档；Hot Chips 往年 8 月下旬",
+    "details": "Hot Chips 2027 官网已公布：**2027 年 8 月 22–24 日，斯坦福大学 Memorial Auditorium**，计划以线上线下混合形式举办；论文录用通知在 2027 年 5 月初。\n\n- 看点：各家 AI 加速器架构细节、CPU 新核、互连与封装\n- 对做内容的意义：芯片架构层面最硬核的信息源，适合做深度口播",
+    "source_note": "Hot Chips 官网（hotchips.org）：2027 年 8 月 22–24 日，斯坦福 Memorial Auditorium",
     "sources": [
       {
         "title": "Hot Chips 官网",
-        "url": "https://www.hotchips.org/",
-        "date": ""
+        "url": "https://hotchips.org/",
+        "date": "2026-12"
       }
     ],
     "source_pending": false
@@ -2329,21 +2760,20 @@
     "start": "2027-09-07",
     "end": "2027-09-12",
     "all_day": true,
-    "status": "unconfirmed",
+    "status": "confirmed",
     "location": "德国慕尼黑",
     "region": "global",
     "tags": [
       "海外",
-      "预估",
       "展会"
     ],
-    "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：IAA Mobility 为双年展（2025 年在 9 月），2027 年回归慕尼黑。\n\n- 预期看点：欧洲车企电动化路线、中国品牌欧洲落地、智驾法规\n- 对做内容的意义：看「中国车出海欧洲」最好的现场",
-    "source_note": "官方未公布 2027 档期；IAA Mobility 双年展",
+    "details": "IAA Mobility 2027 官网已写明会期：**2027 年 9 月 7–12 日，慕尼黑**。\n\n- 看点：欧洲车企电动化路线、中国品牌欧洲落地、智驾法规\n- 对做内容的意义：看「中国车出海欧洲」最好的现场，也是欧洲对华关税与准入话题的集中爆发点",
+    "source_note": "IAA Mobility 官网（iaa-mobility.com）：2027 年 9 月 7–12 日，慕尼黑",
     "sources": [
       {
         "title": "IAA Mobility 官网",
-        "url": "https://www.iaa-mobility.com/",
-        "date": ""
+        "url": "https://iaa-mobility.com/en/",
+        "date": "2026-12"
       }
     ],
     "source_pending": false
@@ -2643,23 +3073,22 @@
     "category": "auto",
     "company": "日本自动车工业会 JAMA",
     "start": "2027-10-28",
-    "end": "2027-11-08",
+    "end": "2027-11-07",
     "all_day": true,
-    "status": "unconfirmed",
-    "location": "日本东京有明国际会展中心",
+    "status": "confirmed",
+    "location": "日本东京有明国际会展中心（Tokyo Big Sight）",
     "region": "global",
     "tags": [
       "海外",
-      "预估",
       "展会"
     ],
-    "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：该展为双年展（2025 年 10–11 月举办），2027 年回归。\n\n- 预期看点：日系电动化与固态电池、K-Car 电动化、中国品牌进入日本\n- 对做内容的意义：看日系怎么反击电动化，反差感强",
-    "source_note": "官方未公布 2027 展期；Japan Mobility Show 双年展",
+    "details": "Japan Mobility Show 2027 官网已公布会期：**2027 年 10 月 28 日–11 月 7 日**（对外公众日按官网安排），地点东京有明国际会展中心。\n\n- 看点：日系电动化与固态电池、K-Car 电动化、中国品牌进入日本\n- 对做内容的意义：看日系怎么反击电动化，反差感强",
+    "source_note": "Japan Mobility Show 官网（japan-mobility-show.com）：2027 年 10 月 28 日–11 月 7 日",
     "sources": [
       {
         "title": "Japan Mobility Show 官网",
         "url": "https://www.japan-mobility-show.com/",
-        "date": ""
+        "date": "2026-12"
       }
     ],
     "source_pending": false
@@ -3009,20 +3438,19 @@
     "start": "2027-11-08",
     "end": "2027-11-11",
     "all_day": true,
-    "status": "unconfirmed",
+    "status": "confirmed",
     "location": "葡萄牙里斯本",
     "region": "global",
     "tags": [
-      "海外",
-      "预估"
+      "海外"
     ],
-    "details": "**官方尚未公布 2027 年具体日期**。以下日期按往年档期预估，仅作提前规划提醒，实际以官方公告为准。\n参照：Web Summit 往年 11 月在里斯本。\n\n- 预期看点：欧洲创业公司、AI 应用层、出海与融资\n- 对做内容的意义：看「非中美」的科技创业生态",
-    "source_note": "官方未定档；Web Summit 往年 11 月里斯本",
+    "details": "Web Summit 2027 官网已写明会期：**2027 年 11 月 8–11 日，里斯本**。\n\n- 看点：欧洲创业公司、AI 应用层、出海与融资\n- 对做内容的意义：看「非中美」的科技创业生态",
+    "source_note": "Web Summit 官网（websummit.com）：2027 年 11 月 8–11 日，里斯本",
     "sources": [
       {
-        "title": "官方",
+        "title": "Web Summit 官网",
         "url": "https://websummit.com/",
-        "date": ""
+        "date": "2026-12"
       }
     ],
     "source_pending": false
@@ -3238,359 +3666,6 @@
       {
         "title": "NeurIPS 官网",
         "url": "https://neurips.cc/",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "mondial-paris-2026",
-    "title": "2026 巴黎国际车展（Mondial de l'Auto）",
-    "category": "auto",
-    "region": "global",
-    "company": "Mondial de l'Auto",
-    "start": "2026-10-12",
-    "end": "2026-10-18",
-    "all_day": true,
-    "status": "ended",
-    "location": "法国 巴黎 凡尔赛门展览中心",
-    "tags": [
-      "已举办",
-      "欧洲最大车展"
-    ],
-    "details": "- 第 91 届，官方公布 6 天共 518,372 名观众、60+ 家整车厂、5,000 张媒体与创作者证\n- 首次向公众开放自动驾驶车辆试乘，5 个展馆 + 每晚激光秀\n- 官方已宣布下一届为 2028 年 10 月（双年展）",
-    "source_note": "Mondial de l'Auto 官网（2026-12-17 数据回顾）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://mondial.paris/",
-        "date": "2026-12-17"
-      },
-      {
-        "title": "OICA 展会页",
-        "url": "https://oica.net/events/mondial-de-lauto-paris-2026/",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "nvidia-gtc-berlin-2026",
-    "title": "NVIDIA GTC Berlin 2026",
-    "category": "chip",
-    "region": "global",
-    "company": "NVIDIA",
-    "start": "2026-10-20",
-    "end": "2026-10-22",
-    "all_day": true,
-    "status": "ended",
-    "location": "德国 柏林",
-    "tags": [
-      "已举办",
-      "AI 基础设施"
-    ],
-    "details": "- NVIDIA 官方日程把 GTC Berlin 定在 10 月 20–22 日，面向欧洲开发者与政企客户\n- 主题延续 AI 工厂、开放模型、Physical AI 与高性能计算\n- 与 11 月底华盛顿 GTC、次年 3 月圣何塞 GTC 2027 构成全年三站",
-    "source_note": "NVIDIA GTC 官方日程（2026-10）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://www.nvidia.com/gtc/session-catalog/sessions/gtc26-s82052/",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "github-universe-2026",
-    "title": "GitHub Universe 2026",
-    "category": "internet",
-    "region": "global",
-    "company": "GitHub",
-    "start": "2026-10-28",
-    "end": "2026-10-29",
-    "all_day": true,
-    "status": "ended",
-    "location": "美国 旧金山 Fort Mason Center",
-    "tags": [
-      "已举办",
-      "开发者大会"
-    ],
-    "details": "- 官方定档 10 月 28–29 日，两天，Fort Mason Center，线上免费\n- 开幕 keynote 9:00，主推 Copilot 与 agentic 开发（Copilot Fusion 为主要发布）\n- 议题覆盖 MCP 服务器细粒度安全、企业级 AI 度量、Ship & Tell 现场演示",
-    "source_note": "GitHub Blog（2026-08-13 日程公布）+ githubuniverse.com",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched/",
-        "date": "2026-08-13"
-      },
-      {
-        "title": "GitHub Universe 官网",
-        "url": "https://githubuniverse.com/",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "web-summit-2026",
-    "title": "Web Summit 2026（里斯本）",
-    "category": "internet",
-    "region": "global",
-    "company": "Web Summit",
-    "start": "2026-11-09",
-    "end": "2026-11-12",
-    "all_day": true,
-    "status": "ended",
-    "location": "葡萄牙 里斯本 MEO Arena",
-    "tags": [
-      "已举办",
-      "创投"
-    ],
-    "details": "- 第 14 届，官方定档 11 月 9–12 日，MEO Arena，已售罄\n- 官方议程首日开场谈「the age of agents」，Cloudflare CEO Matthew Prince、Replit、MiniMax 等出席\n- 下一届：2027 年 11 月 8–11 日，同场地",
-    "source_note": "Web Summit 官网（2026-11）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://websummit.com/web-summit-2026/",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "adobe-max-2026",
-    "title": "Adobe MAX 2026",
-    "category": "gadget",
-    "region": "global",
-    "company": "Adobe",
-    "start": "2026-11-10",
-    "end": "2026-11-12",
-    "all_day": true,
-    "status": "ended",
-    "location": "美国 迈阿密海滩会议中心",
-    "tags": [
-      "已举办",
-      "创意工具"
-    ],
-    "details": "- 会期 11 月 10–12 日（11 月 8–9 为会前课），线上 11 月 10–11 日免费\n- 发布 Adobe Creative Agent 扩展到 Creative Cloud / Firefly，并预览 Photoshop、Premiere、After Effects 的本地 MCP 集成\n- 宣布与微软合作推出 Arm 版 Windows 的 Photoshop / Premiere / After Effects / Substance 3D Painter（beta）",
-    "source_note": "Adobe 官方新闻稿（2026-11-10）+ max.adobe.com",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Adobe MAX 官网 FAQ",
-        "url": "https://max.adobe.com/faq",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "microsoft-ignite-2026",
-    "title": "Microsoft Ignite 2026",
-    "category": "internet",
-    "region": "global",
-    "company": "Microsoft",
-    "start": "2026-11-17",
-    "end": "2026-11-20",
-    "all_day": true,
-    "status": "ended",
-    "location": "美国 旧金山 Moscone Center",
-    "tags": [
-      "已举办",
-      "云与 AI"
-    ],
-    "details": "- 11 月 17–20 日，Moscone Center，11 月 16 日为可选会前日；线上 17–19 日\n- Satya Nadella 开幕 keynote 主题「Building the frontier ecosystem」，主线是 agent 时代的 Copilot 与 Azure\n- Book of News 覆盖 Azure、Foundry、GitHub、Copilot、Windows 等条目；下一届 2027 年 11 月 16–19 日",
-    "source_note": "Microsoft Ignite 官网（2026-11）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://ignite.microsoft.com/",
-        "date": ""
-      },
-      {
-        "title": "Microsoft 新闻中心",
-        "url": "https://news.microsoft.com/events/ignite/2026/",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "la-auto-show-2026",
-    "title": "2026 洛杉矶车展（LA Auto Show）",
-    "category": "auto",
-    "region": "global",
-    "company": "LA Auto Show",
-    "start": "2026-11-20",
-    "end": "2026-11-29",
-    "all_day": true,
-    "status": "ended",
-    "location": "美国 洛杉矶会议中心",
-    "tags": [
-      "已举办",
-      "美国市场"
-    ],
-    "details": "- 公众日 11 月 20–29 日共 10 天，11 月 19 日为 AutoMobility LA 媒体与行业日\n- 官方口径近 24 个品牌参展，含 Tesla、Rivian、Lucid、现代、福特、大众等\n- AutoMobility LA 当天现代做全球首发，福特、大众跟进发布",
-    "source_note": "LA Auto Show 官方新闻稿（2026-10-15 / 11-10）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://laautoshow.com/press_releases/los-angeles-auto-show-brings-the-newest-vehicles-biggest-brands-and-more-ways-to-find-your-drive-in-southern-california/",
-        "date": "2026-10-15"
-      },
-      {
-        "title": "洛杉矶会议中心",
-        "url": "https://www.laconventioncenter.com/events/detail/la-auto-show-2026",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "aws-reinvent-2026",
-    "title": "AWS re:Invent 2026",
-    "category": "internet",
-    "region": "global",
-    "company": "AWS",
-    "start": "2026-11-30",
-    "end": "2026-12-04",
-    "all_day": true,
-    "status": "ended",
-    "location": "美国 拉斯维加斯（凯撒论坛 / 威尼斯人等）",
-    "tags": [
-      "已举办",
-      "云计算"
-    ],
-    "details": "- 11 月 30 日–12 月 4 日，第 15 届，官方预期 6 万+ 现场观众、2,200+ 场 session\n- 五场 keynote：开发者（11-30）、CEO Matt Garman（12-01）、数据与 AI（12-02）、合作伙伴（12-02）、技术与创新（12-03）\n- 主发布线：Amazon Ergo、Trainium3SR，以及 agent 治理 / 安全 / 成本控制；re:Invent 2027 定档 11 月 29 日–12 月 3 日",
-    "source_note": "AWS 官方页面 + Amazon 官方新闻（2026-11-13）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://aws.amazon.com/events/reinvent/",
-        "date": ""
-      },
-      {
-        "title": "About Amazon",
-        "url": "https://www.aboutamazon.com/news/aws/what-is-aws-reinvent",
-        "date": "2026-11-13"
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "nvidia-gtc-dc-2026",
-    "title": "NVIDIA GTC Washington, D.C. 2026",
-    "category": "chip",
-    "region": "global",
-    "company": "NVIDIA",
-    "start": "2026-11-30",
-    "end": "2026-12-03",
-    "all_day": true,
-    "status": "ended",
-    "location": "美国 华盛顿特区（里根大楼为主会场）",
-    "tags": [
-      "已举办",
-      "AI 工厂"
-    ],
-    "details": "- 11 月 30 日 workshops，12 月 1–3 日 sessions 与展区，多场馆「GTC campus」形式\n- 主题为开放模型、AI 工厂、Physical Super Intelligence 与美国科研\n- 与拉斯维加斯 re:Invent 同期，形成 11 月底美国双会拥挤档期",
-    "source_note": "NVIDIA GTC DC 官方 FAQ（2026）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://www.nvidia.com/gtc/dc/faq/",
-        "date": ""
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "neurips-2026",
-    "title": "NeurIPS 2026（悉尼 / 亚特兰大 / 巴黎三地）",
-    "category": "ai",
-    "region": "global",
-    "company": "NeurIPS Foundation",
-    "start": "2026-12-06",
-    "end": "2026-12-13",
-    "all_day": true,
-    "status": "ended",
-    "location": "澳大利亚 悉尼 ICC（卫星：美国亚特兰大、法国巴黎）",
-    "tags": [
-      "已举办",
-      "顶会",
-      "首次三地"
-    ],
-    "details": "- 史上首次三地举办：悉尼 12 月 6–12 日（主会场），亚特兰大与巴黎 12 月 9–13 日\n- 主会 12 月 8–10 日（悉尼）/ 12 月 9–11 日（亚特兰大、巴黎），workshop 12 月 11–13 日\n- 收到 224 篇入选论文（168 主 track + 51 datasets & benchmarks + 5 position），19 场 tutorial",
-    "source_note": "NeurIPS 官方博客（2026-11-08）+ 伯克利 BAIR（2026-12-04）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://blog.neurips.cc/category/2026-conference/",
-        "date": "2026-11-08"
-      },
-      {
-        "title": "BAIR 现场汇总",
-        "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-        "date": "2026-12-04"
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "blackhat-europe-2026",
-    "title": "Black Hat Europe 2026",
-    "category": "event",
-    "region": "global",
-    "company": "Black Hat",
-    "start": "2026-12-07",
-    "end": "2026-12-10",
-    "all_day": true,
-    "status": "ended",
-    "location": "英国 伦敦 ExCeL",
-    "tags": [
-      "已举办",
-      "安全"
-    ],
-    "details": "- 12 月 7–10 日，ExCeL London：7 日培训，8 日 Summit（含 AI Security Summit），9–10 日 Briefings\n- 四大主题：AI 与自主威胁、网络冲突与实战、系统承压、身份与信任\n- 议题含「用物理动作注入劫持机器狗」、多云凭证窃取链路追踪等",
-    "source_note": "Black Hat 官方新闻稿（2026-10-22 / 10-29）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://blackhat.com/html/press/2026-10-22.html",
-        "date": "2026-10-22"
-      }
-    ],
-    "source_pending": false
-  },
-  {
-    "id": "tga-2026",
-    "title": "The Game Awards 2026（TGA 年度游戏大奖）",
-    "category": "event",
-    "region": "global",
-    "company": "The Game Awards",
-    "start": "2026-12-10",
-    "end": "2026-12-10",
-    "all_day": true,
-    "status": "ended",
-    "location": "美国 洛杉矶 Peacock Theater",
-    "tags": [
-      "已举办",
-      "游戏"
-    ],
-    "details": "- 12 月 10 日举办，官方公布全球直播观看 2.05 亿次，同比 +20%，峰值同时在线 570 万+\n- 现场有 The Weeknd 惊喜演出、Lady Gaga 与 Keanu Reeves 露面；公布 BioShock、辛普森 Hit & Run 等新作\n- 2027 年档期未公布（官方仅确认今年场次结束）",
-    "source_note": "The Game Awards 官方新闻（2026-12-17）",
-    "sources": [
-      {
-        "title": "官方",
-        "url": "https://thegameawards.com/news/205-million-global-livestreams-the-biggest-tga-yet",
-        "date": "2026-12-17"
-      },
-      {
-        "title": "TGA 官网",
-        "url": "https://thegameawards.com/",
         "date": ""
       }
     ],

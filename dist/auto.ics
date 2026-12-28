@@ -20,8 +20,27 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:mondial-paris-2026@tech-launch-calendar
+DTSTAMP:20261228T030831Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261019
+SUMMARY:2026 巴黎国际车展（Mondial de l'Auto）
+LOCATION:法国 巴黎 凡尔赛门展览中心
+DESCRIPTION:· 第 91 届，官方公布 6 天共 518\,372 名观众、60+ 
+ 家整车厂、5\,000 张媒体与创作者证\n· 首次向公众开放
+ 自动驾驶车辆试乘，5 个展馆 + 每晚激光秀\n· 官方已宣
+ 布下一届为 2028 年 10 月（双年展）\n\n来源：Mondial de l'Au
+ to 官网（2026-12-17 数据回顾）\n\nhttps://mondial.paris/\n\nhttps:
+ //oica.net/events/mondial-de-lauto-paris-2026/
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://mondial.paris/
+END:VEVENT
+BEGIN:VEVENT
 UID:aito-m8-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:问界新 M8 发布
@@ -35,8 +54,31 @@ SEQUENCE:0
 URL:http://auto.china.com.cn/newcar/index.shtml
 END:VEVENT
 BEGIN:VEVENT
+UID:la-auto-show-2026@tech-launch-calendar
+DTSTAMP:20261228T030831Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261130
+SUMMARY:2026 洛杉矶车展（LA Auto Show）
+LOCATION:美国 洛杉矶会议中心
+DESCRIPTION:· 公众日 11 月 20–29 日共 10 天，11 月 19 日为 Au
+ toMobility LA 媒体与行业日\n· 官方口径近 24 个品牌参展，
+ 含 Tesla、Rivian、Lucid、现代、福特、大众等\n· AutoMobility 
+ LA 当天现代做全球首发，福特、大众跟进发布\n\n来源：L
+ A Auto Show 官方新闻稿（2026-10-15 / 11-10）\n\nhttps://laautoshow.
+ com/press_releases/los-angeles-auto-show-brings-the-newest-vehicles-bigges
+ t-brands-and-more-ways-to-find-your-drive-in-southern-california/\n\nhttps
+ ://www.laconventioncenter.com/events/detail/la-auto-show-2026
+CATEGORIES:汽车
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://laautoshow.com/press_releases/los-angeles-auto-show-brings-the-
+ newest-vehicles-biggest-brands-and-more-ways-to-find-your-drive-in-souther
+ n-california/
+END:VEVENT
+BEGIN:VEVENT
 UID:bmw-ix3-neue-klasse-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:新世代 BMW iX3 上市
@@ -55,7 +97,7 @@ URL:https://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:guangzhou-auto-show-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:2026 广州车展（11月27日–12月6日）
@@ -77,7 +119,7 @@ URL:https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post\_11126729.html
 END:VEVENT
 BEGIN:VEVENT
 UID:im-ls9-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:智己 LS9 亮相
@@ -93,7 +135,7 @@ URL:http://auto.china.com.cn/newcar/index.shtml
 END:VEVENT
 BEGIN:VEVENT
 UID:nio-day-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:蔚来 NIO Day 2026（武汉）· 全新 ET5T 发布
@@ -112,7 +154,7 @@ URL:https://www.nio.com/news/20261219001
 END:VEVENT
 BEGIN:VEVENT
 UID:zeekr-001-2027-presale@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:2027款极氪001 开启预售
@@ -134,7 +176,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:aion-n60-510-pro-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:埃安 N60 510 Pro 上市（新增入门版）
@@ -158,7 +200,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:baic-xingtan-5x-ice-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:北京越野 星钽5X 燃油版上市
@@ -179,7 +221,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:xiaomi-ultra-night-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:小米 Ultra 年度之夜｜新款 SU7 Ultra 发布与定价
@@ -210,7 +252,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:chery-arrizo7-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:全新奇瑞 艾瑞泽7 上市
@@ -231,7 +273,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:denza-z-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;TZID=Asia/Shanghai:20261229T193000
 DTEND;TZID=Asia/Shanghai:20261229T203000
 SUMMARY:腾势 Z 上市发布会
@@ -253,7 +295,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:tesla-earnings-q4-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:特斯拉 2026 年第四季度财报
@@ -271,28 +313,31 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:zeekr-001-2027-launch@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:2027款极氪001 上市
 LOCATION:线上
-DESCRIPTION:节奏：据易车/爱卡汽车 12-22 报道，2027 款极氪 0
- 01 将于 12 月 25 日开启预售，2027 年 1 月 8 日正式上市。\
- n\n已知信息\n· 现款极氪 001 已全系搭载全栈 900V 高压架
- 构、具备兆瓦级快充能力；2027 款并非首次换 900V 平台（
- 媒体特别提示这一点，避免误传为"首次升级"）。\n· 具
- 体改款内容、价格、版型均未公布，以官方发布为准。\n
- \n关注点\n· 改款幅度与定价策略（现款所处价格带竞争
- 激烈，小米 SU7 Ultra、腾势 Z 等陆续入场）。\n· 是否延
- 续"全栈 900V + 兆瓦快充"作为核心卖点。
+DESCRIPTION:节奏（官方口径）：2027 款极氪 001 于 2026-12-24 
+ 开启预售，2027 年 1 月 8 日正式上市并同步交付。\n· 版
+ 型：Max（单电机后驱，503 匹）、Ultra / Ultra+（双电机四
+ 驱，925 匹）\n· 三电：全系标配 900V 碳化硅电驱 + 95kWh 
+ 神盾金砖电池，可选 103kWh 麒麟电池；95kWh 10–80% 最快 5.
+ 5 分钟，103kWh 同区间 10 分钟（不同电池版本不能混用同
+ 一充电时间）\n· 预售权益：2000 元意向金抵 7000 元车款
+ ；价格尚未公布\n\n来源：极氪官方 2026-12-21 公告（12-24 
+ 开启预售、2027-01-08 上市即交付）；预售权益见凤凰网汽
+ 车 12-24 报道\n\nhttps://www.zeekr.com/\n\nhttps://auto.ifeng.com/c/8z7
+ C5PyQsnr
 CATEGORIES:汽车
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
+URL:https://www.zeekr.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:byd-earnings-2026-annual@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:比亚迪 2026 年年度财报
@@ -311,19 +356,24 @@ URL:https://www.bydglobal.com/cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:shanghai-auto-show-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270501
-SUMMARY:第 21 届上海国际汽车工业展览会
+SUMMARY:第二十二届上海国际汽车工业展览会（Auto Shanghai 20
+ 27）
 LOCATION:上海国家会展中心
-DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
- 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
- 参照：上海车展为双年展（2025 年为 4 月 23 日–5 月 2 日
- ），2027 年应回归。\n· 预期看点：新势力年度旗舰、智
- 驾方案、外资品牌在华电动化反攻\n· 对做内容的意义：
- 国内车圈全年最大流量场，提前一个月就要开始备选题\n
- \n来源：官方未公布 2027 展期；上海车展双年举办\n\nhttps
- ://www.autoshanghai.org/
+DESCRIPTION:官方已启用 2027 站，但展期尚未公布。上海车展
+ 官网（autoshanghai.org）已挂出「第二十二届上海国际汽车
+ 工业展览会（Auto Shanghai 2027）」相关通知（2026-11-10 发布
+ ），确认 2027 年办展与届数，具体展期仍待官方公布；
+ 本条日期为按往年档期预估，仅作提前规划提醒。\n· 参
+ 照：上海车展双年举办，2025 年（第二十一届）为 4 月 23
+  日–5 月 2 日\n· 预期看点：新势力年度旗舰、智驾方案
+ 、外资品牌在华电动化反攻\n· 对做内容的意义：国内车
+ 圈全年最大流量场，提前一个月就要开始备选题\n\n来源
+ ：上海车展官网（autoshanghai.org）已确认 2027 年第二十二
+ 届办展，展期未公布；往年 4 月下旬\n\nhttps://www.autoshangh
+ ai.org/
 CATEGORIES:汽车
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
@@ -332,7 +382,7 @@ URL:https://www.autoshanghai.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:cibf-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:中国国际电池技术交流会（CIBF 2027）
@@ -350,7 +400,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:chengdu-auto-show-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270906
 SUMMARY:成都国际车展 2027
@@ -368,47 +418,46 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:iaa-mobility-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270913
 SUMMARY:IAA Mobility 2027 慕尼黑车展
 LOCATION:德国慕尼黑
-DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
- 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
- 参照：IAA Mobility 为双年展（2025 年在 9 月），2027 年回归
- 慕尼黑。\n· 预期看点：欧洲车企电动化路线、中国品牌
- 欧洲落地、智驾法规\n· 对做内容的意义：看「中国车出
- 海欧洲」最好的现场\n\n来源：官方未公布 2027 档期；IAA 
- Mobility 双年展\n\nhttps://www.iaa-mobility.com/
+DESCRIPTION:IAA Mobility 2027 官网已写明会期：2027 年 9 月 7–12
+  日，慕尼黑。\n· 看点：欧洲车企电动化路线、中国品
+ 牌欧洲落地、智驾法规\n· 对做内容的意义：看「中国车
+ 出海欧洲」最好的现场，也是欧洲对华关税与准入话题
+ 的集中爆发点\n\n来源：IAA Mobility 官网（iaa-mobility.com）
+ ：2027 年 9 月 7–12 日，慕尼黑\n\nhttps://iaa-mobility.com/en/
 CATEGORIES:汽车
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
-URL:https://www.iaa-mobility.com/
+URL:https://iaa-mobility.com/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:japan-mobility-show-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20271028
-DTEND;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271108
 SUMMARY:Japan Mobility Show 2027 东京车展
-LOCATION:日本东京有明国际会展中心
-DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
- 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
- 参照：该展为双年展（2025 年 10–11 月举办），2027 年回
- 归。\n· 预期看点：日系电动化与固态电池、K-Car 电动化
- 、中国品牌进入日本\n· 对做内容的意义：看日系怎么反
- 击电动化，反差感强\n\n来源：官方未公布 2027 展期；Japa
- n Mobility Show 双年展\n\nhttps://www.japan-mobility-show.com/
+LOCATION:日本东京有明国际会展中心（Tokyo Big Sight）
+DESCRIPTION:Japan Mobility Show 2027 官网已公布会期：2027 年 10 
+ 月 28 日–11 月 7 日（对外公众日按官网安排），地点东
+ 京有明国际会展中心。\n· 看点：日系电动化与固态电池
+ 、K-Car 电动化、中国品牌进入日本\n· 对做内容的意义：
+ 看日系怎么反击电动化，反差感强\n\n来源：Japan Mobility S
+ how 官网（japan-mobility-show.com）：2027 年 10 月 28 日–11 月 
+ 7 日\n\nhttps://www.japan-mobility-show.com/
 CATEGORIES:汽车
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
 URL:https://www.japan-mobility-show.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:guangzhou-auto-show-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271129
 SUMMARY:广州国际车展 2027
@@ -423,47 +472,5 @@ CATEGORIES:汽车
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:mondial-paris-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261019
-SUMMARY:2026 巴黎国际车展（Mondial de l'Auto）
-LOCATION:法国 巴黎 凡尔赛门展览中心
-DESCRIPTION:· 第 91 届，官方公布 6 天共 518\,372 名观众、60+ 
- 家整车厂、5\,000 张媒体与创作者证\n· 首次向公众开放
- 自动驾驶车辆试乘，5 个展馆 + 每晚激光秀\n· 官方已宣
- 布下一届为 2028 年 10 月（双年展）\n\n来源：Mondial de l'Au
- to 官网（2026-12-17 数据回顾）\n\nhttps://mondial.paris/\n\nhttps:
- //oica.net/events/mondial-de-lauto-paris-2026/
-CATEGORIES:汽车
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-URL:https://mondial.paris/
-END:VEVENT
-BEGIN:VEVENT
-UID:la-auto-show-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261130
-SUMMARY:2026 洛杉矶车展（LA Auto Show）
-LOCATION:美国 洛杉矶会议中心
-DESCRIPTION:· 公众日 11 月 20–29 日共 10 天，11 月 19 日为 Au
- toMobility LA 媒体与行业日\n· 官方口径近 24 个品牌参展，
- 含 Tesla、Rivian、Lucid、现代、福特、大众等\n· AutoMobility 
- LA 当天现代做全球首发，福特、大众跟进发布\n\n来源：L
- A Auto Show 官方新闻稿（2026-10-15 / 11-10）\n\nhttps://laautoshow.
- com/press_releases/los-angeles-auto-show-brings-the-newest-vehicles-bigges
- t-brands-and-more-ways-to-find-your-drive-in-southern-california/\n\nhttps
- ://www.laconventioncenter.com/events/detail/la-auto-show-2026
-CATEGORIES:汽车
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-URL:https://laautoshow.com/press_releases/los-angeles-auto-show-brings-the-
- newest-vehicles-biggest-brands-and-more-ways-to-find-your-drive-in-souther
- n-california/
 END:VEVENT
 END:VCALENDAR

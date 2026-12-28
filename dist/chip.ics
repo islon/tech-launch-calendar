@@ -20,8 +20,45 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:nvidia-gtc-berlin-2026@tech-launch-calendar
+DTSTAMP:20261228T030831Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261023
+SUMMARY:NVIDIA GTC Berlin 2026
+LOCATION:德国 柏林
+DESCRIPTION:· NVIDIA 官方日程把 GTC Berlin 定在 10 月 20–22 日
+ ，面向欧洲开发者与政企客户\n· 主题延续 AI 工厂、开
+ 放模型、Physical AI 与高性能计算\n· 与 11 月底华盛顿 GTC
+ 、次年 3 月圣何塞 GTC 2027 构成全年三站\n\n来源：NVIDIA GT
+ C 官方日程（2026-10）\n\nhttps://www.nvidia.com/gtc/session-catalog/
+ sessions/gtc26-s82052/
+CATEGORIES:芯片 / 半导体
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.nvidia.com/gtc/session-catalog/sessions/gtc26-s82052/
+END:VEVENT
+BEGIN:VEVENT
+UID:nvidia-gtc-dc-2026@tech-launch-calendar
+DTSTAMP:20261228T030831Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261204
+SUMMARY:NVIDIA GTC Washington\, D.C. 2026
+LOCATION:美国 华盛顿特区（里根大楼为主会场）
+DESCRIPTION:· 11 月 30 日 workshops，12 月 1–3 日 sessions 与展
+ 区，多场馆「GTC campus」形式\n· 主题为开放模型、AI 工
+ 厂、Physical Super Intelligence 与美国科研\n· 与拉斯维加斯 r
+ e:Invent 同期，形成 11 月底美国双会拥挤档期\n\n来源：NVI
+ DIA GTC DC 官方 FAQ（2026）\n\nhttps://www.nvidia.com/gtc/dc/faq/
+CATEGORIES:芯片 / 半导体
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.nvidia.com/gtc/dc/faq/
+END:VEVENT
+BEGIN:VEVENT
 UID:nvidia-earnings-q4fy27@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:英伟达 FY2027 第四财季财报
@@ -41,7 +78,7 @@ URL:https://investor.nvidia.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:isscc-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270219
 SUMMARY:ISSCC 2027 国际固态电路会议
@@ -62,27 +99,8 @@ SEQUENCE:0
 URL:https://isscc.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:electronica-china-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:慕尼黑上海电子展（electronica China 2027）
-LOCATION:上海新国际博览中心
-DESCRIPTION:具体日期尚未公布，按往年档期在 2027 年 3 月举
- 办。本条落在该月 1 日，仅用于标记月份，不代表真实
- 举办日期。\n往年与关注点\n· 往年 3 月在上海举办，电
- 子元器件与半导体产业链的国内主场\n· 国产芯片与元器
- 件、汽车电子、功率器件\n\n来源：官方未公布 2027 日程
- ；往年 3 月\n\nhttps://www.electronica-china.com/
-CATEGORIES:芯片 / 半导体
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-SEQUENCE:0
-URL:https://www.electronica-china.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:semicon-china-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270320
 SUMMARY:SEMICON China 2027 中国国际半导体展
@@ -102,7 +120,7 @@ URL:https://www.semiconchina.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:mediatek-mddc-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:MediaTek 天玑开发者大会（MDDC 2027）
@@ -121,7 +139,7 @@ URL:https://www.mediatek.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:tsmc-tech-symposium-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 SUMMARY:台积电 2027 技术论坛（全球巡回首站）
@@ -140,8 +158,27 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:electronica-china-2027@tech-launch-calendar
+DTSTAMP:20261228T030831Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:慕尼黑上海电子展（electronica China 2027）
+LOCATION:上海新国际博览中心
+DESCRIPTION:electronica China 2027 官网已公布展期：2027 年 4 月 2
+ 8–30 日，上海新国际博览中心。\n· 看点：国产芯片与
+ 元器件、汽车电子、功率器件\n· 对做内容的意义：电子
+ 元器件产业链的国内主场，涨价/缺货消息常在这里放风\
+ n\n来源：electronica China 官网（electronica-china.com）：2027 年
+  4 月 28–30 日\n\nhttps://www.electronica-china.com/
+CATEGORIES:芯片 / 半导体
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+URL:https://www.electronica-china.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:computex-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270605
 SUMMARY:COMPUTEX 2027 台北国际电脑展
@@ -161,7 +198,7 @@ URL:https://www.computextaipei.com.tw/en/index.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ccf-storage-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 SUMMARY:CCF 中国存储大会 2027
@@ -180,27 +217,27 @@ URL:https://www.ccf.org.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:hot-chips-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270825
 SUMMARY:Hot Chips 2027 高性能芯片研讨会
-LOCATION:美国斯坦福大学（未定）
-DESCRIPTION:官方尚未公布 2027 年具体日期。以下日期按往年
- 档期预估，仅作提前规划提醒，实际以官方公告为准。\n
- 参照：Hot Chips 往年 8 月下旬在斯坦福。\n· 预期看点：
- 各家 AI 加速器架构细节、CPU 新核、互连与封装\n· 对做
- 内容的意义：芯片架构层面最硬核的信息源，适合做深
- 度口播\n\n来源：官方未定档；Hot Chips 往年 8 月下旬\n\nht
- tps://www.hotchips.org/
+LOCATION:美国斯坦福大学 Memorial Auditorium
+DESCRIPTION:Hot Chips 2027 官网已公布：2027 年 8 月 22–24 日，
+ 斯坦福大学 Memorial Auditorium，计划以线上线下混合形式举
+ 办；论文录用通知在 2027 年 5 月初。\n· 看点：各家 AI 
+ 加速器架构细节、CPU 新核、互连与封装\n· 对做内容的
+ 意义：芯片架构层面最硬核的信息源，适合做深度口播\n
+ \n来源：Hot Chips 官网（hotchips.org）：2027 年 8 月 22–24 日
+ ，斯坦福 Memorial Auditorium\n\nhttps://hotchips.org/
 CATEGORIES:芯片 / 半导体
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 SEQUENCE:0
-URL:https://www.hotchips.org/
+URL:https://hotchips.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:cioe-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:中国国际光电博览会（CIOE 2027·深圳）
@@ -219,7 +256,7 @@ URL:https://www.cioe.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:snapdragon-summit-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20270921
 DTEND;VALUE=DATE:20270924
 SUMMARY:高通骁龙峰会 2027
@@ -238,7 +275,7 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:world-display-conf-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
 SUMMARY:世界显示产业大会 2027
@@ -257,7 +294,7 @@ URL:https://www.cena.com.cn/
 END:VEVENT
 BEGIN:VEVENT
 UID:mediatek-summit-2027@tech-launch-calendar
-DTSTAMP:20261228T012939Z
+DTSTAMP:20261228T030831Z
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
 SUMMARY:联发科天玑旗舰平台发布会 2027
@@ -273,42 +310,5 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 SEQUENCE:0
 URL:https://www.mediatek.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:nvidia-gtc-berlin-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261023
-SUMMARY:NVIDIA GTC Berlin 2026
-LOCATION:德国 柏林
-DESCRIPTION:· NVIDIA 官方日程把 GTC Berlin 定在 10 月 20–22 日
- ，面向欧洲开发者与政企客户\n· 主题延续 AI 工厂、开
- 放模型、Physical AI 与高性能计算\n· 与 11 月底华盛顿 GTC
- 、次年 3 月圣何塞 GTC 2027 构成全年三站\n\n来源：NVIDIA GT
- C 官方日程（2026-10）\n\nhttps://www.nvidia.com/gtc/session-catalog/
- sessions/gtc26-s82052/
-CATEGORIES:芯片 / 半导体
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-URL:https://www.nvidia.com/gtc/session-catalog/sessions/gtc26-s82052/
-END:VEVENT
-BEGIN:VEVENT
-UID:nvidia-gtc-dc-2026@tech-launch-calendar
-DTSTAMP:20261228T012939Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261204
-SUMMARY:NVIDIA GTC Washington\, D.C. 2026
-LOCATION:美国 华盛顿特区（里根大楼为主会场）
-DESCRIPTION:· 11 月 30 日 workshops，12 月 1–3 日 sessions 与展
- 区，多场馆「GTC campus」形式\n· 主题为开放模型、AI 工
- 厂、Physical Super Intelligence 与美国科研\n· 与拉斯维加斯 r
- e:Invent 同期，形成 11 月底美国双会拥挤档期\n\n来源：NVI
- DIA GTC DC 官方 FAQ（2026）\n\nhttps://www.nvidia.com/gtc/dc/faq/
-CATEGORIES:芯片 / 半导体
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-URL:https://www.nvidia.com/gtc/dc/faq/
 END:VEVENT
 END:VCALENDAR

@@ -1,19 +1,31 @@
 id,title,category,category_label,company,start,end,all_day,status,region,location,source_url,source_note
+mondial-paris-2026,2026 巴黎国际车展（Mondial de l'Auto）,auto,汽车,Mondial de l'Auto,2026-10-12,2026-10-18,true,ended,global,法国 巴黎 凡尔赛门展览中心,https://mondial.paris/,Mondial de l'Auto 官网（2026-12-17 数据回顾）
 oneplus-16-2026,一加 16 年度数字旗舰发布会,phone,手机 / 终端,一加,2026-10-13,2026-10-13,true,ended,cn,线上,http://app.tech.china.com.cn/news/column.php?cname=%E6%89%8B%E6%9C%BA&p=1,中国网科技（2026-10-13）
+nvidia-gtc-berlin-2026,NVIDIA GTC Berlin 2026,chip,芯片 / 半导体,NVIDIA,2026-10-20,2026-10-22,true,ended,global,德国 柏林,https://www.nvidia.com/gtc/session-catalog/sessions/gtc26-s82052/,NVIDIA GTC 官方日程（2026-10）
 honor-win2-2026,荣耀 WIN2 / WIN2 RT2 电竞手机发布会（杭州）,phone,手机 / 终端,荣耀,2026-10-21,2026-10-21,true,ended,cn,杭州,http://www.sootoo.com/tag/430,速途网（2026-10-21/22）
 gdf-2026-shanghai,2026 全球开发者先锋大会（上海）,ai,AI,上海市政府,2026-10-23,2026-10-23,true,ended,cn,上海,http://sh.people.com.cn/n2/2026/1113/c134768-41750241.html,人民网上海频道（2026-11-13 简报回溯）
 redmi-k100-2026,REDMI K100 发布会,phone,手机 / 终端,小米 / REDMI,2026-10-27,2026-10-27,true,ended,cn,线上,http://www.sootoo.com/tag/430,速途网（2026-10-27）
 iqoo-neo12-padpro-2026,iQOO Neo12 与 Pad Pro 8.8 英寸发布会,phone,手机 / 终端,iQOO / vivo,2026-10-28,2026-10-28,true,ended,cn,线上,http://www.news.cn/tech/20261029/d86e8f72f48b4943b344273c974a6929/c.html,新华网（2026-10-29 报道 10-28 发布会）
+github-universe-2026,GitHub Universe 2026,internet,互联网,GitHub,2026-10-28,2026-10-29,true,ended,global,美国 旧金山 Fort Mason Center,https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched/,GitHub Blog（2026-08-13 日程公布）+ githubuniverse.com
 samsung-w27-2026,心系天下三星 W27 发布会（与中国电信联合）,phone,手机 / 终端,三星 / 中国电信,2026-10-29,2026-10-29,true,ended,cn,线上,http://www.sootoo.com/tag/430,速途网（2026-10-29）
 wuzhen-summit-2026,2026 世界互联网大会乌镇峰会（11月2–5日）,internet,互联网,国家网信办,2026-11-02,2026-11-02,true,ended,cn,浙江乌镇,https://www.cac.gov.cn/2026-11/09/c\_1795978603792445.htm,中央网信办、人民日报（2026-11-06/09）
 honor-magic9-hk-2026,荣耀 Magic9 系列香港发布会,phone,手机 / 终端,荣耀,2026-11-04,2026-11-04,true,ended,cn,中国香港,http://mobile.zol.com.cn/more/2*426*15\_2.shtml,中关村在线（2026-11-02 预告 / 11-04 举行）
+web-summit-2026,Web Summit 2026（里斯本）,internet,互联网,Web Summit,2026-11-09,2026-11-12,true,ended,global,葡萄牙 里斯本 MEO Arena,https://websummit.com/web-summit-2026/,Web Summit 官网（2026-11）
+adobe-max-2026,Adobe MAX 2026,gadget,数码 / 消费电子,Adobe,2026-11-10,2026-11-12,true,ended,global,美国 迈阿密海滩会议中心,https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity,Adobe 官方新闻稿（2026-11-10）+ max.adobe.com
 baidu-world-2026,百度世界 2026（北京）,ai,AI,百度,2026-11-12,2026-11-12,true,ended,cn,北京,http://www.cnr.cn/bj/sijh/20261112/t20261112\_527870324.shtml,央广网（2026-11-12）
 aito-m8-2026,问界新 M8 发布,auto,汽车,问界 / 华为,2026-11-16,2026-11-16,true,ended,cn,线上,http://auto.china.com.cn/newcar/index.shtml,中国网汽车（2026-11-16）
+microsoft-ignite-2026,Microsoft Ignite 2026,internet,互联网,Microsoft,2026-11-17,2026-11-20,true,ended,global,美国 旧金山 Moscone Center,https://ignite.microsoft.com/,Microsoft Ignite 官网（2026-11）
+la-auto-show-2026,2026 洛杉矶车展（LA Auto Show）,auto,汽车,LA Auto Show,2026-11-20,2026-11-29,true,ended,global,美国 洛杉矶会议中心,https://laautoshow.com/press_releases/los-angeles-auto-show-brings-the-newest-vehicles-biggest-brands-and-more-ways-to-find-your-drive-in-southern-california/,LA Auto Show 官方新闻稿（2026-10-15 / 11-10）
 honor-700-2026,荣耀 700 系列发布会（武汉）,phone,手机 / 终端,荣耀,2026-11-23,2026-11-23,true,ended,cn,武汉,http://www3.xinhuanet.com/tech/20261124/e88b6fd4ebaf4173b95b52d2934dafec/c.html,新华网（2026-11-24）
 bmw-ix3-neue-klasse-2026,新世代 BMW iX3 上市,auto,汽车,宝马,2026-11-25,2026-11-25,true,ended,cn,线上,https://auto.cctv.com/2026/11/11/ARTIt0wOnVPQ5LmlNcRHPycG261111.shtml,央视网汽车（2026-11-11 预告）、腾讯新闻车展盘点（2026-11-27）
 guangzhou-auto-show-2026,2026 广州车展（11月27日–12月6日）,auto,汽车,广州市政府 / 中汽协,2026-11-27,2026-11-27,true,ended,cn,广州,https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post\_11126729.html,广州市政府、中国质量新闻网、腾讯新闻（2026-11-27/28）
+aws-reinvent-2026,AWS re:Invent 2026,internet,互联网,AWS,2026-11-30,2026-12-04,true,ended,global,美国 拉斯维加斯（凯撒论坛 / 威尼斯人等）,https://aws.amazon.com/events/reinvent/,AWS 官方页面 + Amazon 官方新闻（2026-11-13）
+nvidia-gtc-dc-2026,"NVIDIA GTC Washington, D.C. 2026",chip,芯片 / 半导体,NVIDIA,2026-11-30,2026-12-03,true,ended,global,美国 华盛顿特区（里根大楼为主会场）,https://www.nvidia.com/gtc/dc/faq/,NVIDIA GTC DC 官方 FAQ（2026）
+neurips-2026,NeurIPS 2026（悉尼 / 亚特兰大 / 巴黎三地）,ai,AI,NeurIPS Foundation,2026-12-06,2026-12-13,true,ended,global,澳大利亚 悉尼 ICC（卫星：美国亚特兰大、法国巴黎）,https://blog.neurips.cc/category/2026-conference/,NeurIPS 官方博客（2026-11-08）+ 伯克利 BAIR（2026-12-04）
+blackhat-europe-2026,Black Hat Europe 2026,event,综合展会,Black Hat,2026-12-07,2026-12-10,true,ended,global,英国 伦敦 ExCeL,https://blackhat.com/html/press/2026-10-22.html,Black Hat 官方新闻稿（2026-10-22 / 10-29）
 im-ls9-2026,智己 LS9 亮相,auto,汽车,智己汽车,2026-12-10,2026-12-10,true,ended,cn,线上,http://auto.china.com.cn/newcar/index.shtml,中国网汽车（2026-11-27 预告、12-10 亮相）
 xiaomi-18-2026,小米 18 标准版发布会,phone,手机 / 终端,小米,2026-12-10,2026-12-10,true,ended,cn,线上,http://www.sootoo.com/tag/430,速途网、中国网科技（2026-12-10/11）
+tga-2026,The Game Awards 2026（TGA 年度游戏大奖）,event,综合展会,The Game Awards,2026-12-10,2026-12-10,true,ended,global,美国 洛杉矶 Peacock Theater,https://thegameawards.com/news/205-million-global-livestreams-the-biggest-tga-yet,The Game Awards 官方新闻（2026-12-17）
 vivo-s70-2026,vivo S70 系列发布会,phone,手机 / 终端,vivo,2026-12-14,2026-12-14,true,ended,cn,线上,http://www.sootoo.com/tag/430,速途网（2026-12-14）
 oneplus-turbo7-2026,一加 Turbo 7 系列发布会,phone,手机 / 终端,一加,2026-12-17,2026-12-17,true,ended,cn,线上,https://mobile.pconline.com.cn/dclub/,太平洋科技、腾讯新闻（2026-12-14/17）
 nio-day-2026,蔚来 NIO Day 2026（武汉）· 全新 ET5T 发布,auto,汽车,蔚来,2026-12-19,2026-12-19,true,ended,cn,武汉,https://www.nio.com/news/20261219001,蔚来官网（2026-12-19）
@@ -28,22 +40,23 @@ denza-z-2026,腾势 Z 上市发布会,auto,汽车,腾势 / 比亚迪,2026-12-29T
 apple-earnings-q1fy27,苹果 FY2027 第一财季财报（iPhone 19 首季销量）,phone,手机 / 终端,苹果,2027-01-01,2027-01-01,true,unconfirmed,global,线上电话会,https://investor.apple.com/,官方未公布 2027 年财报日；往年 1 月底
 starship-2027-window,SpaceX 星舰 2027 试飞窗口（不定期）,event,综合展会,SpaceX,2027-01-01,2027-01-01,true,unconfirmed,global,美国得州 Starbase,,无固定档期，随试飞许可与测试进度推进；本条为年度占位
 tesla-earnings-q4-2026,特斯拉 2026 年第四季度财报,auto,汽车,特斯拉,2027-01-01,2027-01-01,true,unconfirmed,global,线上电话会,,官方未公布财报日；往年 1 月下旬
+honor-x90-promax-2027,荣耀 X90 Pro Max 发布会（2027-01-04 14:30）,phone,手机 / 终端,荣耀,2027-01-04T14:30:00+08:00,2027-01-04T14:30:00+08:00,false,confirmed,cn,线上,https://www.honor.com/cn/,荣耀手机官方 2026-12-27 官宣；规格为博主爆料，未获官方确认
 ces-2027-media-days,CES 2027 Media Days（AMD / LG / 起亚 / 海信等记者会）,event,综合展会,CTA,2027-01-05,2027-01-05,true,confirmed,global,拉斯维加斯,https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule,CES 官方（CTA，2026年11月17日）、NVIDIA 官方议程
+vivo-y700-promax-2027,vivo Y700 Pro Max 发布会（2027-01-05）,phone,手机 / 终端,vivo,2027-01-05,2027-01-05,true,confirmed,cn,线上,https://www.vivo.com.cn/,vivo 官方 2026-12-28 官宣（定名与 1 月 5 日档期）；其余为官方预热与博主爆料
 samsung-first-look-2027,三星 The First Look（CES 2027 展前发布会）,event,综合展会,三星,2027-01-05T11:00:00+08:00,2027-01-05T12:00:00+08:00,false,confirmed,global,拉斯维加斯,https://news.samsung.com/za/samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look,三星官方新闻室（12月15日发布）
 moto-razr-x-ces-2027,摩托罗拉 razr X 阔折叠发布（CES 2027）,phone,手机 / 终端,摩托罗拉 / 联想,2027-01-06,2027-01-06,true,confirmed,global,拉斯维加斯,https://technode.com/2026/12/16/motorola-announces-wide-format-razr-x-foldable-for-january-7/,摩托罗拉官方 X、TechNode、CNMO
 lenovo-tech-world-2027,联想 Tech World @ CES 2027（混合式 AI 大会）,event,综合展会,联想,2027-01-07,2027-01-07,true,confirmed,global,拉斯维加斯,https://m.lenovo.com.cn/wiki/article-50086.html,联想集团官方（2026年10月7日）
-moto-razr-x-china-2027,moto razr X 国内发布会（阔折叠·骁龙8 Gen5增强版首发）,phone,手机 / 终端,摩托罗拉 / 联想,2027-01-07,2027-01-07,true,unconfirmed,cn,国内,,
+moto-razr-x-china-2027,moto razr X 国内发布会（阔折叠·骁龙8 Gen5增强版首发）,phone,手机 / 终端,摩托罗拉 / 联想,2027-01-07,2027-01-07,true,confirmed,cn,国内,https://www.sina.cn/media/1645915085,联想 moto 官方微博（2026-12-24 官宣「1 月 7 日见」）；京东同步开启预约
 ces-2027-opening,CES 2027 开幕（含宝马纯电 M3 全球首发）,event,综合展会,CTA,2027-01-07T02:00:00+08:00,2027-01-07T03:30:00+08:00,false,confirmed,global,拉斯维加斯,https://www.ces.tech/press-releases/cta-announces-expanded-official-ces-2027-media-days-schedule,CES 官方（CTA）、NVIDIA 官方议程、宝马官方、36氪
-zeekr-001-2027-launch,2027款极氪001 上市,auto,汽车,极氪,2027-01-08,2027-01-08,true,unconfirmed,cn,线上,,
+zeekr-001-2027-launch,2027款极氪001 上市,auto,汽车,极氪,2027-01-08,2027-01-08,true,confirmed,cn,线上,https://www.zeekr.com/,极氪官方 2026-12-21 公告（12-24 开启预售、2027-01-08 上市即交付）；预售权益见凤凰网汽车 12-24 报道
 honor-power3-2027-reserve,荣耀 Power3 开启预约（户外轻旗舰）,phone,手机 / 终端,荣耀,2027-01-14,2027-01-14,true,confirmed,cn,线上,http://mobile.zol.com.cn/more/3*506*2\_2.shtml,荣耀官方（2026年12月16-17日）、中关村在线
-aaai-2027,AAAI 2027（国际人工智能促进协会年会）,ai,AI,AAAI,2027-02-01,2027-02-01,true,unconfirmed,global,待定（往年北美轮办）,,官方未公布 2027 年档期；AAAI 往年 2 月
 nvidia-earnings-q4fy27,英伟达 FY2027 第四财季财报,chip,芯片 / 半导体,英伟达,2027-02-01,2027-02-01,true,unconfirmed,global,线上电话会,https://investor.nvidia.com/,官方未公布 2027 年财报日；往年 2 月下旬
 isscc-2027,ISSCC 2027 国际固态电路会议,chip,芯片 / 半导体,IEEE,2027-02-14,2027-02-18,true,confirmed,global,美国旧金山,https://isscc.org/,ISSCC 官网（isscc.org）公布 2027 年 2 月 14–18 日
+aaai-2027,AAAI 2027（国际人工智能促进协会年会）,ai,AI,AAAI,2027-02-16,2027-02-23,true,confirmed,global,加拿大蒙特利尔（Montréal）,https://aaai.org/conference/aaai/aaai-27/,AAAI 官网 AAAI-27 页面（aaai.org）：2027 年 2 月 16–23 日，蒙特利尔
 galaxy-unpacked-s27-2027,三星 Galaxy Unpacked（Galaxy S27 系列）,phone,手机 / 终端,三星,2027-02-17,2027-02-17,true,unconfirmed,global,美国（城市未定）,https://news.samsung.com/global/,官方新闻室未定档（news.samsung.com）；三星往年 Galaxy Unpacked 集中在 1–2 月
 cp-plus-2027,CP+ 2027 横滨相机与影像展,gadget,数码 / 消费电子,CIPA,2027-02-25,2027-02-28,true,confirmed,global,日本横滨 Pacifico 会展中心,https://prtimes.jp/main/html/rd/p/000000042.000086300.html,CIPA 官方新闻稿（2026-12-07）
 apple-spring-2027,Apple 春季发布会 2027（iPad / Mac 线）,gadget,数码 / 消费电子,苹果,2027-03-01,2027-03-01,true,unconfirmed,global,线上（Apple Park 录播）,https://www.apple.com/apple-events/,官方未公布 2027 年档期；苹果春季发布会往年 3 月
 byd-earnings-2026-annual,比亚迪 2026 年年度财报,auto,汽车,比亚迪,2027-03-01,2027-03-01,true,unconfirmed,cn,线上电话会,https://www.bydglobal.com/cn/,官方未公布财报日；往年 3 月
-electronica-china-2027,慕尼黑上海电子展（electronica China 2027）,chip,芯片 / 半导体,Messe München,2027-03-01,2027-03-01,true,unconfirmed,cn,上海新国际博览中心,https://www.electronica-china.com/,官方未公布 2027 日程；往年 3 月
 mwc-2027-barcelona,MWC 2027 世界移动通信大会（巴塞罗那）,event,综合展会,GSMA,2027-03-01,2027-03-04,true,confirmed,global,西班牙巴塞罗那 Fira Gran Via,https://www.mwcbarcelona.com/,GSMA 官网（mwcbarcelona.com）2027 年 3 月 1–4 日
 oppo-findx-spring-2027,OPPO Find X 系列春季旗舰发布会（2027）,phone,手机 / 终端,OPPO,2027-03-01,2027-03-01,true,unconfirmed,cn,待定（往年深圳）,,官方未公布 2027 年档期；Find X 系列往年 3–4 月
 xiaomi-earnings-q4-2026,小米 2026 年第四季度及全年财报,phone,手机 / 终端,小米,2027-03-01,2027-03-01,true,unconfirmed,cn,线上电话会,,官方未公布财报日；往年 3 月
@@ -51,12 +64,13 @@ gtc-2027,NVIDIA GTC 2027（圣何塞）,ai,AI,英伟达,2027-03-15,2027-03-18,tr
 semicon-china-2027,SEMICON China 2027 中国国际半导体展,chip,芯片 / 半导体,SEMI,2027-03-17,2027-03-19,true,unconfirmed,cn,上海新国际博览中心,https://www.semiconchina.org/,官方未公布 2027 日程；SEMI 往年 3 月办展
 digital-china-summit-2027,数字中国建设峰会 2027（福州）,event,综合展会,国家网信办等,2027-04-01,2027-04-01,true,unconfirmed,cn,福建福州（待定）,https://www.szzg.gov.cn/,官方未公布 2027 年档期
 huawei-pura-spring-2027,华为 Pura 系列春季影像旗舰发布会（2027）,phone,手机 / 终端,华为,2027-04-01,2027-04-01,true,unconfirmed,cn,待定（往年上海/深圳）,,官方未公布 2027 年档期；Pura 系列往年 3–5 月
-iclr-2027,ICLR 2027（国际学习表征会议）,ai,AI,ICLR,2027-04-01,2027-04-01,true,unconfirmed,global,待定（往年新加坡/维也纳等）,https://iclr.cc/,官方未公布 2027 年档期；ICLR 往年 4–5 月
 mediatek-mddc-2027,MediaTek 天玑开发者大会（MDDC 2027）,chip,芯片 / 半导体,联发科,2027-04-01,2027-04-01,true,unconfirmed,cn,待定（往年深圳）,https://www.mediatek.com/,官方未公布 2027 日程；MDDC 往年 4–5 月
 qcon-2027-beijing,QCon 全球软件开发大会（2027 北京站）,event,综合展会,InfoQ 中国,2027-04-01,2027-04-01,true,unconfirmed,cn,北京（待定）,https://qcon.infoq.cn/,官方未公布 2027 日程
 vivo-x-spring-2027,vivo X 系列影像旗舰春季发布会（2027）,phone,手机 / 终端,vivo,2027-04-01,2027-04-01,true,unconfirmed,cn,待定（往年深圳/上海）,,官方未公布 2027 年档期；X 系列往年 3–5 月
-shanghai-auto-show-2027,第 21 届上海国际汽车工业展览会,auto,汽车,中国汽车工业协会等,2027-04-21,2027-04-30,true,unconfirmed,cn,上海国家会展中心,https://www.autoshanghai.org/,官方未公布 2027 展期；上海车展双年举办
+shanghai-auto-show-2027,第二十二届上海国际汽车工业展览会（Auto Shanghai 2027）,auto,汽车,中国汽车工业协会等,2027-04-21,2027-04-30,true,unconfirmed,cn,上海国家会展中心,https://www.autoshanghai.org/,上海车展官网（autoshanghai.org）已确认 2027 年第二十二届办展，展期未公布；往年 4 月下旬
 tsmc-tech-symposium-2027,台积电 2027 技术论坛（全球巡回首站）,chip,芯片 / 半导体,台积电,2027-04-22,2027-04-22,true,unconfirmed,global,中国台湾新竹（首站）,,官方未公布 2027 日程；台积电往年 4–6 月巡回办论坛
+iclr-2027,ICLR 2027（国际学习表征会议）,ai,AI,ICLR,2027-04-26,2027-04-30,true,confirmed,global,美国旧金山,https://iclr.cc/Conferences/2027,ICLR 官网（iclr.cc）：2027 年 4 月 26–30 日，旧金山
+electronica-china-2027,慕尼黑上海电子展（electronica China 2027）,chip,芯片 / 半导体,Messe München,2027-04-28,2027-04-30,true,confirmed,cn,上海新国际博览中心,https://www.electronica-china.com/,electronica China 官网（electronica-china.com）：2027 年 4 月 28–30 日
 ai-rd-summit-2027,AI+ 研发数字峰会 2027,ai,AI,msup,2027-05-01,2027-05-01,true,unconfirmed,cn,待定（往年北京/上海）,https://www.msup.com.cn/,官方未公布 2027 日程
 ccig-2027,中国图象图形大会（CCIG 2027）,event,综合展会,中国图象图形学学会 CSIG,2027-05-01,2027-05-01,true,unconfirmed,cn,待定（往年多城市轮办）,,官方未公布 2027 日程
 cibf-2027,中国国际电池技术交流会（CIBF 2027）,auto,汽车,中国化学与物理电源行业协会,2027-05-01,2027-05-01,true,unconfirmed,cn,待定（往年深圳）,,官方未公布 2027 日程；CIBF 双年展、往年 5 月
@@ -83,10 +97,10 @@ waic-2027,世界人工智能大会 WAIC 2027,ai,AI,上海市政府等,2027-07-22
 aicon-2027-aug,AICon 全球人工智能与机器学习大会（2027 8 月场）,ai,AI,InfoQ 中国,2027-08-01,2027-08-01,true,unconfirmed,cn,待定（往年上海）,https://aicon.infoq.cn/,官方未公布 2027 日程；AICon 往年 6/8/12 月
 ccf-storage-2027,CCF 中国存储大会 2027,chip,芯片 / 半导体,中国计算机学会 CCF,2027-08-01,2027-08-01,true,unconfirmed,cn,待定（往年多城市轮办）,https://www.ccf.org.cn/,官方未公布 2027 日程
 google-dev-conf-cn-2027,Google 开发者大会（中国）2027,event,综合展会,谷歌,2027-08-01,2027-08-01,true,unconfirmed,cn,待定（往年北京/上海）,https://developers.google.cn/events/,官方未公布 2027 日程
-siggraph-2027,SIGGRAPH 2027,event,综合展会,ACM SIGGRAPH,2027-08-01,2027-08-01,true,unconfirmed,global,北美（城市待定）,https://s2027.siggraph.org/,官网已上线（SIGGRAPH 2027 站点）；具体日程待公布，往年 8 月北美轮办
+siggraph-2027,SIGGRAPH 2027,event,综合展会,ACM SIGGRAPH,2027-08-08,2027-08-12,true,confirmed,global,美国加州阿纳海姆（Anaheim）,https://s2027.siggraph.org/,SIGGRAPH 2027 官网（s2027.siggraph.org）：2027 年 8 月 8–12 日，阿纳海姆
 google-pixel-12-2027,Google Pixel 12 系列发布会,phone,手机 / 终端,谷歌,2027-08-18,2027-08-18,true,unconfirmed,global,美国山景城（未定）,,官方未定档；Pixel 往年 8 月发布
 world-robot-conference-2027,世界机器人大会 2027,ai,AI,中国电子学会等,2027-08-19,2027-08-23,true,unconfirmed,cn,北京亦创国际会展中心（未定）,https://www.worldrobotconference.com/,官方未公布 2027 日程；往年 8 月北京
-hot-chips-2027,Hot Chips 2027 高性能芯片研讨会,chip,芯片 / 半导体,IEEE / 斯坦福,2027-08-22,2027-08-24,true,unconfirmed,global,美国斯坦福大学（未定）,https://www.hotchips.org/,官方未定档；Hot Chips 往年 8 月下旬
+hot-chips-2027,Hot Chips 2027 高性能芯片研讨会,chip,芯片 / 半导体,IEEE / 斯坦福,2027-08-22,2027-08-24,true,confirmed,global,美国斯坦福大学 Memorial Auditorium,https://hotchips.org/,Hot Chips 官网（hotchips.org）：2027 年 8 月 22–24 日，斯坦福 Memorial Auditorium
 gamescom-2027,gamescom 2027 科隆国际游戏展,internet,互联网,Koelnmesse / game,2027-08-25,2027-08-29,true,confirmed,global,德国科隆国际展览中心,https://www.gamescom.global/en/info/opening-times,gamescom 官网 Opening times 页（2027 档期）
 chengdu-auto-show-2027,成都国际车展 2027,auto,汽车,成都市政府等,2027-08-27,2027-09-05,true,unconfirmed,cn,成都中国西部国际博览城（未定）,,官方未公布 2027 展期；往年 8 月末
 cioe-2027,中国国际光电博览会（CIOE 2027·深圳）,chip,芯片 / 半导体,CIOE,2027-09-01,2027-09-01,true,unconfirmed,cn,深圳国际会展中心,https://www.cioe.cn/,官方未公布 2027 年档期；CIOE 往年 9 月
@@ -98,7 +112,7 @@ smart-china-expo-2027,中国国际智能产业博览会（智博会 2027·重庆
 xiaomi-flagship-autumn-2027,小米数字系列秋季旗舰发布会（2027）,phone,手机 / 终端,小米,2027-09-01,2027-09-01,true,unconfirmed,cn,待定（往年北京）,,官方未公布 2027 年档期；数字系列往年 9–10 月
 ifa-2027,IFA 2027 柏林国际电子消费品展,gadget,数码 / 消费电子,gfu / Messe Berlin,2027-09-03,2027-09-07,true,confirmed,global,德国柏林,https://www.ifa-berlin.com/,IFA 官网（ifa-berlin.com）2027 年 9 月 3–7 日
 apple-september-2027,Apple 秋季发布会（iPhone 19 系列）,phone,手机 / 终端,苹果,2027-09-07,2027-09-07,true,unconfirmed,global,美国库比蒂诺 Apple Park（未定）,https://www.apple.com/apple-events/,官方未定档；历年秋季发布会均在 9 月上中旬
-iaa-mobility-2027,IAA Mobility 2027 慕尼黑车展,auto,汽车,德国汽车工业协会 VDA,2027-09-07,2027-09-12,true,unconfirmed,global,德国慕尼黑,https://www.iaa-mobility.com/,官方未公布 2027 档期；IAA Mobility 双年展
+iaa-mobility-2027,IAA Mobility 2027 慕尼黑车展,auto,汽车,德国汽车工业协会 VDA,2027-09-07,2027-09-12,true,confirmed,global,德国慕尼黑,https://iaa-mobility.com/en/,IAA Mobility 官网（iaa-mobility.com）：2027 年 9 月 7–12 日，慕尼黑
 tgs-2027,东京电玩展 2027（TGS 2027）,internet,互联网,CESA,2027-09-16,2027-09-20,true,confirmed,global,日本千叶幕张展览馆,https://www.cesa.or.jp/information/info3/001293/2026_3.html,CESA 官方公告（2026-09-20）
 yunqi-2027,云栖大会 2027,ai,AI,阿里巴巴,2027-09-16,2027-09-18,true,unconfirmed,cn,浙江杭州云栖小镇（未定）,https://yunqi.aliyun.com/,官方未公布 2027 日程；往年 9 月杭州
 snapdragon-summit-2027,高通骁龙峰会 2027,chip,芯片 / 半导体,高通,2027-09-21,2027-09-23,true,unconfirmed,global,美国夏威夷（未定）,,官方未定档；骁龙峰会往年 9 月下旬
@@ -112,7 +126,7 @@ linux-kernel-dev-conf-2027,Linux 内核开发者大会 2027,event,综合展会,L
 pm-conference-2027,产品经理大会 2027,event,综合展会,人人都是产品经理等,2027-10-01,2027-10-01,true,unconfirmed,cn,待定（往年北京/上海/深圳）,https://www.woshipm.com/,官方未公布 2027 日程
 iccv-2027,ICCV 2027（国际计算机视觉大会·香港）,ai,AI,IEEE / CVF,2027-10-02,2027-10-08,true,confirmed,global,中国香港,https://www.thecvf.com/?cat=2,CVF 官网 Upcoming Conferences（2026-12-03）
 ecom-double11-2027,双 11 大促（数码价格战窗口）,gadget,数码 / 消费电子,天猫 / 京东 / 抖音电商等,2027-10-20,2027-11-11,true,confirmed,cn,线上,,平台年度固定大促周期（10 月下旬–11/11），具体玩法每年调整
-japan-mobility-show-2027,Japan Mobility Show 2027 东京车展,auto,汽车,日本自动车工业会 JAMA,2027-10-28,2027-11-08,true,unconfirmed,global,日本东京有明国际会展中心,https://www.japan-mobility-show.com/,官方未公布 2027 展期；Japan Mobility Show 双年展
+japan-mobility-show-2027,Japan Mobility Show 2027 东京车展,auto,汽车,日本自动车工业会 JAMA,2027-10-28,2027-11-07,true,confirmed,global,日本东京有明国际会展中心（Tokyo Big Sight）,https://www.japan-mobility-show.com/,Japan Mobility Show 官网（japan-mobility-show.com）：2027 年 10 月 28 日–11 月 7 日
 aidd-2027,AiDD 研发数字峰会 2027,ai,AI,msup,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳）,https://www.msup.com.cn/,官方未公布 2027 日程
 ccf-chinasoft-2027,CCF 中国软件大会（ChinaSoft 2027）,event,综合展会,中国计算机学会 CCF,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年多城市轮办）,https://www.ccf.org.cn/,官方未公布 2027 日程
 gas-audio-2027,中国国际音频产业大会（GAS 2027）,gadget,数码 / 消费电子,中国电子音响行业协会,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年深圳/上海）,http://www.caianet.org.cn/,官方未公布 2027 日程
@@ -127,7 +141,7 @@ world-display-conf-2027,世界显示产业大会 2027,chip,芯片 / 半导体,�
 xiaomi-dev-conf-2027,小米开发者大会（MIDC 2027）,event,综合展会,小米,2027-11-01,2027-11-01,true,unconfirmed,cn,待定（往年北京）,https://dev.mi.com/,官方未公布 2027 日程；MIDC 往年 11 月
 wuzhen-summit-2027,2027 世界互联网大会乌镇峰会,internet,互联网,国家网信办,2027-11-02,2027-11-05,true,unconfirmed,cn,浙江乌镇,,官方未公布 2027 日程；往年 11 月上旬
 ciie-2027,第十届中国国际进口博览会（CIIE 2027）,event,综合展会,商务部 / 上海市政府,2027-11-05,2027-11-10,true,confirmed,cn,国家会展中心（上海）,https://www.ciie.org/zbh/bqgffb/20260728/63288.html,进博会官网（2026-07-28 招展启动稿明写第十届档期）
-web-summit-2027,Web Summit 2027 里斯本,internet,互联网,Web Summit,2027-11-08,2027-11-11,true,unconfirmed,global,葡萄牙里斯本,https://websummit.com/,官方未定档；Web Summit 往年 11 月里斯本
+web-summit-2027,Web Summit 2027 里斯本,internet,互联网,Web Summit,2027-11-08,2027-11-11,true,confirmed,global,葡萄牙里斯本,https://websummit.com/,Web Summit 官网（websummit.com）：2027 年 11 月 8–11 日，里斯本
 mediatek-summit-2027,联发科天玑旗舰平台发布会 2027,chip,芯片 / 半导体,联发科,2027-11-11,2027-11-11,true,unconfirmed,cn,深圳或线上（未定）,https://www.mediatek.com/,官方未定档；天玑旗舰往年 11 月发布
 guangzhou-auto-show-2027,广州国际车展 2027,auto,汽车,广州市政府等,2027-11-19,2027-11-28,true,unconfirmed,cn,广州琶洲广交会展馆（未定）,,官方未公布 2027 展期；往年 11 月中下旬
 aws-reinvent-2027,AWS re:Invent 2027,ai,AI,亚马逊云科技,2027-11-29,2027-12-02,true,unconfirmed,global,美国拉斯维加斯（未定）,https://reinvent.awsevents.com/,官方未定档；re:Invent 往年 11 月末–12 月初
@@ -137,15 +151,3 @@ geekpark-if-2027,极客公园创新大会（IF 2027）,event,综合展会,极客
 ixdc-2027,IXDC 国际体验设计大会 2027,event,综合展会,IXDC,2027-12-01,2027-12-01,true,unconfirmed,cn,待定（往年北京/广州）,https://www.ixdc.org/,官方未公布 2027 日程；IXDC 往年 12 月
 tga-2027,The Game Awards 2027（TGA 年度游戏大奖）,internet,互联网,TGA,2027-12-01,2027-12-01,true,unconfirmed,global,美国洛杉矶（待定）,,官方未公布 2027 年档期；TGA 往年 12 月中
 neurips-2027,NeurIPS 2027,ai,AI,NeurIPS 基金会,2027-12-06,2027-12-11,true,unconfirmed,global,待定,https://neurips.cc/,官方未定档；NeurIPS 往年 12 月
-mondial-paris-2026,2026 巴黎国际车展（Mondial de l'Auto）,auto,汽车,Mondial de l'Auto,2026-10-12,2026-10-18,true,ended,global,法国 巴黎 凡尔赛门展览中心,https://mondial.paris/,Mondial de l'Auto 官网（2026-12-17 数据回顾）
-nvidia-gtc-berlin-2026,NVIDIA GTC Berlin 2026,chip,芯片 / 半导体,NVIDIA,2026-10-20,2026-10-22,true,ended,global,德国 柏林,https://www.nvidia.com/gtc/session-catalog/sessions/gtc26-s82052/,NVIDIA GTC 官方日程（2026-10）
-github-universe-2026,GitHub Universe 2026,internet,互联网,GitHub,2026-10-28,2026-10-29,true,ended,global,美国 旧金山 Fort Mason Center,https://github.blog/news-insights/company-news/your-guide-to-github-universe-2026-is-here-the-schedule-just-launched/,GitHub Blog（2026-08-13 日程公布）+ githubuniverse.com
-web-summit-2026,Web Summit 2026（里斯本）,internet,互联网,Web Summit,2026-11-09,2026-11-12,true,ended,global,葡萄牙 里斯本 MEO Arena,https://websummit.com/web-summit-2026/,Web Summit 官网（2026-11）
-adobe-max-2026,Adobe MAX 2026,gadget,数码 / 消费电子,Adobe,2026-11-10,2026-11-12,true,ended,global,美国 迈阿密海滩会议中心,https://news.adobe.com/news/2026/11/adobe-powers-new-era-of-creativity,Adobe 官方新闻稿（2026-11-10）+ max.adobe.com
-microsoft-ignite-2026,Microsoft Ignite 2026,internet,互联网,Microsoft,2026-11-17,2026-11-20,true,ended,global,美国 旧金山 Moscone Center,https://ignite.microsoft.com/,Microsoft Ignite 官网（2026-11）
-la-auto-show-2026,2026 洛杉矶车展（LA Auto Show）,auto,汽车,LA Auto Show,2026-11-20,2026-11-29,true,ended,global,美国 洛杉矶会议中心,https://laautoshow.com/press_releases/los-angeles-auto-show-brings-the-newest-vehicles-biggest-brands-and-more-ways-to-find-your-drive-in-southern-california/,LA Auto Show 官方新闻稿（2026-10-15 / 11-10）
-aws-reinvent-2026,AWS re:Invent 2026,internet,互联网,AWS,2026-11-30,2026-12-04,true,ended,global,美国 拉斯维加斯（凯撒论坛 / 威尼斯人等）,https://aws.amazon.com/events/reinvent/,AWS 官方页面 + Amazon 官方新闻（2026-11-13）
-nvidia-gtc-dc-2026,"NVIDIA GTC Washington, D.C. 2026",chip,芯片 / 半导体,NVIDIA,2026-11-30,2026-12-03,true,ended,global,美国 华盛顿特区（里根大楼为主会场）,https://www.nvidia.com/gtc/dc/faq/,NVIDIA GTC DC 官方 FAQ（2026）
-neurips-2026,NeurIPS 2026（悉尼 / 亚特兰大 / 巴黎三地）,ai,AI,NeurIPS Foundation,2026-12-06,2026-12-13,true,ended,global,澳大利亚 悉尼 ICC（卫星：美国亚特兰大、法国巴黎）,https://blog.neurips.cc/category/2026-conference/,NeurIPS 官方博客（2026-11-08）+ 伯克利 BAIR（2026-12-04）
-blackhat-europe-2026,Black Hat Europe 2026,event,综合展会,Black Hat,2026-12-07,2026-12-10,true,ended,global,英国 伦敦 ExCeL,https://blackhat.com/html/press/2026-10-22.html,Black Hat 官方新闻稿（2026-10-22 / 10-29）
-tga-2026,The Game Awards 2026（TGA 年度游戏大奖）,event,综合展会,The Game Awards,2026-12-10,2026-12-10,true,ended,global,美国 洛杉矶 Peacock Theater,https://thegameawards.com/news/205-million-global-livestreams-the-biggest-tga-yet,The Game Awards 官方新闻（2026-12-17）
