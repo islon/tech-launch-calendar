@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 17:35",
+  "updated_at": "2026-12-28 21:14",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "dji-osmo-nano2-0107",
+      "event_id": null,
+      "category": "gadget",
+      "img": "gadget",
+      "title": "大疆 Osmo Nano 2 旗舰穿戴相机开启预约，定档 1 月 7 日 19:00 发布",
+      "title_en": "DJI opens reservations for Osmo Nano 2 wearable camera, launching 7 January at 19:00",
+      "lead": "大疆 12 月 28 日开启 Osmo Nano 2 预约，官方定位“旗舰穿戴相机”，一次放出六款配色；官方海报显示新品将于 2027 年 1 月 7 日 19:00 发布，截至发稿官方尚未公布传感器、续航与价格信息。",
+      "lead_en": "DJI opened reservations for the Osmo Nano 2 on 28 December, marketing it as a flagship wearable camera in six colourways; its official poster sets a 7 January 2027, 19:00 launch, with sensor, battery and pricing still undisclosed.",
+      "points": [
+        "预约信息（2026-12-28 大疆官方）：定位“旗舰穿戴相机”，共六款配色，官方暂未公布配置与价格",
+        "发布时间：官方预约海报显示 2027 年 1 月 7 日 19:00，与此前 Osmo Nano 的“拇指相机”形态同属穿戴品类",
+        "同一天撞期：1 月 7 日另有联想 moto razr X 国内发布会与联想 Tech World @ CES 2027，硬件新品集中扎堆"
+      ],
+      "points_en": [
+        "Reservations (DJI official, 28 Dec 2026): pitched as a flagship wearable camera in six colourways, specs and pricing withheld",
+        "Launch: official poster sets 7 January 2027, 19:00",
+        "Same-day crowding: 7 January also carries Lenovo’s moto razr X China launch and Lenovo Tech World @ CES 2027"
+      ],
+      "source": "IT之家（引大疆官方预约页与海报）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/761.htm",
+      "published_at": "2026-12-28T20:20+08:00"
+    },
+    {
+      "id": "honor-x90-promax-0104",
+      "event_id": "honor-x90-promax-2027",
+      "category": "phone",
+      "img": "phone-3",
+      "title": "荣耀 X90 Pro Max 规格曝光：7 英寸 1.5K 大阔屏 + 13500mAh + 90W，1 月 4 日发布",
+      "title_en": "Honor X90 Pro Max specs surface: 7-inch 1.5K wide display, 13,500mAh, 90W — launching 4 January",
+      "lead": "荣耀 12 月 28 日正式官宣首款 7 英寸超窄边框大阔屏直板机荣耀 X90 Pro Max，确认搭载 13500mAh 青海湖电池，定档 2027 年 1 月 4 日发布；当晚博主 @熊猫很禿然 进一步曝光整机规格：天玑 7550、165×81.6×8.45mm、239g，官网已现身月影白/年年有鱼/幻夜黑三配色。",
+      "lead_en": "Honor confirmed on 28 December that the X90 Pro Max is its first 7-inch ultra-narrow-bezel wide-screen slab phone with a 13,500mAh Qinghai Lake battery, launching 4 January 2027; that evening leaker @熊猫很禿然 added Dimensity 7550, 165×81.6×8.45mm and 239g, with three colourways already listed on Honor’s site.",
+      "points": [
+        "官方规格（2026-12-28 荣耀官宣）：7 英寸 1.5K 绿洲护眼大阔屏，18.8:9 比例，120Hz 刷新、局部峰值 5000nits，3840Hz PWM 调光",
+        "续航天线：官方确认 13500mAh 青海湖电池，称“行业最大”，90W 快充，主打“三天一充”",
+        "曝光规格（2026-12-28 19:56 博主 @熊猫很禿然）：联发科天玑 7550，机身 165×81.6×8.45mm、重 239g，8GB+256GB / 8GB+512GB / 12GB+512GB；定价待 1 月 4 日发布会公布"
+      ],
+      "points_en": [
+        "Official (Honor, 28 Dec 2026): 7-inch 1.5K Qinghai Lake eye-care wide screen, 18.8:9, 120Hz, 5,000-nit peak brightness, 3,840Hz PWM dimming",
+        "Battery: Honor-confirmed 13,500mAh cell billed as the industry’s largest, with 90W charging and a “three days on one charge” pitch",
+        "Leaks (28 Dec 2026, 19:56, @熊猫很禿然): Dimensity 7550, 165×81.6×8.45mm, 239g, 8GB+256GB / 8GB+512GB / 12GB+512GB; pricing due at the 4 January event"
+      ],
+      "source": "IT之家（引荣耀官方 + 博主 @熊猫很禿然）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/757.htm",
+      "published_at": "2026-12-28T19:56+08:00"
+    },
+    {
+      "id": "huawei-nova17-0105",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-2",
+      "title": "华为 nova 17 系列定档 1 月 5 日 14:30：标准/超能常规比例，17 View 阔直板 2 亿三摄",
+      "title_en": "Huawei nova 17 series set for 5 January 14:30; 17 View wide-slab gets 200MP triple camera",
+      "lead": "华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30。博主 @数码闲聊站 12 月 28 日晚透露，标准版与超能版均为常规比例、主打万级大电池，阔直板 17 View 顶配给到 12GB+1TB、7000mAh+66W+50W 与 2 亿红枫三摄。",
+      "lead_en": "Huawei has dated its nova 17 series and all-scenario launch for 5 January 2027, 14:30. Leaker @数码闲聊站 said on 28 December that the standard and “super” editions keep conventional aspect ratios with a five-digit mAh battery, while the wide-slab 17 View tops out at 12GB+1TB, 7,000mAh with 66W wired / 50W wireless and a 200MP triple camera.",
+      "points": [
+        "发布会定档：2027 年 1 月 5 日 14:30（华为官方），将同场发布 nova 17 系列与全场景新品",
+        "爆料（2026-12-28 19:21 @数码闲聊站）：标准版/超能版常规比例、万级大电池、8GB+512GB；超能版有望成为华为首款万级容量电池手机，此前爆料称二者搭麒麟 9010S",
+        "17 View 阔直板：顶配 12GB+1TB、7000mAh + 66W 有线 + 50W 无线、2 亿红枫三摄、50MP 3.7X 潜望长焦、6.68mm/199g；或首发麒麟 9015S（未官宣）"
+      ],
+      "points_en": [
+        "Date: 5 January 2027, 14:30 (Huawei official), nova 17 series plus all-scenario products",
+        "Leaks (28 Dec 2026, 19:21, @数码闲聊站): standard and super editions keep conventional ratios, five-digit mAh battery, 8GB+512GB; the super edition may be Huawei’s first five-digit mAh phone, both reportedly on Kirin 9010S",
+        "17 View wide-slab: up to 12GB+1TB, 7,000mAh with 66W wired and 50W wireless, 200MP triple camera, 50MP 3.7x periscope, 6.68mm/199g; may debut Kirin 9015S (unconfirmed)"
+      ],
+      "source": "IT之家（引华为官方定档 + 博主 @数码闲聊站）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/718.htm",
+      "published_at": "2026-12-28T19:21+08:00"
+    },
     {
       "id": "honor-wide-fold-mwc-1208",
       "event_id": null,
@@ -126,30 +198,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/399.htm",
       "published_at": "2026-12-28T12:17+08:00"
-    },
-    {
-      "id": "honor-x90-promax-0104",
-      "event_id": "honor-x90-promax-2027",
-      "category": "phone",
-      "img": "phone-3",
-      "title": "荣耀 X90 Pro Max 官宣 7 英寸 18.8:9 大阔屏 + 13500mAh 青海湖电池，1 月 4 日发布",
-      "title_en": "Honor X90 Pro Max confirmed with 7-inch 18.8:9 wide screen and 13,500mAh battery, launching 4 January",
-      "lead": "荣耀 12 月 28 日正式官宣首款 7 英寸超窄边框大阔屏直板机荣耀 X90 Pro Max，并确认搭载 13500mAh 青海湖电池，号称行业最大；官方称其为“史上最强荣耀 X 系列”，定档 2027 年 1 月 4 日发布，官网已放出 12GB+512GB 等配置版本。",
-      "lead_en": "Honor confirmed on 28 December that its X90 Pro Max is the brand’s first 7-inch ultra-narrow-bezel wide-screen slab phone and will carry a 13,500mAh Qinghai Lake battery, billed as the largest in the industry; the phone launches on 4 January 2027, with 12GB+512GB variants already listed on Honor’s site.",
-      "points": [
-        "官方屏幕规格（2026-12-28 荣耀官宣）：7 英寸 1.5K 绿洲护眼大阔屏，屏占比 94%，独有 18.8:9 比例，120Hz 刷新、局部峰值亮度 5000nits，配 3840Hz PWM 调光与 AI 动态离焦护眼",
-        "续航：官方 12 月 28 日确认 13500mAh 青海湖电池，称“行业最大”，主打“三天一充”",
-        "上市信息：定档 2027 年 1 月 4 日发布，官网已现身 12GB+512GB 等版本；年年有鱼／月影白／幻夜黑三配色；芯片与价格待发布会公布"
-      ],
-      "points_en": [
-        "Display (Honor official, 28 December 2026): 7-inch 1.5K Qinghai Lake eye-care wide screen, 94% screen-to-body ratio, a unique 18.8:9 aspect, 120Hz refresh, 5,000-nit peak brightness, 3,840Hz PWM dimming and AI defocus eye care",
-        "Battery: Honor confirmed a 13,500mAh Qinghai Lake cell on 28 December, claiming it is the largest in the industry and pitching “one charge for three days”",
-        "Launch: set for 4 January 2027, with 12GB+512GB variants already on Honor’s site, three colourways and chip/pricing to be announced at the event"
-      ],
-      "source": "IT之家（引荣耀官方）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/333.htm",
-      "published_at": "2026-12-28T10:50+08:00"
     },
     {
       "id": "ai-law-draft-review-1228",
@@ -272,30 +320,6 @@
       "published_at": "2026-12-27T20:11+08:00"
     },
     {
-      "id": "byd-horizon-strategic-deal",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto-4",
-      "title": "比亚迪追加投资地平线：潜在总额约 1 亿美元，双方签五年战略合作框架协议",
-      "title_en": "BYD to invest up to about $100M in Horizon Robotics under a five-year strategic deal",
-      "lead": "地平线 12 月 27 日在港交所公告，公司已于 2026 年 12 月 25 日与比亚迪签署战略合作框架协议，双方把智能驾驶、智能座舱与车规级半导体合作升级为全方位战略关系；比亚迪在已有持股基础上追加认购，含权证在内潜在投资总金额约 7.8 亿港元（约 1 亿美元）。",
-      "lead_en": "Horizon Robotics said in a 27 December Hong Kong exchange filing that it signed a strategic cooperation framework agreement with BYD on 25 December 2026, upgrading their work on smart driving, smart cockpits and automotive-grade semiconductors; BYD's additional subscription, including warrants, could reach about HK$780 million (around $100 million).",
-      "points": [
-        "地平线 2026 年 12 月 27 日港交所公告：协议签署于 12 月 25 日，期限五年，覆盖先进技术研发、供应链安全与合规、全球供应链协同，并把合作延伸至具身智能等新兴领域",
-        "投资结构：比亚迪以每股 3.439 港元认购约 1.134 亿股 B 类普通股，约 3.9 亿港元（约 3.33 亿元人民币）；另发约 0.929 亿份非上市认股权证，行权价 4.20 港元、较认购价溢价约 22.1%，悉数行使后潜在总额约 7.8 亿港元（约 1 亿美元），认购股份有一年禁售承诺",
-        "同日（12 月 27 日 19:00）比亚迪举行智能化发布会，此前披露天神之眼 C 搭载车辆已超 300 万辆、将分批推送智驾 OTA"
-      ],
-      "points_en": [
-        "Horizon's 27 December 2026 HKEX filing: the agreement was signed on 25 December for a five-year term, covering advanced R&D, supply-chain security and compliance, global supply-chain coordination, and expansion into embodied AI",
-        "Deal structure: BYD subscribes about 113.4 million Class B shares at HK$3.439 apiece, roughly HK$390 million (about RMB 333 million); Horizon also issues about 92.9 million unlisted warrants at HK$4.20, a 22.1% premium, taking the potential total to about HK$780 million (around $100 million), with a one-year lock-up",
-        "On the same day BYD holds its intelligent-tech launch event at 19:00, having said its God's Eye C system already equips more than 3 million vehicles with a staged OTA rollout"
-      ],
-      "source": "IT之家（引地平线港交所公告）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/217.htm",
-      "published_at": "2026-12-27T18:39+08:00"
-    },
-    {
       "id": "samsung-display-ces27-1100hz",
       "event_id": "ces-2027-opening",
       "category": "gadget",
@@ -370,30 +394,6 @@
       "url": "https://news.samsung.com/uk/the-first-look-2027",
       "published_at": "2026-12-23T00:00+08:00",
       "img": "event"
-    },
-    {
-      "id": "honor-power3-reserve",
-      "event_id": "honor-power3-2027-reserve",
-      "category": "phone",
-      "title": "荣耀 Power3 定档 1 月 14 日预约：传闻 14000mAh、7 英寸 1.5K",
-      "title_en": "HONOR Power3 reservations open 14 Jan; leaks say 14,000 mAh",
-      "lead": "荣耀在创作者盛典上官宣 Power3 于 2027 年 1 月 14 日开启预约，口号“最强户外轻旗舰”，并首次展示酒红配色。",
-      "lead_en": "HONOR confirmed Power3 reservations for 14 Jan 2027 at its creator festival, billed as the ‘strongest outdoor light flagship’, showing a burgundy finish.",
-      "points": [
-        "爆料：代号 Krupp，7 英寸 1.5K 屏、天玑 8500 系增强芯、14000mAh±、90W 快充",
-        "上代 Power2 为 10080mAh，若属实容量提升约 39%",
-        "背部双大尺寸环形闪光灯，疑似可当高亮手电筒用于户外"
-      ],
-      "points_en": [
-        "Leaks: codename Krupp, 7-inch 1.5K screen, Dimensity 8500-series, ~14,000 mAh, 90 W",
-        "Power2 shipped 10,080 mAh — this would be roughly 39% more",
-        "Two oversized ring flashes on the back, possibly doubling as an outdoor torch"
-      ],
-      "source": "IT之家（新浪转载）",
-      "source_kind": "media",
-      "url": "http://finance.sina.cn/tech/2026-12-16/detail-inkeimhs1259076.d.html",
-      "published_at": "2026-12-16T16:25+08:00",
-      "img": "phone-3"
     }
   ]
 }
