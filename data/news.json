@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 15:10",
+  "updated_at": "2026-12-28 17:35",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "honor-wide-fold-mwc-1208",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-2",
+      "title": "荣耀阔折叠确认明年 MWC 现场展出，电池额定 6940mAh 已入网，档期 2-3 月",
+      "title_en": "Honor’s wide foldable confirmed for MWC 2027 hands-on, 6,940 mAh rated battery certified, launch window February-March",
+      "lead": "荣耀 CMO 关海涛 12 月 28 日回应博主讨论时称「欢迎来 MWC 上手体验」，被视为确认这款阔折叠将在 2027 年 MWC 现场展出；同日爆料称其电池已入网，额定 6940mAh，发布档期 2-3 月。",
+      "lead_en": "Honor CMO Guan Haitao replied to a tipster on 28 December with “come try it at MWC”, read as confirming the wide foldable will be shown at MWC 2027; the same day brought word of a certified 6,940 mAh rated battery and a February-March launch window.",
+      "points": [
+        "官方表态（2026-12-28 荣耀 CMO 关海涛）：转发博主讨论并称「欢迎来 MWC 上手体验」，指向 2027 年 MWC 现场展出；该机 2026 年 11 月已官宣，原计划 2027 年 3 月正式亮相",
+        "入网信息（2026-12-28 爆料，未官方确认）：电池额定值 4790+2150=6940mAh，发布档期 2-3 月",
+        "其他爆料：搭载 2nm 骁龙旗舰芯片、电池容量超 7000mAh、铰链升级较大，主打超平整无感折痕"
+      ],
+      "points_en": [
+        "Official remark (Honor CMO Guan Haitao, 28 December 2026): “come try it at MWC”, pointing to a hands-on at MWC 2027; the device was announced in November 2026 with a March 2027 reveal planned",
+        "Certification (tipster, 28 December 2026, not official): rated battery 4,790 + 2,150 = 6,940 mAh, launch window February-March",
+        "Other leaks: a 2 nm Snapdragon flagship chip, battery above 7,000 mAh and a significantly upgraded hinge promising a near-crease-free fold"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/519.htm",
+      "published_at": "2026-12-28T16:20+08:00"
+    },
+    {
+      "id": "iphone18pro-sales-w51",
+      "event_id": "apple-earnings-q1fy27",
+      "category": "phone",
+      "img": "phone",
+      "title": "iPhone 18 Pro 系列第 51 周累计销量约 1097.67 万台，四周曲线仍在爬坡",
+      "title_en": "iPhone 18 Pro series nears 10.98 million units by week 51, four-week curve still climbing",
+      "lead": "数码博主 @RD 观测 12 月 28 日披露，截至 2026 年第 51 周（12 月 14 日至 20 日），iPhone 18 Pro 系列累计销量约 1097.67 万台；近四周从 954.77 万稳步增至 1097.67 万，周均净增约 47 万台。",
+      "lead_en": "Tipster @RD Guan Ce reported on 28 December that the iPhone 18 Pro series had reached about 10.9767 million units by week 51 of 2026 (14-20 December), rising from 9.5477 million four weeks earlier at roughly 470,000 net units per week.",
+      "points": [
+        "销量数据（2026-12-28 博主 @RD 观测，非苹果官方）：第 48 周 954.77 万 → 第 49 周 999.23 万 → 第 50 周 1050.69 万 → 第 51 周（12/14-12/20）1097.67 万台",
+        "产品背景：2026 年 9 月 10 日秋季发布，18 Pro／18 Pro Max 起售价 9999／10999 元，首发 2nm A20 Pro 芯片、更小灵动岛、4800 万像素可变光圈融合主摄",
+        "关联日程：苹果 FY2027 第一财季财报（日程库标注 2027-01-01，官方日期以苹果投资者关系页公布为准），市场关注点已转向 iPhone 18 系列首个完整季度出货口径"
+      ],
+      "points_en": [
+        "Sales data (tipster @RD Guan Ce, 28 December 2026, not Apple official): week 48 9.5477M → week 49 9.9923M → week 50 10.5069M → week 51 (14-20 Dec) 10.9767M units",
+        "Product context: launched 10 September 2026, 18 Pro and 18 Pro Max from 9,999 and 10,999 yuan, first with the 2 nm A20 Pro chip, smaller Dynamic Island and a 48 MP variable-aperture Fusion main camera",
+        "Related event: Apple FY2027 Q1 earnings (calendar lists 1 January 2027; official date per Apple Investor Relations), where attention turns to the iPhone 18 family’s first full-quarter shipment figures"
+      ],
+      "source": "IT之家（引数码博主 @RD 观测）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/503.htm",
+      "published_at": "2026-12-28T16:05+08:00"
+    },
+    {
+      "id": "meizu-dreamgogo-0106",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-2",
+      "title": "魅族 AI 小方块官宣搭载 Flyme AIOS，定位「手机之外的第二随身设备」，1 月 6 日发布",
+      "title_en": "Meizu AI Cube confirmed with Flyme AIOS, pitched as a “second always-with-you device” outside the phone, launching 6 January",
+      "lead": "魅族科技 12 月 28 日官宣，AI 小方块将搭载 Flyme AIOS，主打全新 AI 交互；官方把它的定位写成「手机之外的第二随身设备」，1 月 6 日 14:30 发布，京东已开启预约、定价未公布。",
+      "lead_en": "Meizu said on 28 December that the AI Cube will run Flyme AIOS with a new AI interaction model, positioned as a “second always-with-you device” beyond the phone; it launches at 14:30 on 6 January, with JD.com reservations open and pricing still unannounced.",
+      "points": [
+        "官方信息（2026-12-28 魅族科技）：搭载 Flyme AIOS、支持全新 AI 交互体验；定位「手机之外的第二随身设备」，正面 4 英寸四边等宽小方屏、背面 Unibody 一体式设计",
+        "上市节奏：1 月 6 日 14:30 发布，京东已开启预约，定价暂未公布；2026 年 9 月 2 日腾讯 WorkBuddy 生态发布会上曾以概念机亮相",
+        "爆料（未经官方确认）：或搭载紫光展锐 T8200 处理器"
+      ],
+      "points_en": [
+        "Official (Meizu, 28 December 2026): runs Flyme AIOS with a new AI interaction experience; positioned as a “second always-with-you device”, with a 4-inch four-side-equal square display and a Unibody back",
+        "Timeline: launch at 14:30 on 6 January, JD.com reservations open, price not yet announced; it first appeared as a concept at Tencent WorkBuddy’s ecosystem event on 2 September 2026",
+        "Leaks (unconfirmed): possibly a Unisoc T8200 chip"
+      ],
+      "source": "IT之家（引魅族科技官方）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/499.htm",
+      "published_at": "2026-12-28T15:52+08:00"
+    },
     {
       "id": "tsmc-2027-price-hike",
       "event_id": null,
@@ -30,30 +102,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/453.htm",
       "published_at": "2026-12-28T14:56+08:00"
-    },
-    {
-      "id": "meizu-dreamgogo-0106",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-2",
-      "title": "魅族 AI 小方块京东开启预约，1 月 6 日 14:30 发布，定价仍未公布",
-      "title_en": "Meizu AI Cube opens reservations on JD.com ahead of 6 January 14:30 launch, price still unannounced",
-      "lead": "魅族 AI 小方块 12 月 28 日已在京东开启预约，1 月 6 日 14:30 正式发布，定价暂未公布；魅族强调该设备并非传统手机，而是端侧 AI 设备。",
-      "lead_en": "The Meizu AI Cube opened for reservations on JD.com on 28 December and will launch at 14:30 on 6 January, with pricing still unannounced; Meizu stresses the device is an on-device AI product rather than a conventional phone.",
-      "points": [
-        "预约与发布（2026-12-28 京东页面 / 魅族科技）：已在京东开启预约，1 月 6 日 14:30 发布，定价暂未公布",
-        "产品定位：非传统手机，而是端侧 AI 设备“AI 小方块”；2026 年 9 月 2 日腾讯 WorkBuddy 生态发布会上曾以概念机亮相，搭载基于原生 AI 的 Flyme AIOS，融合 WorkBuddy 云端 AI 工作台",
-        "博主爆料（未经官方确认）：4 英寸屏幕、Flyme AIOS，或搭载紫光展锐 T8200 处理器"
-      ],
-      "points_en": [
-        "Reservations and launch (JD listing and Meizu official, 28 December 2026): reservations live on JD.com, launch at 14:30 on 6 January, price not yet disclosed",
-        "Positioning: not a conventional phone but an on-device AI product, the AI Cube; it appeared as a concept device at Tencent WorkBuddy’s ecosystem event on 2 September 2026 running a native-AI Flyme AIOS integrated with WorkBuddy’s cloud AI workspace",
-        "Leaks (unconfirmed): a 4-inch display, Flyme AIOS and possibly a Unisoc T8200 chip"
-      ],
-      "source": "IT之家（引魅族科技官方、京东预约页）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/428.htm",
-      "published_at": "2026-12-28T14:36+08:00"
     },
     {
       "id": "moto-razr-x-wide-fold",
@@ -200,30 +248,6 @@
       "published_at": "2026-12-27T23:20+08:00"
     },
     {
-      "id": "huawei-2b-units-target",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone",
-      "title": "何刚称华为手机目标重返 2 亿台发货量，2019 年峰值曾超 2.4 亿台",
-      "title_en": "He Gang says Huawei aims to return to 200 million phone shipments, after a 2019 peak above 240 million",
-      "lead": "华为董事、终端 BG CEO 何刚在脱不花主持的《长谈》中称，手机发货是其最重要的度量标准，过去定的目标是一亿到两亿台；受换机周期拉长与内存涨价影响，他坦言“两亿可能是一个虚值”，但心里仍想挑战两亿，前提是鸿蒙走向全球。",
-      "lead_en": "He Gang, Huawei's director and CEO of the terminal business group, said on the talk show Changtan that phone shipments are his most important metric and that his earlier target was 100–200 million units. With longer replacement cycles and memory price hikes, he conceded 200 million may be a stretch figure but still wants to chase it, on condition that HarmonyOS goes global.",
-      "points": [
-        "节目口径（IT之家 2026-12-27 22:30 报道）：何刚称现有业务最重要的指标就是手机发货，过去目标为一亿至两亿台；因大家换机周期拉长、近一年内存涨价导致整体市场下滑，两亿“可能是一个虚值”，但至少落在一亿到两亿之间，自己仍想挑战两亿",
-        "参照数据：华为 2019 年智能手机发货量超 2.4 亿台（2020 年 3 月年报口径，全年营收 8588 亿元、净利润 627 亿元）；2026 年 3 月春季全场景新品发布会随畅享 90 系列回归，何刚宣布华为手机全面回归",
-        "关联目标：何刚称两亿台是阶段性证明产业链竞争力重回行业领先，这个量级才能支撑第二目标——鸿蒙走向全球；不解决生态与全球化就到不了两亿。同日他另称鸿蒙生态自评“七到八分”，终端破亿离成功还远"
-      ],
-      "points_en": [
-        "As aired (IT Home, 27 December 2026, 22:30): He Gang said phone shipments are the most important metric, with an earlier target of 100–200 million units; longer replacement cycles and a year of memory price rises have shrunk the market, so 200 million may be a stretch figure, though he still wants to chase it and sees the realistic range as 100–200 million",
-        "Reference: Huawei shipped more than 240 million smartphones in 2019 (2020 annual report: revenue RMB 858.8 billion, net profit RMB 62.7 billion); in March 2026 the Enjoy 90 series returned and He Gang declared Huawei phones fully back",
-        "Related goal: he framed 200 million units as proof that the supply chain is back at industry-leading competitiveness, and as the volume needed to support a second goal, taking HarmonyOS global; without solving the ecosystem and globalisation, 200 million is unreachable. In the same interview he rated the HarmonyOS ecosystem seven to eight out of ten, saying one billion devices is far from success"
-      ],
-      "source": "IT之家（引《长谈》节目）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/259.htm",
-      "published_at": "2026-12-27T22:30+08:00"
-    },
-    {
       "id": "agibot-nora-1229",
       "event_id": null,
       "category": "ai",
@@ -246,30 +270,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/237.htm",
       "published_at": "2026-12-27T20:11+08:00"
-    },
-    {
-      "id": "byd-intelligence-night-1227",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto-2",
-      "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起分批 OTA，300 万用户终身免费",
-      "title_en": "BYD launches God's Eye C urban navigation (vision edition) with staged OTA and lifetime free access for 3 million users",
-      "lead": "比亚迪 12 月 27 日晚智能化发布会正式发布天神之眼 C 城市领航（视觉版），即日起分批 OTA 推送、覆盖 300 万用户并承诺终身免费；首批覆盖钛 7、汉、宋 Pro、海豚、海狮 06，2027 年 1 月底覆盖海鸥等车型，2 月底开启第三批（含腾势 D9 等）。",
-      "lead_en": "At its intelligence event on the evening of 27 December, BYD launched God's Eye C urban navigation (vision edition), rolling out in staged OTA batches to 3 million users with lifetime free access. The first batch covers the Titan 7, Han, Song Pro, Dolphin and Seal 06; a second batch adds the Seagull and others by end-January 2027, with a third from end-February covering models such as the Denza D9.",
-      "points": [
-        "推送节奏（2026-12-27 发布会口径）：即日起分批 OTA，首批为钛 7、汉、宋 Pro、海豚、海狮 06；第二批 2027 年 1 月底覆盖海鸥等；第三批 2 月底开启，覆盖腾势 D9 等车型；官方称这是行业史上规模最大的一次辅助驾驶 OTA",
-        "技术底座：天神之眼 C 采用专属 MoE（混合专家）模型实现全域城市领航，官方称复杂路况毫秒级响应；500 名资深路测工程师在 100 多座城市实地测试，累计里程超 350 万公里；天神之眼 A、B 平台正训练 30B（300 亿参数）大模型，2027 年第二季度起全面升级并新增“车位到车位”“漫游模式”",
-        "同一场发布会：比亚迪称面向消费者的 L3 需等法规配套，2027 年 7 月 1 日《智能网联汽车自动驾驶系统安全要求》实施后方可开展合规测试，产品公告与上路预计 2028 年才就绪，现售 L3 架构车型无法通过 OTA 获得 L3"
-      ],
-      "points_en": [
-        "Rollout (as stated at the 27 December 2026 event): staged OTA starting immediately, first for the Titan 7, Han, Song Pro, Dolphin and Seal 06; a second batch for the Seagull and others by end-January 2027; a third from end-February covering models such as the Denza D9. BYD calls it the largest driver-assistance OTA in industry history",
-        "Technology: God's Eye C uses a dedicated MoE model for all-domain urban navigation with millisecond-level response, per BYD; 500 senior road-test engineers covered more than 100 cities and over 3.5 million km; God's Eye A and B platforms are training a 30B-parameter model for a full upgrade from Q2 2027, adding park-to-park and roaming modes",
-        "Same event: BYD said consumer L3 must wait for regulation, with compliance testing possible once the safety standard takes effect on 1 July 2027 and product approval and on-road use only expected in 2028; L3-architecture cars sold today cannot gain L3 via OTA"
-      ],
-      "source": "IT之家（比亚迪智能化发布会）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/226.htm",
-      "published_at": "2026-12-27T19:52+08:00"
     },
     {
       "id": "byd-horizon-strategic-deal",
