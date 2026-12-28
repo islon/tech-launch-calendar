@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:11",
+  "updated_at": "2026-12-29 07:03",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "chatgpt-spotify-player-1229",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "ChatGPT 内测内置 Spotify 播放器，可在对话里直接听完整歌曲",
+      "title_en": "ChatGPT Tests Built-in Spotify Player for Full Songs Inside the Chat",
+      "lead": "独立应用研究员 @nima_owji 曝光的截图显示，ChatGPT 正在开发内置 Spotify 播放器，带播放控制、进度条与收藏按钮，用户可在对话框内直接播放完整歌曲，不必在 ChatGPT 与 Spotify 两个 App 之间来回切换。",
+      "lead_en": "Screenshots posted by independent app researcher @nima_owji show ChatGPT developing a built-in Spotify player with playback controls, a progress bar and a like button, letting users play full songs inside the chat instead of switching between the two apps.",
+      "points": [
+        "现有 ChatGPT 的 Spotify 插件已支持浏览音乐合集、创建播放列表与控制播放，新版把播放器直接嵌入对话界面",
+        "截图显示播放器含播放/暂停控制、进度条与收藏图标，并支持把 Spotify 账号与 ChatGPT 关联",
+        "ChatGPT 与 Spotify 均未公布上线时间与开放地区；本条为 12 月 29 日 06:48 的爆料级信息"
+      ],
+      "points_en": [
+        "The existing Spotify plugin in ChatGPT already browses collections, builds playlists and controls playback; the new build embeds the player directly in the chat UI",
+        "The screenshots show play/pause controls, a progress bar and a like icon, plus an option to link a Spotify account to ChatGPT",
+        "Neither ChatGPT nor Spotify has announced a release date or availability regions; leak-level information as of 06:48 on Dec 29"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/815.htm",
+      "published_at": "2026-12-29T06:48+08:00"
+    },
+    {
+      "id": "samsung-xcover8-1229",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-2",
+      "title": "三星 Galaxy XCover 8 渲染图与规格曝光：换骁龙 4 Gen 6，系统升级翻倍至八次",
+      "title_en": "Samsung Galaxy XCover 8 Renders and Specs Leak: Snapdragon 4 Gen 6 and Eight OS Upgrades",
+      "lead": "SammyGuru 12 月 28 日放出三星三防手机 Galaxy XCover 8 的渲染图与规格：定位低于此前的 XCover 8 Pro Scan，面向企业团队，处理器由天玑 6100+ 换为高通骁龙 4 Gen 6，系统升级次数翻倍至八次。",
+      "lead_en": "SammyGuru published renders and specs for Samsung's rugged Galaxy XCover 8 on Dec 28: positioned below the earlier XCover 8 Pro Scan for enterprise fleets, it swaps the Dimensity 6100+ for Qualcomm's Snapdragon 4 Gen 6 and doubles OS upgrades to eight.",
+      "points": [
+        "屏幕 6.6 英寸 FHD+，刷新率由 XCover 7 的 60Hz 提升至 120Hz，并支持戴工作手套操作",
+        "骁龙 4 Gen 6 单核性能比 XCover 7 高 40% 以上、多核高三分之一以上，配 LPDDR5；电池容量不变且兼容 XCover 7 电池，底部触点支持充电底座",
+        "软件支持从「4 次系统升级 + 5 年安全更新」升至「8 次系统升级 + 8 次安全更新」；IP65/IP68、约 1.8 米跌落、-20℃ 至 50℃ 工作温度；发布时间 12-29 06:41"
+      ],
+      "points_en": [
+        "6.6-inch FHD+ display with 120Hz refresh, up from 60Hz on the XCover 7, and glove-friendly touch input",
+        "Snapdragon 4 Gen 6 delivers over 40% higher single-core and one-third higher multi-core performance than the XCover 7, with LPDDR5; battery capacity is unchanged and backward-compatible with XCover 7 packs, plus bottom pins for a charging dock",
+        "Software support rises from four OS upgrades and five years of security patches to eight OS upgrades and eight years of security updates; IP65/IP68, ~1.8m drop resistance, -20C to 50C operating range; published 06:41 on Dec 29"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/814.htm",
+      "published_at": "2026-12-29T06:41+08:00"
+    },
     {
       "id": "lg-innotek-ces27-1228",
       "event_id": "ces-2027-media-days",
@@ -200,30 +248,6 @@
       "published_at": "2026-12-28T15:52+08:00"
     },
     {
-      "id": "tsmc-2027-price-hike",
-      "event_id": null,
-      "category": "chip",
-      "img": "chip",
-      "title": "消息称台积电 2027 年涨价方案敲定，先进制程涨幅约 5-10%",
-      "title_en": "TSMC 2027 price rises reported settled at 5-10% for advanced nodes",
-      "lead": "台媒《经济日报》12 月 28 日援引业界消息称，台积电 2027 年涨价方案已确定，按客户采用的制程与投片量差别定价，先进制程定案涨幅约 5-10%；台积电重申不评论价格。",
-      "lead_en": "Taiwan’s Economic Daily reported on 28 December, citing industry sources, that TSMC’s 2027 price increases are settled at roughly 5-10% for advanced nodes, varying by customer node and volume; TSMC reiterated it does not comment on pricing.",
-      "points": [
-        "涨价方案（2026-12-28 台媒《经济日报》引业界消息）：依客户采用制程与用量差别定价，先进制程定案涨幅约 5-10%；台积电多次表示不评论价格，强调定价以策略导向为主",
-        "官方口径参照：董事长魏哲家 2026 年 6 月股东会后称晶圆价格需回收应有价值，但不会像存储芯片厂那样短期暴涨",
-        "供需背景（DigiTimes 上周报道）：受 AI 数据中心扩张带动，台积电整体产能利用率升至 97%；2nm、3nm、5nm 需求持续超过供给，2nm 与 3nm 产能已被 AI 加速器及旗舰手机客户提前预订，部分订单排至 2027 年"
-      ],
-      "points_en": [
-        "Pricing plan (Economic Daily citing industry sources, 28 December 2026): increases vary by node and volume, about 5-10% for advanced nodes; TSMC has repeatedly declined to comment on pricing, saying pricing is strategy-led",
-        "Official reference: chairman C.C. Wei said after the June 2026 shareholder meeting that wafer prices must recover their value, but would not spike like memory prices",
-        "Supply backdrop (DigiTimes last week): AI data-centre expansion lifted TSMC utilisation to 97%; 2 nm, 3 nm and 5 nm demand keeps exceeding supply, with 2 nm and 3 nm capacity pre-booked by AI accelerator and flagship phone customers and some orders booked into 2027"
-      ],
-      "source": "IT之家（引台媒《经济日报》、DigiTimes）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/453.htm",
-      "published_at": "2026-12-28T14:56+08:00"
-    },
-    {
       "id": "moto-razr-x-wide-fold",
       "event_id": "moto-razr-x-china-2027",
       "category": "phone",
@@ -246,30 +270,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/399.htm",
       "published_at": "2026-12-28T12:17+08:00"
-    },
-    {
-      "id": "ai-law-draft-review-1228",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "《人工智能法（草案）》首次提请全国人大常委会审议：共 6 章 81 条，建立分级分类治理",
-      "title_en": "China’s draft AI Law tabled for first reading: six chapters, 81 articles, tiered and classified governance",
-      "lead": "据央视新闻，12 月 28 日《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，覆盖促进发展、分级分类治理、关键人工智能特别规定、国际合作与法律责任。",
-      "lead_en": "CCTV reported that China’s draft AI Law was submitted for its first reading at the 26th session of the 14th NPC Standing Committee on 28 December; the draft runs to six chapters and 81 articles covering development support, tiered and classified governance, special rules for critical AI, international cooperation and legal liability.",
-      "points": [
-        "立法进程（2026-12-28 央视新闻）：草案 12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，是我国人工智能领域基础性、综合性立法",
-        "条文结构：共 6 章 81 条，明确国家建立人工智能协调机制、覆盖全生命周期的安全风险防治体系",
-        "治理设计：建立分级分类治理机制与动态适应监管体系，对“关键人工智能”作特别规定，并明确不履行安全义务等行为的法律责任，同时为行业应用预留制度空间"
-      ],
-      "points_en": [
-        "Legislative stage (CCTV, 28 December 2026): the draft had its first reading at the 26th session of the 14th NPC Standing Committee, positioned as China’s foundational, comprehensive AI law",
-        "Structure: six chapters and 81 articles, establishing a national AI coordination mechanism and a whole-lifecycle safety risk prevention system",
-        "Governance: tiered and classified governance with an adaptive regulator, special provisions for “critical AI”, clear liability for failing safety duties, and room reserved for sector-specific applications"
-      ],
-      "source": "IT之家（引央视新闻）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/329.htm",
-      "published_at": "2026-12-28T10:34+08:00"
     },
     {
       "id": "vivo-y700-promax-0105",
