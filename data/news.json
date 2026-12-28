@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 21:14",
+  "updated_at": "2026-12-29 03:11",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "lg-innotek-ces27-1228",
+      "event_id": "ces-2027-media-days",
+      "category": "ai",
+      "img": "ai",
+      "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
+      "title_en": "LG Innotek to Show Around 40 Physical AI Products at CES 2027, Including a Palm-Sized Camera for Humanoid Hands",
+      "lead": "LG Innotek CEO 文赫洙 12 月 28 日宣布参展 CES 2027，将在拉斯维加斯会议中心西厅入口设展位，集中展出约 40 款物理 AI 产品，首次亮相机器人视觉传感、智能灵巧手与自动驾驶传感器聚合模组。",
+      "lead_en": "LG Innotek CEO Moon Hyuksoo announced on Dec 28 that the company will exhibit at CES 2027, setting up a booth at the West Hall entrance of the LVCC with about 40 Physical AI products, including first-time robot vision sensors, smart dexterous hands and an automotive sensor aggregation module.",
+      "points": [
+        "官方新闻稿 12 月 28 日（美国东部时间）发布：CES 2027 会期为 2027 年 1 月 6 日至 9 日，展位设在 LVCC 西厅入口",
+        "机器人方向首发 300 万像素机器人摄像头模组、专为人形机器人手掌设计的超小型掌心摄像头、头部多模态视觉传感器（MVS）与可调抓握力度的智能灵巧手",
+        "自动驾驶方向首度展出传感器聚合模组（SAM），并与 Applied Intuition 合作在展馆周边运行演示车，搭载 11 颗自研车载摄像头模组与 1 颗前向雷达模组"
+      ],
+      "points_en": [
+        "Official release dated Dec 28 (US Eastern): CES 2027 runs Jan 6-9, 2027, with the booth at the LVCC West Hall entrance",
+        "Robot lineup debuts a 3MP robot camera module, an ultra-compact palm camera for humanoid hands, a head-mounted multimodal vision sensor (MVS) and a smart dexterous hand with adaptive grip force",
+        "For autonomous driving it unveils a sensor aggregation module (SAM) and runs a demo car with Applied Intuition, fitted with 11 in-house camera modules and one forward radar module"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/808.htm",
+      "published_at": "2026-12-28T23:15+08:00"
+    },
+    {
+      "id": "samsung-galaxy-studio-1228",
+      "event_id": null,
+      "category": "gadget",
+      "img": "gadget",
+      "title": "三星首款头戴耳机 Galaxy Studio 外观曝光，预计随 Galaxy S27 系列发布",
+      "title_en": "Samsung's First Over-Ear Headphone Galaxy Studio Leaks, Expected Alongside Galaxy S27",
+      "lead": "SamMobile 12 月 28 日放出三星首款头戴式无线耳机 Galaxy Studio 外观图，型号 SM-U700、米色与黑色双配色，媒体预计其将于 2027 年初 Galaxy Unpacked 与 Galaxy S27 系列一同亮相。",
+      "lead_en": "SamMobile published renders of Samsung's first over-ear wireless headphone Galaxy Studio on Dec 28: model SM-U700 in beige and black, expected to debut at the early-2027 Galaxy Unpacked alongside the Galaxy S27 series.",
+      "points": [
+        "外观为大尺寸耳罩、头梁镀铬饰条，耳罩可旋转便于收纳，耳罩外侧设音量摇杆与一个功能未披露的开关",
+        "SM-U700 此前已通过 FCC 认证；第三方爆料称支持主动降噪、环境音、360 Audio、蓝牙多点与 Auracast，电池 870mAh，支持 USB-C 与 3.5mm 有线",
+        "三星尚未正式公布规格、售价与上市时间，本条为 12 月 28 日 22:36 的爆料级信息"
+      ],
+      "points_en": [
+        "Design shows large ear cups, a chrome-trimmed headband, rotating cups for storage, plus a volume rocker and an undisclosed switch on the cup",
+        "SM-U700 has already passed FCC certification; leaks point to ANC, ambient mode, 360 Audio, multipoint and Auracast, an 870mAh battery, USB-C and 3.5mm wired input",
+        "Samsung has not officially announced specs, pricing or availability; this is leak-level information as of 22:36 on Dec 28"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/785.htm",
+      "published_at": "2026-12-28T22:36+08:00"
+    },
     {
       "id": "dji-osmo-nano2-0107",
       "event_id": null,
@@ -270,54 +318,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/292.htm",
       "published_at": "2026-12-28T08:47+08:00"
-    },
-    {
-      "id": "cn-payment-ai-breach-1227",
-      "event_id": null,
-      "category": "internet",
-      "img": "internet",
-      "title": "多家支付机构证实遭 AI 入侵：50 多家银企直联结算账户被攻击，个别企业被盗划数百万元",
-      "title_en": "Chinese payment firms confirm AI-driven intrusions as 50-plus corporate banking settlement accounts are attacked, with some firms losing millions of yuan",
-      "lead": "财新 12 月 26 日报道称，50 多家第三方支付机构的银企直连业务端口结算账户遭黑客借 AI 工具入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间；12 月 27 日多家支付机构向每日经济新闻证实“近日确实受到攻击”。",
-      "lead_en": "Caixin reported on 26 December that hackers using AI tools broke into the corporate-banking settlement accounts of more than 50 third-party payment institutions, with some corporate accounts losing millions of yuan and the latest wave hitting on the night of 24 December; on 27 December several payment firms confirmed to National Business Daily that they had indeed been attacked.",
-      "points": [
-        "财新 12-26 报道、IT之家 12-27 23:20 转述：50 多家第三方支付机构银企直连端口的结算账户被黑客借 AI 工具入侵，个别企业账户资金被盗划数百万元，最近一波发生在 12-24 夜间；这是 2026 年 9 月以来全球 AI 攻击金融系统潮的首个中国大陆案例",
-        "12-27 多家机构回应每日经济新闻：“确实有攻击，不只一天了，尤其集中在某一时间段”，另有机构称“12 月以来确实受到攻击，但通过系统防控和安全认证确保了资金和信息安全”",
-        "关联风险提示：银企直联网银接口多经金蝶等 ERP 对接，金蝶软件（中国）已发紧急通知，援引金融监管机构及多家银行风险提示，建议银企直联客户在银行端增加二次确认；网安公司 Group-IB 统计 2026 年 8 月至 12 月初 AI 驱动入侵波及全球 54 家金融机构，上半年仅 1 家"
-      ],
-      "points_en": [
-        "Caixin on 26 December, relayed by IT Home at 22:20 on 27 December: hackers using AI tools breached settlement accounts on the corporate-banking links of more than 50 third-party payment institutions, with some corporate accounts losing millions of yuan and the latest wave on the night of 24 December; it is the first mainland China case in the wave of AI-assisted attacks on financial systems since late September 2026",
-        "On 27 December several institutions told National Business Daily there had indeed been attacks, lasting more than a day and concentrated in particular time windows; another said it had been attacked since early December but had protected funds and data through system controls and security certification",
-        "Related warning: such bank-enterprise links usually run through ERP systems such as Kingdee, whose China unit issued an emergency notice citing regulators and banks and urging customers to add a second confirmation on the bank side; Group-IB counts 54 financial institutions hit by AI-driven intrusions between August and early December 2026, versus one in the first half"
-      ],
-      "source": "IT之家（引财新、每日经济新闻）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/264.htm",
-      "published_at": "2026-12-27T23:20+08:00"
-    },
-    {
-      "id": "agibot-nora-1229",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "智元机器人 12 月 29 日 14:30 首发超拟人机器人 NORA，号称“全球首个具身偶像”",
-      "title_en": "Agibot to unveil humanoid NORA on 29 December, billed as the world's first embodied idol",
-      "lead": "智元机器人 12 月 27 日发布预告，将于 12 月 29 日 14:30 首发超拟人高阶智能机器人 NORA，官方称其为“全球首个具身偶像”；具体硬件参数、交互能力、售价与商业化计划尚未公布。",
-      "lead_en": "Agibot teased on 27 December that it will unveil NORA, a super-humanoid high-end robot, at 14:30 on 29 December, calling it the world's first embodied idol. Hardware specs, interaction capabilities, pricing and commercial plans are not yet disclosed.",
-      "points": [
-        "时间与定位：智元机器人 2026 年 12 月 27 日官方发布预告，12 月 29 日 14:30 首发 NORA，官方文案称“刚柔并济、身手矫健”“优雅于外、精密于内”，定位为面向人机共生的具身偶像",
-        "信息缺口：官方未公布硬件参数、交互能力、售价与商业化计划，也未说明首发形态（整机、演出 IP 或限定产品）",
-        "背景：智元 2026 年 2 月 8 日办《机器人奇妙夜》，200 余台机器人演出 12 个节目，24 台灵犀 X2 完成群控开场舞；灵犀 X2 青春焕新版支持视觉/语音/触觉多模态、30 多种表情、20 多种语言与多机群控"
-      ],
-      "points_en": [
-        "Timing and positioning: Agibot announced on 27 December 2026 that NORA debuts at 14:30 on 29 December, described as agile yet graceful, elegant outside and precise inside, positioned as an embodied idol for human-machine coexistence",
-        "Information gap: no hardware specs, interaction capabilities, pricing or commercial plans were disclosed, nor whether the debut is a full robot, a performance IP or a limited product",
-        "Background: Agibot staged the AGIBOT NIGHT 2026 on 8 February with 200-plus robots across 12 acts, including a 24-unit Lingxi X2 synchronised opening dance; the Lingxi X2 refresh supports vision, voice and touch interaction, 30-plus expressions, 20-plus languages and multi-robot control"
-      ],
-      "source": "IT之家（引智元机器人官方预告）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/237.htm",
-      "published_at": "2026-12-27T20:11+08:00"
     },
     {
       "id": "samsung-display-ces27-1100hz",
