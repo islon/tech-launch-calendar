@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>离线</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b0f14;color:#e8f1f8;
+    font-family:-apple-system,"PingFang SC","Noto Sans SC",sans-serif;
+    display:flex;align-items:center;justify-content:center}
+  .wrap{padding:28px;max-width:420px;text-align:center}
+  .dot{width:60px;height:60px;border-radius:16px;margin:0 auto 18px;
+    background:linear-gradient(160deg,#12303c,#0b0f14);border:1px solid #22d3ee55;
+    display:flex;align-items:center;justify-content:center}
+  .ring{width:26px;height:26px;border-radius:50%;border:3px solid #22d3ee;
+    border-bottom-color:transparent;animation:spin 1.1s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  h1{font-size:19px;margin:0 0 10px}
+  p{font-size:14px;line-height:1.7;color:#8fa3b5;margin:0 0 18px}
+  a.btn{display:inline-block;padding:12px 22px;border-radius:12px;
+    background:#22d3ee;color:#04222a;font-weight:700;text-decoration:none;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="dot"><div class="ring"></div></div>
+  <h1>暂时连不上网络</h1>
+  <p>日程新闻与发布会日历需要联网加载。网络恢复后点击下方按钮重试，<br>或直接前往站点查看。</p>
+  <a class="btn" href="https://islon.github.io/tech-launch-calendar/">重新加载</a>
+</div>
+</body>
+</html>
