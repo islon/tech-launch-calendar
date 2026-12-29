@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 19:05",
+  "updated_at": "2026-12-29 21:09",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "avatr-t09-blindorder-1229",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-2",
+      "title": "阿维塔 T09 开启盲订：50 万元级六座旗舰 SUV，全系标配华为乾崑 ADS 5+",
+      "title_en": "Avatr T09 opens blind orders: RMB 500k-class six-seat flagship with Huawei ADS 5+",
+      "lead": "12 月 29 日晚阿维塔举行 T09 技术发布会并开启盲订：5000 元意向金可同享预售与上市权益并赠 2699 元智能指环，纯电 / 插混双动力，计划 2027 年一季度上市。",
+      "lead_en": "Avatr held the T09 technical launch on the evening of Dec 29 and opened blind orders: a RMB 5,000 deposit carries both presale and launch benefits plus a RMB 2,699 smart ring, with BEV and PHEV versions planned to go on sale in Q1 2027.",
+      "points": [
+        "12 月 29 日晚 T09 技术发布会：车长 5285 毫米、轴距 3150 毫米，2+2+2 六座，第三排可电动收纳至后备厢地板下，实现四座 / 六座切换",
+        "全系标配华为乾崑 ADS 5+ 硬件，支持车位到车位 3.0、覆盖超 100 万个园区，配 CAS 5.0 全维防碰撞；闭式双腔空气悬架 + 双向 20° 后轮转向，最小转弯半径 4.65 米",
+        "插混 2.0T 三电机综合马力超 1000 匹、71.24kWh 电池、CLTC 纯电续航超 400 公里；纯电版首发宁德时代 113kWh 第三代麒麟电池"
+      ],
+      "points_en": [
+        "T09 technical launch on the evening of Dec 29: 5,285mm long, 3,150mm wheelbase, 2+2+2 six seats, third row power-folds into the boot floor for 4/6-seat switching",
+        "Huawei Qiankun ADS 5+ hardware standard on all trims, park-to-park 3.0 covering 1 million+ campuses, CAS 5.0 collision avoidance; dual-chamber air suspension with 20-degree rear steer and a 4.65m turning radius",
+        "PHEV: 2.0T tri-motor over 1,000 hp combined, 71.24kWh pack, 400km+ CLTC electric range; BEV debuts CATL 113kWh third-gen Kirin battery"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/397.htm",
+      "published_at": "2026-12-29T20:44+08:00"
+    },
+    {
+      "id": "tencent-xiaoyuan-agent-1229",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "腾讯个人 AI 助手「小元」上架安卓商店：一句话点外卖、叫车、订餐厅，仍需邀请码",
+      "title_en": "Tencent ships personal AI agent Xiaoyuan on Android stores, invite-only for now",
+      "lead": "12 月 29 日腾讯元宝团队打造的「小元」安卓版上架小米、华为、vivo 等应用商店（iOS 版 12 月 25 日已上架），可一句话点外卖、叫车、订餐厅、创建会议并支持屏幕共享指导，目前仍需邀请码。",
+      "lead_en": "Tencent's Yuanbao team shipped the Android build of its personal AI agent Xiaoyuan to Xiaomi, Huawei and vivo stores on Dec 29 (iOS landed Dec 25), handling one-sentence food delivery, ride-hailing, restaurant booking and meeting creation plus screen-share guidance, still invite-only.",
+      "points": [
+        "iOS 版 12 月 25 日上架 App Store，安卓版 12 月 29 日上架小米、华为、vivo 等商店，但进入仍需邀请码",
+        "能力覆盖餐厅查找与订座、点外卖、一句话叫车、按时间与价格筛选航班、行程规划，以及经授权后创建 / 更新会议、查询纪要与待办、定时播报新闻",
+        "下单、拨打电话等操作需用户确认后执行；字节「小豆」已于 2026 年 11 月开启邀请制公测，大厂个人智能体赛道正面竞争"
+      ],
+      "points_en": [
+        "iOS build hit the App Store on Dec 25; Android build reached Xiaomi, Huawei and vivo stores on Dec 29, still gated by invite codes",
+        "Covers restaurant search and booking, food delivery, one-sentence ride-hailing, flight filtering by time and price, trip planning, and with authorization meeting creation/update, minutes and to-dos, scheduled news briefings",
+        "Orders and calls require explicit user confirmation; ByteDance's Xiaodou entered invite-only beta in Nov 2026, setting up direct competition among big-tech personal agents"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/362.htm",
+      "published_at": "2026-12-29T19:41+08:00"
+    },
+    {
+      "id": "lenovo-thinkbook-6in1-1229",
+      "event_id": "lenovo-tech-world-2027",
+      "category": "gadget",
+      "img": "gadget",
+      "title": "联想 ThinkBook 六合一 AI PC 概念本曝光：双屏双铰链、1.3 千克，1 月 7 日 Tech World 亮相",
+      "title_en": "Lenovo ThinkBook 6-in-1 AI PC concept leaks ahead of Jan 7 Tech World",
+      "lead": "12 月 29 日 Windows Latest 独家曝光联想 ThinkBook 六合一 AI PC 概念笔记本：13.9 毫米厚、1.3 千克、双屏双铰链、可拆卸键盘，将在北京时间 2027 年 1 月 7 日 9 时开幕的 CES 2027 联想全球创新科技大会（Tech World）上展出。",
+      "lead_en": "Windows Latest exclusively revealed Lenovo's ThinkBook 6-in-1 AI PC concept on Dec 29: 13.9mm thick, 1.3kg, dual screens with a dual-hinge design and a detachable keyboard, to be shown at Lenovo Tech World @ CES 2027 opening 9:00 Beijing time on Jan 7, 2027.",
+      "points": [
+        "曝光时间 12 月 29 日 19:19（Windows Latest 独家）：13.9 毫米机身、1.3 千克，双屏 + 双铰链 + 可拆卸键盘，键盘带独立 USB-C 与 Copilot 专用键",
+        "宣传文案称支持「六种不同的使用模式」，目前可确认四种：传统笔记本、双屏、上下堆叠、左右并排",
+        "展出时间对应太平洋时间 2027 年 1 月 6 日 17:00、北京时间 1 月 7 日 9:00，即联想 Tech World @ CES 2027 开幕；规格、设计乃至产品名仍可能变化"
+      ],
+      "points_en": [
+        "Leaked at 19:19 on Dec 29 by Windows Latest: 13.9mm thick, 1.3kg, dual screens with dual hinges and a detachable keyboard carrying its own USB-C port and Copilot key",
+        "Promo copy claims \"six different usage modes\"; four are confirmed: laptop, dual-screen, stacked and side-by-side",
+        "Showcase slot is 17:00 PT on Jan 6, 2027 (9:00 Beijing time Jan 7), the opening of Lenovo Tech World @ CES 2027; specs, design and even the name may still change"
+      ],
+      "source": "IT之家（引 Windows Latest）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/356.htm",
+      "published_at": "2026-12-29T19:19+08:00"
+    },
     {
       "id": "tesla-doorhandle-probe-1229",
       "event_id": null,
@@ -224,30 +296,6 @@
       "published_at": "2026-12-28T19:56+08:00"
     },
     {
-      "id": "iphone18pro-sales-w51",
-      "event_id": "apple-earnings-q1fy27",
-      "category": "phone",
-      "img": "phone",
-      "title": "iPhone 18 Pro 系列第 51 周累计销量约 1097.67 万台，四周曲线仍在爬坡",
-      "title_en": "iPhone 18 Pro series nears 10.98 million units by week 51, four-week curve still climbing",
-      "lead": "数码博主 @RD 观测 12 月 28 日披露，截至 2026 年第 51 周（12 月 14 日至 20 日），iPhone 18 Pro 系列累计销量约 1097.67 万台；近四周从 954.77 万稳步增至 1097.67 万，周均净增约 47 万台。",
-      "lead_en": "Tipster @RD Guan Ce reported on 28 December that the iPhone 18 Pro series had reached about 10.9767 million units by week 51 of 2026 (14-20 December), rising from 9.5477 million four weeks earlier at roughly 470,000 net units per week.",
-      "points": [
-        "销量数据（2026-12-28 博主 @RD 观测，非苹果官方）：第 48 周 954.77 万 → 第 49 周 999.23 万 → 第 50 周 1050.69 万 → 第 51 周（12/14-12/20）1097.67 万台",
-        "产品背景：2026 年 9 月 10 日秋季发布，18 Pro／18 Pro Max 起售价 9999／10999 元，首发 2nm A20 Pro 芯片、更小灵动岛、4800 万像素可变光圈融合主摄",
-        "关联日程：苹果 FY2027 第一财季财报（日程库标注 2027-01-01，官方日期以苹果投资者关系页公布为准），市场关注点已转向 iPhone 18 系列首个完整季度出货口径"
-      ],
-      "points_en": [
-        "Sales data (tipster @RD Guan Ce, 28 December 2026, not Apple official): week 48 9.5477M → week 49 9.9923M → week 50 10.5069M → week 51 (14-20 Dec) 10.9767M units",
-        "Product context: launched 10 September 2026, 18 Pro and 18 Pro Max from 9,999 and 10,999 yuan, first with the 2 nm A20 Pro chip, smaller Dynamic Island and a 48 MP variable-aperture Fusion main camera",
-        "Related event: Apple FY2027 Q1 earnings (calendar lists 1 January 2027; official date per Apple Investor Relations), where attention turns to the iPhone 18 family’s first full-quarter shipment figures"
-      ],
-      "source": "IT之家（引数码博主 @RD 观测）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/503.htm",
-      "published_at": "2026-12-28T16:05+08:00"
-    },
-    {
       "id": "moto-razr-x-wide-fold",
       "event_id": "moto-razr-x-china-2027",
       "category": "phone",
@@ -296,30 +344,6 @@
       "published_at": "2026-12-28T09:09+08:00"
     },
     {
-      "id": "ffr-ces27-robotdog-0105",
-      "event_id": "ces-2027-media-days",
-      "category": "ai",
-      "img": "ai",
-      "title": "法拉第未来 CES 2027 首秀“杀手级”机器狗：1 月 4 日开发布会，新工厂产能 1 万台",
-      "title_en": "Faraday Future to debut 'killer' robot dog at CES 2027 on 4 January, with new factory rated at 10,000 units",
-      "lead": "贾跃亭 12 月 28 日发布 FFR 周报第 87 期，预告美西时间 2027 年 1 月 4 日 14:00（北京时间 1 月 5 日 06:00）举办 FF Robotics CES 2027“四核全智”机器人生态发布会，首秀首款 BIU 版中大型四足机器人；FF Robotics 圣贝纳迪诺新工厂本周启动试生产，设计产能 1 万台。",
-      "lead_en": "Jia Yueting's weekly FFR report on 28 December set a 4 January 2027, 14:00 PT (06:00 Beijing time on 5 January) FF Robotics CES 2027 robotics ecosystem launch, headlined by the first BIU-edition mid-large quadruped robot; the new San Bernardino factory started trial production this week with a designed capacity of 10,000 units.",
-      "points": [
-        "发布会时间与三大发布（2026-12-28 公布的 FFR 周报第 87 期）：美西 2027-01-04 14:00，即北京时间 2027-01-05 06:00；内容为 Built in USA 机器人世界 3.0 与首款 BIU 版中大型四足机器人、FF OmniMind 教育大脑、安防巡检生态解决方案 1.0",
-        "产品口径：官方称该四足机器人以“两倍担当、一半价格”成为中大型四足机器人的颠覆者；FF OmniMind 此前拿下 RoboColiseum 全球具身智能仿真评测第二季总冠军；CES 期间 1 月 6-9 日在拉斯维加斯会展中心北厅 12110 号展位开放体验，并办八大主题专场",
-        "制造与落地：FF Robotics 圣贝纳迪诺新工厂本周启动试生产，设计产能 1 万台并将分阶段扩建；已与加州 Palos Verdes Peninsula 联合学区达成战略合作，该学区成为加州首个把 Physical AI 机器人教育引入 K-12 课堂的公立学区"
-      ],
-      "points_en": [
-        "Timing and contents (per the 28 December 2026 FFR weekly report No.87): 4 January 2027 at 14:00 PT, i.e. 06:00 Beijing time on 5 January — the Built in USA Robotics World 3.0 with the first BIU-edition mid-large quadruped, the FF OmniMind education brain, and a security-patrol ecosystem solution 1.0",
-        "Product claims: the quadruped is pitched as 'twice the capability at half the price' for the mid-large segment; FF OmniMind previously won season two of the RoboColiseum embodied-AI simulation ranking; the booth (North Hall 12110, Las Vegas Convention Center) is open 6-9 January with eight themed sessions",
-        "Manufacturing: FF Robotics' new San Bernardino plant began trial production this week with a designed capacity of 10,000 units and staged expansion; FFR also signed a partnership with California's Palos Verdes Peninsula Unified School District, the state's first public district to bring Physical AI robotics education into K-12 classrooms"
-      ],
-      "source": "IT之家（引法拉第未来 FFR 周报第 87 期）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/292.htm",
-      "published_at": "2026-12-28T08:47+08:00"
-    },
-    {
       "id": "samsung-display-ces27-1100hz",
       "event_id": "ces-2027-opening",
       "category": "gadget",
@@ -344,30 +368,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/170.htm",
       "published_at": "2026-12-27T15:39+08:00"
-    },
-    {
-      "id": "denza-z-launch-1229",
-      "event_id": "denza-z-2026",
-      "category": "auto",
-      "title": "腾势 Z 展车已抵 26 城 36 家门店：12 月 27 日七大媒体直播，12 月 29 日 19:30 上市",
-      "title_en": "Denza Z show cars reach 36 stores across 26 cities; seven-outlet livestream on 27 Dec ahead of 29 Dec 19:30 launch",
-      "lead": "腾势官方 12 月 26 日 16:00 宣布腾势 Z 首批展车已抵达全国 26 城 36 家门店，18:00 预告 12 月 27 日七大媒体多平台直播继续解锁三大版本；12 月 29 日 19:30 上市发布会，品牌全球代言人王力宏到场，三版本预售 68/78/118 万元。",
-      "lead_en": "Denza said at 16:00 on 26 December that the first Z show cars have reached 36 stores in 26 cities, and at 18:00 teased a seven-outlet livestream on 27 December that will keep revealing the three variants. The launch is on 29 December at 19:30 with global ambassador Leehom Wang; presale is RMB 680k / 780k / 1.18m.",
-      "points": [
-        "官方 12-26 16:00：腾势 Z 首批展车已抵达全国 26 城 36 家门店；18:00 预告 12-27 七大媒体多平台直播「继续解锁三大版本」，12-29 19:30 上市",
-        "官方 12-26 14:00：RACING 赛道版挑战厦门国际赛车场圈速，「12 月 29 日榜上见」；12-25 14:00 确认王力宏出席、主题「不破不立｜不凡Z作」，12-26 09:00 另公布同日 N8 / Z9S 王力宏交付盛典",
-        "预售 68/78/118 万元（Coupe / Spider / Racing）；三电机 1180kW，Racing 零百 1.96 秒、极速 350km/h，纽北 6:50.964"
-      ],
-      "points_en": [
-        "Official post at 16:00 on 26 Dec: first Z show cars have arrived at 36 stores in 26 cities; at 18:00 a seven-outlet livestream on 27 Dec was teased to keep revealing the three variants, with the launch on 29 Dec at 19:30",
-        "At 14:00 on 26 Dec the Racing version was shown attacking a lap time at the Xiamen circuit for a 29 Dec reveal; on 25 Dec Denza confirmed Leehom Wang for the launch under the theme “Break to Build”, and on 26 Dec at 09:00 announced a same-day N8 / Z9S Wang delivery ceremony",
-        "Presale RMB 680k / 780k / 1.18m (Coupé / Spider / Racing); three motors, 1,180 kW, Racing 0-100 km/h in 1.96 s, 350 km/h, Nürburgring 6:50.964"
-      ],
-      "source": "腾势汽车官方微博（新浪新闻同步页）",
-      "source_kind": "official",
-      "url": "https://www.sina.cn/media/2664689831",
-      "published_at": "2026-12-26T18:00+08:00",
-      "img": "auto-3"
     },
     {
       "id": "samsung-first-look-ces27",
