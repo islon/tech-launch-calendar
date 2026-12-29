@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 03:08",
+  "updated_at": "2026-12-30 07:07",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "google-tpu-nvidia-1230",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip",
+      "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+      "title_en": "Google AI chip output may match Nvidia next year; Meta said to have booked a large TPU order",
+      "lead": "路透社 12 月 30 日援引两名知情人士报道：谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心，并预计明年在台积电等代工厂的新品产量将与英伟达大致持平；另一名知情人士称，Meta 最近同意从谷歌与黑石集团的合资企业 Crux AI 租下 2027 年大部分 TPU 算力。",
+      "lead_en": "Reuters reported on Dec 30, citing two sources, that Google is widening external sales of its in-house AI chips beyond its own data centers and expects next year's output at TSMC and other foundries to roughly match Nvidia's; another source said Meta recently agreed to rent most of its 2027 TPU capacity from Crux AI, Google's joint venture with Blackstone.",
+      "points": [
+        "路透社 12 月 30 日报道称，谷歌在台积电等代工厂的 AI 芯片新品产量明年预计与英伟达大致持平，销售对象从自家数据中心扩展到外部客户；谷歌与 Crux AI 均拒绝置评，英伟达、Meta 未回应，台积电称不就传闻与个别客户业务置评",
+        "一名知情人士称 Meta 已同意从谷歌与黑石合资的 Crux AI 租下 2027 年大部分 TPU 算力，越来越多企业开始考虑 AMD 与谷歌的替代方案，对 CUDA 软件平台的依赖度下降",
+        "英伟达此前称产品供不应求，预计下一财年营收增长 75%、有望突破 7000 亿美元（约 4.68 万亿元人民币），三名了解协议的人士称其多项重大合作不太可能破裂"
+      ],
+      "points_en": [
+        "Reuters said on Dec 30 that Google's AI chip output at TSMC and other foundries is expected to roughly match Nvidia's next year, with sales extending beyond its own data centers; Google and Crux AI declined to comment, Nvidia and Meta did not respond, TSMC said it does not comment on rumors or individual customers",
+        "A source said Meta has agreed to rent most of its 2027 TPU capacity from Crux AI, Google's JV with Blackstone; more firms are weighing AMD and Google alternatives as reliance on CUDA declines",
+        "Nvidia has said its products are sold out and expects revenue to grow 75% next fiscal year, potentially past $700 billion (about 4.68 trillion yuan); three people familiar with its deals said major partnerships are unlikely to break"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/442.htm",
+      "published_at": "2026-12-30T07:03+08:00"
+    },
     {
       "id": "shenzhen-subsidy-2027-1229",
       "event_id": null,
@@ -342,32 +366,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/399.htm",
       "published_at": "2026-12-28T12:17+08:00"
-    },
-    {
-      "id": "samsung-display-ces27-1100hz",
-      "event_id": "ces-2027-opening",
-      "category": "gadget",
-      "img": "gadget",
-      "title": "三星显示预告 CES 2027：全球首款 1100Hz QD-OLED 显示器面板亮相",
-      "title_en": "Samsung Display teases CES 2027: world's first 1100Hz QD-OLED monitor panel",
-      "lead": "三星显示 12 月 27 日在首尔发布公告，宣布将在 CES 2027 展出多款 QD-OLED 显示器面板，含全球首款 1100Hz 的 27 英寸型号与 31.5 英寸 5K 型号，把 OLED 显示器刷新率纪录从 720Hz 推过四位数门槛。",
-      "lead_en": "Samsung Display said in a 27 December announcement from Seoul that it will show several QD-OLED monitor panels at CES 2027, including the world's first 1100Hz 27-inch panel and a 31.5-inch 5K model, pushing the OLED monitor refresh-rate record past 720Hz into four digits.",
-      "points": [
-        "三星显示 2026 年 12 月 27 日（首尔时间）公告：CES 2027（2027 年 1 月，拉斯维加斯）展出 27 英寸 QD-OLED 双模式面板，高分辨率模式 600Hz、高刷模式最高 1100Hz",
-        "同期登台：31.5 英寸 4K 三模式面板（4K 360Hz / 520Hz / 680Hz）、31.5 英寸 5K（5120×2880，1475 万像素、180 PPI，计划 2027 年下半年商用）、24.5 英寸 560Hz 电竞面板",
-        "24.5/27/31.5 英寸电竞 QD-OLED 将成为全球首批支持 VESA DisplayHDR True Black 600 的自发光面板；另推 49 英寸 DQHD 32:9 与 31.5 英寸 4K 办公型号",
-        "公告援引 Omdia 数据：显示器用 OLED 面板出货量预计四年增长八倍以上，从 2023 年 82 万片增至 2027 年 694 万片"
-      ],
-      "points_en": [
-        "Samsung Display's 27 December 2026 announcement (Seoul time): at CES 2027 (Las Vegas, January 2027) it will show a 27-inch dual-mode QD-OLED panel — 600Hz in high-resolution mode, up to 1100Hz in high-refresh mode",
-        "Also on show: a 31.5-inch 4K triple-mode panel (4K 360Hz / 520Hz / 680Hz), a 31.5-inch 5K (5120x2880, 14.75 million pixels, 180 PPI, commercial launch planned for H2 2027) and a 24.5-inch 560Hz esports panel",
-        "The 24.5/27/31.5-inch esports QD-OLED panels are set to be the first self-emissive panels certified VESA DisplayHDR True Black 600, alongside a 49-inch DQHD 32:9 and a 31.5-inch 4K office model",
-        "Citing Omdia, the release says OLED panel shipments for monitors will grow more than eightfold in four years, from 820,000 units in 2023 to 6.94 million in 2027"
-      ],
-      "source": "IT之家（引三星显示官方公告）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/170.htm",
-      "published_at": "2026-12-27T15:39+08:00"
     },
     {
       "id": "samsung-first-look-ces27",
