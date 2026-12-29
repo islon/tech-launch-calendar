@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 09:39",
+  "updated_at": "2026-12-29 13:07",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -12,24 +12,48 @@
       "event_id": null,
       "category": "phone",
       "img": "phone-2",
-      "title": "华为 nova 17 四款配色官方揭晓：全黑 + 三款渐变，1 月 5 日 14:30 发布",
-      "title_en": "Huawei Reveals Four nova 17 Colors: Black Plus Three Gradients, Launch 5 January 14:30",
-      "lead": "华为终端 12 月 29 日上午通过官微预热视频公布 nova 17 四款配色：除全黑外还有三款渐变（白+浅粉、上金下蓝、上绿下红），宣传语「肆意出彩」，发布会定档 2027 年 1 月 5 日 14:30。",
-      "lead_en": "Huawei Device’s official Weibo account released a teaser video on the morning of 29 December showing four nova 17 colors — all-black plus three gradients (white-pink, gold-over-blue, green-over-red) under the slogan “bold in color”; the launch is set for 5 January 2027 at 14:30.",
+      "title": "华为 nova 17 开启预订：幻夜黑 / 幻彩白 / 幻彩蓝 / 幻彩粉四色，全系 12GB 内存",
+      "title_en": "Huawei nova 17 Opens Pre-Orders: Four Colors, 12GB RAM Across the Board, Launch 5 January 14:30",
+      "lead": "华为 nova 17 于 12 月 29 日 12:08 在华为商城开启预订，页面显示幻夜黑、幻彩白、幻彩蓝、幻彩粉四款配色，暂只提供 12GB+256GB 与 12GB+512GB 两个版本，价格与详细参数仍未公布，发布会保持 2027 年 1 月 5 日 14:30。",
+      "lead_en": "Huawei opened pre-orders for the nova 17 on its mall at 12:08 on 29 December. The listing shows four colors — Phantom Black, Fantasy White, Fantasy Blue and Fantasy Pink — with only 12GB+256GB and 12GB+512GB variants and no pricing or full specs yet; the launch stays at 14:30 on 5 January 2027.",
       "points": [
-        "官方配色（2026-12-29 上午，华为终端官微预热视频）：全黑 + 三款渐变，其中上金下蓝、上绿下红带独特纹样，白+浅粉为常规渐变",
-        "发布会定档 2027 年 1 月 5 日 14:30，同场发布 nova 17 系列与全场景新品",
-        "此前爆料：标准版/超能版常规比例、万级大电池、8GB+512GB、麒麟 9010S；17 View 阔直板顶配 12GB+1TB、7000mAh+66W+50W、2 亿红枫三摄、50MP 3.7X 潜望（未官方确认）"
+        "预订节奏（2026-12-29 12:08 开启，12:39 报道）：华为商城已上架，四款配色定名幻夜黑 / 幻彩白 / 幻彩蓝 / 幻彩粉",
+        "配置暂只给 12GB+256GB、12GB+512GB 两档，价格与详细参数未公布；发布会仍定档 2027-01-05 14:30",
+        "爆料（未经官方确认）：标准版/超能版用麒麟 9010S + 万级电池、8GB+512GB；nova 17 View 阔直板顶配 12GB+1TB、7000mAh+66W+50W、2 亿红枫三摄、50MP 3.7X 潜望"
       ],
       "points_en": [
-        "Official colors (morning of 29 December 2026, Huawei Device Weibo teaser): all-black plus three gradients, two of them carrying distinctive patterns (gold-over-blue, green-over-red), one conventional white-pink gradient",
-        "Launch dated 5 January 2027, 14:30, with the nova 17 series and all-scenario products",
-        "Earlier leaks: standard and super editions keep conventional ratios with a five-digit mAh battery, 8GB+512GB and Kirin 9010S; the 17 View wide slab tops out at 12GB+1TB, 7,000mAh with 66W/50W charging and a 200MP triple camera with 50MP 3.7x periscope (unconfirmed)"
+        "Pre-order timeline (opened 12:08, reported 12:39 on 29 December 2026): listing live on Huawei Mall with colors named Phantom Black, Fantasy White, Fantasy Blue and Fantasy Pink",
+        "Only 12GB+256GB and 12GB+512GB listed; pricing and detailed specs still undisclosed; launch remains 5 January 2027 at 14:30",
+        "Leaks (unconfirmed): standard and super editions with Kirin 9010S and a five-digit mAh battery at 8GB+512GB; the 17 View wide slab tops out at 12GB+1TB, 7,000mAh with 66W/50W and a 200MP triple camera plus 50MP 3.7x periscope"
       ],
-      "source": "IT之家（引华为终端官微预热视频）",
+      "source": "IT之家（引华为商城预订页）",
       "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/848.htm",
-      "published_at": "2026-12-29T09:22+08:00"
+      "url": "https://www.ithome.com/1/049/010.htm",
+      "published_at": "2026-12-29T12:39+08:00"
+    },
+    {
+      "id": "moore-threads-mdc2026-1229",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip",
+      "title": "摩尔线程 MDC 2026 发布 MTT S6000 与 C256 超节点：单柜 610 PFLOPS，夸娥 3.0 冲十万卡",
+      "title_en": "Moore Threads MDC 2026: MTT S6000, C256 Supernode at 610 PFLOPS, KUAE 3.0 Targets 100,000 GPUs",
+      "lead": "12 月 29 日上午，摩尔线程在北京举行 MUSA 开发者大会 2026（MDC 2026），发布旗舰 GPU MTT S6000、单机 16 颗的 SGX6000H 服务器、256 颗 GPU 的 C256 超节点与夸娥 3.0 十万卡集群方案，同场展出 96GB 显存的 MTT S180 实物。",
+      "lead_en": "At its MUSA Developer Conference 2026 (MDC 2026) in Beijing on the morning of 29 December, Moore Threads unveiled the flagship MTT S6000 GPU, the 16-chip SGX6000H server, the 256-GPU C256 supernode and the KUAE 3.0 100,000-GPU cluster, and showed off the 96GB MTT S180 card in the flesh.",
+      "points": [
+        "MTT S6000 原生支持 FP4 至 FP64 全精度，AI 算力为前代 S5000 的 3 倍；SGX6000H 单机集成 16 颗 S6000，整机训练性能是同配置 SGX5000 的 5 倍（2026-12-29 10:51）",
+        "MTT C256 超节点由 256 颗 S6000 组成，AI 算力 610 PFLOPS，显存统一编址 37TB、聚合带宽 1024 TB/s，8192 根 112 Gbps 铜缆全互联，在 Kimi K3.1 Pro 上训练性能超「国际旗舰」6%，90% 液冷 + 整机柜交付（2026-12-29 11:09）",
+        "夸娥 3.0 十万卡集群支持 10 万亿参数以上训练，算力 240 EFLOPS、内存 25PB、存储 350PB、稳定性 95% 以上；MTT S180 实物为三槽厚、1×HDMI + 3×DP、至少 PCIe Gen5，96GB 显存 / 渲染 57.6 TFLOPS / 稠密 AI 920 TFLOPS（2026-12-29 10:35、13:02）"
+      ],
+      "points_en": [
+        "MTT S6000 natively supports FP4 through FP64 and delivers 3x the AI throughput of the previous S5000; the SGX6000H server packs 16 S6000 chips and claims 5x the training performance of an equivalent SGX5000 (29 December 2026, 10:51)",
+        "The MTT C256 supernode links 256 S6000 GPUs for 610 PFLOPS, 37TB of unified memory with 1,024 TB/s aggregate bandwidth, 8,192 copper links at 112 Gbps, 6% higher training performance than the “international flagship” on Kimi K3.1 Pro, with 90% liquid cooling and rack-level delivery (29 December 2026, 11:09)",
+        "KUAE 3.0 scales to 100,000 GPUs for models beyond 10 trillion parameters at 240 EFLOPS, 25PB memory, 350PB storage and over 95% stability; the MTT S180 card is a three-slot design with 1x HDMI and 3x DisplayPort, at least PCIe Gen5, 96GB memory, 57.6 TFLOPS rendering and 920 TFLOPS dense AI (29 December 2026, 10:35 and 13:02)"
+      ],
+      "source": "IT之家（MDC 2026 现场报道）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/908.htm",
+      "published_at": "2026-12-29T10:51+08:00"
     },
     {
       "id": "doogee-wide-ces27-1229",
@@ -222,30 +246,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/503.htm",
       "published_at": "2026-12-28T16:05+08:00"
-    },
-    {
-      "id": "meizu-dreamgogo-0106",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-2",
-      "title": "魅族 AI 小方块官宣搭载 Flyme AIOS，定位「手机之外的第二随身设备」，1 月 6 日发布",
-      "title_en": "Meizu AI Cube confirmed with Flyme AIOS, pitched as a “second always-with-you device” outside the phone, launching 6 January",
-      "lead": "魅族科技 12 月 28 日官宣，AI 小方块将搭载 Flyme AIOS，主打全新 AI 交互；官方把它的定位写成「手机之外的第二随身设备」，1 月 6 日 14:30 发布，京东已开启预约、定价未公布。",
-      "lead_en": "Meizu said on 28 December that the AI Cube will run Flyme AIOS with a new AI interaction model, positioned as a “second always-with-you device” beyond the phone; it launches at 14:30 on 6 January, with JD.com reservations open and pricing still unannounced.",
-      "points": [
-        "官方信息（2026-12-28 魅族科技）：搭载 Flyme AIOS、支持全新 AI 交互体验；定位「手机之外的第二随身设备」，正面 4 英寸四边等宽小方屏、背面 Unibody 一体式设计",
-        "上市节奏：1 月 6 日 14:30 发布，京东已开启预约，定价暂未公布；2026 年 9 月 2 日腾讯 WorkBuddy 生态发布会上曾以概念机亮相",
-        "爆料（未经官方确认）：或搭载紫光展锐 T8200 处理器"
-      ],
-      "points_en": [
-        "Official (Meizu, 28 December 2026): runs Flyme AIOS with a new AI interaction experience; positioned as a “second always-with-you device”, with a 4-inch four-side-equal square display and a Unibody back",
-        "Timeline: launch at 14:30 on 6 January, JD.com reservations open, price not yet announced; it first appeared as a concept at Tencent WorkBuddy’s ecosystem event on 2 September 2026",
-        "Leaks (unconfirmed): possibly a Unisoc T8200 chip"
-      ],
-      "source": "IT之家（引魅族科技官方）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/499.htm",
-      "published_at": "2026-12-28T15:52+08:00"
     },
     {
       "id": "moto-razr-x-wide-fold",
