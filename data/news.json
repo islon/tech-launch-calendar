@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 07:03",
+  "updated_at": "2026-12-29 09:39",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "huawei-nova17-0105",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-2",
+      "title": "华为 nova 17 四款配色官方揭晓：全黑 + 三款渐变，1 月 5 日 14:30 发布",
+      "title_en": "Huawei Reveals Four nova 17 Colors: Black Plus Three Gradients, Launch 5 January 14:30",
+      "lead": "华为终端 12 月 29 日上午通过官微预热视频公布 nova 17 四款配色：除全黑外还有三款渐变（白+浅粉、上金下蓝、上绿下红），宣传语「肆意出彩」，发布会定档 2027 年 1 月 5 日 14:30。",
+      "lead_en": "Huawei Device’s official Weibo account released a teaser video on the morning of 29 December showing four nova 17 colors — all-black plus three gradients (white-pink, gold-over-blue, green-over-red) under the slogan “bold in color”; the launch is set for 5 January 2027 at 14:30.",
+      "points": [
+        "官方配色（2026-12-29 上午，华为终端官微预热视频）：全黑 + 三款渐变，其中上金下蓝、上绿下红带独特纹样，白+浅粉为常规渐变",
+        "发布会定档 2027 年 1 月 5 日 14:30，同场发布 nova 17 系列与全场景新品",
+        "此前爆料：标准版/超能版常规比例、万级大电池、8GB+512GB、麒麟 9010S；17 View 阔直板顶配 12GB+1TB、7000mAh+66W+50W、2 亿红枫三摄、50MP 3.7X 潜望（未官方确认）"
+      ],
+      "points_en": [
+        "Official colors (morning of 29 December 2026, Huawei Device Weibo teaser): all-black plus three gradients, two of them carrying distinctive patterns (gold-over-blue, green-over-red), one conventional white-pink gradient",
+        "Launch dated 5 January 2027, 14:30, with the nova 17 series and all-scenario products",
+        "Earlier leaks: standard and super editions keep conventional ratios with a five-digit mAh battery, 8GB+512GB and Kirin 9010S; the 17 View wide slab tops out at 12GB+1TB, 7,000mAh with 66W/50W charging and a 200MP triple camera with 50MP 3.7x periscope (unconfirmed)"
+      ],
+      "source": "IT之家（引华为终端官微预热视频）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/848.htm",
+      "published_at": "2026-12-29T09:22+08:00"
+    },
+    {
+      "id": "doogee-wide-ces27-1229",
+      "event_id": "ces-2027-opening",
+      "category": "phone",
+      "img": "phone-3",
+      "title": "DOOGEE 官宣 CES 2027 展出宽屏手机系列：行业首款「阔直板 + 背屏」",
+      "title_en": "DOOGEE Teases Wide-Screen Phone Series at CES 2027, Billed as Industry-First Wide Slab With Rear Display",
+      "lead": "国产三防手机品牌 DOOGEE 官宣 2027 年 1 月 6—9 日亮相拉斯维加斯 CES 2027，将带来宽屏智能手机系列四款机型，其中 Wide Ace Pro 背部搭载大尺寸背屏，官方称作行业首款「阔直板 + 背屏」；同场还有 7/8.68 英寸平板、8000mAh 三防机与 6.9mm 智能手表。",
+      "lead_en": "Chinese rugged-phone brand DOOGEE will appear at CES 2027 in Las Vegas from 6-9 January 2027 with a four-model wide-screen phone series; the Wide Ace Pro carries a large rear display, which the brand bills as the industry’s first “wide slab plus rear screen”. Tablets, an 8,000mAh rugged phone and a 6.9mm smartwatch are also on the stand.",
+      "points": [
+        "官宣档期（2026-12-29 09:06 报道）：2027 年 1 月 6—9 日，拉斯维加斯 CES 2027",
+        "四款机型：Wide Mini 类方形小屏、Wide Ace 背部环形彩灯与扬声器开孔、Wide Ace Pro 背部大尺寸背屏、Wide View Ultra 屏最大；Wide Core 配置为 6.38 英寸 16:10、6500mAh、Android 17、Gemini AI",
+        "同场新品：Tab G3 / G4 平板（7 英寸与 8.68 英寸）、厚 11.5mm / 8000mAh 硅电池三防机（内置 AI 陪伴与 Gemini）、Fitair 手表厚 6.9mm、AirCore 手机壳 15N 磁吸 + 360° 支架"
+      ],
+      "points_en": [
+        "Dated (reported 29 December 2026, 09:06): 6-9 January 2027, CES 2027 in Las Vegas",
+        "Four models: Wide Mini with a near-square small screen, Wide Ace with a rear ring light and speaker openings, Wide Ace Pro with a large rear display, Wide View Ultra with the largest screen; Wide Core specs list a 6.38-inch 16:10 panel, 6,500mAh, Android 17 and Gemini AI",
+        "Also shown: Tab G3 / G4 tablets (7-inch and 8.68-inch), an 11.5mm-thick rugged phone with an 8,000mAh silicon battery plus AI companion and Gemini, a 6.9mm Fitair smartwatch and AirCore cases with 15N magnets and a 360° kickstand"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/842.htm",
+      "published_at": "2026-12-29T09:06+08:00"
+    },
+    {
+      "id": "starship-musk-capacity-1229",
+      "event_id": "starship-2027-window",
+      "category": "event",
+      "img": "event-4",
+      "title": "马斯克：3~4 年后星舰单日入轨载荷将超过全球其他火箭全年总和",
+      "title_en": "Musk: In Three to Four Years Starship Will Put More Payload in Orbit in One Day Than All Other Rockets in a Year",
+      "lead": "马斯克 12 月 29 日在 X 转发一条回顾 70 年太空竞赛的推文时称，3~4 年后星舰单日送入轨道的有效载荷将超过全球其他所有火箭一年的总和；他引用的推文称 2026 年 SpaceX 发射载荷已占全球入轨质量的 85.2%。",
+      "lead_en": "Quoting a 28 December post recapping 70 years of the space race, Elon Musk said on 29 December that in three to four years Starship will put more payload into orbit in a single day than every other rocket on Earth launches in a year; the quoted post says SpaceX accounted for 85.2% of global upmass in 2026.",
+      "points": [
+        "2026-12-29 马斯克在 X 转发 @Jeb2Jeb22 于 12-28 发布的推文并评论：3~4 年后星舰一天入轨载荷将超过其他所有火箭一年总和",
+        "参照数据：该推文称 2026 年 SpaceX 发射载荷占全球入轨质量的 85.2%",
+        "星舰为完全可重复使用重型运载系统，2027 年试飞窗口尚未公布具体日期；本条为马斯克个人表述，非 SpaceX 官方发射计划"
+      ],
+      "points_en": [
+        "On 29 December 2026 Musk reposted a 28 December post from @Jeb2Jeb22 and added that in three to four years Starship will launch more payload in one day than all other rockets do in a year",
+        "Reference figure: the quoted post says SpaceX carried 85.2% of global upmass in 2026",
+        "Starship is a fully reusable heavy-lift system; no specific date has been announced for its 2027 flight window, and this is Musk’s own claim rather than an official SpaceX manifest"
+      ],
+      "source": "IT之家（引马斯克 X 推文）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/048/829.htm",
+      "published_at": "2026-12-29T08:06+08:00"
+    },
     {
       "id": "chatgpt-spotify-player-1229",
       "event_id": null,
@@ -80,30 +152,6 @@
       "published_at": "2026-12-28T23:15+08:00"
     },
     {
-      "id": "samsung-galaxy-studio-1228",
-      "event_id": null,
-      "category": "gadget",
-      "img": "gadget",
-      "title": "三星首款头戴耳机 Galaxy Studio 外观曝光，预计随 Galaxy S27 系列发布",
-      "title_en": "Samsung's First Over-Ear Headphone Galaxy Studio Leaks, Expected Alongside Galaxy S27",
-      "lead": "SamMobile 12 月 28 日放出三星首款头戴式无线耳机 Galaxy Studio 外观图，型号 SM-U700、米色与黑色双配色，媒体预计其将于 2027 年初 Galaxy Unpacked 与 Galaxy S27 系列一同亮相。",
-      "lead_en": "SamMobile published renders of Samsung's first over-ear wireless headphone Galaxy Studio on Dec 28: model SM-U700 in beige and black, expected to debut at the early-2027 Galaxy Unpacked alongside the Galaxy S27 series.",
-      "points": [
-        "外观为大尺寸耳罩、头梁镀铬饰条，耳罩可旋转便于收纳，耳罩外侧设音量摇杆与一个功能未披露的开关",
-        "SM-U700 此前已通过 FCC 认证；第三方爆料称支持主动降噪、环境音、360 Audio、蓝牙多点与 Auracast，电池 870mAh，支持 USB-C 与 3.5mm 有线",
-        "三星尚未正式公布规格、售价与上市时间，本条为 12 月 28 日 22:36 的爆料级信息"
-      ],
-      "points_en": [
-        "Design shows large ear cups, a chrome-trimmed headband, rotating cups for storage, plus a volume rocker and an undisclosed switch on the cup",
-        "SM-U700 has already passed FCC certification; leaks point to ANC, ambient mode, 360 Audio, multipoint and Auracast, an 870mAh battery, USB-C and 3.5mm wired input",
-        "Samsung has not officially announced specs, pricing or availability; this is leak-level information as of 22:36 on Dec 28"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/785.htm",
-      "published_at": "2026-12-28T22:36+08:00"
-    },
-    {
       "id": "dji-osmo-nano2-0107",
       "event_id": null,
       "category": "gadget",
@@ -150,54 +198,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/757.htm",
       "published_at": "2026-12-28T19:56+08:00"
-    },
-    {
-      "id": "huawei-nova17-0105",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-2",
-      "title": "华为 nova 17 系列定档 1 月 5 日 14:30：标准/超能常规比例，17 View 阔直板 2 亿三摄",
-      "title_en": "Huawei nova 17 series set for 5 January 14:30; 17 View wide-slab gets 200MP triple camera",
-      "lead": "华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30。博主 @数码闲聊站 12 月 28 日晚透露，标准版与超能版均为常规比例、主打万级大电池，阔直板 17 View 顶配给到 12GB+1TB、7000mAh+66W+50W 与 2 亿红枫三摄。",
-      "lead_en": "Huawei has dated its nova 17 series and all-scenario launch for 5 January 2027, 14:30. Leaker @数码闲聊站 said on 28 December that the standard and “super” editions keep conventional aspect ratios with a five-digit mAh battery, while the wide-slab 17 View tops out at 12GB+1TB, 7,000mAh with 66W wired / 50W wireless and a 200MP triple camera.",
-      "points": [
-        "发布会定档：2027 年 1 月 5 日 14:30（华为官方），将同场发布 nova 17 系列与全场景新品",
-        "爆料（2026-12-28 19:21 @数码闲聊站）：标准版/超能版常规比例、万级大电池、8GB+512GB；超能版有望成为华为首款万级容量电池手机，此前爆料称二者搭麒麟 9010S",
-        "17 View 阔直板：顶配 12GB+1TB、7000mAh + 66W 有线 + 50W 无线、2 亿红枫三摄、50MP 3.7X 潜望长焦、6.68mm/199g；或首发麒麟 9015S（未官宣）"
-      ],
-      "points_en": [
-        "Date: 5 January 2027, 14:30 (Huawei official), nova 17 series plus all-scenario products",
-        "Leaks (28 Dec 2026, 19:21, @数码闲聊站): standard and super editions keep conventional ratios, five-digit mAh battery, 8GB+512GB; the super edition may be Huawei’s first five-digit mAh phone, both reportedly on Kirin 9010S",
-        "17 View wide-slab: up to 12GB+1TB, 7,000mAh with 66W wired and 50W wireless, 200MP triple camera, 50MP 3.7x periscope, 6.68mm/199g; may debut Kirin 9015S (unconfirmed)"
-      ],
-      "source": "IT之家（引华为官方定档 + 博主 @数码闲聊站）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/718.htm",
-      "published_at": "2026-12-28T19:21+08:00"
-    },
-    {
-      "id": "honor-wide-fold-mwc-1208",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-2",
-      "title": "荣耀阔折叠确认明年 MWC 现场展出，电池额定 6940mAh 已入网，档期 2-3 月",
-      "title_en": "Honor’s wide foldable confirmed for MWC 2027 hands-on, 6,940 mAh rated battery certified, launch window February-March",
-      "lead": "荣耀 CMO 关海涛 12 月 28 日回应博主讨论时称「欢迎来 MWC 上手体验」，被视为确认这款阔折叠将在 2027 年 MWC 现场展出；同日爆料称其电池已入网，额定 6940mAh，发布档期 2-3 月。",
-      "lead_en": "Honor CMO Guan Haitao replied to a tipster on 28 December with “come try it at MWC”, read as confirming the wide foldable will be shown at MWC 2027; the same day brought word of a certified 6,940 mAh rated battery and a February-March launch window.",
-      "points": [
-        "官方表态（2026-12-28 荣耀 CMO 关海涛）：转发博主讨论并称「欢迎来 MWC 上手体验」，指向 2027 年 MWC 现场展出；该机 2026 年 11 月已官宣，原计划 2027 年 3 月正式亮相",
-        "入网信息（2026-12-28 爆料，未官方确认）：电池额定值 4790+2150=6940mAh，发布档期 2-3 月",
-        "其他爆料：搭载 2nm 骁龙旗舰芯片、电池容量超 7000mAh、铰链升级较大，主打超平整无感折痕"
-      ],
-      "points_en": [
-        "Official remark (Honor CMO Guan Haitao, 28 December 2026): “come try it at MWC”, pointing to a hands-on at MWC 2027; the device was announced in November 2026 with a March 2027 reveal planned",
-        "Certification (tipster, 28 December 2026, not official): rated battery 4,790 + 2,150 = 6,940 mAh, launch window February-March",
-        "Other leaks: a 2 nm Snapdragon flagship chip, battery above 7,000 mAh and a significantly upgraded hinge promising a near-crease-free fold"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/519.htm",
-      "published_at": "2026-12-28T16:20+08:00"
     },
     {
       "id": "iphone18pro-sales-w51",
