@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 21:09",
+  "updated_at": "2026-12-30 03:08",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "shenzhen-subsidy-2027-1229",
+      "event_id": null,
+      "category": "gadget",
+      "img": "gadget",
+      "title": "手机国补暂停但深圳继续：2027 年 1 月 1 日起 6000 元以上手机、平板、手表、眼镜每件补 500 元",
+      "title_en": "Shenzhen keeps handset subsidy: RMB 500 per device over RMB 6,000 from Jan 1, 2027",
+      "lead": "12 月 29 日「深圳商务」公布，深圳自 2027 年 1 月 1 日起对个人消费者购买售价 6000 元以上（不含）的手机、平板（含 AI 学习机）、智能手表/手环、智能眼镜，每件商品定额补贴 500 元，每人每类限一次；国家层面 12 月 28 日印发的 2027 年「两新」政策已把手机等品类移出补贴范围。",
+      "lead_en": "Shenzhen's commerce bureau said on Dec 29 that from Jan 1, 2027 individual buyers of phones, tablets (incl. AI study machines), smart watches/bands and smart glasses priced above RMB 6,000 get a flat RMB 500 subsidy per item, once per category per person; the national 2027 trade-in policy issued Dec 28 dropped phones from its scope.",
+      "points": [
+        "深圳 2027-01-01 起：售价 6000 元以上（不含）的手机、平板（含 AI 学习机）、智能手表/手环、智能眼镜每件定额补 500 元，每人每类 1 次",
+        "同期对购买新能源或符合国六排放的燃油乘用车新车发放一次性购车补贴，每人 1 次，具体细则与申报入口另行公布",
+        "国家 12 月 28 日发改环资〔2026〕1897 号已把手机、冰箱、电视移出以旧换新范围；「深圳优品购」与国家政策差异化实施，同一商品不重复叠加补贴"
+      ],
+      "points_en": [
+        "From Jan 1, 2027 Shenzhen pays a flat RMB 500 per item for phones, tablets (incl. AI study machines), smart watches/bands and smart glasses priced above RMB 6,000, once per category per person",
+        "A one-off purchase subsidy also applies to new NEV or China-6 compliant ICE passenger cars, one per person, with rules and application channel to be published",
+        "National policy No. 1897 issued Dec 28 dropped phones, fridges and TVs from the trade-in scope; Shenzhen's scheme runs separately and does not stack on the same product"
+      ],
+      "source": "IT之家（引深圳商务）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/426.htm",
+      "published_at": "2026-12-29T22:41+08:00"
+    },
+    {
+      "id": "gemini4-code-theft-1229",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "谷歌 Gemini 4 测试环境被入侵：Hydrogen、Carbon 部分模型代码被窃",
+      "title_en": "Google says intruder stole code for Gemini 4 Hydrogen and Carbon from test environment",
+      "lead": "12 月 29 日谷歌发布安全公告：12 月 24 日至 25 日一名攻击者利用涉及员工凭证的漏洞，未经授权访问托管 Gemini 模型的独立云端测试环境，取得 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分版本的代码副本，访问已被阻断，公司正与执法部门合作调查。",
+      "lead_en": "Google disclosed on Dec 29 that between Dec 24 and 25 an attacker exploited an employee-credential flaw to access an isolated cloud test environment hosting Gemini models, obtaining code copies of parts of Gemini 4 Hydrogen and Gemini 4 Carbon; access has been cut off and law enforcement is involved.",
+      "points": [
+        "入侵发生在 12 月 24–25 日，攻击者借员工凭证相关漏洞进入云端测试环境，窃取 Gemini 4 Hydrogen、Gemini 4 Carbon 两个模型部分版本代码",
+        "谷歌称无迹象显示模型被篡改、存在内部人员参与，或客户、用户及训练数据被未授权访问，产品与业务运行未受影响",
+        "应对手段包括自动化检测、反蒸馏采样、快速账号处置与 SAIF 安全框架；谷歌称针对头部 AI 企业的攻击正快速演变，行业需协同防御"
+      ],
+      "points_en": [
+        "Intrusion on Dec 24-25 via an employee-credential flaw into a cloud test environment took partial code of Gemini 4 Hydrogen and Gemini 4 Carbon",
+        "Google says no sign of model tampering, insider involvement, or unauthorized access to customer, user or training data; products ran normally",
+        "Mitigations include automated detection, anti-distillation sampling, rapid account takedown and the SAIF framework; Google says attacks on leading AI firms are evolving fast"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/424.htm",
+      "published_at": "2026-12-29T22:29+08:00"
+    },
+    {
+      "id": "denza-z-launch-1229",
+      "event_id": "denza-z-2026",
+      "category": "auto",
+      "img": "auto-3",
+      "title": "腾势 Z 上市 53.99 万元起：三电机 1604 马力，赛道版零百 1.96 秒、纽北量产电车第一",
+      "title_en": "Denza Z launches from RMB 539,900: 1,604hp tri-motor, Nürburgring record for a production EV",
+      "lead": "12 月 29 日腾势 Z 正式上市，Coupe 硬顶版 53.99 万元、Spider 敞篷版 60.99 万元、Racing 赛道版 100.99 万元（每年中国区限量 65 台），较 7 月 68 万元起的预售价明显下探；全系赠送智能家用充电桩，硬顶与敞篷版至高独享终身免费闪充。",
+      "lead_en": "Denza Z went on sale on Dec 29: Coupe hardtop from RMB 539,900, Spider convertible RMB 609,900 and Racing track version RMB 1,009,900 (65 units per year in China), well below the RMB 680,000 presale price set in July; a smart home charger is included across the range.",
+      "points": [
+        "预售价 68 万元起 → 上市 53.99 万元起：硬顶 53.99 万、敞篷 60.99 万、赛道版 100.99 万（每年中国区限量 65 台）",
+        "三电机四驱 500kW+340kW+340kW、综合 1604 马力、峰值扭矩 1240 牛·米；硬顶零百 2.25 秒、敞篷 2.3 秒、赛道版 1.96 秒，设计极速 350 公里/小时",
+        "12 月 17 日腾势官宣纽北 6 分 50 秒 964，量产电车圈速第一；赛道版最高下压力 1230 公斤，云辇-M 阻尼调节响应小于 10 毫秒，全系采用全栈自研线控转向"
+      ],
+      "points_en": [
+        "Presale RMB 680,000 → launch RMB 539,900: hardtop 539,900, convertible 609,900, Racing 1,009,900 (65 units a year in China)",
+        "Tri-motor AWD 500kW+340kW+340kW, 1,604hp combined, 1,240Nm; 0-100km/h in 2.25s (hardtop), 2.3s (convertible), 1.96s (Racing), 350km/h top speed",
+        "Denza announced a 6:50.964 Nürburgring lap on Dec 17, the fastest production EV there; Racing version makes up to 1,230kg downforce, Yunian-M damper response under 10ms, steer-by-wire standard"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/404.htm",
+      "published_at": "2026-12-29T21:13+08:00"
+    },
     {
       "id": "avatr-t09-blindorder-1229",
       "event_id": null,
@@ -200,30 +272,6 @@
       "published_at": "2026-12-29T14:59+08:00"
     },
     {
-      "id": "doogee-wide-ces27-1229",
-      "event_id": "ces-2027-opening",
-      "category": "phone",
-      "img": "phone-3",
-      "title": "DOOGEE 官宣 CES 2027 展出宽屏手机系列：行业首款「阔直板 + 背屏」",
-      "title_en": "DOOGEE Teases Wide-Screen Phone Series at CES 2027, Billed as Industry-First Wide Slab With Rear Display",
-      "lead": "国产三防手机品牌 DOOGEE 官宣 2027 年 1 月 6—9 日亮相拉斯维加斯 CES 2027，将带来宽屏智能手机系列四款机型，其中 Wide Ace Pro 背部搭载大尺寸背屏，官方称作行业首款「阔直板 + 背屏」；同场还有 7/8.68 英寸平板、8000mAh 三防机与 6.9mm 智能手表。",
-      "lead_en": "Chinese rugged-phone brand DOOGEE will appear at CES 2027 in Las Vegas from 6-9 January 2027 with a four-model wide-screen phone series; the Wide Ace Pro carries a large rear display, which the brand bills as the industry’s first “wide slab plus rear screen”. Tablets, an 8,000mAh rugged phone and a 6.9mm smartwatch are also on the stand.",
-      "points": [
-        "官宣档期（2026-12-29 09:06 报道）：2027 年 1 月 6—9 日，拉斯维加斯 CES 2027",
-        "四款机型：Wide Mini 类方形小屏、Wide Ace 背部环形彩灯与扬声器开孔、Wide Ace Pro 背部大尺寸背屏、Wide View Ultra 屏最大；Wide Core 配置为 6.38 英寸 16:10、6500mAh、Android 17、Gemini AI",
-        "同场新品：Tab G3 / G4 平板（7 英寸与 8.68 英寸）、厚 11.5mm / 8000mAh 硅电池三防机（内置 AI 陪伴与 Gemini）、Fitair 手表厚 6.9mm、AirCore 手机壳 15N 磁吸 + 360° 支架"
-      ],
-      "points_en": [
-        "Dated (reported 29 December 2026, 09:06): 6-9 January 2027, CES 2027 in Las Vegas",
-        "Four models: Wide Mini with a near-square small screen, Wide Ace with a rear ring light and speaker openings, Wide Ace Pro with a large rear display, Wide View Ultra with the largest screen; Wide Core specs list a 6.38-inch 16:10 panel, 6,500mAh, Android 17 and Gemini AI",
-        "Also shown: Tab G3 / G4 tablets (7-inch and 8.68-inch), an 11.5mm-thick rugged phone with an 8,000mAh silicon battery plus AI companion and Gemini, a 6.9mm Fitair smartwatch and AirCore cases with 15N magnets and a 360° kickstand"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/842.htm",
-      "published_at": "2026-12-29T09:06+08:00"
-    },
-    {
       "id": "starship-musk-capacity-1229",
       "event_id": "starship-2027-window",
       "category": "event",
@@ -246,30 +294,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/829.htm",
       "published_at": "2026-12-29T08:06+08:00"
-    },
-    {
-      "id": "lg-innotek-ces27-1228",
-      "event_id": "ces-2027-media-days",
-      "category": "ai",
-      "img": "ai",
-      "title": "LG Innotek 将在 CES 2027 展出约 40 款物理 AI 产品，含人形机器人掌心镜头",
-      "title_en": "LG Innotek to Show Around 40 Physical AI Products at CES 2027, Including a Palm-Sized Camera for Humanoid Hands",
-      "lead": "LG Innotek CEO 文赫洙 12 月 28 日宣布参展 CES 2027，将在拉斯维加斯会议中心西厅入口设展位，集中展出约 40 款物理 AI 产品，首次亮相机器人视觉传感、智能灵巧手与自动驾驶传感器聚合模组。",
-      "lead_en": "LG Innotek CEO Moon Hyuksoo announced on Dec 28 that the company will exhibit at CES 2027, setting up a booth at the West Hall entrance of the LVCC with about 40 Physical AI products, including first-time robot vision sensors, smart dexterous hands and an automotive sensor aggregation module.",
-      "points": [
-        "官方新闻稿 12 月 28 日（美国东部时间）发布：CES 2027 会期为 2027 年 1 月 6 日至 9 日，展位设在 LVCC 西厅入口",
-        "机器人方向首发 300 万像素机器人摄像头模组、专为人形机器人手掌设计的超小型掌心摄像头、头部多模态视觉传感器（MVS）与可调抓握力度的智能灵巧手",
-        "自动驾驶方向首度展出传感器聚合模组（SAM），并与 Applied Intuition 合作在展馆周边运行演示车，搭载 11 颗自研车载摄像头模组与 1 颗前向雷达模组"
-      ],
-      "points_en": [
-        "Official release dated Dec 28 (US Eastern): CES 2027 runs Jan 6-9, 2027, with the booth at the LVCC West Hall entrance",
-        "Robot lineup debuts a 3MP robot camera module, an ultra-compact palm camera for humanoid hands, a head-mounted multimodal vision sensor (MVS) and a smart dexterous hand with adaptive grip force",
-        "For autonomous driving it unveils a sensor aggregation module (SAM) and runs a demo car with Applied Intuition, fitted with 11 in-house camera modules and one forward radar module"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/808.htm",
-      "published_at": "2026-12-28T23:15+08:00"
     },
     {
       "id": "honor-x90-promax-0104",
@@ -318,30 +342,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/399.htm",
       "published_at": "2026-12-28T12:17+08:00"
-    },
-    {
-      "id": "vivo-y700-promax-0105",
-      "event_id": "vivo-y700-promax-2027",
-      "category": "phone",
-      "img": "phone-2",
-      "title": "vivo Y700 Pro Max 定名，1 月 5 日发布：超耐摔微晶玻璃 + 航空铝中框，自带手电筒",
-      "title_en": "vivo names Y700 Pro Max, launching 5 January with shatter-resistant glass, aluminium frame and a built-in torch",
-      "lead": "vivo 12 月 28 日官宣，“耐用科技旗舰”新机定名 vivo Y700 Pro Max，将于 2027 年 1 月 5 日发布；官方给出天圆地方经典设计、超耐摔微晶玻璃、超可靠航空铝金属中框与 5 大耐用科技，背部除环状闪光灯外另有手电筒照明部件。",
-      "lead_en": "vivo said on 28 December that its durability flagship will be called the Y700 Pro Max and launch on 5 January 2027, teasing a classic squared-circle design, shatter-resistant micro-crystal glass, an aviation-grade aluminium frame, five durability technologies and a torch emitter beside the ring flash.",
-      "points": [
-        "发布时间与命名（2026-12-28 09:09 vivo 官方）：定名 vivo Y700 Pro Max，2027 年 1 月 5 日发布，官方定位“耐用科技旗舰”",
-        "官方预热：天圆地方经典设计、“超耐摔微晶玻璃”、“超可靠航空铝金属中框”与 5 大耐用科技，主打防尘防水、续航、抗摔、通信；背部除环状闪光灯外增加手电筒照明部件",
-        "博主 @数码闲聊站 12 月 23 日爆料（未经官方确认）：一款万级大电池新机主打抗摔耐用，配微晶玻璃与同档唯一金属中框，暂定 1 月发布，“可以预订同档最强外围配置”"
-      ],
-      "points_en": [
-        "Name and date (vivo official, 28 December 2026 at 09:09): the device is the vivo Y700 Pro Max, launching 5 January 2027 and positioned as a durability flagship",
-        "Official teasers: classic squared-circle design, shatter-resistant micro-crystal glass, aviation-grade aluminium frame and five durability technologies, with dust/water resistance, battery life, drop resistance and connectivity the headline claims; a torch emitter sits beside the ring flash",
-        "Tipster Digital Chat Station (23 December, unconfirmed): a five-digit mAh battery phone focused on drop resistance, with micro-crystal glass and the only metal frame in its tier, tentatively set for a January launch"
-      ],
-      "source": "IT之家（引 vivo 官方）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/297.htm",
-      "published_at": "2026-12-28T09:09+08:00"
     },
     {
       "id": "samsung-display-ces27-1100hz",
