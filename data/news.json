@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 15:14",
+  "updated_at": "2026-12-29 17:23",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "lg-gram-pro-ces27-1229",
+      "event_id": "ces-2027-opening",
+      "category": "gadget",
+      "img": "gadget",
+      "title": "LG 预告 2027 款 gram Pro：17 英寸 RTX 5060 独显版仅 1570 克，CES 2027 亮相",
+      "title_en": "LG Previews 2027 gram Pro Lineup for CES 2027; 17-inch RTX 5060 Model Weighs 1,570 g",
+      "lead": "LG 电子 12 月 29 日宣布，将于 CES 2027 发布 2027 款 gram Pro 系列笔记本，覆盖 17 英寸两款、16 英寸 OLED 与 14 英寸 OLED 共四种规格，全系采用轻量化 Aerominum 材质，提供黑、白、银、古铜四种配色。",
+      "lead_en": "LG Electronics said on 29 December that it will launch its 2027 gram Pro laptops at CES 2027, spanning two 17-inch models plus 16-inch and 14-inch OLED versions, all built with lightweight Aerominum and offered in black, white, silver and bronze.",
+      "points": [
+        "17 英寸 RTX 5060 独显机型（17Z90VR）整机重 1570 克，较前代减重 169 克，配 90Wh 电池与双风扇散热，屏幕为 2880×1800 IPS 触控防眩光屏、支持 VRR 与 99% DCI-P3（2026-12-29 15:48）",
+        "17 英寸核显版（17Z90V）用英特尔酷睿 Ultra；16 英寸（16Z90V/16Z95V）可选英特尔或 AMD，77Wh 电池、约 1199 克、厚 12.9 毫米；16/14 英寸 OLED 峰值亮度 500 尼特、100% DCI-P3、30–120Hz VRR",
+        "LG 称 17 英寸 Aerominum 独显版是同尺寸全球最轻的 RTX 5060 笔记本，四款机型配色随规格不同而不同"
+      ],
+      "points_en": [
+        "The 17-inch RTX 5060 model (17Z90VR) weighs 1,570 g, 169 g lighter than its predecessor, with a 90Wh battery, dual-fan cooling and a 2880x1800 IPS touch anti-glare panel with VRR and 99% DCI-P3 (29 December 2026, 15:48)",
+        "The 17-inch integrated-graphics model (17Z90V) uses an Intel Core Ultra chip; the 16-inch 16Z90V/16Z95V offers Intel or AMD, a 77Wh battery, about 1,199 g and 12.9 mm thickness; the 16/14-inch OLED panels hit 500 nits, 100% DCI-P3 and 30-120Hz VRR",
+        "LG calls the 17-inch Aerominum RTX 5060 model the world’s lightest laptop of its size; colour options vary by configuration"
+      ],
+      "source": "IT之家（LG 电子官方发布）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/166.htm",
+      "published_at": "2026-12-29T15:48+08:00"
+    },
     {
       "id": "agibot-nora-unveil-1229",
       "event_id": null,
@@ -150,30 +174,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/829.htm",
       "published_at": "2026-12-29T08:06+08:00"
-    },
-    {
-      "id": "chatgpt-spotify-player-1229",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "ChatGPT 内测内置 Spotify 播放器，可在对话里直接听完整歌曲",
-      "title_en": "ChatGPT Tests Built-in Spotify Player for Full Songs Inside the Chat",
-      "lead": "独立应用研究员 @nima_owji 曝光的截图显示，ChatGPT 正在开发内置 Spotify 播放器，带播放控制、进度条与收藏按钮，用户可在对话框内直接播放完整歌曲，不必在 ChatGPT 与 Spotify 两个 App 之间来回切换。",
-      "lead_en": "Screenshots posted by independent app researcher @nima_owji show ChatGPT developing a built-in Spotify player with playback controls, a progress bar and a like button, letting users play full songs inside the chat instead of switching between the two apps.",
-      "points": [
-        "现有 ChatGPT 的 Spotify 插件已支持浏览音乐合集、创建播放列表与控制播放，新版把播放器直接嵌入对话界面",
-        "截图显示播放器含播放/暂停控制、进度条与收藏图标，并支持把 Spotify 账号与 ChatGPT 关联",
-        "ChatGPT 与 Spotify 均未公布上线时间与开放地区；本条为 12 月 29 日 06:48 的爆料级信息"
-      ],
-      "points_en": [
-        "The existing Spotify plugin in ChatGPT already browses collections, builds playlists and controls playback; the new build embeds the player directly in the chat UI",
-        "The screenshots show play/pause controls, a progress bar and a like icon, plus an option to link a Spotify account to ChatGPT",
-        "Neither ChatGPT nor Spotify has announced a release date or availability regions; leak-level information as of 06:48 on Dec 29"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/815.htm",
-      "published_at": "2026-12-29T06:48+08:00"
     },
     {
       "id": "lg-innotek-ces27-1228",
