@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:07",
+  "updated_at": "2026-12-29 15:14",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "agibot-nora-unveil-1229",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "智元超拟人机器人 NORA 发布：174cm / 49kg，29 个面部自由度、30 多种微表情",
+      "title_en": "Agibot Unveils NORA: 174cm, 49kg, 29 Facial DOF and 30+ Micro-Expressions",
+      "lead": "12 月 29 日 14:30，智元机器人正式发布超拟人高阶智能机器人 NORA，概念版首次亮相，商用版预计 2027 年推出；官方称其关节数量与自由度是普通机器人两倍，可穿人衣、已学会 30 多个舞种。",
+      "lead_en": "Agibot unveiled NORA, its super-humanoid high-end robot, at 14:30 on 29 December. The concept version debuted with a commercial version expected in 2027; Agibot says it has twice the joints and degrees of freedom of ordinary robots, can wear human clothing and has learned more than 30 dance styles.",
+      "points": [
+        "机身与关节：身高 174cm、体重 49kg，21 自由度灵巧手，首创双旋并联「芭蕾腰」（腰部 5 自由度）可下腰，腿部 6 自由度可做武打动作，镁铝合金骨架 + 柔性肌肉 + 硅基皮肤（2026-12-29 15:01）",
+        "表情与交互：29 个脸部自由度、40 组以上超拟人面部肌群，30 多种微表情、响应 <200ms；20 麦 720° 融合听觉，中文唤醒率 99.33%；首发 WITA-Omni 全模态端到端交互大模型（2026-12-29 15:01）",
+        "发布节奏：概念版 12 月 29 日首秀，商用版预计 2027 年推出；官方此前将其定位为「全球首个具身偶像」，售价与商业化计划仍未公布（2026-12-29 15:01）"
+      ],
+      "points_en": [
+        "Body and joints: 174cm tall, 49kg, 21-DOF dexterous hands, a first-of-its-kind dual-rotary parallel “ballet waist” with 5 DOF for backbends, 6-DOF legs for martial-arts moves, magnesium-aluminium frame with flexible muscles and silicon skin (29 December 2026, 15:01)",
+        "Face and interaction: 29 facial DOF and 40+ facial muscle groups produce 30+ micro-expressions with under 200ms response; a 20-mic 720-degree array reaches a 99.33% Chinese wake rate, and WITA-Omni is the first all-modal end-to-end interaction model on the robot (29 December 2026, 15:01)",
+        "Rollout: concept version shown on 29 December, commercial version expected in 2027; Agibot previously billed it as the world’s first “embodied idol”, with pricing and commercialization still undisclosed (29 December 2026, 15:01)"
+      ],
+      "source": "IT之家（引智元机器人发布会）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/102.htm",
+      "published_at": "2026-12-29T15:01+08:00"
+    },
+    {
+      "id": "huawei-ascend-2027-target-1229",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip-2",
+      "title": "日媒：DeepSeek 等中国 AI 企业向华为芯片集结，昇腾 2027 年出货目标超 200 万颗",
+      "title_en": "Nikkei: Chinese AI Firms Rally Around Huawei Silicon as Ascend Targets 2 Million Units in 2027",
+      "lead": "《日经中文网》12 月 29 日报道，DeepSeek、月之暗面、稀宇科技等正围绕华为半导体深化合作，通过技术共享抱团应对美国管制；华为力争 2027 年昇腾出货量超 200 万颗，为 2026 年的两倍以上。",
+      "lead_en": "Nikkei Chinese reported on 29 December that DeepSeek, Moonshot and MiniMax are deepening cooperation around Huawei silicon, sharing technology to offset US export controls. Huawei is targeting more than 2 million Ascend chips shipped in 2027, over double the 2026 level.",
+      "points": [
+        "合作进展：DeepSeek 12 月 14 日的 V4.1 Flash 改进版首次在训练环节同时使用英伟达与华为芯片（此前华为芯片只用于推理）；月之暗面 12 月 22 日的 Kimi K3.2 Flash 推理支持国产芯片，稀宇科技 M4 通过与华为合作提升推理效率（2026-12-29 14:59）",
+        "出货与份额：徐直军 12 月 11 日称 2026 年昇腾出货已突破 100 万颗、五年内增至 10 倍；路透称华为力争 2027 年超 200 万颗；IDC 数据显示 2026 上半年华为在中国数据中心 AI 芯片市场出货份额 28%，英伟达 34%（2026-12-29 14:59）",
+        "代工端：昇腾主要由中芯国际等代工，订单集中之下中芯国际 2026 年第三季度工厂开工率达 97%（2026-12-29 14:59）"
+      ],
+      "points_en": [
+        "Cooperation: DeepSeek’s improved V4.1 Flash, released 14 December, used both Nvidia and Huawei chips in training for the first time, versus inference-only before; Moonshot’s Kimi K3.2 Flash (22 December) supports domestic chips for inference, and MiniMax’s M4 improved inference efficiency through Huawei (29 December 2026, 14:59)",
+        "Shipments and share: Huawei’s Xu Zhijun said on 11 December that 2026 Ascend shipments passed 1 million units with a tenfold goal over five years; Reuters reports a 2027 target above 2 million; IDC puts Huawei at 28% of China’s data-centre AI chip shipments in H1 2026 versus Nvidia’s 34% (29 December 2026, 14:59)",
+        "Foundry: Ascend is mainly made by SMIC and others, and concentrated orders pushed SMIC’s Q3 2026 fab utilization to 97% (29 December 2026, 14:59)"
+      ],
+      "source": "IT之家（引《日经中文网》、路透社、IDC）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/101.htm",
+      "published_at": "2026-12-29T14:59+08:00"
+    },
     {
       "id": "huawei-nova17-0105",
       "event_id": null,
@@ -128,30 +176,6 @@
       "published_at": "2026-12-29T06:48+08:00"
     },
     {
-      "id": "samsung-xcover8-1229",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-2",
-      "title": "三星 Galaxy XCover 8 渲染图与规格曝光：换骁龙 4 Gen 6，系统升级翻倍至八次",
-      "title_en": "Samsung Galaxy XCover 8 Renders and Specs Leak: Snapdragon 4 Gen 6 and Eight OS Upgrades",
-      "lead": "SammyGuru 12 月 28 日放出三星三防手机 Galaxy XCover 8 的渲染图与规格：定位低于此前的 XCover 8 Pro Scan，面向企业团队，处理器由天玑 6100+ 换为高通骁龙 4 Gen 6，系统升级次数翻倍至八次。",
-      "lead_en": "SammyGuru published renders and specs for Samsung's rugged Galaxy XCover 8 on Dec 28: positioned below the earlier XCover 8 Pro Scan for enterprise fleets, it swaps the Dimensity 6100+ for Qualcomm's Snapdragon 4 Gen 6 and doubles OS upgrades to eight.",
-      "points": [
-        "屏幕 6.6 英寸 FHD+，刷新率由 XCover 7 的 60Hz 提升至 120Hz，并支持戴工作手套操作",
-        "骁龙 4 Gen 6 单核性能比 XCover 7 高 40% 以上、多核高三分之一以上，配 LPDDR5；电池容量不变且兼容 XCover 7 电池，底部触点支持充电底座",
-        "软件支持从「4 次系统升级 + 5 年安全更新」升至「8 次系统升级 + 8 次安全更新」；IP65/IP68、约 1.8 米跌落、-20℃ 至 50℃ 工作温度；发布时间 12-29 06:41"
-      ],
-      "points_en": [
-        "6.6-inch FHD+ display with 120Hz refresh, up from 60Hz on the XCover 7, and glove-friendly touch input",
-        "Snapdragon 4 Gen 6 delivers over 40% higher single-core and one-third higher multi-core performance than the XCover 7, with LPDDR5; battery capacity is unchanged and backward-compatible with XCover 7 packs, plus bottom pins for a charging dock",
-        "Software support rises from four OS upgrades and five years of security patches to eight OS upgrades and eight years of security updates; IP65/IP68, ~1.8m drop resistance, -20C to 50C operating range; published 06:41 on Dec 29"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/814.htm",
-      "published_at": "2026-12-29T06:41+08:00"
-    },
-    {
       "id": "lg-innotek-ces27-1228",
       "event_id": "ces-2027-media-days",
       "category": "ai",
@@ -174,30 +198,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/808.htm",
       "published_at": "2026-12-28T23:15+08:00"
-    },
-    {
-      "id": "dji-osmo-nano2-0107",
-      "event_id": null,
-      "category": "gadget",
-      "img": "gadget",
-      "title": "大疆 Osmo Nano 2 旗舰穿戴相机开启预约，定档 1 月 7 日 19:00 发布",
-      "title_en": "DJI opens reservations for Osmo Nano 2 wearable camera, launching 7 January at 19:00",
-      "lead": "大疆 12 月 28 日开启 Osmo Nano 2 预约，官方定位“旗舰穿戴相机”，一次放出六款配色；官方海报显示新品将于 2027 年 1 月 7 日 19:00 发布，截至发稿官方尚未公布传感器、续航与价格信息。",
-      "lead_en": "DJI opened reservations for the Osmo Nano 2 on 28 December, marketing it as a flagship wearable camera in six colourways; its official poster sets a 7 January 2027, 19:00 launch, with sensor, battery and pricing still undisclosed.",
-      "points": [
-        "预约信息（2026-12-28 大疆官方）：定位“旗舰穿戴相机”，共六款配色，官方暂未公布配置与价格",
-        "发布时间：官方预约海报显示 2027 年 1 月 7 日 19:00，与此前 Osmo Nano 的“拇指相机”形态同属穿戴品类",
-        "同一天撞期：1 月 7 日另有联想 moto razr X 国内发布会与联想 Tech World @ CES 2027，硬件新品集中扎堆"
-      ],
-      "points_en": [
-        "Reservations (DJI official, 28 Dec 2026): pitched as a flagship wearable camera in six colourways, specs and pricing withheld",
-        "Launch: official poster sets 7 January 2027, 19:00",
-        "Same-day crowding: 7 January also carries Lenovo’s moto razr X China launch and Lenovo Tech World @ CES 2027"
-      ],
-      "source": "IT之家（引大疆官方预约页与海报）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/761.htm",
-      "published_at": "2026-12-28T20:20+08:00"
     },
     {
       "id": "honor-x90-promax-0104",
