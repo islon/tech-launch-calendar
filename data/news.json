@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 21:17",
+  "updated_at": "2026-12-31 03:01",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "huawei-nova17-site-0105",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone",
+      "title": "华为 nova 17 标准版现身官网：四色 + 12GB/256GB·512GB，2027 年 1 月 5 日 14:30 发布",
+      "title_en": "Huawei nova 17 standard edition appears on official site with four colors and 12GB/256GB or 512GB, launching Jan 5, 2027 at 14:30",
+      "lead": "华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30，nova 17 标准版于 12 月 30 日现身华为官网，公开幻彩蓝、幻彩粉、幻夜黑、幻彩白四色与 12GB+256GB / 12GB+512GB 两个版本。",
+      "lead_en": "Huawei's nova 17 series and all-scenario launch event is set for Jan 5, 2027 at 14:30. The nova 17 standard edition surfaced on Huawei's official site on Dec 30 with four colors - Phantom Blue, Phantom Pink, Phantom Black and Phantom White - and 12GB+256GB or 12GB+512GB configurations.",
+      "points": [
+        "发布会时间确认：nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30，华为官方 12 月 29 日已公布 nova 17 标准版外观。",
+        "12 月 30 日官网上架信息：标准版提供幻彩蓝 / 幻彩粉 / 幻夜黑 / 幻彩白四色，内存存储为 12GB+256GB 与 12GB+512GB，已开启预订。",
+        "爆料规格（未经官方确认）：标准版搭载麒麟 9 系芯片、超 7000mAh 电池、方圆大矩阵 Deco；超能版为麒麟 8020 + 10000mAh 级电池；View 阔直板为天马 OLED、7000mAh + 66W + 50W、2 亿红枫三摄与 3.7X 潜望长焦，厚 6.68mm、重 199g。"
+      ],
+      "points_en": [
+        "Date locked: the nova 17 series and all-scenario launch is set for Jan 5, 2027 at 14:30; Huawei showed the standard model's design on Dec 29.",
+        "Dec 30 official-site listing: the standard edition comes in Phantom Blue, Phantom Pink, Phantom Black and Phantom White, with 12GB+256GB and 12GB+512GB variants, and pre-orders are open.",
+        "Leaked specs (not officially confirmed): Kirin 9-series chip, 7000mAh+ battery and a square matrix camera deco for the standard model; Kirin 8020 with a 10,000mAh-class battery for the Super edition; the View wide-bar model gets a Tianma OLED, 7000mAh + 66W + 50W, a 200MP triple camera with 3.7x periscope, 6.68mm thickness and 199g."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/048.htm",
+      "published_at": "2026-12-30T22:24+08:00"
+    },
+    {
+      "id": "wuhan-guanggu-3c-subsidy-2027",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-2",
+      "title": "手机国补退出后地方接力：武汉光谷 2027 上半年 3C 补贴 15%、每件最高 500 元，预算 1 亿元",
+      "title_en": "Local vouchers fill the gap after China's national phone subsidy ends: Wuhan Optics Valley offers 15% off 3C devices, up to 500 yuan each, on a 100-million-yuan budget",
+      "lead": "国家发改委、财政部 12 月 28 日通知将手机、冰箱、电视等移出全国统一补贴范围后，武汉东湖高新区商务外事局 12 月 18 日印发的 2027 年「光谷钜惠」线上零售消费券方案被网友发现：3C 数码按售价不超 15% 补贴、每件上限 500 元，2027 年 1—6 月执行，总预算不超 1 亿元。",
+      "lead_en": "After the NDRC and MOF notice of Dec 28 removed phones, refrigerators and TVs from the national subsidy scheme, netizens spotted a Dec 18 plan from the Wuhan East Lake High-tech Zone commerce bureau: the 2027 'Optics Valley Bonanza' online retail vouchers cover 3C devices at up to 15% of price, capped at 500 yuan per item, running January to June 2027 on a budget of up to 100 million yuan.",
+      "points": [
+        "12 月 30 日消息：武汉市东湖高新区商务外事局 12 月 18 日印发 2027 年「光谷钜惠」线上零售消费券方案，活动期为 2027 年 1 月至 6 月，总预算不超过 1 亿元。",
+        "3C 数码含手机、平板（含学习机）、智能手表手环，按实际售价不超过 15% 补贴、每件上限 500 元，每位消费者每类产品限补 1 件；智能家居（空调、电脑、扫地机、智能眼镜等）每件上限 1500 元。",
+        "背景是中央补贴退坡：国家发改委、财政部 12 月 28 日联合印发通知，手机、冰箱、电视等退出全国统一补贴，中央资金转向新能源车、燃气安全改造、适老化改造等方向，地方消费券开始承接部分品类。"
+      ],
+      "points_en": [
+        "Dec 30 report: the Wuhan East Lake High-tech Zone commerce bureau issued its 2027 'Optics Valley Bonanza' online retail voucher plan on Dec 18, running January-June 2027 with a budget of no more than 100 million yuan.",
+        "3C devices - phones, tablets (including learning machines) and smartwatches/bands - get up to 15% of actual price off, capped at 500 yuan per item and one item per category per consumer; smart home goods (ACs, PCs, robot vacuums, smart glasses, etc.) are capped at 1,500 yuan each.",
+        "The backdrop is the national pullback: an NDRC/MOF notice on Dec 28 removed phones, refrigerators and TVs from the nationwide subsidy, redirecting central funds to NEVs, gas-safety retrofits and elderly-friendly renovations, with local vouchers taking over some categories."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/032.htm",
+      "published_at": "2026-12-30T21:42+08:00"
+    },
     {
       "id": "samsung-dram-price-hike-1230",
       "event_id": null,
@@ -150,54 +198,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/049/817.htm",
       "published_at": "2026-12-30T16:13+08:00"
-    },
-    {
-      "id": "cn-phone-2027-wave-1230",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-3",
-      "title": "手机品类退出 2027 国补，开年第一波新机名单曝光：荣耀、华为、vivo、iQOO 在列",
-      "title_en": "Phones dropped from 2027 subsidy scheme as first 2027 handset wave leaks: Honor, Huawei, vivo, iQOO",
-      "lead": "12 月 30 日新闻联播解读确认，2027 年消费品以旧换新将冰箱、电视、手机等品类移出补贴范围；同日博主爆料国补取消后的第一波新机，荣耀 X90 Pro Max、荣耀 Power3、华为 nova17 系列、vivo Y700 Pro Max、iQOO 16R 等在列，讨论登上微博热搜。",
-      "lead_en": "State broadcaster coverage on Dec 30 confirmed fridges, TVs and phones leave the 2027 trade-in subsidy scope, while a same-day leak of the post-subsidy handset wave, led by Honor X90 Pro Max, Honor Power3, Huawei nova17, vivo Y700 Pro Max and iQOO 16R, trended on Weibo.",
-      "points": [
-        "12 月 30 日据新闻联播解读：发改环资〔2026〕1897 号文件（12 月 28 日印发）明确 2027 年“两新”政策延续，但冰箱、电视、手机等品类不再进入消费品以旧换新补贴范围。",
-        "博主 @数码闲聊站 同日爆料国补取消后第一波新机：荣耀 X90 Pro Max、荣耀 Power3、华为 nova17 系列、vivo Y700 Pro Max、iQOO 16R、REDMI Turbo6 系列，相关讨论登上微博热搜。",
-        "名单以万级毫安时大电池、抗摔耐用的中端与中低端机型为主；内存价格高企叠加国补退出，2027 开年性价比承压，阔直板/宽屏形态成为厂商新的差异化方向，深圳等地仍保留地方购新补贴。"
-      ],
-      "points_en": [
-        "Per Dec 30 state-media readout of document FGHZ [2026] No. 1897 issued Dec 28: the 2027 'two-new' policy continues, but fridges, TVs and phones exit the consumer trade-in subsidy scope.",
-        "Tipster @DigitalChatStation the same day listed the first post-subsidy handsets: Honor X90 Pro Max, Honor Power3, Huawei nova17 series, vivo Y700 Pro Max, iQOO 16R and REDMI Turbo6 series, sending the topic onto Weibo's trending list.",
-        "The lineup skews to 10,000mAh-class battery and drop-resistant mid-range and entry models; with memory prices high and the national subsidy gone, 2027 value-for-money is under pressure while wide-aspect designs become the new differentiator, and cities such as Shenzhen keep local purchase subsidies."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/764.htm",
-      "published_at": "2026-12-30T15:21+08:00"
-    },
-    {
-      "id": "xiaomi-robotics2-1230",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "小米发布 Xiaomi-Robotics-2 具身模型：200+ 开放任务，汽车产线连干 20 小时",
-      "title_en": "Xiaomi unveils Robotics-2 embodied model: 200+ open tasks, 20-hour factory shift",
-      "lead": "小米 12 月 30 日官宣发布国内首个“真实场景开箱即用”的具身模型 Xiaomi-Robotics-2，一套权重仅凭自然语言指令即覆盖 200 多个开放任务，并在小米汽车工厂连续自主作业 20 小时。",
-      "lead_en": "Xiaomi on Dec 30 unveiled Xiaomi-Robotics-2, billed as China's first embodied model usable out of the box in real scenes, covering 200+ open tasks with one weight set and running 20 hours unattended on its car factory line.",
-      "points": [
-        "12 月 30 日发布：单个模型、一套权重，仅凭自然语言指令可完成柔性物体操作、铰链机构开合、工具使用等 200 多个开放任务；48 项定量评测平均任务进度 78.1%、成功率 54.2%。",
-        "微调数据压到 20%（每项任务不足 2 小时）时，六项复杂任务平均成功率仍超同数据量最优基线两倍，与用 5 倍数据的 Xiaomi-Robotics-1、π0.5 持平。",
-        "小米汽车超级工厂拆料箱工位两台机器人连续 20 小时作业、折叠 3,294 个料箱；RoboCasa365 平均成功率 69.2% 居 Non-agentic 组第一（GPT-6.2-Astra 59.0%、Claude Opus 5.5 28.0%），小米计划开源模型并提供 API。"
-      ],
-      "points_en": [
-        "Released Dec 30: one model, one weight set, following natural-language instructions across 200+ open tasks from soft-object handling to hinge operation and tool use; on 48 benchmarked tasks it hit 78.1% average progress and 54.2% success.",
-        "With fine-tuning data cut to 20% (under 2 hours per task), average success on six complex tasks still exceeded twice the best same-data baseline and matched Xiaomi-Robotics-1 and pi0.5 trained on 5x data.",
-        "Two robots at Xiaomi's EV factory parts-box station ran 20 hours straight and folded 3,294 boxes; it tops RoboCasa365's Non-agentic group at 69.2% (GPT-6.2-Astra 59.0%, Claude Opus 5.5 28.0%), with open-sourcing and an API planned."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/685.htm",
-      "published_at": "2026-12-30T14:18+08:00"
     },
     {
       "id": "vivo-y700-promax-durable-1230",
