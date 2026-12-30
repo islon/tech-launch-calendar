@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 17:21",
+  "updated_at": "2026-12-30 19:14",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "casia-meta-solver-1230",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "中科院软件所自进化元求解器：大模型智能体自主设计算法，一套算法解多类数学问题",
+      "title_en": "CAS Institute of Software unveils self-evolving meta-solver: LLM agents design algorithms, one solver for many problem classes",
+      "lead": "新华社 12 月 30 日报道，中国科学院软件研究所团队自主研发出自进化元求解器：以基于大语言模型的智能体为框架，把不同数学结构的求解器纳入共享算法库，实现跨问题类型协同求解，并让智能体在求解过程中自主设计的专用算法可被共享复用。",
+      "lead_en": "Xinhua reported on Dec 30 that a team at the Chinese Academy of Sciences' Institute of Software has built a self-evolving meta-solver. Built on LLM agents, it pools solvers for differing mathematical structures into a shared algorithm library for cross-domain solving, and lets specialist algorithms the agent designs be reused by other solver paradigms.",
+      "points": [
+        "12 月 30 日消息：研究团队提出基于大语言模型智能体的元求解器框架，智能体先分析实例的数学结构，再跨问题类型选择并组合算法，使不同求解范式协同求解，替代过去各问题求解器互不相通的局面。",
+        "引入自进化机制：智能体在求解过程中自主设计的专用算法，经提炼后可进入共享库供不同范式复用，实现「一套算法解决多个问题」，求解经验反向持续提升智能体的算法设计能力。",
+        "该求解器已在大规模电力调度、工业通信等真实场景下验证求解性能，团队称未来有望降低求解器研发门槛、提升 AI 在复杂产业场景可信决策的能力。"
+      ],
+      "points_en": [
+        "Dec 30 report: the team proposed an LLM-agent-based meta-solver framework. The agent analyses each instance's mathematical structure, then selects and composes algorithms across problem types, so different solving paradigms work together instead of staying siloed.",
+        "A self-evolution mechanism: specialist algorithms the agent designs while solving can be distilled into the shared library and reused by other paradigms, achieving 'one algorithm set for many problems', while solving experience keeps improving the agent's design ability.",
+        "The solver has been validated on real workloads including large-scale power dispatch and industrial communications; the team says it could lower the bar for building solvers and improve trustworthy AI decision-making in complex industrial settings."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/998.htm",
+      "published_at": "2026-12-30T19:10+08:00"
+    },
+    {
+      "id": "cn-game-licenses-dec2026-1230",
+      "event_id": null,
+      "category": "internet",
+      "img": "internet",
+      "title": "12 月版号下发：226 款国产 + 7 款进口获批，米哈游《雨之城》、腾讯《遗落灯塔》拿双端",
+      "title_en": "China approves 226 domestic and 7 imported game licences in December, with miHoYo and Tencent titles cleared for PC and mobile",
+      "lead": "国家新闻出版署 12 月 30 日发布 2026 年 12 月网络游戏审批信息：226 款国产游戏、7 款进口游戏获批，另有 11 款游戏申请信息变更；米哈游《雨之城》、腾讯《遗落灯塔》、网易雷火《风华决战》均拿到移动 + 客户端双端版号。",
+      "lead_en": "China's National Press and Publication Administration published December 2026 game approvals on Dec 30: 226 domestic titles and 7 imported titles cleared, plus 11 change applications. miHoYo's City of Rain, Tencent's The Lost Lighthouse and NetEase Leihuo's Feng Hua Duel each received both mobile and PC licences.",
+      "points": [
+        "12 月 30 日国家新闻出版署公示：国产 226 款、进口 7 款，批准时间均为 2026 年 12 月 29 日，另有 11 款游戏办理信息变更。",
+        "双端成为头部产品标配：腾讯《遗落灯塔》、米哈游《雨之城》、网易雷火《风华决战》均为移动 + 客户端；进口 7 款中《激战：大牌英雄》《战意 2》同为双端，《重生 · 石器时代》仅客户端。",
+        "名单还覆盖朝夕光年《零境 · 入侵》、莉莉丝《火线黎明》、恺英《全境枪火》、4399《弹弹星球 2》等，并出现悦动元气机平台的游戏机类产品《客厅运动会》。"
+      ],
+      "points_en": [
+        "Dec 30 publication by the National Press and Publication Administration: 226 domestic and 7 imported titles, all approved on Dec 29, 2026, with 11 additional change filings.",
+        "Dual-platform is now standard for flagship titles: Tencent's The Lost Lighthouse, miHoYo's City of Rain and NetEase Leihuo's Feng Hua Duel are all mobile + PC; among imports, Guild Wars-style Brave: Big Name Heroes and Conqueror's Blade 2 are dual-platform while Rebirth: Stone Age is PC-only.",
+        "The list also covers Nuverse's Zero Realm Invasion, Lilith's Frontline Dawn, Kingnet's Full-Border Gunfire and 4399's Bounce Planet 2, plus a console-style title Living Room Sports Meeting for the YueDong YuanQi machine."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/902.htm",
+      "published_at": "2026-12-30T17:12+08:00"
+    },
     {
       "id": "miit-battery-payment-terms-1230",
       "event_id": null,
@@ -150,54 +198,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/049/684.htm",
       "published_at": "2026-12-30T14:16+08:00"
-    },
-    {
-      "id": "unsloth-qwen4-ud35-1230",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "Unsloth 新量化算法首发适配 Qwen4-35B：16GB 内存可本地跑，单张 RTX 5090 达 450 token/s",
-      "title_en": "Unsloth's new quantisation runs Qwen4-35B locally on 16GB, hits 450 tokens/s on one RTX 5090",
-      "lead": "Unsloth 推出 Dynamic v3.5（UD3.5）量化算法并首发用于 Qwen4-35B-A3B 的 GGUF 版本，15.7GB 的权重仍保留官方 FP8 版本 95% 以上的综合能力，让 16GB 内存的普通设备也能本地推理。",
-      "lead_en": "Unsloth released its Dynamic v3.5 (UD3.5) quantisation and shipped it first for Qwen4-35B-A3B GGUF weights: a 15.7GB build keeps over 95% of the official FP8 model's benchmark performance, making 16GB machines viable for local inference.",
-      "points": [
-        "12 月 29 日 Wccftech 报道、12 月 30 日披露细节：UD3.5 首发适配 Qwen4-35B-A3B，Hugging Face 可免费下载，配合 Unsloth Desktop 或兼容版 llama.cpp 运行",
-        "15.7GB 的 UD-Q2_K_XL 保留官方 FP8 版本 95.06% 综合表现、DeepSWE v1.1 得 64.60%；UD-Q8_K_XL 39.9GB 保留 98.45%，UD-Q4_K_XL 24.5GB 保留 97.08%",
-        "16GB 至 19GB 同体积下 KL 散度比 GSQ-RCO 低 11%–23%，推理长度缩短 10%–20%；UD-Q4_K_XL 搭配 Unsloth 推理引擎在单张 RTX 5090 上生成速度最高 450 token/s"
-      ],
-      "points_en": [
-        "Reported by Wccftech on Dec 29 and detailed on Dec 30: UD3.5 debuts on Qwen4-35B-A3B, free on Hugging Face and runnable via Unsloth Desktop or a compatible llama.cpp build",
-        "The 15.7GB UD-Q2_K_XL keeps 95.06% of the FP8 model's overall score and reaches 64.60% on DeepSWE v1.1; UD-Q8_K_XL at 39.9GB keeps 98.45% and UD-Q4_K_XL at 24.5GB keeps 97.08%",
-        "At 16–19GB the KL divergence is 11%–23% lower than GSQ-RCO with 10%–20% shorter reasoning traces; UD-Q4_K_XL plus Unsloth's engine hits up to 450 tokens/s on a single RTX 5090"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/661.htm",
-      "published_at": "2026-12-30T12:57:00+08:00"
-    },
-    {
-      "id": "twsc-pcie6-essd-1230",
-      "event_id": null,
-      "category": "chip",
-      "img": "chip-2",
-      "title": "德明利发布 PCIe Gen6 企业级 SSD：顺序读取 28GB/s，4K 随机写时延降到 4μs",
-      "title_en": "TWSC launches PCIe Gen6 enterprise SSDs with 28GB/s sequential reads",
-      "lead": "德明利 12 月 30 日发布两款 PCIe Gen6 企业级固态硬盘，分别采用 EDSFF E3.S 与 E1.S 外形规格，面向 2U 与 1U 服务器，顺序读取较上代 PCIe Gen5 产品提升 100%。",
-      "lead_en": "TWSC announced two PCIe Gen6 enterprise SSDs on Dec 30 in EDSFF E3.S and E1.S form factors for 2U and 1U servers, doubling sequential read throughput versus its PCIe Gen5 generation.",
-      "points": [
-        "12 月 30 日发布：TE619A 采用 EDSFF E3.S 7.5mm 规格面向 2U 服务器，TE61AA 采用 E1.S 紧凑规格适配 1U 高密度服务器",
-        "1DWPD 读密集型配置，提供 3.84TB 与 7.68TB 两种容量；TE619A 顺序读写至高 28GB/s、12.5GB/s，随机读至高 6000K IOPS，接近 PCIe Gen5 产品的两倍",
-        "4K 随机读时延 47μs，4K 随机写时延由上代 7μs 降至 4μs；单盘工作功耗 25W、空闲 8W，面向 AI 训练推理、云计算与分布式存储"
-      ],
-      "points_en": [
-        "Announced Dec 30: TE619A in EDSFF E3.S 7.5mm for 2U servers, TE61AA in the tighter E1.S form factor for 1U high-density servers",
-        "1DWPD read-intensive drives in 3.84TB and 7.68TB; TE619A reaches 28GB/s sequential read and 12.5GB/s write, with up to 6000K random-read IOPS, nearly double its PCIe Gen5 parts",
-        "4K random read latency 47μs and random write latency cut from 7μs to 4μs; 25W active and 8W idle per drive, aimed at AI training and inference, cloud and distributed storage"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/660.htm",
-      "published_at": "2026-12-30T12:54:00+08:00"
     },
     {
       "id": "vivo-y700-promax-durable-1230",
