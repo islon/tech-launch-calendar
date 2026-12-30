@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 09:40",
+  "updated_at": "2026-12-30 13:03",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "unsloth-qwen4-ud35-1230",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "Unsloth 新量化算法首发适配 Qwen4-35B：16GB 内存可本地跑，单张 RTX 5090 达 450 token/s",
+      "title_en": "Unsloth's new quantisation runs Qwen4-35B locally on 16GB, hits 450 tokens/s on one RTX 5090",
+      "lead": "Unsloth 推出 Dynamic v3.5（UD3.5）量化算法并首发用于 Qwen4-35B-A3B 的 GGUF 版本，15.7GB 的权重仍保留官方 FP8 版本 95% 以上的综合能力，让 16GB 内存的普通设备也能本地推理。",
+      "lead_en": "Unsloth released its Dynamic v3.5 (UD3.5) quantisation and shipped it first for Qwen4-35B-A3B GGUF weights: a 15.7GB build keeps over 95% of the official FP8 model's benchmark performance, making 16GB machines viable for local inference.",
+      "points": [
+        "12 月 29 日 Wccftech 报道、12 月 30 日披露细节：UD3.5 首发适配 Qwen4-35B-A3B，Hugging Face 可免费下载，配合 Unsloth Desktop 或兼容版 llama.cpp 运行",
+        "15.7GB 的 UD-Q2_K_XL 保留官方 FP8 版本 95.06% 综合表现、DeepSWE v1.1 得 64.60%；UD-Q8_K_XL 39.9GB 保留 98.45%，UD-Q4_K_XL 24.5GB 保留 97.08%",
+        "16GB 至 19GB 同体积下 KL 散度比 GSQ-RCO 低 11%–23%，推理长度缩短 10%–20%；UD-Q4_K_XL 搭配 Unsloth 推理引擎在单张 RTX 5090 上生成速度最高 450 token/s"
+      ],
+      "points_en": [
+        "Reported by Wccftech on Dec 29 and detailed on Dec 30: UD3.5 debuts on Qwen4-35B-A3B, free on Hugging Face and runnable via Unsloth Desktop or a compatible llama.cpp build",
+        "The 15.7GB UD-Q2_K_XL keeps 95.06% of the FP8 model's overall score and reaches 64.60% on DeepSWE v1.1; UD-Q8_K_XL at 39.9GB keeps 98.45% and UD-Q4_K_XL at 24.5GB keeps 97.08%",
+        "At 16–19GB the KL divergence is 11%–23% lower than GSQ-RCO with 10%–20% shorter reasoning traces; UD-Q4_K_XL plus Unsloth's engine hits up to 450 tokens/s on a single RTX 5090"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/661.htm",
+      "published_at": "2026-12-30T12:57:00+08:00"
+    },
+    {
+      "id": "twsc-pcie6-essd-1230",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip-2",
+      "title": "德明利发布 PCIe Gen6 企业级 SSD：顺序读取 28GB/s，4K 随机写时延降到 4μs",
+      "title_en": "TWSC launches PCIe Gen6 enterprise SSDs with 28GB/s sequential reads",
+      "lead": "德明利 12 月 30 日发布两款 PCIe Gen6 企业级固态硬盘，分别采用 EDSFF E3.S 与 E1.S 外形规格，面向 2U 与 1U 服务器，顺序读取较上代 PCIe Gen5 产品提升 100%。",
+      "lead_en": "TWSC announced two PCIe Gen6 enterprise SSDs on Dec 30 in EDSFF E3.S and E1.S form factors for 2U and 1U servers, doubling sequential read throughput versus its PCIe Gen5 generation.",
+      "points": [
+        "12 月 30 日发布：TE619A 采用 EDSFF E3.S 7.5mm 规格面向 2U 服务器，TE61AA 采用 E1.S 紧凑规格适配 1U 高密度服务器",
+        "1DWPD 读密集型配置，提供 3.84TB 与 7.68TB 两种容量；TE619A 顺序读写至高 28GB/s、12.5GB/s，随机读至高 6000K IOPS，接近 PCIe Gen5 产品的两倍",
+        "4K 随机读时延 47μs，4K 随机写时延由上代 7μs 降至 4μs；单盘工作功耗 25W、空闲 8W，面向 AI 训练推理、云计算与分布式存储"
+      ],
+      "points_en": [
+        "Announced Dec 30: TE619A in EDSFF E3.S 7.5mm for 2U servers, TE61AA in the tighter E1.S form factor for 1U high-density servers",
+        "1DWPD read-intensive drives in 3.84TB and 7.68TB; TE619A reaches 28GB/s sequential read and 12.5GB/s write, with up to 6000K random-read IOPS, nearly double its PCIe Gen5 parts",
+        "4K random read latency 47μs and random write latency cut from 7μs to 4μs; 25W active and 8W idle per drive, aimed at AI training and inference, cloud and distributed storage"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/660.htm",
+      "published_at": "2026-12-30T12:54:00+08:00"
+    },
+    {
+      "id": "auto-subsidy-2027-1230",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-4",
+      "title": "2027 年汽车国补落地：名下无车直接购新也能补，新能源最高每辆 1.3 万元",
+      "title_en": "China's 2027 auto subsidy: first-time EV buyers qualify, up to ¥13,000 per car",
+      "lead": "国务院同意后，国家发改委、财政部于 12 月 29 日印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》，首次把“个人直接新购新能源乘用车、新能源皮卡”写入中央补贴范围，报废、置换两档比例与 2026 年持平，燃油乘用车退出新车购置补贴。",
+      "lead_en": "Per a notice issued Dec 29 by the NDRC and MOF, China's 2027 trade-in program for the first time subsidises consumers who simply buy a new NEV passenger car or pickup, with no trade-in required; scrap and trade-in rates stay at 2026 levels, while petrol cars drop out of the central new-car subsidy.",
+      "points": [
+        "报废本人名下乘用车或皮卡并购置新能源车：补车价 12%，每辆上限 2 万元；置换同类车辆：补车价 8%，每辆上限 1.5 万元，两档比例与上限均与 2026 年一致",
+        "12 月 30 日披露的新增条款：直接新购新能源乘用车、新能源皮卡补车价 6%、每辆上限 1.3 万元；新能源皮卡首次纳入补贴，2027 年不再对燃油乘用车发放中央新车购置补贴",
+        "乘联分会崔东树 12 月 30 日预计 2027 年国内乘用车零售约 1900 万台、同比增长 3%，新能源零售渗透率有望达 75%；截至 10 月 28 日以旧换新已带动相关商品销售超 2 万亿元、惠及超 2.57 亿人次"
+      ],
+      "points_en": [
+        "Scrapping an owned car or pickup and buying an NEV: 12% of the price, capped at ¥20,000 per vehicle; trading one in: 8%, capped at ¥15,000 — both unchanged from 2026",
+        "New on Dec 30: a straight purchase of an NEV passenger car or pickup gets 6% of the price, capped at ¥13,000; NEV pickups enter the scheme for the first time and petrol passenger cars lose the central new-car subsidy in 2027",
+        "CPCA's Cui Dongshu said on Dec 30 that 2027 passenger-car retail sales should reach about 19 million units, up 3% year on year, with NEV penetration near 75%; trade-ins had driven over ¥2 trillion in sales and reached more than 257 million people by Oct 28"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/659.htm",
+      "published_at": "2026-12-30T12:39:00+08:00"
+    },
     {
       "id": "ai-ceo-scalare-1230",
       "event_id": null,
@@ -176,30 +248,6 @@
       "published_at": "2026-12-29T20:44+08:00"
     },
     {
-      "id": "tencent-xiaoyuan-agent-1229",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "腾讯个人 AI 助手「小元」上架安卓商店：一句话点外卖、叫车、订餐厅，仍需邀请码",
-      "title_en": "Tencent ships personal AI agent Xiaoyuan on Android stores, invite-only for now",
-      "lead": "12 月 29 日腾讯元宝团队打造的「小元」安卓版上架小米、华为、vivo 等应用商店（iOS 版 12 月 25 日已上架），可一句话点外卖、叫车、订餐厅、创建会议并支持屏幕共享指导，目前仍需邀请码。",
-      "lead_en": "Tencent's Yuanbao team shipped the Android build of its personal AI agent Xiaoyuan to Xiaomi, Huawei and vivo stores on Dec 29 (iOS landed Dec 25), handling one-sentence food delivery, ride-hailing, restaurant booking and meeting creation plus screen-share guidance, still invite-only.",
-      "points": [
-        "iOS 版 12 月 25 日上架 App Store，安卓版 12 月 29 日上架小米、华为、vivo 等商店，但进入仍需邀请码",
-        "能力覆盖餐厅查找与订座、点外卖、一句话叫车、按时间与价格筛选航班、行程规划，以及经授权后创建 / 更新会议、查询纪要与待办、定时播报新闻",
-        "下单、拨打电话等操作需用户确认后执行；字节「小豆」已于 2026 年 11 月开启邀请制公测，大厂个人智能体赛道正面竞争"
-      ],
-      "points_en": [
-        "iOS build hit the App Store on Dec 25; Android build reached Xiaomi, Huawei and vivo stores on Dec 29, still gated by invite codes",
-        "Covers restaurant search and booking, food delivery, one-sentence ride-hailing, flight filtering by time and price, trip planning, and with authorization meeting creation/update, minutes and to-dos, scheduled news briefings",
-        "Orders and calls require explicit user confirmation; ByteDance's Xiaodou entered invite-only beta in Nov 2026, setting up direct competition among big-tech personal agents"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/362.htm",
-      "published_at": "2026-12-29T19:41+08:00"
-    },
-    {
       "id": "lenovo-thinkbook-6in1-1229",
       "event_id": "lenovo-tech-world-2027",
       "category": "gadget",
@@ -222,54 +270,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/049/356.htm",
       "published_at": "2026-12-29T19:19+08:00"
-    },
-    {
-      "id": "tesla-doorhandle-probe-1229",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto",
-      "title": "美国监管将特斯拉电子门把手调查扩至约 370 万辆，覆盖全系车型",
-      "title_en": "US Regulator Widens Tesla Electronic Door Handle Probe to About 3.7 Million Vehicles",
-      "lead": "路透社 12 月 29 日报道，在接到多起车内人员被困投诉后，美国国家公路交通安全管理局（NHTSA）已将特斯拉电子车门把手潜在缺陷的调查从初步评估升级为工程分析，范围扩大到约 370 万辆，覆盖 Model S、Model X、Model 3、Model Y 及 Cybertruck 全系。",
-      "lead_en": "Reuters reported on 29 December that, after multiple complaints of occupants trapped inside, the US National Highway Traffic Safety Administration escalated its probe into Tesla electronic door handles from a preliminary evaluation to an engineering analysis, expanding it to about 3.7 million vehicles across Model S, Model X, Model 3, Model Y and Cybertruck.",
-      "points": [
-        "调查最初于 2025 年 9 月启动，当时仅涉及约 17.4 万辆 2021 款 Model Y；升级后若认定存在安全缺陷，后续可能要求特斯拉召回（2026-12-29 18:42）",
-        "NHTSA 已收到 34 起门把手故障投诉，其中 29 起报告乘员被困、1 起记录受伤，暂无碰撞、起火或死亡报告",
-        "相关车型断电后车门锁与电子门把手仅依赖 12 伏低压电池供电，亏电时车外需接外置电源搭电，车内虽有机械解锁拉手但仍有乘员无法找到或操作"
-      ],
-      "points_en": [
-        "The probe opened in September 2025 covering only about 174,000 model-year 2021 Model Y vehicles; after the escalation a confirmed defect could lead to a recall (29 December 2026, 18:42)",
-        "NHTSA has received 34 door-handle complaints, 29 of them reporting occupants trapped and one recorded injury, with no crashes, fires or deaths reported",
-        "After a power loss the locks and electronic handles rely solely on the 12-volt battery; when it is drained, outsiders must back-feed power, and some occupants cannot find or operate the mechanical release inside"
-      ],
-      "source": "IT之家（引路透社）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/340.htm",
-      "published_at": "2026-12-29T18:42+08:00"
-    },
-    {
-      "id": "jd-nirvana-plan-1229",
-      "event_id": null,
-      "category": "internet",
-      "img": "internet",
-      "title": "刘强东内部启动「涅槃计划」：AI 与机器人浪潮下力保京东一线员工岗位",
-      "title_en": "JD.com Launches Internal “Nirvana Plan” to Protect Frontline Jobs in the AI and Robotics Era",
-      "lead": "京东集团 12 月 29 日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与全球客服中心、全球培训中心组成六大全球运营中心；CEO 许冉透露刘强东今年已在内部启动「涅槃计划」，核心是在 AI 与机器人浪潮中尽量保住一线员工岗位。",
-      "lead_en": "JD.com said on 29 December that it is building four global operations centres for agents, robots, autonomous delivery vehicles and drones in Suqian, Jiangsu, joining its global customer-service and training centres to form six global operations hubs. CEO Xu Ran said founder Liu Qiangdong launched an internal “Nirvana Plan” this year aimed at protecting frontline jobs amid the AI and robotics wave.",
-      "points": [
-        "许冉称京东已在全国签约超过 120 所学校分批培训员工，计划建立 80 个机器人产业基地与 10 个培训认证中心，帮助一线员工学习机器人维修等新技能（2026-12-29 18:11）",
-        "未来五年以 JoyAI、具身智能、六大中心为物理 AI「三驾马车」，完成超百亿次真实世界任务、采集超千万小时具身智能数据，并采购 300 万台机器人、100 万台无人车、10 万架无人机",
-        "六大全球中心已带动超 10 万人就业、累计培训超百万人次，直接创造智能体训练师、机器人遥操工程师、无人机飞手等近 20 个 AI 相关新岗位"
-      ],
-      "points_en": [
-        "Xu Ran said JD has signed up more than 120 schools nationwide for phased retraining and plans 80 robotics industrial bases plus 10 training and certification centres to teach frontline staff skills such as robot maintenance (29 December 2026, 18:11)",
-        "Over five years the group will run JoyAI, embodied intelligence and the six hubs as a physical-AI “troika”, completing over 10 billion real-world tasks, collecting more than 10 million hours of embodied data and buying 3 million robots, 1 million unmanned vehicles and 100,000 drones",
-        "The six hubs already support over 100,000 jobs and more than 1 million training sessions, directly creating nearly 20 new AI roles such as agent trainers, robot teleoperation engineers and drone pilots"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/324.htm",
-      "published_at": "2026-12-29T18:11+08:00"
     },
     {
       "id": "lg-gram-pro-ces27-1229",
