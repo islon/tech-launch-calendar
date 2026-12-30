@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 03:01",
+  "updated_at": "2026-12-31 07:01",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "moto-razr-x-wide-fold",
+      "event_id": "moto-razr-x-china-2027",
+      "category": "phone",
+      "img": "phone-2",
+      "title": "moto razr X（Razr Flex 27）宣传图再曝：4.97 英寸外屏 + 6.92 英寸内屏、支持手写笔，1 月 7 日开售",
+      "title_en": "moto razr X (Razr Flex 27) promo images leak again: 4.97-inch cover and 6.92-inch inner display, stylus support, on sale 7 January",
+      "lead": "爆料人 Evan Blass 12 月 30 日在 X 放出疑似官方宣传图，摩托罗拉首款阔折叠 moto razr X（海外名 Razr Flex 27）外屏 4.97 英寸、内屏 6.92 英寸，内屏支持手写笔记与绘画；官方已定档 2027 年 1 月 7 日开售。",
+      "lead_en": "Tipster Evan Blass posted what look like official promo images on X on 30 December: Motorola's first wide foldable, the moto razr X (Razr Flex 27 overseas), has a 4.97-inch cover screen and a 6.92-inch inner display that supports stylus note-taking and drawing. The phone is officially set to go on sale on 7 January 2027.",
+      "points": [
+        "宣传图曝光（2026-12-30 Evan Blass 在 X 发布，IT之家 12-31 06:55 转述）：机身背面布面质感、药丸形摄像头模组，半折叠可立于桌面拍照录像；官方保护壳与 Zagg 透明壳均内置磁吸环",
+        "尺寸与配置（爆料）：4.97 英寸外屏 + 6.92 英寸可折叠内屏（三星 Galaxy Z Fold8 为 5.5/7.6 英寸），骁龙 8 Gen 5、5000mAh 电池、双 50MP 后摄 + 内外屏各 3200 万前摄，无线充电最高 15W（Qi2 EPP，机身无内置磁铁，需配磁吸壳）",
+        "开售节奏：联想 moto 官方 12 月 24 日已在京东开启预约，2027 年 1 月 7 日正式开售，官方话术“能一手把握的‘阔’”；此前 12 月 28 日线索显示折叠态支持微信平板登录"
+      ],
+      "points_en": [
+        "Promo images (posted by Evan Blass on X on 30 December 2026; reported by IT之家 at 06:55 on 31 December): fabric-textured back, pill-shaped camera module and a half-folded stand mode for photos and video; both the official case and Zagg's clear case have built-in magnet rings",
+        "Size and specs (leaks): 4.97-inch cover screen plus a 6.92-inch foldable inner display (Galaxy Z Fold8 is 5.5/7.6 inches), Snapdragon 8 Gen 5, 5,000 mAh battery, dual 50MP rear cameras and 32MP selfie cameras on both screens, wireless charging up to 15W (Qi2 EPP; no magnets in the body, so a magnetic case is required)",
+        "Sales timeline: Lenovo moto opened JD.com reservations on 24 December, with sales starting 7 January 2027 and the teaser line 'a wide shape you can hold one-handed'; a 28 December tip also said WeChat tablet login works while folded"
+      ],
+      "source": "IT之家（引 Evan Blass 宣传图）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/066.htm",
+      "published_at": "2026-12-31T06:55+08:00"
+    },
     {
       "id": "huawei-nova17-site-0105",
       "event_id": null,
@@ -342,30 +366,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/048/757.htm",
       "published_at": "2026-12-28T19:56+08:00"
-    },
-    {
-      "id": "moto-razr-x-wide-fold",
-      "event_id": "moto-razr-x-china-2027",
-      "category": "phone",
-      "img": "phone-2",
-      "title": "moto razr X 折叠态支持微信平板登录，1 月 7 日正式开售",
-      "title_en": "moto razr X supports WeChat tablet login when folded, on sale 7 January",
-      "lead": "摩托罗拉首款阔折叠 moto razr X 已官宣 1 月 7 日开售，官方预告强调“能一手把握的‘阔’”；博主实测线索显示，该机折叠态同样支持微信平板登录。",
-      "lead_en": "Motorola’s first wide foldable, the moto razr X, is officially set to go on sale on 7 January with a teaser stressing a wide shape you can still hold one-handed; a tipster notes it also supports WeChat’s tablet login while folded.",
-      "points": [
-        "开售信息（2026-12-28 联想 moto 官方预告）：1 月 7 日正式开售，官方话术为“能一手把握的‘阔’”；此前 12 月 24 日已在京东开启预约",
-        "新功能线索（博主 @肥威）：折叠态同样支持微信平板登录，小折叠也能用平板版微信的多设备能力",
-        "外观与配置（渲染图与爆料，未官宣）：外屏边缘微弧玻璃过渡、实体按键集中排布于机身右侧；骁龙 8 Gen5、5000mAh 电池、支持无线充电"
-      ],
-      "points_en": [
-        "Sales info (Lenovo moto official teaser, 28 December 2026): on sale 7 January, teased as a wide shape you can hold one-handed; reservations opened on JD.com on 24 December",
-        "New capability (tipster @肥威): WeChat tablet login also works in the folded state, giving the small foldable the multi-device tablet experience",
-        "Design and specs (renders and leaks, not official): micro-curved glass at the cover-screen edges, side buttons clustered on the right; Snapdragon 8 Gen 5, 5,000 mAh battery and wireless charging"
-      ],
-      "source": "IT之家（引联想 moto 官方预告）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/399.htm",
-      "published_at": "2026-12-28T12:17+08:00"
     },
     {
       "id": "samsung-first-look-ces27",
