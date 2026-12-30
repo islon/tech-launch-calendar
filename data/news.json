@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 15:11",
+  "updated_at": "2026-12-30 17:21",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "miit-battery-payment-terms-1230",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-2",
+      "title": "工信部、市场监管总局督导车企与电池厂账期：实地核查比亚迪、赛力斯、上汽付款周期",
+      "title_en": "China regulators audit payment terms at BYD, Seres, SAIC and battery makers",
+      "lead": "工信部 12 月 30 日通报，工信部会同市场监管总局开展汽车、动力电池企业优化账期管理专题督导调研，派第三方专家赴比亚迪、赛力斯、上汽集团、欣旺达、中创新航实地核查货款支付方式与实际付款周期。",
+      "lead_en": "MIIT said Dec 30 that it and the market regulator ran a targeted audit of payment terms at automakers and battery suppliers, sending third-party experts to BYD, Seres, SAIC, Sunwoda and CALB to check payment methods and actual payment cycles.",
+      "points": [
+        "12 月 30 日通报：两部门组织汽车与动力电池企业优化账期管理专题督导调研，重点了解向供应商支付货款的具体方式、内部管理机制和实际付款周期，督促及时支付账款。",
+        "调研落实《保障中小企业款项支付条例》以及《关于加强中小企业回款难问题治理有关工作的通知》《关于推动汽车企业规范供应商账款支付优化账期管理的通知》要求。",
+        "工信部称将建立监督检查机制，按“企业报送、专班核查、专家评议、公开发布”思路对汽车及动力电池企业账款支付情况调研评估并公开发布，常态化推进账期规范。"
+      ],
+      "points_en": [
+        "Dec 30 notice: the two regulators ran a themed inspection on payment-term management at automakers and battery makers, focusing on payment methods, internal controls and actual payment cycles and pressing for timely payment.",
+        "The audit enforces the Regulations on Guaranteeing Payments to Small and Medium Enterprises plus two notices on easing payment delays for SMEs and standardizing automakers' supplier payment terms.",
+        "MIIT said it will set up a supervisory mechanism following a 'company reporting, task-force verification, expert review, public disclosure' approach, assessing and publishing payment performance to make shorter terms the norm."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/884.htm",
+      "published_at": "2026-12-30T17:04+08:00"
+    },
+    {
+      "id": "gemini-live-android-control-1230",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "谷歌 Gemini Live 新功能曝光：AI 可直接操控用户正在使用的安卓应用",
+      "title_en": "Gemini Live may soon control the Android apps you are actually using",
+      "lead": "12 月 30 日 Android Authority 拆解安卓版 Google App 17.88 发现，谷歌正为 Gemini Live 准备“Start Real Time Computer Use”能力，让 AI 直接操控用户当前打开的安卓应用，形态接近 OpenAI 的 Skydive。",
+      "lead_en": "A Dec 30 teardown of Google App 17.88 for Android by Android Authority found signs Google is preparing a 'Start Real Time Computer Use' capability that would let Gemini Live drive the apps a user is actively using, similar to OpenAI's Skydive.",
+      "points": [
+        "12 月 30 日曝光：Gemini Live 聊天输入栏快捷入口旁新增鼠标指针形状按钮，长按显示“Start Real Time Computer Use”，相关代码中出现多处屏幕控制内容。",
+        "现版 Gemini 已能在独立虚拟手机中代用户打车比价、下单购物、订咖啡；今年 12 月升级后 Gemini Live 可后台并行多任务，结束通话或锁屏后仍继续执行，新功能拟把屏幕共享与自动化操作合并。",
+        "谷歌屏幕自动化当前已支持 40 多款应用，新能力可能以白名单限制范围；Android 17 提供系统级自动化权限，由用户自行决定 AI 助手可操控哪些应用。"
+      ],
+      "points_en": [
+        "Disclosed Dec 30: a cursor-shaped button now sits beside the Gemini Live shortcut in the chat input bar, showing 'Start Real Time Computer Use' on long-press, with multiple screen-control references in the code.",
+        "Gemini today already handles ride-hailing price checks, shopping and coffee orders inside a separate virtual phone; a December update let Gemini Live run tasks in the background even after a call ends or the screen locks, and the new feature merges screen sharing with automation.",
+        "Gemini's screen automation covers 40-plus apps so far and the new capability may be whitelist-gated; Android 17 provides system-level automation permissions that let users choose which apps an AI assistant may operate."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/817.htm",
+      "published_at": "2026-12-30T16:13+08:00"
+    },
+    {
+      "id": "cn-phone-2027-wave-1230",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-3",
+      "title": "手机品类退出 2027 国补，开年第一波新机名单曝光：荣耀、华为、vivo、iQOO 在列",
+      "title_en": "Phones dropped from 2027 subsidy scheme as first 2027 handset wave leaks: Honor, Huawei, vivo, iQOO",
+      "lead": "12 月 30 日新闻联播解读确认，2027 年消费品以旧换新将冰箱、电视、手机等品类移出补贴范围；同日博主爆料国补取消后的第一波新机，荣耀 X90 Pro Max、荣耀 Power3、华为 nova17 系列、vivo Y700 Pro Max、iQOO 16R 等在列，讨论登上微博热搜。",
+      "lead_en": "State broadcaster coverage on Dec 30 confirmed fridges, TVs and phones leave the 2027 trade-in subsidy scope, while a same-day leak of the post-subsidy handset wave, led by Honor X90 Pro Max, Honor Power3, Huawei nova17, vivo Y700 Pro Max and iQOO 16R, trended on Weibo.",
+      "points": [
+        "12 月 30 日据新闻联播解读：发改环资〔2026〕1897 号文件（12 月 28 日印发）明确 2027 年“两新”政策延续，但冰箱、电视、手机等品类不再进入消费品以旧换新补贴范围。",
+        "博主 @数码闲聊站 同日爆料国补取消后第一波新机：荣耀 X90 Pro Max、荣耀 Power3、华为 nova17 系列、vivo Y700 Pro Max、iQOO 16R、REDMI Turbo6 系列，相关讨论登上微博热搜。",
+        "名单以万级毫安时大电池、抗摔耐用的中端与中低端机型为主；内存价格高企叠加国补退出，2027 开年性价比承压，阔直板/宽屏形态成为厂商新的差异化方向，深圳等地仍保留地方购新补贴。"
+      ],
+      "points_en": [
+        "Per Dec 30 state-media readout of document FGHZ [2026] No. 1897 issued Dec 28: the 2027 'two-new' policy continues, but fridges, TVs and phones exit the consumer trade-in subsidy scope.",
+        "Tipster @DigitalChatStation the same day listed the first post-subsidy handsets: Honor X90 Pro Max, Honor Power3, Huawei nova17 series, vivo Y700 Pro Max, iQOO 16R and REDMI Turbo6 series, sending the topic onto Weibo's trending list.",
+        "The lineup skews to 10,000mAh-class battery and drop-resistant mid-range and entry models; with memory prices high and the national subsidy gone, 2027 value-for-money is under pressure while wide-aspect designs become the new differentiator, and cities such as Shenzhen keep local purchase subsidies."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/049/764.htm",
+      "published_at": "2026-12-30T15:21+08:00"
+    },
     {
       "id": "zte-shenqi-nifei-1230",
       "event_id": null,
@@ -128,54 +200,6 @@
       "published_at": "2026-12-30T12:54:00+08:00"
     },
     {
-      "id": "auto-subsidy-2027-1230",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto-4",
-      "title": "2027 年汽车国补落地：名下无车直接购新也能补，新能源最高每辆 1.3 万元",
-      "title_en": "China's 2027 auto subsidy: first-time EV buyers qualify, up to ¥13,000 per car",
-      "lead": "国务院同意后，国家发改委、财政部于 12 月 29 日印发《关于 2027 年实施大规模设备更新和消费品以旧换新政策的通知》，首次把“个人直接新购新能源乘用车、新能源皮卡”写入中央补贴范围，报废、置换两档比例与 2026 年持平，燃油乘用车退出新车购置补贴。",
-      "lead_en": "Per a notice issued Dec 29 by the NDRC and MOF, China's 2027 trade-in program for the first time subsidises consumers who simply buy a new NEV passenger car or pickup, with no trade-in required; scrap and trade-in rates stay at 2026 levels, while petrol cars drop out of the central new-car subsidy.",
-      "points": [
-        "报废本人名下乘用车或皮卡并购置新能源车：补车价 12%，每辆上限 2 万元；置换同类车辆：补车价 8%，每辆上限 1.5 万元，两档比例与上限均与 2026 年一致",
-        "12 月 30 日披露的新增条款：直接新购新能源乘用车、新能源皮卡补车价 6%、每辆上限 1.3 万元；新能源皮卡首次纳入补贴，2027 年不再对燃油乘用车发放中央新车购置补贴",
-        "乘联分会崔东树 12 月 30 日预计 2027 年国内乘用车零售约 1900 万台、同比增长 3%，新能源零售渗透率有望达 75%；截至 10 月 28 日以旧换新已带动相关商品销售超 2 万亿元、惠及超 2.57 亿人次"
-      ],
-      "points_en": [
-        "Scrapping an owned car or pickup and buying an NEV: 12% of the price, capped at ¥20,000 per vehicle; trading one in: 8%, capped at ¥15,000 — both unchanged from 2026",
-        "New on Dec 30: a straight purchase of an NEV passenger car or pickup gets 6% of the price, capped at ¥13,000; NEV pickups enter the scheme for the first time and petrol passenger cars lose the central new-car subsidy in 2027",
-        "CPCA's Cui Dongshu said on Dec 30 that 2027 passenger-car retail sales should reach about 19 million units, up 3% year on year, with NEV penetration near 75%; trade-ins had driven over ¥2 trillion in sales and reached more than 257 million people by Oct 28"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/659.htm",
-      "published_at": "2026-12-30T12:39:00+08:00"
-    },
-    {
-      "id": "ai-ceo-scalare-1230",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "澳洲投资机构 CEO 离职不补位，职责交由 AI 与四位合伙人分担",
-      "title_en": "Australian investment firm replaces outgoing CEO with AI plus four partners",
-      "lead": "澳大利亚上市投资机构 Scalare Partners 在 12 月 29 日提交监管的文件中确认，CEO 卡罗琳・布里兹已辞职并留任 3 个月兼职顾问，公司暂不任命新 CEO，原职责由四位合伙人与 AI 工具共同分担。",
-      "lead_en": "Australia-listed investment firm Scalare Partners told regulators on Dec 29 that CEO Carolyn Breeze has resigned, staying on as a part-time adviser for three months; no successor will be named yet, with her duties shared by four partners and AI tools.",
-      "points": [
-        "12 月 29 日申报文件显示，公司“稍后会考虑任命新的首席执行官”，在此之前原 CEO 职责由四位合伙人加 AI 工具分担。",
-        "为聚焦盈利，董事会成员缩减至 3 人；公司称 AI 已在财务、人力资源、合规和营销环节带来效率提升。",
-        "公司第三季度净现金流出 116 万澳元（约 503.8 万元人民币），股价 10 月曾触及 5.47 澳元年内高点，目前约 1.70 澳元。"
-      ],
-      "points_en": [
-        "The Dec 29 filing says a new CEO will be considered later; until then the role is split between four partners and AI tools.",
-        "The board was cut to three members to focus on profitability; the firm says AI already improves finance, HR, compliance and marketing.",
-        "Q3 net cash outflow was A$1.16 million (about RMB 5.04 million); shares peaked at A$5.47 in October and now trade near A$1.70."
-      ],
-      "source": "IT之家（引 Business Insider）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/468.htm",
-      "published_at": "2026-12-30T09:25+08:00"
-    },
-    {
       "id": "vivo-y700-promax-durable-1230",
       "event_id": "vivo-y700-promax-2027",
       "category": "phone",
@@ -198,30 +222,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/049/466.htm",
       "published_at": "2026-12-30T09:17+08:00"
-    },
-    {
-      "id": "google-tpu-nvidia-1230",
-      "event_id": null,
-      "category": "chip",
-      "img": "chip",
-      "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
-      "title_en": "Google AI chip output may match Nvidia next year; Meta said to have booked a large TPU order",
-      "lead": "路透社 12 月 30 日援引两名知情人士报道：谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心，并预计明年在台积电等代工厂的新品产量将与英伟达大致持平；另一名知情人士称，Meta 最近同意从谷歌与黑石集团的合资企业 Crux AI 租下 2027 年大部分 TPU 算力。",
-      "lead_en": "Reuters reported on Dec 30, citing two sources, that Google is widening external sales of its in-house AI chips beyond its own data centers and expects next year's output at TSMC and other foundries to roughly match Nvidia's; another source said Meta recently agreed to rent most of its 2027 TPU capacity from Crux AI, Google's joint venture with Blackstone.",
-      "points": [
-        "路透社 12 月 30 日报道称，谷歌在台积电等代工厂的 AI 芯片新品产量明年预计与英伟达大致持平，销售对象从自家数据中心扩展到外部客户；谷歌与 Crux AI 均拒绝置评，英伟达、Meta 未回应，台积电称不就传闻与个别客户业务置评",
-        "一名知情人士称 Meta 已同意从谷歌与黑石合资的 Crux AI 租下 2027 年大部分 TPU 算力，越来越多企业开始考虑 AMD 与谷歌的替代方案，对 CUDA 软件平台的依赖度下降",
-        "英伟达此前称产品供不应求，预计下一财年营收增长 75%、有望突破 7000 亿美元（约 4.68 万亿元人民币），三名了解协议的人士称其多项重大合作不太可能破裂"
-      ],
-      "points_en": [
-        "Reuters said on Dec 30 that Google's AI chip output at TSMC and other foundries is expected to roughly match Nvidia's next year, with sales extending beyond its own data centers; Google and Crux AI declined to comment, Nvidia and Meta did not respond, TSMC said it does not comment on rumors or individual customers",
-        "A source said Meta has agreed to rent most of its 2027 TPU capacity from Crux AI, Google's JV with Blackstone; more firms are weighing AMD and Google alternatives as reliance on CUDA declines",
-        "Nvidia has said its products are sold out and expects revenue to grow 75% next fiscal year, potentially past $700 billion (about 4.68 trillion yuan); three people familiar with its deals said major partnerships are unlikely to break"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/442.htm",
-      "published_at": "2026-12-30T07:03+08:00"
     },
     {
       "id": "denza-z-launch-1229",
