@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 19:14",
+  "updated_at": "2026-12-31 21:43",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "mg-cease-ice-mainland-1231",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-3",
+      "title": "上汽 MG 2026 全球销量破 111 万台，2027 年起中国大陆停产燃油车",
+      "title_en": "SAIC MG Passes 1.11 Million Global Sales, Ends ICE Sales in Mainland China from 2027",
+      "lead": "上汽 MG 12 月 31 日晚公布 2026 年成绩单，全球累计销量突破 111 万台，并确认自 2027 年 1 月 1 日起面向中国大陆市场停产燃油车。",
+      "lead_en": "SAIC MG reported 2026 global sales of over 1.11 million units on the evening of Dec 31 and confirmed it will stop selling combustion-engine cars in mainland China from Jan 1, 2027.",
+      "points": [
+        "2026-12-31 21:26 发布的成绩单显示，MG 品牌全球累计销量突破 111 万台；12 月全球新能源销量 95000+ 台、国内新能源 40000+ 台、国内 MG 07 交付 20000+ 台。",
+        "MG 已于 2026-11-27 官宣，自 2027-01-01 起在中国大陆停产燃油车，既有燃油车主继续享受维保服务与全周期零部件供给。",
+        "这条时间线与 2027 年 1 月 1 日生效的多项新规同档：新申报车型车门把手、组合驾驶辅助系统安全要求同步执行。"
+      ],
+      "points_en": [
+        "Figures released at 21:26 on Dec 31 show MG global sales above 1.11 million units in 2026, with 95,000+ NEVs sold worldwide in December, 40,000+ in China and 20,000+ MG 07 deliveries domestically.",
+        "MG announced on Nov 27, 2026 that it would stop producing combustion-engine cars for mainland China from Jan 1, 2027, while keeping maintenance and full-lifecycle parts supply for existing ICE owners.",
+        "The switch lands on the same Jan 1, 2027 date as new rules on door handles and driver-assistance safety requirements for newly homologated models."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/655.htm",
+      "published_at": "2026-12-31T21:26:00+08:00"
+    },
+    {
+      "id": "miit-wearable-network-access-1231",
+      "event_id": null,
+      "category": "gadget",
+      "img": "gadget",
+      "title": "工信部印发智能穿戴进网管理通知，智能眼镜 / 手表须先拿进网许可",
+      "title_en": "MIIT Requires Network-Access Licences for Smart Glasses and Watches",
+      "lead": "工信部 12 月 21 日印发《关于加强智能穿戴设备进网管理工作的通知》（工信厅信管〔2026〕50 号），12 月 31 日公开：接入公用电信网的智能眼镜、智能手表 / 手环须先取得电信设备进网许可。",
+      "lead_en": "China’s MIIT issued a notice on smart-wearable network access on Dec 21, published on Dec 31, requiring telecom network-access licences for smart glasses, watches and bands.",
+      "points": [
+        "通知共 7 项部署：明确设备进网要求、组织产品风险评估、强化进网检测、优化许可程序、规范许可标志、强化证后监督、规范销售管理。",
+        "对预置安装智能体的穿戴设备须开展设备与网络运行、用户权益保护、涉诈风险评估，并检测终端安全、个人信息保护、反诈技防能力。",
+        "自 2027-12-31 起未依法获证产品不得继续生产销售；商务部数据显示 2026 年 1—11 月智能穿戴网上零售额同比 +14.5%，智能手表 +18.7%、AI 眼镜 +83.3%。"
+      ],
+      "points_en": [
+        "The notice sets seven tasks: licensing requirements, product risk assessment, network-access testing, procedure streamlining, licence-mark rules, post-licence supervision and retail management.",
+        "Wearables with built-in AI agents face risk assessments covering device and network operation, user rights and fraud, plus testing of terminal security, privacy protection and anti-fraud safeguards.",
+        "From Dec 31, 2027, unlicensed products may no longer be produced or sold; commerce ministry data shows Jan-Nov 2026 wearable online retail up 14.5% year on year, smartwatches +18.7% and AI glasses +83.3%."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/653.htm",
+      "published_at": "2026-12-31T21:21:00+08:00"
+    },
+    {
+      "id": "p256-deprecated-nsa-1231",
+      "event_id": null,
+      "category": "internet",
+      "img": "internet",
+      "title": "美国五部门点名 P-256 等 4 类高危加密算法，2027 年底后禁用",
+      "title_en": "US Agencies Flag P-256 and Three Other Crypto Families for Retirement",
+      "lead": "NSA 联合 ODNI、ONCD、CISA、NIST 于当地时间 12 月 30 日发布联合声明，点名 4 类需加速迁移至后量子密码的脆弱算法，包含广泛使用的 ECDH / ECDSA P-256 与 Ed25519。",
+      "lead_en": "The NSA with ODNI, ONCD, CISA and NIST issued a joint statement on Dec 30 naming four vulnerable algorithm families to migrate away from, including widely used ECDH/ECDSA P-256 and Ed25519.",
+      "points": [
+        "被点名 4 类：DSA、已弃用的 Diffie-Hellman 群（如 IKE 群 22/23/24）、基于配对的椭圆曲线密码、除 P-384/P-521 外的素域椭圆曲线密码（含 P-256、Ed25519）。",
+        "NIST 即日起将小于 384 位椭圆曲线（含 P-256）列为“已弃用”，2027-12-31 后禁用；2028-12-31 后 RSA 与 P-384 及以上转入“已弃用”，2032-12-31 后全面禁用易受量子攻击公钥算法。",
+        "谷歌与 Mozilla 已在 12 月初宣布逐步弃用衍生自 P-256 的算法；美方官员称此次点名不代表威胁自 12 月 2 日以来加剧。"
+      ],
+      "points_en": [
+        "The four families: DSA, deprecated Diffie-Hellman groups (IKE groups 22/23/24), pairing-based elliptic-curve cryptography, and prime-field ECC below P-384/P-521, which includes P-256 and Ed25519.",
+        "NIST immediately marks sub-384-bit curves, P-256 included, as deprecated, with disallowance after Dec 31, 2027; RSA and P-384-or-larger curves are deprecated after Dec 31, 2028, and quantum-vulnerable public-key algorithms are fully disallowed after Dec 31, 2032.",
+        "Google and Mozilla already announced in early December that they would phase out algorithms derived from P-256; a senior US official said the new list does not mean the threat has grown since Dec 2."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/635.htm",
+      "published_at": "2026-12-31T20:19:00+08:00"
+    },
     {
       "id": "xpeng-aeroht-restructure-1231",
       "event_id": null,
@@ -56,54 +128,6 @@
       "published_at": "2026-12-31T18:07+08:00"
     },
     {
-      "id": "zhaoxin-ipo-inquiry-1231",
-      "event_id": null,
-      "category": "chip",
-      "img": "chip",
-      "title": "兆芯科创板 IPO 恢复“已问询”：拟募资 41.69 亿元投向新一代桌面与服务器处理器",
-      "title_en": "Zhaoxin STAR Market IPO returns to “under inquiry”, seeking 4.169 billion yuan for next-gen desktop and server CPUs",
-      "lead": "上交所信息显示，兆芯科创板 IPO 审核状态于 12 月 28 日由“中止（财报更新）”恢复为“已问询”，并更新招股说明书，拟募资约 41.69 亿元投向四个处理器研发项目。公司 2025 年营收 11.11 亿元、同比增长 54.79%，但仍处亏损。",
-      "lead_en": "Shanghai Stock Exchange records show Zhaoxin’s STAR Market IPO review returned to “under inquiry” on Dec 28 after a financial-report update suspension, with an updated prospectus seeking about 4.169 billion yuan across four CPU R&D projects. Revenue reached 1.111 billion yuan in 2025, up 54.79%, though the company remains loss-making.",
-      "points": [
-        "12 月 31 日 17:06 披露：审核状态 12-28 恢复“已问询”，此前因发行上市申请文件财务资料过有效期而“中止（财报更新）”",
-        "拟募资 41.69 亿元分配：新一代桌面处理器 10.86 亿元、新一代服务器处理器 10.12 亿元、先进工艺处理器 11.43 亿元、研发中心 9.27 亿元",
-        "财务口径：2023–2025 年营收 7.27 / 7.18 / 11.11 亿元，归母净利 -6.33 / -9.94 / -10.28 亿元；2026 年前三季度营收 9.18 亿元、研发投入 5.87 亿元、净亏 9.32 亿元"
-      ],
-      "points_en": [
-        "Disclosed at 17:06 on Dec 31: review status returned to “under inquiry” on Dec 28, after a suspension for expired financial data in its filing",
-        "The 4.169 billion yuan breaks down as 1.086 billion for next-gen desktop CPUs, 1.012 billion for next-gen server CPUs, 1.143 billion for advanced-node processors and 927 million for an R&D center",
-        "Financials: revenue of 727 / 718 / 1,111 million yuan in 2023-2025, net loss of 633 / 994 / 1,028 million; first three quarters of 2026 saw 918 million revenue, 587 million R&D spend and a 932 million net loss"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/467.htm",
-      "published_at": "2026-12-31T17:06+08:00"
-    },
-    {
-      "id": "hesai-lidar-5m-1231",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto",
-      "title": "禾赛第 500 万台激光雷达下线并交付：全球首家累计破 500 万台，每 8 秒产出一台",
-      "title_en": "Hesai ships its 5 millionth lidar, first in the world to pass the 5-million mark, one unit every 8 seconds",
-      "lead": "禾赛科技 12 月 31 日宣布第 500 万台激光雷达正式量产下线并交付客户，成为全球首个累计交付突破 500 万台的激光雷达企业。其自建产线核心工序自动化率达 100%，每 8 秒下线一台，交付量已连续 9 年翻倍增长。",
-      "lead_en": "Hesai said on Dec 31 that its 5 millionth lidar has rolled off the line and shipped, making it the first lidar maker worldwide to pass 5 million cumulative deliveries. Its in-house line is 100% automated on core processes and produces one unit every 8 seconds, with deliveries doubling for nine straight years.",
-      "points": [
-        "12 月 31 日 16:40 官宣：第 500 万台激光雷达量产下线并交付，为全球首家累计交付破 500 万台的企业，交付量连续 9 年翻倍式增长",
-        "自建高自动化产线核心工序自动化率 100%，每 8 秒下线一台激光雷达",
-        "已获 45 家主机厂超 190 个车型量产定点；ETX 超千线激光雷达获 7 家车企定点，合计订单量超 100 万台"
-      ],
-      "points_en": [
-        "Announced at 16:40 on Dec 31: the 5 millionth lidar rolled off the line and shipped, the first company worldwide to pass 5 million cumulative deliveries, with nine consecutive years of doubling",
-        "In-house highly automated line runs 100% automation on core processes, producing one lidar every 8 seconds",
-        "Holds production programs with 45 automakers covering 190+ models; the ETX 1,000-plus-line lidar has 7 OEM programs totaling 1 million+ units on order"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/409.htm",
-      "published_at": "2026-12-31T16:40+08:00"
-    },
-    {
       "id": "huawei-nova17-site-0105",
       "event_id": null,
       "category": "phone",
@@ -150,30 +174,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/233.htm",
       "published_at": "2026-12-31T13:30+08:00"
-    },
-    {
-      "id": "honor-wide-fold-mwc2027-1231",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-3",
-      "title": "荣耀李健：首款阿莱影调阔折叠与全新影像产品将在 MWC 2027 亮相",
-      "title_en": "Honor CEO Li Jian: First ARRI-Graded Wide Foldable and a New Imaging Product Coming at MWC 2027",
-      "lead": "荣耀 CEO 李健 12 月 31 日午间在微博发文，明年 MWC 将带来首款搭载阿莱（ARRI）电影感影调的阔折叠手机，以及一款全新影像产品；该阔折叠机型 2026 年 11 月已官宣，计划 2027 年 3 月正式亮相。",
-      "lead_en": "Honor CEO Li Jian said on Weibo at midday on Dec 31 that next year's MWC will bring the first wide foldable with ARRI cinematic color grading plus a brand-new imaging product; the wide foldable was officially teased in November 2026 and is scheduled to debut in March 2027.",
-      "points": [
-        "荣耀与德国电影摄影设备公司阿莱（ARRI）2026 年 3 月 MWC 期间宣布战略技术合作，成果已陆续落地荣耀 Robot Phone 与 Magic9 系列等多款机型。",
-        "阔折叠机型 2026 年 11 月官宣，计划 2027 年 3 月正式亮相；爆料称其搭载 2nm 骁龙旗舰芯片、电池容量超 7000mAh，铰链升级较大，主打超平整无感折痕。",
-        "12 月 28 日荣耀 CMO 关海涛转发博主关于荣耀阔直板手机的讨论时称「欢迎来 MWC 上手体验」，指向 2027 年 3 月 1 日开幕的 MWC 2027（巴塞罗那）。"
-      ],
-      "points_en": [
-        "Honor and German cinema camera maker ARRI announced a strategic technology partnership during MWC in March 2026; results have since shipped in the Honor Robot Phone and the Magic9 series.",
-        "The wide foldable was officially teased in November 2026 and is planned to debut in March 2027; leaks point to a 2nm Snapdragon flagship chip, a battery above 7,000mAh, a heavily upgraded hinge and a focus on a near-invisible crease.",
-        "On Dec 28 Honor CMO Guan Haitao reposted a discussion about Honor's wide slab phone and said 'come try it at MWC', pointing to MWC 2027 in Barcelona, which opens on March 1, 2027."
-      ],
-      "source": "IT之家（引 荣耀 CEO 李健微博）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/226.htm",
-      "published_at": "2026-12-31T13:00+08:00"
     },
     {
       "id": "nvidia-ces2027-schedule-1231",
