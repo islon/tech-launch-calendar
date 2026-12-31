@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 03:01",
+  "updated_at": "2027-01-01 07:22",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,76 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "iphone-d0wnp0ur-exploit-1231",
+      "event_id": null,
+      "category": "internet",
+      "img": "internet",
+      "title": "黑客 3 天内改稿 433 次：iPhone「d0wnp0ur」漏洞工具包逼近可用，3.5 亿部设备暴露",
+      "title_en": "Hackers Revise iPhone \"d0wnp0ur\" Exploit Kit 433 Times in Three Days",
+      "lead": "路透社 12 月 31 日报道，移动安全公司 iVerify 与浏览器安全公司 Report URI 警告，一伙身份不明的黑客正把两个近期公开的 iOS 漏洞串联成名为“d0wnp0ur”的漏洞利用工具包，全球约 3.5 亿部未升级 iOS 27.3 的 iPhone 可能受影响。",
+      "lead_en": "Reuters reported on Dec 31 that mobile security firm iVerify and browser-security firm Report URI warned that unidentified hackers are chaining two recently disclosed iOS vulnerabilities into an exploit kit called \"d0wnp0ur\", potentially exposing about 350 million iPhones not yet on iOS 27.3.",
+      "points": [
+        "12 月 27 日有人在 X 上公开可用漏洞利用代码，不到 24 小时该团伙即在真实环境测试；截至 30 日上午累计修改代码 433 次，最密集时一小时内改动 40 次，甚至用部分网站真实访客做测试。",
+        "成功后可窃取网络流量、绕过密码、短信验证码乃至安全密钥等身份验证手段直接登录账户；用户无需下载或点击任何内容即可能中招，攻击方式类似上月借网站优化平台 Optimizely 攻击热门网站访客。",
+        "iVerify 估计全球多达 3.5 亿部 iPhone 仍未升级到 iOS 27.3，相当于每 3 部在用 iPhone 就有 1 部处于风险中；其威胁情报主管称开放且无安全限制的大模型正在降低攻击门槛。"
+      ],
+      "points_en": [
+        "A working exploit was published on X on Dec 27 and the group began real-world testing within 24 hours; by the morning of Dec 30 the code had been revised 433 times, up to 40 times in a single hour, with some real site visitors used as test subjects.",
+        "A successful attack can steal traffic data and bypass passwords, SMS codes and even security keys to log into accounts; users need neither download nor click anything, similar to last month's abuse of web-optimisation platform Optimizely.",
+        "iVerify estimates up to 350 million iPhones still run pre-iOS 27.3 builds, roughly one in three in use; its threat-intelligence lead said unrestricted open models are lowering the bar for attackers."
+      ],
+      "source": "IT之家（引路透社）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/674.htm",
+      "published_at": "2027-01-01T07:10:00+08:00"
+    },
+    {
+      "id": "amd-rdna5-at2-sample-1231",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip-2",
+      "title": "AMD RDNA 5 样卡伪装成 RX 9070 测试：44/48/64 CU 三档，频率被锁 1GHz",
+      "title_en": "AMD RDNA 5 Samples Spotted Disguised as RX 9070, Tested at 44/48/64 CU and Locked to 1GHz",
+      "lead": "据 Wccftech 12 月 31 日报道，AMD 正在研发代号 AlphaTrion2（AT2）的新一代 GPU，部分早期工程样卡被伪装成现款 Radeon RX 9070 及 ATLite 系列产品进行测试，以掩盖真实进度。",
+      "lead_en": "Wccftech reported on Dec 31 that AMD is developing a next-generation GPU codenamed AlphaTrion2 (AT2), with some early engineering samples disguised as retail Radeon RX 9070 and ATLite parts to hide progress.",
+      "points": [
+        "泄露信息显示 AT2 目前主要测试 44、48、64 个计算单元三种配置；驱动中还列出 17 个变体（KXL、KXT、XL、XT、XTS 等），但变体多并不等于会推出 17 款显卡。",
+        "硬件爆料者 Kepler_L2 称部分工程样品频率被限制在 1GHz，因此早期跑分无法代表 RDNA 5 零售产品的最终性能。"
+      ],
+      "points_en": [
+        "Leaked data points to AT2 samples testing 44, 48 and 64 compute units, with drivers listing 17 variants (KXL, KXT, XL, XT, XTS and others) — though many are likely internal or packaging distinctions rather than 17 retail cards.",
+        "Leaker Kepler_L2 says some samples are clocked down to 1GHz, so early benchmark results will not reflect final RDNA 5 retail performance."
+      ],
+      "source": "IT之家（引 Wccftech）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/673.htm",
+      "published_at": "2027-01-01T07:06:00+08:00"
+    },
+    {
+      "id": "caict-nov2026-phone-shipment-0101",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone",
+      "title": "信通院：2026 年 11 月国内手机出货 2090.3 万部，同比下滑 30.7%",
+      "title_en": "CAICT: China Phone Shipments Fall 30.7% YoY to 20.9 Million in Nov 2026",
+      "lead": "中国信通院 1 月 1 日发布 2026 年 11 月国内手机市场运行分析报告：当月出货量 2090.3 万部，同比下降 30.7%，其中 5G 手机 1927.0 万部、同比下降 30.2%，占比 92.2%。",
+      "lead_en": "CAICT's November 2026 China handset market report, published on Jan 1, shows shipments of 20.903 million units, down 30.7% year on year, with 5G handsets at 19.27 million (-30.2%), or 92.2% of the total.",
+      "points": [
+        "2026 年 1—11 月国内市场手机出货 2.39 亿部，同比下降 15.2%，其中 5G 手机 2.17 亿部、同比下降 11.0%，占比 90.9%。",
+        "11 月国内上市新机型仅 13 款，同比大降 58.1%，其中 5G 新机 6 款、同比下降 75.0%；1—11 月累计新机型 314 款，同比下降 33.8%。",
+        "11 月国产品牌出货 1620.1 万部，同比下降 30.3%，占比 77.5%；智能手机出货 1986.1 万部，同比下降 30.9%，占同期出货量 95.0%。"
+      ],
+      "points_en": [
+        "For January-November 2026, China shipments reached 239 million units, down 15.2% YoY, with 5G models at 217 million (-11.0%), or 90.9%.",
+        "Only 13 new models launched in November, down 58.1% YoY, including 6 5G models (-75.0%); the 11-month total was 314 models, down 33.8%.",
+        "Chinese-brand shipments were 16.201 million units in November (-30.3%), a 77.5% share, while smartphones accounted for 19.861 million units (-30.9%), 95.0% of the total."
+      ],
+      "source": "IT之家（引中国信通院报告）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/670.htm",
+      "published_at": "2027-01-01T00:00:00+08:00"
+    },
     {
       "id": "huawei-ascend-atlas650e-dsv41-1231",
       "event_id": null,
@@ -270,78 +340,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/049/466.htm",
       "published_at": "2026-12-30T09:17+08:00"
-    },
-    {
-      "id": "lenovo-thinkbook-6in1-1229",
-      "event_id": "lenovo-tech-world-2027",
-      "category": "gadget",
-      "img": "gadget",
-      "title": "联想 ThinkBook 六合一 AI PC 概念本曝光：双屏双铰链、1.3 千克，1 月 7 日 Tech World 亮相",
-      "title_en": "Lenovo ThinkBook 6-in-1 AI PC concept leaks ahead of Jan 7 Tech World",
-      "lead": "12 月 29 日 Windows Latest 独家曝光联想 ThinkBook 六合一 AI PC 概念笔记本：13.9 毫米厚、1.3 千克、双屏双铰链、可拆卸键盘，将在北京时间 2027 年 1 月 7 日 9 时开幕的 CES 2027 联想全球创新科技大会（Tech World）上展出。",
-      "lead_en": "Windows Latest exclusively revealed Lenovo's ThinkBook 6-in-1 AI PC concept on Dec 29: 13.9mm thick, 1.3kg, dual screens with a dual-hinge design and a detachable keyboard, to be shown at Lenovo Tech World @ CES 2027 opening 9:00 Beijing time on Jan 7, 2027.",
-      "points": [
-        "曝光时间 12 月 29 日 19:19（Windows Latest 独家）：13.9 毫米机身、1.3 千克，双屏 + 双铰链 + 可拆卸键盘，键盘带独立 USB-C 与 Copilot 专用键",
-        "宣传文案称支持「六种不同的使用模式」，目前可确认四种：传统笔记本、双屏、上下堆叠、左右并排",
-        "展出时间对应太平洋时间 2027 年 1 月 6 日 17:00、北京时间 1 月 7 日 9:00，即联想 Tech World @ CES 2027 开幕；规格、设计乃至产品名仍可能变化"
-      ],
-      "points_en": [
-        "Leaked at 19:19 on Dec 29 by Windows Latest: 13.9mm thick, 1.3kg, dual screens with dual hinges and a detachable keyboard carrying its own USB-C port and Copilot key",
-        "Promo copy claims \"six different usage modes\"; four are confirmed: laptop, dual-screen, stacked and side-by-side",
-        "Showcase slot is 17:00 PT on Jan 6, 2027 (9:00 Beijing time Jan 7), the opening of Lenovo Tech World @ CES 2027; specs, design and even the name may still change"
-      ],
-      "source": "IT之家（引 Windows Latest）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/356.htm",
-      "published_at": "2026-12-29T19:19+08:00"
-    },
-    {
-      "id": "lg-gram-pro-ces27-1229",
-      "event_id": "ces-2027-opening",
-      "category": "gadget",
-      "img": "gadget",
-      "title": "LG 预告 2027 款 gram Pro：17 英寸 RTX 5060 独显版仅 1570 克，CES 2027 亮相",
-      "title_en": "LG Previews 2027 gram Pro Lineup for CES 2027; 17-inch RTX 5060 Model Weighs 1,570 g",
-      "lead": "LG 电子 12 月 29 日宣布，将于 CES 2027 发布 2027 款 gram Pro 系列笔记本，覆盖 17 英寸两款、16 英寸 OLED 与 14 英寸 OLED 共四种规格，全系采用轻量化 Aerominum 材质，提供黑、白、银、古铜四种配色。",
-      "lead_en": "LG Electronics said on 29 December that it will launch its 2027 gram Pro laptops at CES 2027, spanning two 17-inch models plus 16-inch and 14-inch OLED versions, all built with lightweight Aerominum and offered in black, white, silver and bronze.",
-      "points": [
-        "17 英寸 RTX 5060 独显机型（17Z90VR）整机重 1570 克，较前代减重 169 克，配 90Wh 电池与双风扇散热，屏幕为 2880×1800 IPS 触控防眩光屏、支持 VRR 与 99% DCI-P3（2026-12-29 15:48）",
-        "17 英寸核显版（17Z90V）用英特尔酷睿 Ultra；16 英寸（16Z90V/16Z95V）可选英特尔或 AMD，77Wh 电池、约 1199 克、厚 12.9 毫米；16/14 英寸 OLED 峰值亮度 500 尼特、100% DCI-P3、30–120Hz VRR",
-        "LG 称 17 英寸 Aerominum 独显版是同尺寸全球最轻的 RTX 5060 笔记本，四款机型配色随规格不同而不同"
-      ],
-      "points_en": [
-        "The 17-inch RTX 5060 model (17Z90VR) weighs 1,570 g, 169 g lighter than its predecessor, with a 90Wh battery, dual-fan cooling and a 2880x1800 IPS touch anti-glare panel with VRR and 99% DCI-P3 (29 December 2026, 15:48)",
-        "The 17-inch integrated-graphics model (17Z90V) uses an Intel Core Ultra chip; the 16-inch 16Z90V/16Z95V offers Intel or AMD, a 77Wh battery, about 1,199 g and 12.9 mm thickness; the 16/14-inch OLED panels hit 500 nits, 100% DCI-P3 and 30-120Hz VRR",
-        "LG calls the 17-inch Aerominum RTX 5060 model the world’s lightest laptop of its size; colour options vary by configuration"
-      ],
-      "source": "IT之家（LG 电子官方发布）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/166.htm",
-      "published_at": "2026-12-29T15:48+08:00"
-    },
-    {
-      "id": "starship-musk-capacity-1229",
-      "event_id": "starship-2027-window",
-      "category": "event",
-      "img": "event-4",
-      "title": "马斯克：3~4 年后星舰单日入轨载荷将超过全球其他火箭全年总和",
-      "title_en": "Musk: In Three to Four Years Starship Will Put More Payload in Orbit in One Day Than All Other Rockets in a Year",
-      "lead": "马斯克 12 月 29 日在 X 转发一条回顾 70 年太空竞赛的推文时称，3~4 年后星舰单日送入轨道的有效载荷将超过全球其他所有火箭一年的总和；他引用的推文称 2026 年 SpaceX 发射载荷已占全球入轨质量的 85.2%。",
-      "lead_en": "Quoting a 28 December post recapping 70 years of the space race, Elon Musk said on 29 December that in three to four years Starship will put more payload into orbit in a single day than every other rocket on Earth launches in a year; the quoted post says SpaceX accounted for 85.2% of global upmass in 2026.",
-      "points": [
-        "2026-12-29 马斯克在 X 转发 @Jeb2Jeb22 于 12-28 发布的推文并评论：3~4 年后星舰一天入轨载荷将超过其他所有火箭一年总和",
-        "参照数据：该推文称 2026 年 SpaceX 发射载荷占全球入轨质量的 85.2%",
-        "星舰为完全可重复使用重型运载系统，2027 年试飞窗口尚未公布具体日期；本条为马斯克个人表述，非 SpaceX 官方发射计划"
-      ],
-      "points_en": [
-        "On 29 December 2026 Musk reposted a 28 December post from @Jeb2Jeb22 and added that in three to four years Starship will launch more payload in one day than all other rockets do in a year",
-        "Reference figure: the quoted post says SpaceX carried 85.2% of global upmass in 2026",
-        "Starship is a fully reusable heavy-lift system; no specific date has been announced for its 2027 flight window, and this is Musk’s own claim rather than an official SpaceX manifest"
-      ],
-      "source": "IT之家（引马斯克 X 推文）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/048/829.htm",
-      "published_at": "2026-12-29T08:06+08:00"
     },
     {
       "id": "honor-x90-promax-0104",
