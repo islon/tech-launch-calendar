@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 17:20",
+  "updated_at": "2026-12-31 19:14",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "xpeng-aeroht-restructure-1231",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-2",
+      "title": "小鹏汇天被曝三批裁员约六成：X3 取证卡在最后一环，量产工厂转低速运行",
+      "title_en": "Xpeng AeroHT reportedly to cut about 60% of staff in three waves as X3 certification stalls",
+      "lead": "界面新闻 12 月 31 日报道，多位接近小鹏汇天的人士称公司启动人员大调整，计划到 2027 年 6 月前分三批裁员约 60%，涉及研发岗。其陆地航母分体式飞行汽车 X3 原定 2026 年规模化量产交付，但飞行体 X3-F 年底未取得民航局型号合格证，工厂仅保留少部分人员低速运行。",
+      "lead_en": "Jiemian News reported on Dec 31 that Xpeng AeroHT is restructuring, planning to cut about 60% of staff in three waves before June 2027, including R&D roles. Its Land Aircraft Carrier X3 was meant to reach volume production in 2026, but the X3-F air vehicle did not secure CAAC type certification by year-end, leaving the plant running at low speed with a skeleton crew.",
+      "points": [
+        "裁员计划分三批推进、2027 年 6 月前完成，规模约 60%，研发岗在列；内部人士称 X3 取证“已非常临近最后一环，只是时间不能再拖”。",
+        "X3 飞行体 X3-F 截至 2026 年底未获民航局型号合格证（TC），量产工厂仅低速运行、只保留少部分人员以“收缩盘子”。",
+        "3 月 5 日首批 5 台飞行器试产下线并完成多机试飞，3 月 13 日完成近 2 亿美元融资（高瓴创投、红杉中国、高榕创投、达晨财智），7 月 22 日入围首批载人 eVTOL 适航审定合规名录。"
+      ],
+      "points_en": [
+        "The cuts are planned in three waves to finish before June 2027, at roughly 60% of headcount including R&D; insiders say X3 certification is at its final step but cannot slip further.",
+        "The X3-F air vehicle had not obtained CAAC type certification by the end of 2026, so the plant runs at low speed with only a small crew to shrink the operation.",
+        "Five aircraft rolled off the pilot line and flew together on Mar 5; a nearly US$200 million round closed on Mar 13 with Gaorong, Sequoia China, Gaorong Ventures and DT Capital; four eVTOL makers including AeroHT entered the first CAAC compliance list on Jul 22."
+      ],
+      "source": "IT之家（引界面新闻）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/596.htm",
+      "published_at": "2026-12-31T19:03+08:00"
+    },
+    {
+      "id": "yangtze-memory-ipo-suspended-1231",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip",
+      "title": "长江存储科创板 IPO 审核“中止”：财报到期需更新，拟募资 330 亿元",
+      "title_en": "Yangtze Memory's STAR Market IPO review suspended pending updated financials; RMB 33bn raise planned",
+      "lead": "上交所官网 12 月 31 日显示，长江存储控股科创板 IPO 审核状态由“已问询”变更为“中止”，原因为财务报告更新。公司 8 月 21 日获受理，保荐机构为中信证券与中信建投，拟募资 330 亿元；此次中止属程序性安排，并非终止或撤回。",
+      "lead_en": "The Shanghai Stock Exchange showed on Dec 31 that Yangtze Memory Holdings' STAR Market IPO review moved from \"under inquiry\" to \"suspended\" because its financial report needs updating. The application was accepted on Aug 21 with CITIC Securities and CSC as sponsors and a planned RMB 33 billion raise; the suspension is procedural, not a withdrawal.",
+      "points": [
+        "招股书引用的经审计报表截止日为 2026 年 3 月 31 日，按 6 个月有效期加最多 3 个月延期的规则，最晚须在 12 月 31 日前更新，时间窗口本月底闭合。",
+        "2025 年营收 631.85 亿元、归母净利润 142.11 亿元；2026 年一季度营收 470.42 亿元、归母净利润 333.79 亿元，单季利润已超 2025 年全年两倍。",
+        "330 亿元募资中 208 亿元投向量产线技术升级、122 亿元投向研发；据 TrendForce 数据，2026 年一季度其全球 NAND 销售额与出货量均列第三、中国第一。"
+      ],
+      "points_en": [
+        "The audited statements in the prospectus are dated Mar 31, 2026; under the six-month validity plus up-to-three-month extension rule the update was due by Dec 31, closing the window at month-end.",
+        "2025 revenue was RMB 63.19 billion with RMB 14.21 billion net profit; Q1 2026 revenue reached RMB 47.04 billion and net profit RMB 33.38 billion, more than twice the whole of 2025 in one quarter.",
+        "Of the RMB 33 billion raise, RMB 20.8 billion goes to production-line upgrades and RMB 12.2 billion to R&D; TrendForce data put it third globally and first in China by Q1 2026 NAND sales and shipments."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/587.htm",
+      "published_at": "2026-12-31T18:07+08:00"
+    },
     {
       "id": "zhaoxin-ipo-inquiry-1231",
       "event_id": null,
@@ -200,30 +248,6 @@
       "published_at": "2026-12-31T06:55+08:00"
     },
     {
-      "id": "wuhan-guanggu-3c-subsidy-2027",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone-2",
-      "title": "手机国补退出后地方接力：武汉光谷 2027 上半年 3C 补贴 15%、每件最高 500 元，预算 1 亿元",
-      "title_en": "Local vouchers fill the gap after China's national phone subsidy ends: Wuhan Optics Valley offers 15% off 3C devices, up to 500 yuan each, on a 100-million-yuan budget",
-      "lead": "国家发改委、财政部 12 月 28 日通知将手机、冰箱、电视等移出全国统一补贴范围后，武汉东湖高新区商务外事局 12 月 18 日印发的 2027 年「光谷钜惠」线上零售消费券方案被网友发现：3C 数码按售价不超 15% 补贴、每件上限 500 元，2027 年 1—6 月执行，总预算不超 1 亿元。",
-      "lead_en": "After the NDRC and MOF notice of Dec 28 removed phones, refrigerators and TVs from the national subsidy scheme, netizens spotted a Dec 18 plan from the Wuhan East Lake High-tech Zone commerce bureau: the 2027 'Optics Valley Bonanza' online retail vouchers cover 3C devices at up to 15% of price, capped at 500 yuan per item, running January to June 2027 on a budget of up to 100 million yuan.",
-      "points": [
-        "12 月 30 日消息：武汉市东湖高新区商务外事局 12 月 18 日印发 2027 年「光谷钜惠」线上零售消费券方案，活动期为 2027 年 1 月至 6 月，总预算不超过 1 亿元。",
-        "3C 数码含手机、平板（含学习机）、智能手表手环，按实际售价不超过 15% 补贴、每件上限 500 元，每位消费者每类产品限补 1 件；智能家居（空调、电脑、扫地机、智能眼镜等）每件上限 1500 元。",
-        "背景是中央补贴退坡：国家发改委、财政部 12 月 28 日联合印发通知，手机、冰箱、电视等退出全国统一补贴，中央资金转向新能源车、燃气安全改造、适老化改造等方向，地方消费券开始承接部分品类。"
-      ],
-      "points_en": [
-        "Dec 30 report: the Wuhan East Lake High-tech Zone commerce bureau issued its 2027 'Optics Valley Bonanza' online retail voucher plan on Dec 18, running January-June 2027 with a budget of no more than 100 million yuan.",
-        "3C devices - phones, tablets (including learning machines) and smartwatches/bands - get up to 15% of actual price off, capped at 500 yuan per item and one item per category per consumer; smart home goods (ACs, PCs, robot vacuums, smart glasses, etc.) are capped at 1,500 yuan each.",
-        "The backdrop is the national pullback: an NDRC/MOF notice on Dec 28 removed phones, refrigerators and TVs from the nationwide subsidy, redirecting central funds to NEVs, gas-safety retrofits and elderly-friendly renovations, with local vouchers taking over some categories."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/032.htm",
-      "published_at": "2026-12-30T21:42+08:00"
-    },
-    {
       "id": "vivo-y700-promax-durable-1230",
       "event_id": "vivo-y700-promax-2027",
       "category": "phone",
@@ -246,30 +270,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/049/466.htm",
       "published_at": "2026-12-30T09:17+08:00"
-    },
-    {
-      "id": "denza-z-launch-1229",
-      "event_id": "denza-z-2026",
-      "category": "auto",
-      "img": "auto-3",
-      "title": "腾势 Z 上市 53.99 万元起：三电机 1604 马力，赛道版零百 1.96 秒、纽北量产电车第一",
-      "title_en": "Denza Z launches from RMB 539,900: 1,604hp tri-motor, Nürburgring record for a production EV",
-      "lead": "12 月 29 日腾势 Z 正式上市，Coupe 硬顶版 53.99 万元、Spider 敞篷版 60.99 万元、Racing 赛道版 100.99 万元（每年中国区限量 65 台），较 7 月 68 万元起的预售价明显下探；全系赠送智能家用充电桩，硬顶与敞篷版至高独享终身免费闪充。",
-      "lead_en": "Denza Z went on sale on Dec 29: Coupe hardtop from RMB 539,900, Spider convertible RMB 609,900 and Racing track version RMB 1,009,900 (65 units per year in China), well below the RMB 680,000 presale price set in July; a smart home charger is included across the range.",
-      "points": [
-        "预售价 68 万元起 → 上市 53.99 万元起：硬顶 53.99 万、敞篷 60.99 万、赛道版 100.99 万（每年中国区限量 65 台）",
-        "三电机四驱 500kW+340kW+340kW、综合 1604 马力、峰值扭矩 1240 牛·米；硬顶零百 2.25 秒、敞篷 2.3 秒、赛道版 1.96 秒，设计极速 350 公里/小时",
-        "12 月 17 日腾势官宣纽北 6 分 50 秒 964，量产电车圈速第一；赛道版最高下压力 1230 公斤，云辇-M 阻尼调节响应小于 10 毫秒，全系采用全栈自研线控转向"
-      ],
-      "points_en": [
-        "Presale RMB 680,000 → launch RMB 539,900: hardtop 539,900, convertible 609,900, Racing 1,009,900 (65 units a year in China)",
-        "Tri-motor AWD 500kW+340kW+340kW, 1,604hp combined, 1,240Nm; 0-100km/h in 2.25s (hardtop), 2.3s (convertible), 1.96s (Racing), 350km/h top speed",
-        "Denza announced a 6:50.964 Nürburgring lap on Dec 17, the fastest production EV there; Racing version makes up to 1,230kg downforce, Yunian-M damper response under 10ms, steer-by-wire standard"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/404.htm",
-      "published_at": "2026-12-29T21:13+08:00"
     },
     {
       "id": "lenovo-thinkbook-6in1-1229",
