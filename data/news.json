@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 13:03",
+  "updated_at": "2026-12-31 15:19",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "huawei-nova17-site-0105",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone",
+      "title": "华为 nova 17 超能版上架官网：丝绒红/幻夜黑/零度白三色，256GB/512GB，今日开启预订",
+      "title_en": "Huawei nova 17 Ultra Power hits official site: three colors, 256GB/512GB, reservations open today",
+      "lead": "华为官网已上架 nova 17 超能版并公布 SKU：丝绒红、幻夜黑、零度白三色，256GB 与 512GB 两个存储版本，今日开启预订。该机是华为首款万级电池手机，搭载 12100mAh「巨鲸」电池，主打「超能续航 + 超强防护」，系列发布会定档 2027 年 1 月 5 日 14:30。",
+      "lead_en": "Huawei has listed the nova 17 Ultra Power on its official site with SKUs revealed: Velvet Red, Midnight Black and Zero White, in 256GB and 512GB. It is Huawei's first five-figure-mAh phone, with a 12,100mAh \"Whale\" battery pitched as \"ultra endurance + ultra durability\". The series launch is set for Jan 5, 2027 at 14:30 CST.",
+      "points": [
+        "12 月 31 日 14:12，官网公布超能版 SKU：丝绒红/幻夜黑/零度白三色 + 256GB/512GB 两档；当日开启预订（官方渠道 12:08 开订）",
+        "12100mAh 巨鲸电池，为华为首款万级电池手机，宣传语「超能续航 + 超强防护」；系列发布会 2027-01-05 14:30",
+        "三款机型均已亮相：标准版（麒麟 9 系 + 超 7000mAh）、超能版（爆料麒麟 8020）、nova 17 View 阔直板（爆料麒麟 9015S + 7000mAh + 天马 OLED）"
+      ],
+      "points_en": [
+        "The official site posted Ultra Power SKUs at 14:12 on Dec 31: Velvet Red / Midnight Black / Zero White, 256GB and 512GB; reservations opened the same day (12:08 via official channels)",
+        "12,100mAh \"Whale\" battery makes it Huawei's first five-figure-mAh phone, billed as \"ultra endurance + ultra durability\"; series launch on Jan 5, 2027 at 14:30 CST",
+        "All three models have appeared: standard (Kirin 9-series + 7,000mAh+), Ultra Power (leaks point to Kirin 8020), and nova 17 View wide-bar (Kirin 9015S + 7,000mAh + Tianma OLED)"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/240.htm",
+      "published_at": "2026-12-31T14:12+08:00"
+    },
+    {
+      "id": "moto-buds-2-ultra-0107-1231",
+      "event_id": "moto-razr-x-china-2027",
+      "category": "gadget",
+      "img": "gadget",
+      "title": "摩托罗拉 moto buds 2 ultra 国行上架：799 元，1 月 7 日与 razr X 阔折叠同天开售",
+      "title_en": "Motorola moto buds 2 ultra listed in China at 799 yuan, on sale Jan 7 alongside razr X",
+      "lead": "摩托罗拉 moto buds 2 ultra 已在国行电商平台上架，活动价 799 元，将于 2027 年 1 月 7 日 10:00 与 razr X 阔折叠手机一道开售。耳机采用双 DAC 设计、11mm 动圈 + 动铁双单元，由 BOSE SoundDesign 原声调校，支持 LHDC 5.0（24bit/192kHz）与杜比空间音频。",
+      "lead_en": "Motorola's moto buds 2 ultra has been listed on Chinese e-commerce at a promotional price of 799 yuan, going on sale at 10:00 on Jan 7, 2027 together with the razr X wide-fold phone. It uses a dual-DAC design with an 11mm dynamic driver plus balanced armature, tuned by BOSE SoundDesign, and supports LHDC 5.0 (24bit/192kHz) and Dolby spatial audio.",
+      "points": [
+        "12 月 31 日 13:30 上架信息：活动价 799 元，2027-01-07 10:00 与 razr X 阔折叠同批开售（该机 11 月 5 日已在全球发布，部分地区称 moto buds ultra 27）",
+        "降噪与通话：4 麦克风（3 向拾音 + VPU 骨传导）实时 AI 自适应降噪，降噪深度 56dB | 4.6kHz，12m/s 强风下保持通话清晰；IP57 防尘防水",
+        "续航与连接：单次 8.4 小时、配合充电仓总续航 37 小时，充 10 分钟补超 3 小时；充电仓支持 USB-C 有线与 Qi 磁吸无线充电"
+      ],
+      "points_en": [
+        "Listing info on Dec 31 at 13:30: 799 yuan promotional price, on sale 10:00 Jan 7, 2027 together with the razr X wide-fold (globally launched Nov 5, sold as moto buds ultra 27 in some markets)",
+        "ANC and calls: 4-mic setup (3-way pickup + VPU bone conduction) with real-time adaptive ANC rated 56dB | 4.6kHz, clear calls in 12m/s wind; IP57 rated",
+        "Endurance and charging: 8.4 hours per charge, 37 hours total with case, 10-minute charge adds 3+ hours; case supports USB-C wired and Qi magnetic wireless charging"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/233.htm",
+      "published_at": "2026-12-31T13:30+08:00"
+    },
     {
       "id": "honor-wide-fold-mwc2027-1231",
       "event_id": null,
@@ -78,30 +126,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/094.htm",
       "published_at": "2026-12-31T09:19+08:00"
-    },
-    {
-      "id": "huawei-nova17-site-0105",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone",
-      "title": "华为 nova 17 超能版官宣 12100mAh 巨鲸电池，今日 12:08 开启预订",
-      "title_en": "Huawei nova 17 Super Edition Confirmed With 12,100mAh Battery, Pre-Orders Open Today",
-      "lead": "华为终端官微 12 月 31 日上午宣布，nova 17 超能版主打“超能续航 + 超强防护”，搭载 12100mAh 巨鲸电池，并于当日 12:08 开启新品预订；系列发布会定档 2027 年 1 月 5 日 14:30。",
-      "lead_en": "Huawei's terminal Weibo account announced on the morning of Dec 31 that the nova 17 Super Edition pairs a 12,100mAh battery with reinforced durability, with pre-orders opening at 12:08 that day; the series launch is set for Jan 5, 2027 at 14:30 Beijing time.",
-      "points": [
-        "华为终端官微 12 月 31 日上午官宣：nova 17 超能版搭载 12100mAh 巨鲸电池，主打超能续航与超强防护，当日 12:08 开启新品预订（IT之家 09:08 报道）。",
-        "标准版 12 月 30 日已上架官网：幻彩蓝、幻彩粉、幻夜黑、幻彩白四色，12GB+256GB 与 12GB+512GB 两个版本同步开启预订；至此标准版、超能版、阔直板 nova 17 View 三款机型全部亮相。",
-        "发布会定档 2027 年 1 月 5 日 14:30，同场还有全场景新品；爆料称标准版与超能版用麒麟 9010S，nova 17 View 或首发麒麟 9015S。"
-      ],
-      "points_en": [
-        "Huawei confirmed on the morning of Dec 31 that the nova 17 Super Edition carries a 12,100mAh battery with reinforced durability, with pre-orders starting at 12:08 the same day (ITHome, 09:08).",
-        "The standard model appeared on Huawei’s official store on Dec 30 in four colors (blue, pink, black, white) with 12GB+256GB and 12GB+512GB options; all three models — standard, Super Edition and the wide-bar nova 17 View — have now been shown.",
-        "The launch event is set for Jan 5, 2027 at 14:30 with ecosystem products; leaks point to Kirin 9010S for the standard and Super Edition and a possible Kirin 9015S debut on the nova 17 View."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/091.htm",
-      "published_at": "2026-12-31T09:08+08:00"
     },
     {
       "id": "moto-razr-x-wide-fold",
@@ -198,30 +222,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/007.htm",
       "published_at": "2026-12-30T19:59+08:00"
-    },
-    {
-      "id": "casia-meta-solver-1230",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "中科院软件所自进化元求解器：大模型智能体自主设计算法，一套算法解多类数学问题",
-      "title_en": "CAS Institute of Software unveils self-evolving meta-solver: LLM agents design algorithms, one solver for many problem classes",
-      "lead": "新华社 12 月 30 日报道，中国科学院软件研究所团队自主研发出自进化元求解器：以基于大语言模型的智能体为框架，把不同数学结构的求解器纳入共享算法库，实现跨问题类型协同求解，并让智能体在求解过程中自主设计的专用算法可被共享复用。",
-      "lead_en": "Xinhua reported on Dec 30 that a team at the Chinese Academy of Sciences' Institute of Software has built a self-evolving meta-solver. Built on LLM agents, it pools solvers for differing mathematical structures into a shared algorithm library for cross-domain solving, and lets specialist algorithms the agent designs be reused by other solver paradigms.",
-      "points": [
-        "12 月 30 日消息：研究团队提出基于大语言模型智能体的元求解器框架，智能体先分析实例的数学结构，再跨问题类型选择并组合算法，使不同求解范式协同求解，替代过去各问题求解器互不相通的局面。",
-        "引入自进化机制：智能体在求解过程中自主设计的专用算法，经提炼后可进入共享库供不同范式复用，实现「一套算法解决多个问题」，求解经验反向持续提升智能体的算法设计能力。",
-        "该求解器已在大规模电力调度、工业通信等真实场景下验证求解性能，团队称未来有望降低求解器研发门槛、提升 AI 在复杂产业场景可信决策的能力。"
-      ],
-      "points_en": [
-        "Dec 30 report: the team proposed an LLM-agent-based meta-solver framework. The agent analyses each instance's mathematical structure, then selects and composes algorithms across problem types, so different solving paradigms work together instead of staying siloed.",
-        "A self-evolution mechanism: specialist algorithms the agent designs while solving can be distilled into the shared library and reused by other paradigms, achieving 'one algorithm set for many problems', while solving experience keeps improving the agent's design ability.",
-        "The solver has been validated on real workloads including large-scale power dispatch and industrial communications; the team says it could lower the bar for building solvers and improve trustworthy AI decision-making in complex industrial settings."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/998.htm",
-      "published_at": "2026-12-30T19:10+08:00"
     },
     {
       "id": "vivo-y700-promax-durable-1230",
