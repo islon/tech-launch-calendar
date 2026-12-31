@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 07:01",
+  "updated_at": "2026-12-31 09:30",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "frore-broadcom-liquidjet-ces27",
+      "event_id": "ces-2027-opening",
+      "category": "chip",
+      "img": "chip-2",
+      "title": "Frore 为博通 3000W AI XPU 定制 3D 冷板，获 CES 2027 创新奖",
+      "title_en": "Frore Builds 3D Cold Plate for Broadcom's 3,000W AI XPU, Wins CES 2027 Innovation Award",
+      "lead": "Frore Systems 当地时间 12 月 28 日宣布与博通合作，为基于 3.5D XDSiP 平台的 AI XPU 提供定制 LiquidJet 超短回路 3D 冷板，面向 3000W 级芯片，该产品已获 CES 2027 创新奖。",
+      "lead_en": "Frore Systems said on Dec 28 local time that it has partnered with Broadcom to supply a custom LiquidJet short-loop 3D cold plate for AI XPUs built on Broadcom's 3.5D XDSiP platform, targeting 3,000W-class chips; the product has won a CES 2027 Innovation Award.",
+      "points": [
+        "冷板按 AI XPU 精确功耗图定制：计算芯片热点热通量 400W/cm²、HBM 堆栈 100W/cm²，基于最高温度的热阻仅 0.0079℃/W。",
+        "博通 3.5D XDSiP 是 2024 年末发布的行业首个 3.5D F2F 先进封装平台，单一封装可容纳 12 个 HBM 堆栈、总硅芯片面积超 60cm²，首款芯片富士通 MONAKA 已于 2026 年初出货。",
+        "Frore 称 LiquidJet 可将单位功耗下的词元产出提升 25%，并仍支持经济量产；该产品将在 2027 年 1 月 6 日开幕的 CES 2027 展出。"
+      ],
+      "points_en": [
+        "The cold plate is tailored to the AI XPU power map: 400W/cm² heat flux at compute hot spots and 100W/cm² at HBM stacks, with a junction-temperature thermal resistance of just 0.0079℃/W.",
+        "Broadcom's 3.5D XDSiP, announced in late 2024, is the industry's first 3.5D F2F advanced packaging platform, fitting 12 HBM stacks and more than 60cm² of silicon per package; its first chip, Fujitsu MONAKA, shipped in early 2026.",
+        "Frore claims LiquidJet lifts tokens per watt by 25% while remaining manufacturable at scale, and will show it at CES 2027, which opens on Jan 6, 2027."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/094.htm",
+      "published_at": "2026-12-31T09:19+08:00"
+    },
+    {
+      "id": "huawei-nova17-site-0105",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone",
+      "title": "华为 nova 17 超能版官宣 12100mAh 巨鲸电池，今日 12:08 开启预订",
+      "title_en": "Huawei nova 17 Super Edition Confirmed With 12,100mAh Battery, Pre-Orders Open Today",
+      "lead": "华为终端官微 12 月 31 日上午宣布，nova 17 超能版主打“超能续航 + 超强防护”，搭载 12100mAh 巨鲸电池，并于当日 12:08 开启新品预订；系列发布会定档 2027 年 1 月 5 日 14:30。",
+      "lead_en": "Huawei's terminal Weibo account announced on the morning of Dec 31 that the nova 17 Super Edition pairs a 12,100mAh battery with reinforced durability, with pre-orders opening at 12:08 that day; the series launch is set for Jan 5, 2027 at 14:30 Beijing time.",
+      "points": [
+        "华为终端官微 12 月 31 日上午官宣：nova 17 超能版搭载 12100mAh 巨鲸电池，主打超能续航与超强防护，当日 12:08 开启新品预订（IT之家 09:08 报道）。",
+        "标准版 12 月 30 日已上架官网：幻彩蓝、幻彩粉、幻夜黑、幻彩白四色，12GB+256GB 与 12GB+512GB 两个版本同步开启预订；至此标准版、超能版、阔直板 nova 17 View 三款机型全部亮相。",
+        "发布会定档 2027 年 1 月 5 日 14:30，同场还有全场景新品；爆料称标准版与超能版用麒麟 9010S，nova 17 View 或首发麒麟 9015S。"
+      ],
+      "points_en": [
+        "Huawei confirmed on the morning of Dec 31 that the nova 17 Super Edition carries a 12,100mAh battery with reinforced durability, with pre-orders starting at 12:08 the same day (ITHome, 09:08).",
+        "The standard model appeared on Huawei’s official store on Dec 30 in four colors (blue, pink, black, white) with 12GB+256GB and 12GB+512GB options; all three models — standard, Super Edition and the wide-bar nova 17 View — have now been shown.",
+        "The launch event is set for Jan 5, 2027 at 14:30 with ecosystem products; leaks point to Kirin 9010S for the standard and Super Edition and a possible Kirin 9015S debut on the nova 17 View."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/091.htm",
+      "published_at": "2026-12-31T09:08+08:00"
+    },
     {
       "id": "moto-razr-x-wide-fold",
       "event_id": "moto-razr-x-china-2027",
@@ -30,30 +78,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/066.htm",
       "published_at": "2026-12-31T06:55+08:00"
-    },
-    {
-      "id": "huawei-nova17-site-0105",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone",
-      "title": "华为 nova 17 标准版现身官网：四色 + 12GB/256GB·512GB，2027 年 1 月 5 日 14:30 发布",
-      "title_en": "Huawei nova 17 standard edition appears on official site with four colors and 12GB/256GB or 512GB, launching Jan 5, 2027 at 14:30",
-      "lead": "华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30，nova 17 标准版于 12 月 30 日现身华为官网，公开幻彩蓝、幻彩粉、幻夜黑、幻彩白四色与 12GB+256GB / 12GB+512GB 两个版本。",
-      "lead_en": "Huawei's nova 17 series and all-scenario launch event is set for Jan 5, 2027 at 14:30. The nova 17 standard edition surfaced on Huawei's official site on Dec 30 with four colors - Phantom Blue, Phantom Pink, Phantom Black and Phantom White - and 12GB+256GB or 12GB+512GB configurations.",
-      "points": [
-        "发布会时间确认：nova 17 系列及全场景新品发布会定档 2027 年 1 月 5 日 14:30，华为官方 12 月 29 日已公布 nova 17 标准版外观。",
-        "12 月 30 日官网上架信息：标准版提供幻彩蓝 / 幻彩粉 / 幻夜黑 / 幻彩白四色，内存存储为 12GB+256GB 与 12GB+512GB，已开启预订。",
-        "爆料规格（未经官方确认）：标准版搭载麒麟 9 系芯片、超 7000mAh 电池、方圆大矩阵 Deco；超能版为麒麟 8020 + 10000mAh 级电池；View 阔直板为天马 OLED、7000mAh + 66W + 50W、2 亿红枫三摄与 3.7X 潜望长焦，厚 6.68mm、重 199g。"
-      ],
-      "points_en": [
-        "Date locked: the nova 17 series and all-scenario launch is set for Jan 5, 2027 at 14:30; Huawei showed the standard model's design on Dec 29.",
-        "Dec 30 official-site listing: the standard edition comes in Phantom Blue, Phantom Pink, Phantom Black and Phantom White, with 12GB+256GB and 12GB+512GB variants, and pre-orders are open.",
-        "Leaked specs (not officially confirmed): Kirin 9-series chip, 7000mAh+ battery and a square matrix camera deco for the standard model; Kirin 8020 with a 10,000mAh-class battery for the Super edition; the View wide-bar model gets a Tianma OLED, 7000mAh + 66W + 50W, a 200MP triple camera with 3.7x periscope, 6.68mm thickness and 199g."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/048.htm",
-      "published_at": "2026-12-30T22:24+08:00"
     },
     {
       "id": "wuhan-guanggu-3c-subsidy-2027",
@@ -198,30 +222,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/049/884.htm",
       "published_at": "2026-12-30T17:04+08:00"
-    },
-    {
-      "id": "gemini-live-android-control-1230",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "谷歌 Gemini Live 新功能曝光：AI 可直接操控用户正在使用的安卓应用",
-      "title_en": "Gemini Live may soon control the Android apps you are actually using",
-      "lead": "12 月 30 日 Android Authority 拆解安卓版 Google App 17.88 发现，谷歌正为 Gemini Live 准备“Start Real Time Computer Use”能力，让 AI 直接操控用户当前打开的安卓应用，形态接近 OpenAI 的 Skydive。",
-      "lead_en": "A Dec 30 teardown of Google App 17.88 for Android by Android Authority found signs Google is preparing a 'Start Real Time Computer Use' capability that would let Gemini Live drive the apps a user is actively using, similar to OpenAI's Skydive.",
-      "points": [
-        "12 月 30 日曝光：Gemini Live 聊天输入栏快捷入口旁新增鼠标指针形状按钮，长按显示“Start Real Time Computer Use”，相关代码中出现多处屏幕控制内容。",
-        "现版 Gemini 已能在独立虚拟手机中代用户打车比价、下单购物、订咖啡；今年 12 月升级后 Gemini Live 可后台并行多任务，结束通话或锁屏后仍继续执行，新功能拟把屏幕共享与自动化操作合并。",
-        "谷歌屏幕自动化当前已支持 40 多款应用，新能力可能以白名单限制范围；Android 17 提供系统级自动化权限，由用户自行决定 AI 助手可操控哪些应用。"
-      ],
-      "points_en": [
-        "Disclosed Dec 30: a cursor-shaped button now sits beside the Gemini Live shortcut in the chat input bar, showing 'Start Real Time Computer Use' on long-press, with multiple screen-control references in the code.",
-        "Gemini today already handles ride-hailing price checks, shopping and coffee orders inside a separate virtual phone; a December update let Gemini Live run tasks in the background even after a call ends or the screen locks, and the new feature merges screen sharing with automation.",
-        "Gemini's screen automation covers 40-plus apps so far and the new capability may be whitelist-gated; Android 17 provides system-level automation permissions that let users choose which apps an AI assistant may operate."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/817.htm",
-      "published_at": "2026-12-30T16:13+08:00"
     },
     {
       "id": "vivo-y700-promax-durable-1230",
