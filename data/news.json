@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 09:30",
+  "updated_at": "2026-12-31 13:03",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "honor-wide-fold-mwc2027-1231",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone-3",
+      "title": "荣耀李健：首款阿莱影调阔折叠与全新影像产品将在 MWC 2027 亮相",
+      "title_en": "Honor CEO Li Jian: First ARRI-Graded Wide Foldable and a New Imaging Product Coming at MWC 2027",
+      "lead": "荣耀 CEO 李健 12 月 31 日午间在微博发文，明年 MWC 将带来首款搭载阿莱（ARRI）电影感影调的阔折叠手机，以及一款全新影像产品；该阔折叠机型 2026 年 11 月已官宣，计划 2027 年 3 月正式亮相。",
+      "lead_en": "Honor CEO Li Jian said on Weibo at midday on Dec 31 that next year's MWC will bring the first wide foldable with ARRI cinematic color grading plus a brand-new imaging product; the wide foldable was officially teased in November 2026 and is scheduled to debut in March 2027.",
+      "points": [
+        "荣耀与德国电影摄影设备公司阿莱（ARRI）2026 年 3 月 MWC 期间宣布战略技术合作，成果已陆续落地荣耀 Robot Phone 与 Magic9 系列等多款机型。",
+        "阔折叠机型 2026 年 11 月官宣，计划 2027 年 3 月正式亮相；爆料称其搭载 2nm 骁龙旗舰芯片、电池容量超 7000mAh，铰链升级较大，主打超平整无感折痕。",
+        "12 月 28 日荣耀 CMO 关海涛转发博主关于荣耀阔直板手机的讨论时称「欢迎来 MWC 上手体验」，指向 2027 年 3 月 1 日开幕的 MWC 2027（巴塞罗那）。"
+      ],
+      "points_en": [
+        "Honor and German cinema camera maker ARRI announced a strategic technology partnership during MWC in March 2026; results have since shipped in the Honor Robot Phone and the Magic9 series.",
+        "The wide foldable was officially teased in November 2026 and is planned to debut in March 2027; leaks point to a 2nm Snapdragon flagship chip, a battery above 7,000mAh, a heavily upgraded hinge and a focus on a near-invisible crease.",
+        "On Dec 28 Honor CMO Guan Haitao reposted a discussion about Honor's wide slab phone and said 'come try it at MWC', pointing to MWC 2027 in Barcelona, which opens on March 1, 2027."
+      ],
+      "source": "IT之家（引 荣耀 CEO 李健微博）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/226.htm",
+      "published_at": "2026-12-31T13:00+08:00"
+    },
+    {
+      "id": "nvidia-ces2027-schedule-1231",
+      "event_id": "ces-2027-media-days",
+      "category": "ai",
+      "img": "ai",
+      "title": "英伟达官宣 CES 2027 日程：黄仁勋将现身多场活动，DLSS 5、RTX Spark 现场可玩",
+      "title_en": "NVIDIA Lays Out CES 2027 Schedule: Jensen Huang to Appear at Multiple Events, DLSS 5 and RTX Spark Playable On Site",
+      "lead": "英伟达中国 12 月 31 日 12:09 官宣，2027 年 1 月 5—9 日参展 CES 2027，在拉斯维加斯枫丹白露酒店设展示区，涵盖游戏、内容创作、AI、机器人、汽车与基础设施，现场展示 DLSS 5 与 RTX Spark，CEO 黄仁勋将「惊喜亮相多场活动」。",
+      "lead_en": "NVIDIA China announced at 12:09 on Dec 31 that it will exhibit at CES 2027 from Jan 5 to 9, 2027, with a showcase at the Fontainebleau Las Vegas covering gaming, content creation, AI, robotics, automotive and infrastructure; DLSS 5 and RTX Spark will be shown on site and CEO Jensen Huang will make surprise appearances at several events.",
+      "points": [
+        "展示区 1 月 5 日起在枫丹白露酒店 4 层 Cobalt 前厅开放，每日 9:00—18:00（PST）；官方另列 1 月 8 日的「Build Your First AI Agent at Build-a-Claw」亲手搭建智能体体验，以及「在 RTX Spark 上搭建本地 AI Agent」实操课。",
+        "公开议程：1 月 6 日 11:10 机器人生态负责人 Amit Goel 在 Discovery 舞台主持 CES Foundry 圆桌「物理 AI：从概念到量产」；同日 15:40，超大规模与高性能计算副总裁 Ian Buck 与 SpaceXSI 总裁 Mike Nicolls 在 LVCC 西馆对谈「2027 年会成为轨道计算的转折点吗」。",
+        "黄仁勋未列入 CTA 官方 keynote 名单，据 The Information 等外媒他计划 1 月 5 日在拉斯维加斯举办面向媒体与财务分析师的独立活动，重点涉及开源模型、机器人与自动驾驶；CES 2027 于 1 月 6 日 10:00（PT）开馆。"
+      ],
+      "points_en": [
+        "The showcase opens from Jan 5 on the 4th floor Cobalt Foyer of the Fontainebleau Las Vegas, 9 a.m.-6 p.m. PST daily; the agenda also lists a Jan 8 'Build Your First AI Agent at Build-a-Claw' hands-on session and a lab on building a local AI agent on RTX Spark.",
+        "Public agenda: on Jan 6 at 11:10 a.m. Amit Goel, NVIDIA's robotics ecosystem lead, moderates the CES Foundry panel 'Physical AI: From Concept to Production' on the Discovery Stage; at 3:40 p.m. the same day Ian Buck, VP of hyperscale and HPC, talks with SpaceXSI president Mike Nicolls about whether 2027 becomes a turning point for orbital computing.",
+        "Jensen Huang is not on CTA's official keynote list; per The Information and other outlets he plans a separate Jan 5 event for media and financial analysts in Las Vegas focused on open-source models, robotics and autonomous driving. CES 2027 opens its show floor at 10 a.m. PT on Jan 6."
+      ],
+      "source": "NVIDIA 英伟达中国（官方微博）",
+      "source_kind": "official",
+      "url": "https://m.weibo.cn/detail/5382158984151715",
+      "published_at": "2026-12-31T12:09+08:00"
+    },
     {
       "id": "frore-broadcom-liquidjet-ces27",
       "event_id": "ces-2027-opening",
@@ -174,54 +222,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/049/998.htm",
       "published_at": "2026-12-30T19:10+08:00"
-    },
-    {
-      "id": "cn-game-licenses-dec2026-1230",
-      "event_id": null,
-      "category": "internet",
-      "img": "internet",
-      "title": "12 月版号下发：226 款国产 + 7 款进口获批，米哈游《雨之城》、腾讯《遗落灯塔》拿双端",
-      "title_en": "China approves 226 domestic and 7 imported game licences in December, with miHoYo and Tencent titles cleared for PC and mobile",
-      "lead": "国家新闻出版署 12 月 30 日发布 2026 年 12 月网络游戏审批信息：226 款国产游戏、7 款进口游戏获批，另有 11 款游戏申请信息变更；米哈游《雨之城》、腾讯《遗落灯塔》、网易雷火《风华决战》均拿到移动 + 客户端双端版号。",
-      "lead_en": "China's National Press and Publication Administration published December 2026 game approvals on Dec 30: 226 domestic titles and 7 imported titles cleared, plus 11 change applications. miHoYo's City of Rain, Tencent's The Lost Lighthouse and NetEase Leihuo's Feng Hua Duel each received both mobile and PC licences.",
-      "points": [
-        "12 月 30 日国家新闻出版署公示：国产 226 款、进口 7 款，批准时间均为 2026 年 12 月 29 日，另有 11 款游戏办理信息变更。",
-        "双端成为头部产品标配：腾讯《遗落灯塔》、米哈游《雨之城》、网易雷火《风华决战》均为移动 + 客户端；进口 7 款中《激战：大牌英雄》《战意 2》同为双端，《重生 · 石器时代》仅客户端。",
-        "名单还覆盖朝夕光年《零境 · 入侵》、莉莉丝《火线黎明》、恺英《全境枪火》、4399《弹弹星球 2》等，并出现悦动元气机平台的游戏机类产品《客厅运动会》。"
-      ],
-      "points_en": [
-        "Dec 30 publication by the National Press and Publication Administration: 226 domestic and 7 imported titles, all approved on Dec 29, 2026, with 11 additional change filings.",
-        "Dual-platform is now standard for flagship titles: Tencent's The Lost Lighthouse, miHoYo's City of Rain and NetEase Leihuo's Feng Hua Duel are all mobile + PC; among imports, Guild Wars-style Brave: Big Name Heroes and Conqueror's Blade 2 are dual-platform while Rebirth: Stone Age is PC-only.",
-        "The list also covers Nuverse's Zero Realm Invasion, Lilith's Frontline Dawn, Kingnet's Full-Border Gunfire and 4399's Bounce Planet 2, plus a console-style title Living Room Sports Meeting for the YueDong YuanQi machine."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/902.htm",
-      "published_at": "2026-12-30T17:12+08:00"
-    },
-    {
-      "id": "miit-battery-payment-terms-1230",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto-2",
-      "title": "工信部、市场监管总局督导车企与电池厂账期：实地核查比亚迪、赛力斯、上汽付款周期",
-      "title_en": "China regulators audit payment terms at BYD, Seres, SAIC and battery makers",
-      "lead": "工信部 12 月 30 日通报，工信部会同市场监管总局开展汽车、动力电池企业优化账期管理专题督导调研，派第三方专家赴比亚迪、赛力斯、上汽集团、欣旺达、中创新航实地核查货款支付方式与实际付款周期。",
-      "lead_en": "MIIT said Dec 30 that it and the market regulator ran a targeted audit of payment terms at automakers and battery suppliers, sending third-party experts to BYD, Seres, SAIC, Sunwoda and CALB to check payment methods and actual payment cycles.",
-      "points": [
-        "12 月 30 日通报：两部门组织汽车与动力电池企业优化账期管理专题督导调研，重点了解向供应商支付货款的具体方式、内部管理机制和实际付款周期，督促及时支付账款。",
-        "调研落实《保障中小企业款项支付条例》以及《关于加强中小企业回款难问题治理有关工作的通知》《关于推动汽车企业规范供应商账款支付优化账期管理的通知》要求。",
-        "工信部称将建立监督检查机制，按“企业报送、专班核查、专家评议、公开发布”思路对汽车及动力电池企业账款支付情况调研评估并公开发布，常态化推进账期规范。"
-      ],
-      "points_en": [
-        "Dec 30 notice: the two regulators ran a themed inspection on payment-term management at automakers and battery makers, focusing on payment methods, internal controls and actual payment cycles and pressing for timely payment.",
-        "The audit enforces the Regulations on Guaranteeing Payments to Small and Medium Enterprises plus two notices on easing payment delays for SMEs and standardizing automakers' supplier payment terms.",
-        "MIIT said it will set up a supervisory mechanism following a 'company reporting, task-force verification, expert review, public disclosure' approach, assessing and publishing payment performance to make shorter terms the norm."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/884.htm",
-      "published_at": "2026-12-30T17:04+08:00"
     },
     {
       "id": "vivo-y700-promax-durable-1230",
