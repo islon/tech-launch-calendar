@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 21:43",
+  "updated_at": "2027-01-01 03:01",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "huawei-ascend-atlas650e-dsv41-1231",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip",
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码破 5000 tokens/s",
+      "title_en": "Huawei Ascend Atlas 650E Tops 5,000 Tokens/s Decode on DeepSeek-V4.1-Flash",
+      "lead": "华为计算官微 12 月 31 日宣布，Atlas 650E 深度适配 DeepInfer 算子库并完成 DeepSeek-V4.1-Flash 的部署与推理优化，128K 上下文实测单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。",
+      "lead_en": "Huawei Compute said on Dec 31 that Atlas 650E, adapted to the DeepInfer operator library, completes deployment and inference tuning for DeepSeek-V4.1-Flash, reaching over 5,000 tokens/s single-card decode at 128K context with 8.1 ms average per-token latency.",
+      "points": [
+        "基于 vLLM-Ascend v0.35.0rc POC，测试模型含 5520 亿主干参数与 1960 亿 Engram 参数；相比 v0.34.0rc，128K 上下文纯解码吞吐提升 61.7%、端到端吞吐提升 44.6%。",
+        "采用双机 16 卡 1P1D 架构 + Engram 权重常驻 HBM + 解码端 W4A4 量化：TPOT 不超过 20ms 时，16K 输入/1K 输出单卡纯解码 5237 tokens/s，128K 场景 5078 tokens/s。",
+        "单机 8 卡开启 Engram 主机内存卸载即可跑完整模型、最高支持 1M 上下文；华为已提供 POC 镜像，优化将持续合入 vLLM-Ascend 主干随正式版发布。"
+      ],
+      "points_en": [
+        "Built on vLLM-Ascend v0.35.0rc POC with a model of 552 billion backbone parameters plus 196 billion Engram parameters; versus v0.34.0rc decode throughput rises 61.7% and end-to-end throughput 44.6% at 128K context.",
+        "A dual-node 16-card 1P1D setup with Engram weights resident in HBM and W4A4 decode quantisation reaches 5,237 tokens/s single-card decode for 16K-in/1K-out and 5,078 tokens/s at 128K, both at TPOT under 20 ms.",
+        "A single 8-card node with Engram host-memory offload runs the full model and supports up to 1M context; Huawei has published a POC image and will merge the optimisations into vLLM-Ascend upstream."
+      ],
+      "source": "IT之家（引华为计算官微）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/668.htm",
+      "published_at": "2026-12-31T23:33:00+08:00"
+    },
+    {
+      "id": "xpeng-aeroht-restructure-1231",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-2",
+      "title": "小鹏汇天回应“裁员 60%”传闻：说法不属实，属跨平台资源优化",
+      "title_en": "XPeng AeroHT Denies Mass-Layoff Report, Calls It Cross-Platform Resource Reallocation",
+      "lead": "针对 12 月 31 日“计划 2027 年 6 月前分三批裁员约 60%”的报道，小鹏汇天回应称网传“大规模裁员”说法不属实，公司是基于研发与适航进程做跨平台、跨产品线的内部资源优化配置。",
+      "lead_en": "Responding to Dec 31 reports of layoffs of about 60% in three batches before June 2027, XPeng AeroHT said the mass-layoff claim is untrue and that it is reallocating resources across platforms and product lines to match R&D and airworthiness progress.",
+      "points": [
+        "2026-12-31 23:14 报道：小鹏汇天向每日经济新闻回应，网传“大规模裁员”说法不属实，人才流动优先在公司内部进行，研发、适航等核心业务持续投入。",
+        "官方称已于 2027 年 1 月按民航局要求完成取证的实质性验证工作（含审定试飞），接下来继续配合民航主管部门完成后续取证。",
+        "此前报道的背景是：X3 项目飞行体 X3-F 截至 2026 年底未取得民航局型号合格证（TC），量产工厂仅保持低速运行。"
+      ],
+      "points_en": [
+        "In a Dec 31, 23:14 report, XPeng AeroHT told National Business Daily that the \"mass layoffs\" claim is untrue, that talent moves are prioritised internally, and that core R&D and airworthiness work continues.",
+        "The company said it completed the substantive certification verification required by the CAAC in January 2027, including certification test flights, and will keep supporting the remaining certification steps.",
+        "The original report said the X3-F aircraft had not obtained a CAAC type certificate by the end of 2026 and that the plant was running at low speed."
+      ],
+      "source": "IT之家（引界面新闻）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/666.htm",
+      "published_at": "2026-12-31T23:14:00+08:00"
+    },
     {
       "id": "mg-cease-ice-mainland-1231",
       "event_id": null,
@@ -78,54 +126,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/635.htm",
       "published_at": "2026-12-31T20:19:00+08:00"
-    },
-    {
-      "id": "xpeng-aeroht-restructure-1231",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto-2",
-      "title": "小鹏汇天被曝三批裁员约六成：X3 取证卡在最后一环，量产工厂转低速运行",
-      "title_en": "Xpeng AeroHT reportedly to cut about 60% of staff in three waves as X3 certification stalls",
-      "lead": "界面新闻 12 月 31 日报道，多位接近小鹏汇天的人士称公司启动人员大调整，计划到 2027 年 6 月前分三批裁员约 60%，涉及研发岗。其陆地航母分体式飞行汽车 X3 原定 2026 年规模化量产交付，但飞行体 X3-F 年底未取得民航局型号合格证，工厂仅保留少部分人员低速运行。",
-      "lead_en": "Jiemian News reported on Dec 31 that Xpeng AeroHT is restructuring, planning to cut about 60% of staff in three waves before June 2027, including R&D roles. Its Land Aircraft Carrier X3 was meant to reach volume production in 2026, but the X3-F air vehicle did not secure CAAC type certification by year-end, leaving the plant running at low speed with a skeleton crew.",
-      "points": [
-        "裁员计划分三批推进、2027 年 6 月前完成，规模约 60%，研发岗在列；内部人士称 X3 取证“已非常临近最后一环，只是时间不能再拖”。",
-        "X3 飞行体 X3-F 截至 2026 年底未获民航局型号合格证（TC），量产工厂仅低速运行、只保留少部分人员以“收缩盘子”。",
-        "3 月 5 日首批 5 台飞行器试产下线并完成多机试飞，3 月 13 日完成近 2 亿美元融资（高瓴创投、红杉中国、高榕创投、达晨财智），7 月 22 日入围首批载人 eVTOL 适航审定合规名录。"
-      ],
-      "points_en": [
-        "The cuts are planned in three waves to finish before June 2027, at roughly 60% of headcount including R&D; insiders say X3 certification is at its final step but cannot slip further.",
-        "The X3-F air vehicle had not obtained CAAC type certification by the end of 2026, so the plant runs at low speed with only a small crew to shrink the operation.",
-        "Five aircraft rolled off the pilot line and flew together on Mar 5; a nearly US$200 million round closed on Mar 13 with Gaorong, Sequoia China, Gaorong Ventures and DT Capital; four eVTOL makers including AeroHT entered the first CAAC compliance list on Jul 22."
-      ],
-      "source": "IT之家（引界面新闻）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/596.htm",
-      "published_at": "2026-12-31T19:03+08:00"
-    },
-    {
-      "id": "yangtze-memory-ipo-suspended-1231",
-      "event_id": null,
-      "category": "chip",
-      "img": "chip",
-      "title": "长江存储科创板 IPO 审核“中止”：财报到期需更新，拟募资 330 亿元",
-      "title_en": "Yangtze Memory's STAR Market IPO review suspended pending updated financials; RMB 33bn raise planned",
-      "lead": "上交所官网 12 月 31 日显示，长江存储控股科创板 IPO 审核状态由“已问询”变更为“中止”，原因为财务报告更新。公司 8 月 21 日获受理，保荐机构为中信证券与中信建投，拟募资 330 亿元；此次中止属程序性安排，并非终止或撤回。",
-      "lead_en": "The Shanghai Stock Exchange showed on Dec 31 that Yangtze Memory Holdings' STAR Market IPO review moved from \"under inquiry\" to \"suspended\" because its financial report needs updating. The application was accepted on Aug 21 with CITIC Securities and CSC as sponsors and a planned RMB 33 billion raise; the suspension is procedural, not a withdrawal.",
-      "points": [
-        "招股书引用的经审计报表截止日为 2026 年 3 月 31 日，按 6 个月有效期加最多 3 个月延期的规则，最晚须在 12 月 31 日前更新，时间窗口本月底闭合。",
-        "2025 年营收 631.85 亿元、归母净利润 142.11 亿元；2026 年一季度营收 470.42 亿元、归母净利润 333.79 亿元，单季利润已超 2025 年全年两倍。",
-        "330 亿元募资中 208 亿元投向量产线技术升级、122 亿元投向研发；据 TrendForce 数据，2026 年一季度其全球 NAND 销售额与出货量均列第三、中国第一。"
-      ],
-      "points_en": [
-        "The audited statements in the prospectus are dated Mar 31, 2026; under the six-month validity plus up-to-three-month extension rule the update was due by Dec 31, closing the window at month-end.",
-        "2025 revenue was RMB 63.19 billion with RMB 14.21 billion net profit; Q1 2026 revenue reached RMB 47.04 billion and net profit RMB 33.38 billion, more than twice the whole of 2025 in one quarter.",
-        "Of the RMB 33 billion raise, RMB 20.8 billion goes to production-line upgrades and RMB 12.2 billion to R&D; TrendForce data put it third globally and first in China by Q1 2026 NAND sales and shipments."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/587.htm",
-      "published_at": "2026-12-31T18:07+08:00"
     },
     {
       "id": "huawei-nova17-site-0105",
