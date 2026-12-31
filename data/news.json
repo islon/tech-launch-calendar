@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 15:19",
+  "updated_at": "2026-12-31 17:20",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "zhaoxin-ipo-inquiry-1231",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip",
+      "title": "兆芯科创板 IPO 恢复“已问询”：拟募资 41.69 亿元投向新一代桌面与服务器处理器",
+      "title_en": "Zhaoxin STAR Market IPO returns to “under inquiry”, seeking 4.169 billion yuan for next-gen desktop and server CPUs",
+      "lead": "上交所信息显示，兆芯科创板 IPO 审核状态于 12 月 28 日由“中止（财报更新）”恢复为“已问询”，并更新招股说明书，拟募资约 41.69 亿元投向四个处理器研发项目。公司 2025 年营收 11.11 亿元、同比增长 54.79%，但仍处亏损。",
+      "lead_en": "Shanghai Stock Exchange records show Zhaoxin’s STAR Market IPO review returned to “under inquiry” on Dec 28 after a financial-report update suspension, with an updated prospectus seeking about 4.169 billion yuan across four CPU R&D projects. Revenue reached 1.111 billion yuan in 2025, up 54.79%, though the company remains loss-making.",
+      "points": [
+        "12 月 31 日 17:06 披露：审核状态 12-28 恢复“已问询”，此前因发行上市申请文件财务资料过有效期而“中止（财报更新）”",
+        "拟募资 41.69 亿元分配：新一代桌面处理器 10.86 亿元、新一代服务器处理器 10.12 亿元、先进工艺处理器 11.43 亿元、研发中心 9.27 亿元",
+        "财务口径：2023–2025 年营收 7.27 / 7.18 / 11.11 亿元，归母净利 -6.33 / -9.94 / -10.28 亿元；2026 年前三季度营收 9.18 亿元、研发投入 5.87 亿元、净亏 9.32 亿元"
+      ],
+      "points_en": [
+        "Disclosed at 17:06 on Dec 31: review status returned to “under inquiry” on Dec 28, after a suspension for expired financial data in its filing",
+        "The 4.169 billion yuan breaks down as 1.086 billion for next-gen desktop CPUs, 1.012 billion for next-gen server CPUs, 1.143 billion for advanced-node processors and 927 million for an R&D center",
+        "Financials: revenue of 727 / 718 / 1,111 million yuan in 2023-2025, net loss of 633 / 994 / 1,028 million; first three quarters of 2026 saw 918 million revenue, 587 million R&D spend and a 932 million net loss"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/467.htm",
+      "published_at": "2026-12-31T17:06+08:00"
+    },
+    {
+      "id": "hesai-lidar-5m-1231",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto",
+      "title": "禾赛第 500 万台激光雷达下线并交付：全球首家累计破 500 万台，每 8 秒产出一台",
+      "title_en": "Hesai ships its 5 millionth lidar, first in the world to pass the 5-million mark, one unit every 8 seconds",
+      "lead": "禾赛科技 12 月 31 日宣布第 500 万台激光雷达正式量产下线并交付客户，成为全球首个累计交付突破 500 万台的激光雷达企业。其自建产线核心工序自动化率达 100%，每 8 秒下线一台，交付量已连续 9 年翻倍增长。",
+      "lead_en": "Hesai said on Dec 31 that its 5 millionth lidar has rolled off the line and shipped, making it the first lidar maker worldwide to pass 5 million cumulative deliveries. Its in-house line is 100% automated on core processes and produces one unit every 8 seconds, with deliveries doubling for nine straight years.",
+      "points": [
+        "12 月 31 日 16:40 官宣：第 500 万台激光雷达量产下线并交付，为全球首家累计交付破 500 万台的企业，交付量连续 9 年翻倍式增长",
+        "自建高自动化产线核心工序自动化率 100%，每 8 秒下线一台激光雷达",
+        "已获 45 家主机厂超 190 个车型量产定点；ETX 超千线激光雷达获 7 家车企定点，合计订单量超 100 万台"
+      ],
+      "points_en": [
+        "Announced at 16:40 on Dec 31: the 5 millionth lidar rolled off the line and shipped, the first company worldwide to pass 5 million cumulative deliveries, with nine consecutive years of doubling",
+        "In-house highly automated line runs 100% automation on core processes, producing one lidar every 8 seconds",
+        "Holds production programs with 45 automakers covering 190+ models; the ETX 1,000-plus-line lidar has 7 OEM programs totaling 1 million+ units on order"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/409.htm",
+      "published_at": "2026-12-31T16:40+08:00"
+    },
     {
       "id": "huawei-nova17-site-0105",
       "event_id": null,
@@ -174,54 +222,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/032.htm",
       "published_at": "2026-12-30T21:42+08:00"
-    },
-    {
-      "id": "samsung-dram-price-hike-1230",
-      "event_id": null,
-      "category": "chip",
-      "img": "chip",
-      "title": "三星向苹果提移动 DRAM 涨价约 30% 并获接受，2027 Q1 移动内存合约价最高涨 21%",
-      "title_en": "Samsung seeks ~30% mobile DRAM price hike from Apple and gets it accepted, as Q1 2027 mobile memory contract prices rise up to 21%",
-      "lead": "韩国《首尔经济日报》12 月 30 日报道，存储产能向 AI 服务器与 HBM 倾斜导致移动 DRAM 供应趋紧；群智咨询数据显示 2027 年第一季度 LPDDR4X 4GB、LPDDR5X 12GB 固定交易价将分别环比上涨 21% 和 13%，三星已向苹果提出约 30% 的供货涨价要求并获接受。",
-      "lead_en": "Seoul Economic Daily reported on Dec 30 that memory capacity shifting toward AI servers and HBM has tightened mobile DRAM supply. Sigmaintell expects Q1 2027 fixed contract prices for LPDDR4X 4GB and LPDDR5X 12GB to rise 21% and 13% quarter-on-quarter, and says Samsung asked Apple for roughly a 30% supply price increase, which Apple accepted.",
-      "points": [
-        "12 月 30 日群智咨询（Sigmaintell）数据：2027 年第一季度移动 LPDDR4X 4GB 固定交易价环比涨 21%、LPDDR5X 12GB 涨 13%，在 2026 年第四季度涨幅放缓后重返两位数。",
-        "涨价主因是供给收缩而非手机需求复苏：厂商把产能集中投向 HBM 与服务器 DDR5，移动 DRAM 分到的产能减少；三星已向苹果提出约 30% 涨价并要求获接受，SK 海力士洽谈新合约时客户也普遍接受涨价。",
-        "上一代 DRAM 同步跟涨：2027 年第一季度 DDR4 2GB、16GB 固定交易价预计环比涨 8% 和 6%；同期手机用 UFS 3.1 256GB 闪存合约价反而预计下跌 8%，因手机厂缩减采购、优先消化库存。"
-      ],
-      "points_en": [
-        "Sigmaintell data on Dec 30: Q1 2027 fixed contract prices for mobile LPDDR4X 4GB are seen up 21% and LPDDR5X 12GB up 13% quarter-on-quarter, returning to double-digit gains after a slower Q4 2026.",
-        "The driver is supply contraction, not a handset demand recovery: capacity is being steered to HBM and server DDR5, squeezing mobile DRAM supply; Samsung asked Apple for about a 30% increase and was accepted, and SK Hynix customers are broadly accepting hikes in new contracts.",
-        "Legacy DRAM follows: Q1 2027 DDR4 2GB and 16GB contract prices are expected up 8% and 6% QoQ, while handset UFS 3.1 256GB NAND contract prices are seen falling 8% as phone makers cut purchases and draw down inventory."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/025.htm",
-      "published_at": "2026-12-30T21:10+08:00"
-    },
-    {
-      "id": "horizon-tops-nvidia-ad-chip-1230",
-      "event_id": null,
-      "category": "chip",
-      "img": "chip-2",
-      "title": "地平线 11 月高阶智驾域控芯片装机 28.2 万颗、份额 29.6%，首次超越英伟达登顶",
-      "title_en": "Horizon Robotics overtakes Nvidia for the first time in China's high-end ADAS domain-controller chip market with 282,002 units and 29.6% share in November",
-      "lead": "地平线 12 月 30 日在官方微博称，据 NE 时代 2026 年 11 月新能源域控芯片榜单，其高阶智驾域控芯片单月装机 282002 颗、市场份额 29.6%，在连续 10 个月增长后首次登顶中国市场，超过此前居首的英伟达。",
-      "lead_en": "Horizon Robotics said on its official Weibo account on Dec 30 that, per NE Times' November 2026 NEV domain-controller chip ranking, its high-end ADAS domain-controller chips shipped 282,002 units for a 29.6% share, topping the China market for the first time after 10 straight months of growth and overtaking Nvidia.",
-      "points": [
-        "12 月 30 日地平线官微援引 NE 时代榜单：2026 年 11 月高阶智驾域控芯片装机 282002 颗、份额 29.6%，环比增长约 31.3%，首次拿下单月第一。",
-        "同期英伟达装机量环比下降约 28%、份额降至约 18.8%，两家排名在一个月内逆转——10 月英伟达与地平线分别为 248715 颗 / 30.5% 与 214850 颗 / 26.3%。",
-        "NE 时代归因于征程系列覆盖更多算力与价位、HSD 城区辅助驾驶方案量产落地：比亚迪已有 30 余款车型、大众旗下超 7 款量产车型采用其芯片与方案；地平线 2027 年的目标是超过英伟达。"
-      ],
-      "points_en": [
-        "Horizon's Dec 30 Weibo post cites NE Times: November 2026 high-end ADAS domain-controller shipments of 282,002 units and 29.6% share, up about 31.3% month-on-month, its first monthly No.1.",
-        "Nvidia's shipments fell about 28% over the same month, taking its share to roughly 18.8% - the two swapped places within a month, from 248,715 units / 30.5% (Nvidia) and 214,850 / 26.3% (Horizon) in October.",
-        "NE Times credits the Journey series spanning more compute tiers and price points plus volume production of the HSD urban assistance system: over 30 BYD models and more than 7 Volkswagen models use its chips and solutions; Horizon targets beating Nvidia by 2027."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/007.htm",
-      "published_at": "2026-12-30T19:59+08:00"
     },
     {
       "id": "vivo-y700-promax-durable-1230",
