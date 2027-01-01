@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:08",
+  "updated_at": "2027-01-01 13:13",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "tesla-optimus-gen3-0101",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "特斯拉第三代擎天柱秀“拧螺栓”绝活，灵巧手动作刷屏",
+      "title_en": "Tesla Optimus Gen 3 shows off bolt-tightening as its dexterous hands go viral",
+      "lead": "特斯拉 12 月 31 日（美国时间）发布的 Optimus Gen 3 实机演示视频中，2 分 26 秒处出现拧螺栓操作，手部“肌腱式”动作被网友称为“最像人类的机械手”。",
+      "lead_en": "In Tesla's Optimus Gen 3 demo video released on Dec 31 (US time), a bolt-tightening sequence appears at 2:26, with the tendon-like hand motion dubbed the most human-like robotic hand yet.",
+      "points": [
+        "视频全长 2 分 39 秒，依次演示 1v1 踢足球、双机协作抬三人座沙发、分拣杂货、入座 Cybercab，2 分 26 秒处为拧螺栓（2026-12-31 美国时间发布，IT之家 2027-01-01 12:57 报道）",
+        "全部动作由机载摄像头 + 本地 AI 自主完成、无远程操控；投资人 Sawyer Merritt 称其“肌腱式”手部动作是目前最像人手的人形机器人手",
+        "弗里蒙特工厂 2026 年 10 月已启动早期生产，尚未开售与定价；马斯克预计 2027 年底向外部企业客户交付"
+      ],
+      "points_en": [
+        "The video runs 2 minutes 39 seconds and shows 1v1 football, two units lifting a three-seat sofa, grocery sorting and getting into a Cybercab, with bolt-tightening at 2:26 (released Dec 31, 2026 US time; ITHome report Jan 1, 2027, 12:57 Beijing time)",
+        "All motions are self-directed by onboard cameras and local AI with no teleoperation; investor Sawyer Merritt called the tendon-like hand motion the most human-like robotic hand so far",
+        "Early production began at the Fremont factory in October 2026; the robot is not yet on sale or priced, and Musk expects deliveries to external business customers by end-2027"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/713.htm",
+      "published_at": "2027-01-01T12:57:00+08:00"
+    },
+    {
+      "id": "zeekr-2026-delivery-0101",
+      "event_id": "zeekr-001-2027-launch",
+      "category": "auto",
+      "img": "auto-5",
+      "title": "极氪 2026 年全球交付 381,927 辆同比增长 70.4%，海外销量超 12 万辆",
+      "title_en": "Zeekr delivers 381,927 vehicles in 2026, up 70.4%, with overseas sales above 120,000",
+      "lead": "极氪 1 月 1 日官宣：2026 年全球交付 381,927 辆、同比增长 70.4%，海外销量超 12 万辆、同比增超 360%；2027 款极氪 001 将于 1 月 8 日正式上市并同步交付。",
+      "lead_en": "Zeekr said on Jan 1 that 2026 global deliveries reached 381,927 units, up 70.4%, with overseas sales exceeding 120,000, up more than 360%; the 2027 Zeekr 001 launches and starts deliveries on Jan 8.",
+      "points": [
+        "2026 年全球交付 381,927 辆、同比 +70.4%；海外销量超 12 万辆、同比增超 360%，极氪 9X 已进入中东与欧洲市场（极氪 1 月 1 日官宣）",
+        "按 1–11 月交付 353,766 辆推算，12 月交付 28,161 辆；2026 年 12 月 8 日全球累计交付突破 100 万辆，用时 5 年多",
+        "2027 款极氪 001 已于 2026 年 12 月 24 日开启预售，2027 年 1 月 8 日上市即交付：全系 900V 碳化硅 + 95kWh 神盾金砖电池，10%–80% 最快 5.5 分钟"
+      ],
+      "points_en": [
+        "2026 global deliveries reached 381,927 units, up 70.4%; overseas sales topped 120,000, up more than 360%, with the Zeekr 9X already sold in the Middle East and Europe (Zeekr, Jan 1)",
+        "Based on 353,766 units in Jan-Nov, December deliveries were about 28,161; cumulative global deliveries passed 1 million on Dec 8, 2026, in just over five years",
+        "The 2027 Zeekr 001 opened pre-sales on Dec 24, 2026 and launches with immediate deliveries on Jan 8, 2027: 900V silicon carbide across the range and a 95 kWh battery, 10-80% in as little as 5.5 minutes"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/737.htm",
+      "published_at": "2027-01-01T12:55:00+08:00"
+    },
+    {
+      "id": "nio-2026-delivery-0101",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-4",
+      "title": "蔚来 2026 年交付 404,451 台创历史新高，四季度超额完成交付指引",
+      "title_en": "NIO delivers 404,451 vehicles in 2026, a record high, beating Q4 guidance",
+      "lead": "蔚来 1 月 1 日午间公布 2026 年交付数据：12 月交付 35,581 台，四季度交付 104,150 台超额完成指引，全年交付 404,451 台同比增长 24.1%，累计交付达 1,402,043 台。",
+      "lead_en": "NIO said on Jan 1 that December deliveries reached 35,581 units and Q4 deliveries hit 104,150, beating its guidance; full-year 2026 deliveries rose 24.1% to a record 404,451, with cumulative deliveries at 1,402,043.",
+      "points": [
+        "2026 年全年交付 404,451 台、同比 +24.1%，创历史新高；12 月交付 35,581 台，四季度 104,150 台超额完成交付指引（蔚来 1 月 1 日 12:51 公布）",
+        "分品牌：蔚来品牌全年 233,541 台（+30.6%）、乐道 93,720 台、firefly 萤火虫 77,190 台（+95.8%）；萤火虫 12 月交付 10,900 台，同比 +53.9%，连续四个月创历史新高",
+        "累计交付已达 1,402,043 台；12 月 19 日 NIO Day 2026 在武汉举行，全新 ET5T 开启预订，整车购买 27.88 万元起、BaaS 17.08 万元起"
+      ],
+      "points_en": [
+        "Full-year 2026 deliveries hit a record 404,451 units, up 24.1% year on year; December deliveries were 35,581 and Q4 reached 104,150, beating guidance (NIO, Jan 1, 12:51 Beijing time)",
+        "By brand: NIO brand 233,541 units (+30.6%), ONVO 93,720, firefly 77,190 (+95.8%); firefly delivered 10,900 in December, up 53.9%, its fourth straight record month",
+        "Cumulative deliveries reached 1,402,043; NIO Day 2026 in Wuhan on Dec 19 opened pre-orders for the new ET5T from 278,800 yuan, or 170,800 yuan with BaaS"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/736.htm",
+      "published_at": "2027-01-01T12:51:00+08:00"
+    },
     {
       "id": "saic-mg-ice-stop-0101",
       "event_id": null,
@@ -30,30 +102,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/714.htm",
       "published_at": "2027-01-01T10:52:00+08:00"
-    },
-    {
-      "id": "tesla-optimus-gen3-0101",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "特斯拉首次公开第三代 Optimus 实机：1v1 踢足球、双机抬沙发，全靠机载算力自主完成",
-      "title_en": "Tesla shows Optimus Gen 3 in action: 1v1 football and a two-robot sofa lift, all on onboard compute",
-      "lead": "特斯拉 2026 年 12 月 31 日发布视频首次公开第三代人形机器人 Optimus 的实际运行画面，官方强调所有动作均由机载摄像头与本地 AI 算力自主完成、无人工远程操控。",
-      "lead_en": "Tesla on 31 December 2026 released video of its third-generation Optimus humanoid in action, stressing that every motion was performed autonomously using onboard cameras and local AI compute with no teleoperation.",
-      "points": [
-        "特斯拉 2026-12-31（美国当地时间）发布演示视频，首次公开第三代 Optimus 实机运行画面；官方称全部动作由机载摄像头+本地 AI 算力自主完成，全程无人工远程操控",
-        "演示内容包括两台机器人 1 对 1 足球对抗、双机协同搬运三人座沙发、在「Optimus Academy」训练场完成货架分拣并对掉落物自主纠错拾取；外观改为香槟金与银色胸背壳、四肢与灵巧手全黑包覆，外露线束已隐藏",
-        "加州弗里蒙特工厂已于 2026 年 10 月启动早期生产；该版本暂未开售、未公布售价，马斯克预计 2027 年底才开始向外部企业客户交付"
-      ],
-      "points_en": [
-        "Tesla released the demo video on 31 December 2026 (US time), the first look at the Gen 3 Optimus in operation; it says every motion was autonomous via onboard cameras and local AI, with no teleoperation",
-        "The clip shows two robots playing 1v1 football, jointly carrying a three-seat sofa, and sorting shelves at the \"Optimus Academy\" training ground with self-correction when objects drop; the design adds champagne-gold and silver chest shells with fully black-clad limbs and hidden wiring",
-        "Early production began at the Fremont plant in October 2026; the model is not on sale and has no price, with Musk expecting deliveries to external business customers only from late 2027"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/713.htm",
-      "published_at": "2027-01-01T10:49:00+08:00"
     },
     {
       "id": "wechat-harmony-100m-0101",
@@ -174,54 +222,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/674.htm",
       "published_at": "2027-01-01T07:10:00+08:00"
-    },
-    {
-      "id": "huawei-ascend-atlas650e-dsv41-1231",
-      "event_id": null,
-      "category": "chip",
-      "img": "chip",
-      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码破 5000 tokens/s",
-      "title_en": "Huawei Ascend Atlas 650E Tops 5,000 Tokens/s Decode on DeepSeek-V4.1-Flash",
-      "lead": "华为计算官微 12 月 31 日宣布，Atlas 650E 深度适配 DeepInfer 算子库并完成 DeepSeek-V4.1-Flash 的部署与推理优化，128K 上下文实测单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。",
-      "lead_en": "Huawei Compute said on Dec 31 that Atlas 650E, adapted to the DeepInfer operator library, completes deployment and inference tuning for DeepSeek-V4.1-Flash, reaching over 5,000 tokens/s single-card decode at 128K context with 8.1 ms average per-token latency.",
-      "points": [
-        "基于 vLLM-Ascend v0.35.0rc POC，测试模型含 5520 亿主干参数与 1960 亿 Engram 参数；相比 v0.34.0rc，128K 上下文纯解码吞吐提升 61.7%、端到端吞吐提升 44.6%。",
-        "采用双机 16 卡 1P1D 架构 + Engram 权重常驻 HBM + 解码端 W4A4 量化：TPOT 不超过 20ms 时，16K 输入/1K 输出单卡纯解码 5237 tokens/s，128K 场景 5078 tokens/s。",
-        "单机 8 卡开启 Engram 主机内存卸载即可跑完整模型、最高支持 1M 上下文；华为已提供 POC 镜像，优化将持续合入 vLLM-Ascend 主干随正式版发布。"
-      ],
-      "points_en": [
-        "Built on vLLM-Ascend v0.35.0rc POC with a model of 552 billion backbone parameters plus 196 billion Engram parameters; versus v0.34.0rc decode throughput rises 61.7% and end-to-end throughput 44.6% at 128K context.",
-        "A dual-node 16-card 1P1D setup with Engram weights resident in HBM and W4A4 decode quantisation reaches 5,237 tokens/s single-card decode for 16K-in/1K-out and 5,078 tokens/s at 128K, both at TPOT under 20 ms.",
-        "A single 8-card node with Engram host-memory offload runs the full model and supports up to 1M context; Huawei has published a POC image and will merge the optimisations into vLLM-Ascend upstream."
-      ],
-      "source": "IT之家（引华为计算官微）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/668.htm",
-      "published_at": "2026-12-31T23:33:00+08:00"
-    },
-    {
-      "id": "miit-wearable-network-access-1231",
-      "event_id": null,
-      "category": "gadget",
-      "img": "gadget",
-      "title": "工信部印发智能穿戴进网管理通知，智能眼镜 / 手表须先拿进网许可",
-      "title_en": "MIIT Requires Network-Access Licences for Smart Glasses and Watches",
-      "lead": "工信部 12 月 21 日印发《关于加强智能穿戴设备进网管理工作的通知》（工信厅信管〔2026〕50 号），12 月 31 日公开：接入公用电信网的智能眼镜、智能手表 / 手环须先取得电信设备进网许可。",
-      "lead_en": "China’s MIIT issued a notice on smart-wearable network access on Dec 21, published on Dec 31, requiring telecom network-access licences for smart glasses, watches and bands.",
-      "points": [
-        "通知共 7 项部署：明确设备进网要求、组织产品风险评估、强化进网检测、优化许可程序、规范许可标志、强化证后监督、规范销售管理。",
-        "对预置安装智能体的穿戴设备须开展设备与网络运行、用户权益保护、涉诈风险评估，并检测终端安全、个人信息保护、反诈技防能力。",
-        "自 2027-12-31 起未依法获证产品不得继续生产销售；商务部数据显示 2026 年 1—11 月智能穿戴网上零售额同比 +14.5%，智能手表 +18.7%、AI 眼镜 +83.3%。"
-      ],
-      "points_en": [
-        "The notice sets seven tasks: licensing requirements, product risk assessment, network-access testing, procedure streamlining, licence-mark rules, post-licence supervision and retail management.",
-        "Wearables with built-in AI agents face risk assessments covering device and network operation, user rights and fraud, plus testing of terminal security, privacy protection and anti-fraud safeguards.",
-        "From Dec 31, 2027, unlicensed products may no longer be produced or sold; commerce ministry data shows Jan-Nov 2026 wearable online retail up 14.5% year on year, smartwatches +18.7% and AI glasses +83.3%."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/653.htm",
-      "published_at": "2026-12-31T21:21:00+08:00"
     },
     {
       "id": "moto-buds-2-ultra-0107-1231",
