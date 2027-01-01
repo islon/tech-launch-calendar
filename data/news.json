@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 15:09",
+  "updated_at": "2027-01-01 19:33",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "geekom-p14-ultra-lpcamm2-ces27",
+      "event_id": "ces-2027-opening",
+      "category": "gadget",
+      "img": "gadget",
+      "title": "GEEKOM 预告 CES 2027 新本：64GB 可更换 LPCAMM2 内存冲上 9600MT/s",
+      "title_en": "GEEKOM teases CES 2027 laptop with 64GB swappable LPCAMM2 memory at 9600MT/s",
+      "lead": "迷你主机厂商 GEEKOM 宣布将在 CES 2027 展出 GeekBook P14 Ultra 笔记本，用可自行更换的 LPCAMM2 内存把速率拉到 9600MT/s，追平板载 LPDDR5X 的上限。",
+      "lead_en": "Mini-PC maker GEEKOM says its GeekBook P14 Ultra, shown at CES 2027, pairs 64GB of user-swappable LPCAMM2 memory with a 9600MT/s data rate, matching the ceiling of soldered LPDDR5X.",
+      "points": [
+        "快科技 1 月 1 日消息，GeekBook P14 Ultra 搭载 64GB 可更换 LPCAMM2 内存，最高速率 9600MT/s，将于 CES 2027 期间展出。",
+        "同款酷睿 Ultra X7 358H 的 Framework Laptop 13 Pro 虽支持最高 96GB 可更换内存，速率上限 7467MT/s，GEEKOM 公布值比它高约 28.6%。",
+        "128 位接口下 9600MT/s 对应理论带宽 153.6GB/s（8533MT/s 为 136.5GB/s）；LPCAMM2 由联想 2024 年 ThinkPad P1 Gen 7 首次采用，当时速率 7467MT/s。"
+      ],
+      "points_en": [
+        "GEEKOM announced on January 1 that the GeekBook P14 Ultra carries 64GB of replaceable LPCAMM2 memory running at up to 9600MT/s, on display during CES 2027.",
+        "The Framework Laptop 13 Pro with the same Core Ultra X7 358H tops out at 7467MT/s despite supporting up to 96GB, so GEEKOM figures are roughly 28.6% higher.",
+        "At a 128-bit interface, 9600MT/s equals 153.6GB/s of theoretical bandwidth versus 136.5GB/s at 8533MT/s; Lenovo first shipped LPCAMM2 in the 2024 ThinkPad P1 Gen 7 at 7467MT/s."
+      ],
+      "source": "快科技",
+      "source_kind": "media",
+      "url": "https://news.mydrivers.com/1/1177/1177510.htm",
+      "published_at": "2027-01-01T19:17:00+08:00"
+    },
     {
       "id": "grok5-sf-racing-game-0101",
       "event_id": null,
@@ -198,30 +222,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/690.htm",
       "published_at": "2027-01-01T09:10:00+08:00"
-    },
-    {
-      "id": "leapmotor-2026-delivery-0101",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto-3",
-      "title": "零跑 2026 全球交付 1,003,337 台、同比增超 68%，12 月单月 118,848 台",
-      "title_en": "Leapmotor delivers 1,003,337 vehicles in 2026, up over 68% YoY; December hits 118,848",
-      "lead": "零跑 1 月 1 日上午公布年度成绩：全年全球交付 1,003,337 台，同比增超 68%，海外出口超 24 万台，超额完成百万年销目标；12 月单月交付 118,848 台、同比增 96.7%，连续 6 个月月销破 10 万。官方同步称 2027 年自研世界模型辅助驾驶将量产上车，冲击 140 万台年目标。",
-      "lead_en": "Leapmotor said on the morning of January 1 that it delivered 1,003,337 vehicles globally in 2026, up more than 68% year on year, with overseas exports above 240,000 units, beating its one-million annual target. December deliveries reached 118,848 units, up 96.7% YoY, marking six straight months above 100,000. The company also said its in-house world-model assisted driving will enter mass production in 2027, targeting 1.4 million units for the year.",
-      "points": [
-        "2026 年全年全球交付 1,003,337 台、同比增超 68%，海外出口超 24 万台（零跑汽车官方微博，2027-01-01 09:00）。",
-        "12 月全球交付 118,848 台、同比增长 96.7%，连续 6 个月月销超 10 万台。",
-        "2026-12-28 已宣布提前达成百万年销，为首个年销破百万的新势力品牌；2027 年目标 140 万台，自研世界模型辅助驾驶年内量产上车。"
-      ],
-      "points_en": [
-        "Global deliveries reached 1,003,337 units in 2026, up more than 68% YoY, with overseas exports above 240,000 units (Leapmotor official Weibo, 09:00 Jan 1, 2027).",
-        "December deliveries were 118,848 units, up 96.7% YoY, the sixth consecutive month above 100,000.",
-        "Leapmotor announced on Dec 28, 2026 that it had hit the million mark early, the first new-energy startup to do so; the 2027 target is 1.4 million units, with in-house world-model assisted driving entering mass production this year."
-      ],
-      "source": "零跑汽车官方微博",
-      "source_kind": "official",
-      "url": "https://m.weibo.cn/detail/5382473724464078",
-      "published_at": "2027-01-01T09:00:00+08:00"
     },
     {
       "id": "moto-buds-2-ultra-0107-1231",
