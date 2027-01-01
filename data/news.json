@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 07:22",
+  "updated_at": "2027-01-01 09:20",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,78 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "asus-tuf-f14-2027-ces-0101",
+      "event_id": "ces-2027-opening",
+      "category": "gadget",
+      "img": "gadget",
+      "title": "华硕 TUF Gaming F14（2027）曝光：3K OLED 屏 + RTX 5060，CES 2027 亮相",
+      "title_en": "ASUS TUF Gaming F14 (2027) leaks with 3K OLED display and RTX 5060 ahead of CES",
+      "lead": "12 月 31 日 VideoCardz 放出渲染图：华硕新款 14 英寸游戏本换装 3K OLED 120Hz 屏（0.2ms 响应、DisplayHDR True Black 1000 认证），搭载酷睿 Ultra 4000 系列处理器与 RTX 5060 笔记本显卡（手动功耗上限 115W），内存最高 32GB LPDDR5X-8533，USB-C 升级为雷电接口，预计在 CES 2027 期间亮相。",
+      "lead_en": "VideoCardz published renders on December 31 of ASUS's new 14-inch gaming laptop: a 3K OLED 120Hz panel (0.2ms response, DisplayHDR True Black 1000), Intel Core Ultra 4000 series plus an RTX 5060 laptop GPU capped at 115W in manual mode, up to 32GB LPDDR5X-8533, and a Thunderbolt USB-C port. It is expected to debut during CES 2027.",
+      "points": [
+        "屏幕由现款 A14 的 2560×1600 165Hz IPS 升级为 3K OLED 120Hz、0.2ms、支持完整 DCI-P3（VideoCardz，2026-12-31）。",
+        "RTX 5060 手动模式功耗上限 115W，内存最高 32GB LPDDR5X-8533（A14 为 7500），散热可承载 140W 总热量（A14 为 135W）。",
+        "机身 1.48kg、厚 2.1cm，保留双 M.2 2280、73Wh 电池、100W USB-C 与 Wi-Fi 6E，新增“月光白”配色。"
+      ],
+      "points_en": [
+        "The panel upgrades from the current A14's 2560x1600 165Hz IPS to a 3K OLED at 120Hz with 0.2ms response and full DCI-P3 coverage (VideoCardz, Dec 31, 2026).",
+        "The RTX 5060 is capped at 115W in manual mode, memory tops out at 32GB LPDDR5X-8533 (versus 7500 on the A14) and the cooling system handles 140W (135W on the A14).",
+        "The chassis weighs 1.48kg and is 2.1cm thick, keeping dual M.2 2280 slots, a 73Wh battery, 100W USB-C and Wi-Fi 6E, with a new Moonlight White colorway."
+      ],
+      "source": "IT之家（引 VideoCardz）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/690.htm",
+      "published_at": "2027-01-01T09:10:00+08:00"
+    },
+    {
+      "id": "leapmotor-2026-delivery-0101",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto-3",
+      "title": "零跑 2026 全球交付 1,003,337 台、同比增超 68%，12 月单月 118,848 台",
+      "title_en": "Leapmotor delivers 1,003,337 vehicles in 2026, up over 68% YoY; December hits 118,848",
+      "lead": "零跑 1 月 1 日上午公布年度成绩：全年全球交付 1,003,337 台，同比增超 68%，海外出口超 24 万台，超额完成百万年销目标；12 月单月交付 118,848 台、同比增 96.7%，连续 6 个月月销破 10 万。官方同步称 2027 年自研世界模型辅助驾驶将量产上车，冲击 140 万台年目标。",
+      "lead_en": "Leapmotor said on the morning of January 1 that it delivered 1,003,337 vehicles globally in 2026, up more than 68% year on year, with overseas exports above 240,000 units, beating its one-million annual target. December deliveries reached 118,848 units, up 96.7% YoY, marking six straight months above 100,000. The company also said its in-house world-model assisted driving will enter mass production in 2027, targeting 1.4 million units for the year.",
+      "points": [
+        "2026 年全年全球交付 1,003,337 台、同比增超 68%，海外出口超 24 万台（零跑汽车官方微博，2027-01-01 09:00）。",
+        "12 月全球交付 118,848 台、同比增长 96.7%，连续 6 个月月销超 10 万台。",
+        "2026-12-28 已宣布提前达成百万年销，为首个年销破百万的新势力品牌；2027 年目标 140 万台，自研世界模型辅助驾驶年内量产上车。"
+      ],
+      "points_en": [
+        "Global deliveries reached 1,003,337 units in 2026, up more than 68% YoY, with overseas exports above 240,000 units (Leapmotor official Weibo, 09:00 Jan 1, 2027).",
+        "December deliveries were 118,848 units, up 96.7% YoY, the sixth consecutive month above 100,000.",
+        "Leapmotor announced on Dec 28, 2026 that it had hit the million mark early, the first new-energy startup to do so; the 2027 target is 1.4 million units, with in-house world-model assisted driving entering mass production this year."
+      ],
+      "source": "零跑汽车官方微博",
+      "source_kind": "official",
+      "url": "https://m.weibo.cn/detail/5382473724464078",
+      "published_at": "2027-01-01T09:00:00+08:00"
+    },
+    {
+      "id": "wechat-mp-comment-voice-0101",
+      "event_id": null,
+      "category": "internet",
+      "img": "internet",
+      "title": "微信官宣：公众号评论区可以发语音了，支持转文字",
+      "title_en": "WeChat lets users leave voice comments on official account articles",
+      "lead": "1 月 1 日凌晨，微信官方公众号“微信派”发文宣布微信公众号评论区支持语音留言：文章底部留言输入框新增麦克风图标，与表情、图片功能并列，语音留言可点击收听并支持转文字。微信派还在自家评论区置顶了一条 21 秒语音，送上 2027 新年祝福，并号召用户用语音刷满评论区。",
+      "lead_en": "In the early hours of January 1, WeChat's official 'Weixin Pai' account announced that voice comments are now supported under official account articles. A microphone icon now sits beside the emoji and image buttons in the comment box, and voice comments can be played back and converted to text. Weixin Pai also pinned a 21-second voice message in its own comment section as a New Year greeting.",
+      "points": [
+        "2027-01-01 凌晨“微信派”发文宣布，微信公众号评论区上线语音留言，是微信 2027 年公布的首个功能更新。",
+        "留言输入框新增麦克风图标，与表情、图片并列；语音留言支持点击收听与转文字。",
+        "微信派在评论区置顶 21 秒语音送新年祝福，并公开征集“全是新年快乐”的语音评论区。"
+      ],
+      "points_en": [
+        "Weixin Pai announced in the early hours of Jan 1, 2027 that voice comments are live under official account articles, the first WeChat feature update of the year.",
+        "A microphone icon was added next to emoji and image buttons in the comment box; voice comments can be played and transcribed to text.",
+        "Weixin Pai pinned a 21-second voice greeting and openly called for a comment section filled with spoken New Year wishes."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/687.htm",
+      "published_at": "2027-01-01T08:52:00+08:00"
+    },
     {
       "id": "iphone-d0wnp0ur-exploit-1231",
       "event_id": null,
@@ -126,30 +198,6 @@
       "published_at": "2026-12-31T23:14:00+08:00"
     },
     {
-      "id": "mg-cease-ice-mainland-1231",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto-3",
-      "title": "上汽 MG 2026 全球销量破 111 万台，2027 年起中国大陆停产燃油车",
-      "title_en": "SAIC MG Passes 1.11 Million Global Sales, Ends ICE Sales in Mainland China from 2027",
-      "lead": "上汽 MG 12 月 31 日晚公布 2026 年成绩单，全球累计销量突破 111 万台，并确认自 2027 年 1 月 1 日起面向中国大陆市场停产燃油车。",
-      "lead_en": "SAIC MG reported 2026 global sales of over 1.11 million units on the evening of Dec 31 and confirmed it will stop selling combustion-engine cars in mainland China from Jan 1, 2027.",
-      "points": [
-        "2026-12-31 21:26 发布的成绩单显示，MG 品牌全球累计销量突破 111 万台；12 月全球新能源销量 95000+ 台、国内新能源 40000+ 台、国内 MG 07 交付 20000+ 台。",
-        "MG 已于 2026-11-27 官宣，自 2027-01-01 起在中国大陆停产燃油车，既有燃油车主继续享受维保服务与全周期零部件供给。",
-        "这条时间线与 2027 年 1 月 1 日生效的多项新规同档：新申报车型车门把手、组合驾驶辅助系统安全要求同步执行。"
-      ],
-      "points_en": [
-        "Figures released at 21:26 on Dec 31 show MG global sales above 1.11 million units in 2026, with 95,000+ NEVs sold worldwide in December, 40,000+ in China and 20,000+ MG 07 deliveries domestically.",
-        "MG announced on Nov 27, 2026 that it would stop producing combustion-engine cars for mainland China from Jan 1, 2027, while keeping maintenance and full-lifecycle parts supply for existing ICE owners.",
-        "The switch lands on the same Jan 1, 2027 date as new rules on door handles and driver-assistance safety requirements for newly homologated models."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/655.htm",
-      "published_at": "2026-12-31T21:26:00+08:00"
-    },
-    {
       "id": "miit-wearable-network-access-1231",
       "event_id": null,
       "category": "gadget",
@@ -172,54 +220,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/653.htm",
       "published_at": "2026-12-31T21:21:00+08:00"
-    },
-    {
-      "id": "p256-deprecated-nsa-1231",
-      "event_id": null,
-      "category": "internet",
-      "img": "internet",
-      "title": "美国五部门点名 P-256 等 4 类高危加密算法，2027 年底后禁用",
-      "title_en": "US Agencies Flag P-256 and Three Other Crypto Families for Retirement",
-      "lead": "NSA 联合 ODNI、ONCD、CISA、NIST 于当地时间 12 月 30 日发布联合声明，点名 4 类需加速迁移至后量子密码的脆弱算法，包含广泛使用的 ECDH / ECDSA P-256 与 Ed25519。",
-      "lead_en": "The NSA with ODNI, ONCD, CISA and NIST issued a joint statement on Dec 30 naming four vulnerable algorithm families to migrate away from, including widely used ECDH/ECDSA P-256 and Ed25519.",
-      "points": [
-        "被点名 4 类：DSA、已弃用的 Diffie-Hellman 群（如 IKE 群 22/23/24）、基于配对的椭圆曲线密码、除 P-384/P-521 外的素域椭圆曲线密码（含 P-256、Ed25519）。",
-        "NIST 即日起将小于 384 位椭圆曲线（含 P-256）列为“已弃用”，2027-12-31 后禁用；2028-12-31 后 RSA 与 P-384 及以上转入“已弃用”，2032-12-31 后全面禁用易受量子攻击公钥算法。",
-        "谷歌与 Mozilla 已在 12 月初宣布逐步弃用衍生自 P-256 的算法；美方官员称此次点名不代表威胁自 12 月 2 日以来加剧。"
-      ],
-      "points_en": [
-        "The four families: DSA, deprecated Diffie-Hellman groups (IKE groups 22/23/24), pairing-based elliptic-curve cryptography, and prime-field ECC below P-384/P-521, which includes P-256 and Ed25519.",
-        "NIST immediately marks sub-384-bit curves, P-256 included, as deprecated, with disallowance after Dec 31, 2027; RSA and P-384-or-larger curves are deprecated after Dec 31, 2028, and quantum-vulnerable public-key algorithms are fully disallowed after Dec 31, 2032.",
-        "Google and Mozilla already announced in early December that they would phase out algorithms derived from P-256; a senior US official said the new list does not mean the threat has grown since Dec 2."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/635.htm",
-      "published_at": "2026-12-31T20:19:00+08:00"
-    },
-    {
-      "id": "huawei-nova17-site-0105",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone",
-      "title": "华为 nova 17 超能版上架官网：丝绒红/幻夜黑/零度白三色，256GB/512GB，今日开启预订",
-      "title_en": "Huawei nova 17 Ultra Power hits official site: three colors, 256GB/512GB, reservations open today",
-      "lead": "华为官网已上架 nova 17 超能版并公布 SKU：丝绒红、幻夜黑、零度白三色，256GB 与 512GB 两个存储版本，今日开启预订。该机是华为首款万级电池手机，搭载 12100mAh「巨鲸」电池，主打「超能续航 + 超强防护」，系列发布会定档 2027 年 1 月 5 日 14:30。",
-      "lead_en": "Huawei has listed the nova 17 Ultra Power on its official site with SKUs revealed: Velvet Red, Midnight Black and Zero White, in 256GB and 512GB. It is Huawei's first five-figure-mAh phone, with a 12,100mAh \"Whale\" battery pitched as \"ultra endurance + ultra durability\". The series launch is set for Jan 5, 2027 at 14:30 CST.",
-      "points": [
-        "12 月 31 日 14:12，官网公布超能版 SKU：丝绒红/幻夜黑/零度白三色 + 256GB/512GB 两档；当日开启预订（官方渠道 12:08 开订）",
-        "12100mAh 巨鲸电池，为华为首款万级电池手机，宣传语「超能续航 + 超强防护」；系列发布会 2027-01-05 14:30",
-        "三款机型均已亮相：标准版（麒麟 9 系 + 超 7000mAh）、超能版（爆料麒麟 8020）、nova 17 View 阔直板（爆料麒麟 9015S + 7000mAh + 天马 OLED）"
-      ],
-      "points_en": [
-        "The official site posted Ultra Power SKUs at 14:12 on Dec 31: Velvet Red / Midnight Black / Zero White, 256GB and 512GB; reservations opened the same day (12:08 via official channels)",
-        "12,100mAh \"Whale\" battery makes it Huawei's first five-figure-mAh phone, billed as \"ultra endurance + ultra durability\"; series launch on Jan 5, 2027 at 14:30 CST",
-        "All three models have appeared: standard (Kirin 9-series + 7,000mAh+), Ultra Power (leaks point to Kirin 8020), and nova 17 View wide-bar (Kirin 9015S + 7,000mAh + Tianma OLED)"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/240.htm",
-      "published_at": "2026-12-31T14:12+08:00"
     },
     {
       "id": "moto-buds-2-ultra-0107-1231",
@@ -375,15 +375,13 @@
       "lead_en": "Samsung's official page confirms The First Look 2027 for 19:00 Las Vegas time on 4 January at the Wynn, under the theme 'The Next Era of TV Begins', presenting the Device eXperience division's new vision and a wide range of new products.",
       "points": [
         "三星官方页面（2026-12-23 更新）：发布会为拉斯维加斯时间 1 月 4 日 19:00（北京时间 1 月 5 日 11:00），地点永利拉斯维加斯，早于 CES 2027 开幕",
-        "官方新闻稿（12-22）：2027 款条形音响旗舰 HW-Q1000J 将在会上首秀；12-23 官方再确认 The First Look 展区（1 月 5—7 日，永利拉斯维加斯）：SpaceMax 冰箱容量由 640L 提升至 702L 并新增可拆可调 FlexMove 层架，2027 款洗烘一体机新增羊毛/亚麻 Home Wet Cleaning 与户外防水护理程序，新嵌入式烤箱用摄像头识别食材并推荐菜谱、Air Fry Max 使炸物时间缩短 20%（30→24 分钟）、屏幕由 4.3 英寸升至 6.8 英寸",
-        "三星 DX 部门负责人 TM Roh 12-21 署名文章《Trust: The Foundation of a True AI Companion》称会上将公布「一款全新的伙伴」，未给名称、形态与价格；CES 主办方 CTA 称三星将展示全新 AI 电视",
-        "三星美国新闻室 12-23 稿补充北美厨房线：三门法式冰箱用 AI Vision 云端识别食材并自动更新清单、新增 6.8 英寸 LCD 与 Food Showcase Door；新款嵌入式电磁炉内置 Boil Sensor，靠振动变化判断水将沸腾并自动降火力防溢锅，另配 Sync Burner 双区联动与防刮玻璃面板"
+        "官方新闻稿（12-22）：2027 款条形音响旗舰 HW-Q1000J 将在会上首秀；12-23 再确认 The First Look 展区（1 月 5—7 日）：SpaceMax 冰箱容量 640L→702L 并新增 FlexMove 可调层架，2027 款洗烘一体机新增羊毛/亚麻与户外防水护理程序，新嵌入式烤箱用摄像头识别食材推荐菜谱、Air Fry 时间缩短 20%（30→24 分钟）、屏幕由 4.3 英寸升至 6.8 英寸",
+        "三星美国新闻室 12-23 补充北美厨房线：三门法式冰箱用 AI Vision 云端识别食材并自动更新清单、新增 6.8 英寸 LCD 与 Food Showcase Door；新款嵌入式电磁炉内置 Boil Sensor 靠振动判断水将沸腾并自动降火力防溢锅；三星 DX 负责人 TM Roh 12-21 署名文章称会上将公布「一款全新的伙伴」，未给名称、形态与价格"
       ],
       "points_en": [
         "Official page (updated 23 Dec 2026): press conference on 4 January at 19:00 Las Vegas time (11:00 Beijing, 5 Jan) at Wynn Las Vegas, ahead of CES 2027 opening",
-        "Official release (22 Dec): the 2027 flagship soundbar HW-Q1000J debuts at the event; on 23 Dec Samsung confirmed The First Look exhibition zone (5-7 January at Wynn Las Vegas): the SpaceMax refrigerator grows from 640 L to 702 L with removable, height-adjustable FlexMove shelving, the 2027 Laundry Combo adds Home Wet Cleaning and Outdoor Water-Repellent Care cycles, and the new built-in oven recognises ingredients by camera, recommends recipes, cuts air-fry time by 20% (30 to 24 minutes) and moves from a 4.3-inch to a 6.8-inch screen",
-        "TM Roh, head of Samsung's DX division, wrote on 21 Dec that the event will unveil 'a new companion', without a name, form factor or price; CES organiser CTA says Samsung will show an all-new AI TV",
-        "Samsung U.S. newsroom (23 Dec) added the North American kitchen line: a 3-door French Door refrigerator that uses cloud-based AI Vision to recognise food and update the list automatically, a new 6.8-inch LCD and a Food Showcase Door; a new built-in induction cooktop with a Boil Sensor that detects vibration changes as water nears boiling and lowers the heat to prevent boil-overs, plus a Sync Burner that pairs two zones and anti-scratch glass"
+        "Official release (22 Dec): the 2027 flagship soundbar HW-Q1000J debuts at the event; on 23 Dec Samsung confirmed The First Look zone (5-7 January): the SpaceMax refrigerator grows from 640 L to 702 L with FlexMove shelving, the 2027 Laundry Combo adds wool/linen and outdoor water-repellent care cycles, and the new built-in oven recognises ingredients, cuts air-fry time by 20% (30 to 24 minutes) and moves from a 4.3-inch to a 6.8-inch screen",
+        "Samsung's U.S. newsroom added the North American kitchen line on 23 Dec: a 3-door French Door refrigerator with cloud AI Vision that updates the food list automatically, plus a 6.8-inch LCD and Food Showcase Door; a built-in induction cooktop with a Boil Sensor that lowers heat as water nears boiling; TM Roh's 21 Dec article says the event will unveil 'a new companion' without a name or price"
       ],
       "source": "三星电子官方新闻室（Samsung Newsroom）",
       "source_kind": "official",
