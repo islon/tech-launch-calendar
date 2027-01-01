@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 13:13",
+  "updated_at": "2027-01-01 15:09",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "grok5-sf-racing-game-0101",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "Grok 5 造出旧金山整城赛道游戏，马斯克直呼“有潜力成爆款”",
+      "title_en": "Grok 5 turns all of San Francisco into a playable racing game; Musk calls it a potential hit",
+      "lead": "SpaceXAI 于 2026 年 12 月 31 日以测试版发布 Grok 5，官方演示直接把整座旧金山做成浏览器竞速游戏，可行驶道路超 1000 英里（约 1609 公里）。",
+      "lead_en": "SpaceXAI released Grok 5 in beta on Dec 31, 2026, and its official demo turns all of San Francisco into a browser racing game with over 1,000 miles (~1,609 km) of drivable roads.",
+      "points": [
+        "Grok 5 于 2026 年 12 月 31 日以测试版形式发布，马斯克 2027 年 1 月 1 日转发演示时评价这款游戏“很有潜力成为爆款”。",
+        "演示由 350 多个 AI 智能体协作生成，接入城市蓝图、NOAA 海底地形与潮汐数据以及 1.1 万家商户位置信息。",
+        "游戏含超 17.5 万幢建筑、150 多个任务，最长赛道“滨水冲刺”全长 4.9 英里（约 7.9 公里），可驾驶特斯拉新一代 Roadster 飞跃前车。"
+      ],
+      "points_en": [
+        "Grok 5 was released in beta on Dec 31, 2026; Musk reposted the demo on Jan 1, 2027 and called the game a work with real hit potential.",
+        "The demo was generated with more than 350 AI agents, using city blueprints, NOAA seabed and tide data and the locations of 11,000 merchants.",
+        "The game contains over 175,000 buildings and 150+ missions; the longest route, Waterfront Run, is 4.9 miles (~7.9 km) long, and players can jump a next-gen Tesla Roadster over traffic."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/764.htm",
+      "published_at": "2027-01-01T14:32:41+08:00"
+    },
+    {
+      "id": "us-icv-act-cn-response-0101",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto",
+      "title": "美《2026 年网联汽车安全法案》成法，商务部称将适时公布反制措施",
+      "title_en": "US connected-vehicle security act signed into law; China's Commerce Ministry to announce countermeasures",
+      "lead": "白宫 12 月 31 日确认美国总统已于 12 月 30 日签署《2026 年网联汽车安全法案》，中国商务部 2027 年 1 月 1 日回应称将“坚决采取反制措施，适时公布”，中汽协会同日声明坚决反对。",
+      "lead_en": "The White House confirmed on Dec 31 that the US president had signed the 2026 Connected Vehicle Security Act on Dec 30; China's Commerce Ministry said on Jan 1, 2027 it will take countermeasures and announce them in due course, and CAAM voiced firm opposition the same day.",
+      "points": [
+        "法案自 2027 年起禁止与中国相关的机动车及相关软件进入美国市场，2030 年起禁令延伸至车辆网联系统硬件，禁令期限 15 年且可延长，12 月 30 日签署成法。",
+        "商务部新闻发言人 2027 年 1 月 1 日表示，美方做法违反世贸组织最惠国待遇、国民待遇等基本原则，中方将适时公布反制措施。",
+        "中汽协会 2027 年 1 月 1 日发布声明，坚决反对美国《2026 年网联汽车安全法案》成法。"
+      ],
+      "points_en": [
+        "Signed on Dec 30, the act bars connected vehicles and related software tied to China from the US market from 2027, extends the ban to vehicle connectivity hardware from 2030, and runs 15 years with possible extension.",
+        "On Jan 1, 2027 the Commerce Ministry spokesperson said the move violates WTO most-favoured-nation and national-treatment principles, and that countermeasures will be published in due course.",
+        "CAAM issued a statement on Jan 1, 2027 firmly opposing the US act becoming law."
+      ],
+      "source": "IT之家（引央视新闻）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/744.htm",
+      "published_at": "2027-01-01T13:24:25+08:00"
+    },
     {
       "id": "tesla-optimus-gen3-0101",
       "event_id": null,
@@ -174,54 +222,6 @@
       "source_kind": "official",
       "url": "https://m.weibo.cn/detail/5382473724464078",
       "published_at": "2027-01-01T09:00:00+08:00"
-    },
-    {
-      "id": "wechat-mp-comment-voice-0101",
-      "event_id": null,
-      "category": "internet",
-      "img": "internet",
-      "title": "微信官宣：公众号评论区可以发语音了，支持转文字",
-      "title_en": "WeChat lets users leave voice comments on official account articles",
-      "lead": "1 月 1 日凌晨，微信官方公众号“微信派”发文宣布微信公众号评论区支持语音留言：文章底部留言输入框新增麦克风图标，与表情、图片功能并列，语音留言可点击收听并支持转文字。微信派还在自家评论区置顶了一条 21 秒语音，送上 2027 新年祝福，并号召用户用语音刷满评论区。",
-      "lead_en": "In the early hours of January 1, WeChat's official 'Weixin Pai' account announced that voice comments are now supported under official account articles. A microphone icon now sits beside the emoji and image buttons in the comment box, and voice comments can be played back and converted to text. Weixin Pai also pinned a 21-second voice message in its own comment section as a New Year greeting.",
-      "points": [
-        "2027-01-01 凌晨“微信派”发文宣布，微信公众号评论区上线语音留言，是微信 2027 年公布的首个功能更新。",
-        "留言输入框新增麦克风图标，与表情、图片并列；语音留言支持点击收听与转文字。",
-        "微信派在评论区置顶 21 秒语音送新年祝福，并公开征集“全是新年快乐”的语音评论区。"
-      ],
-      "points_en": [
-        "Weixin Pai announced in the early hours of Jan 1, 2027 that voice comments are live under official account articles, the first WeChat feature update of the year.",
-        "A microphone icon was added next to emoji and image buttons in the comment box; voice comments can be played and transcribed to text.",
-        "Weixin Pai pinned a 21-second voice greeting and openly called for a comment section filled with spoken New Year wishes."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/687.htm",
-      "published_at": "2027-01-01T08:52:00+08:00"
-    },
-    {
-      "id": "iphone-d0wnp0ur-exploit-1231",
-      "event_id": null,
-      "category": "internet",
-      "img": "internet",
-      "title": "黑客 3 天内改稿 433 次：iPhone「d0wnp0ur」漏洞工具包逼近可用，3.5 亿部设备暴露",
-      "title_en": "Hackers Revise iPhone \"d0wnp0ur\" Exploit Kit 433 Times in Three Days",
-      "lead": "路透社 12 月 31 日报道，移动安全公司 iVerify 与浏览器安全公司 Report URI 警告，一伙身份不明的黑客正把两个近期公开的 iOS 漏洞串联成名为“d0wnp0ur”的漏洞利用工具包，全球约 3.5 亿部未升级 iOS 27.3 的 iPhone 可能受影响。",
-      "lead_en": "Reuters reported on Dec 31 that mobile security firm iVerify and browser-security firm Report URI warned that unidentified hackers are chaining two recently disclosed iOS vulnerabilities into an exploit kit called \"d0wnp0ur\", potentially exposing about 350 million iPhones not yet on iOS 27.3.",
-      "points": [
-        "12 月 27 日有人在 X 上公开可用漏洞利用代码，不到 24 小时该团伙即在真实环境测试；截至 30 日上午累计修改代码 433 次，最密集时一小时内改动 40 次，甚至用部分网站真实访客做测试。",
-        "成功后可窃取网络流量、绕过密码、短信验证码乃至安全密钥等身份验证手段直接登录账户；用户无需下载或点击任何内容即可能中招，攻击方式类似上月借网站优化平台 Optimizely 攻击热门网站访客。",
-        "iVerify 估计全球多达 3.5 亿部 iPhone 仍未升级到 iOS 27.3，相当于每 3 部在用 iPhone 就有 1 部处于风险中；其威胁情报主管称开放且无安全限制的大模型正在降低攻击门槛。"
-      ],
-      "points_en": [
-        "A working exploit was published on X on Dec 27 and the group began real-world testing within 24 hours; by the morning of Dec 30 the code had been revised 433 times, up to 40 times in a single hour, with some real site visitors used as test subjects.",
-        "A successful attack can steal traffic data and bypass passwords, SMS codes and even security keys to log into accounts; users need neither download nor click anything, similar to last month's abuse of web-optimisation platform Optimizely.",
-        "iVerify estimates up to 350 million iPhones still run pre-iOS 27.3 builds, roughly one in three in use; its threat-intelligence lead said unrestricted open models are lowering the bar for attackers."
-      ],
-      "source": "IT之家（引路透社）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/674.htm",
-      "published_at": "2027-01-01T07:10:00+08:00"
     },
     {
       "id": "moto-buds-2-ultra-0107-1231",
