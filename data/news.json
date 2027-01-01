@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 19:33",
+  "updated_at": "2027-01-01 23:05",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "asus-rog-zephyrus-g14-g16-2027-0101",
+      "event_id": "ces-2027-opening",
+      "category": "gadget",
+      "img": "gadget",
+      "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16 英寸整机性能释放升至 185W",
+      "title_en": "ASUS ROG Zephyrus G14/G16 (2027) Leak: 16-inch Model Climbs to 185W",
+      "lead": "VideoCardz 1 月 1 日曝光 2027 款华硕 ROG 幻 Air 轻薄游戏本规格：16 英寸英特尔版换装第 4 代酷睿 Ultra「Nova Lake」，独显至高 RTX 5090，整机性能释放提至 185W；14 英寸 AMD 版改用锐龙 AI 500 系列「Medusa Point」，独显至高 RTX 5080。",
+      "lead_en": "VideoCardz leaked the 2027 ROG Zephyrus G14/G16 on January 1: the 16-inch Intel model moves to 4th-gen Core Ultra \"Nova Lake\" with up to an RTX 5090 and 185W total graphics power, while the 14-inch AMD model switches to Ryzen AI 500 \"Medusa Point\" with up to an RTX 5080.",
+      "points": [
+        "2027 款机身与屏幕延续 2026 款：14 英寸款 1.5kg、16 英寸款 1.85kg，厚度与面板规格均未变动，升级集中于处理器平台（2027-01-01 曝光）",
+        "幻 16 Air 整机性能释放 185W，较上代提升 25W，电源适配器由 250W 升至 300W，接口由雷电 4 升级为雷电 5，支持 64GB LPDDR5X-9600 内存",
+        "幻 14 Air 搭载锐龙 AI 500 系列处理器；华硕是否会在 CES 2027 上发布其它版本，IT之家称尚不清楚"
+      ],
+      "points_en": [
+        "Chassis and displays carry over from 2026: 1.5kg for the 14-inch and 1.85kg for the 16-inch, with thickness and panel specs unchanged; upgrades centre on the processor platform (leaked 2027-01-01)",
+        "The Zephyrus G16 reaches 185W total graphics power, up 25W year over year, with the adapter rising from 250W to 300W, Thunderbolt 5 replacing Thunderbolt 4 and support for up to 64GB LPDDR5X-9600",
+        "The G14 moves to a Ryzen AI 500-series chip; IT Home says it is still unclear whether ASUS will launch other versions at CES 2027"
+      ],
+      "source": "IT之家（引 VideoCardz）",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/831.htm",
+      "published_at": "2027-01-01T22:17:06+08:00"
+    },
     {
       "id": "geekom-p14-ultra-lpcamm2-ces27",
       "event_id": "ces-2027-opening",
@@ -174,30 +198,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/714.htm",
       "published_at": "2027-01-01T10:52:00+08:00"
-    },
-    {
-      "id": "wechat-harmony-100m-0101",
-      "event_id": null,
-      "category": "internet",
-      "img": "internet",
-      "title": "微信鸿蒙版 App 安装量破亿，成首个破亿的鸿蒙非华为官方应用",
-      "title_en": "WeChat for HarmonyOS passes 100 million installs, first non-Huawei app to hit the mark",
-      "lead": "2027 年 1 月 1 日，微信鸿蒙版 App 安装量正式突破 1 亿，成为首个达成这一里程碑的鸿蒙平台非华为官方应用，用时约两年。",
-      "lead_en": "On 1 January 2027 the HarmonyOS build of WeChat passed 100 million installs, becoming the first non-Huawei app on the platform to reach the milestone after roughly two years.",
-      "points": [
-        "IT之家 2027-01-01 09:58 报道：微信鸿蒙版 App 当日安装量破亿，是首个实现 1 亿里程碑的鸿蒙平台非华为官方应用",
-        "该 App 于 2024 年 10 月上架华为应用市场开放尝鲜、2025 年 1 月正式上架，约两年达成破亿",
-        "作为对照，华为 2026-11-24 官宣 HarmonyOS 终端设备数突破 1 亿，用时 883 天"
-      ],
-      "points_en": [
-        "IT Home reported at 09:58 on 1 January 2027 that WeChat for HarmonyOS crossed 100 million installs that day, the first non-Huawei app on the platform to do so",
-        "The app debuted in Huawei AppGallery as an early build in October 2024 and launched officially in January 2025, reaching the mark in about two years",
-        "For comparison, Huawei said on 24 November 2026 that HarmonyOS device count passed 100 million, 883 days after launch"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/700.htm",
-      "published_at": "2027-01-01T09:58:00+08:00"
     },
     {
       "id": "asus-tuf-f14-2027-ces-0101",
