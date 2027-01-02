@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 13:08",
+  "updated_at": "2027-01-02 15:07",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "grok5-220k-gpu-training-0102",
+      "event_id": null,
+      "category": "ai",
+      "img": "ai",
+      "title": "Grok 5 完成训练：22 万张英伟达 GPU、11 天，火箭制导测试得分 94.8%",
+      "title_en": "Grok 5 finishes training on 220,000 Nvidia GPUs in 11 days, scores 94.8% on rocket GNC test",
+      "lead": "SpaceX 推出 Grok 5 测试版：1.8 万亿参数，首款基于自研 C++ 软件栈训练的大模型，官方称动用 22 万张英伟达 GPU、仅 11 天完成训练。",
+      "lead_en": "SpaceX has released Grok 5 in beta: 1.8 trillion parameters, the first model trained on its in-house C++ stack, with the company citing 220,000 Nvidia GPUs and only 11 days of training.",
+      "points": [
+        "训练跑在英伟达 GB300 NVL72 平台，单机柜额定功率 136kW，实际运行功率中位数达额定的 86%，下一代模型进一步提升至 91%",
+        "在可重复使用火箭制导、导航与控制（GNC）测试中得分 94.8%，上一代 Grok 4.7 仅 33.1%，平均输出 Token 从 19.1 万降至 12.2 万",
+        "自研推理引擎基于 CUDA 与 PTX 指令，不依赖第三方计算内核与通信库，单张 GPU 可服务 Token 数达 Grok 4.7 的 5 倍；目前仍是测试版，需申请资格"
+      ],
+      "points_en": [
+        "Training ran on Nvidia GB300 NVL72 racks rated at 136kW each, with median actual draw at 86% of rating; the next-generation model is said to reach 91%",
+        "Scored 94.8% on SpaceX's reusable-rocket guidance, navigation and control (GNC) tests versus 33.1% for Grok 4.7, while average output tokens fell from 191,000 to 122,000",
+        "Its in-house inference engine uses CUDA and PTX directly without third-party kernels or comms libraries, serving 5x more tokens per GPU than Grok 4.7; still a gated beta"
+      ],
+      "source": "快科技",
+      "source_kind": "media",
+      "url": "https://news.mydrivers.com/1/1177/1177559.htm",
+      "published_at": "2027-01-02T14:49:01+08:00"
+    },
     {
       "id": "byd-2026-annual-4605k-0102",
       "event_id": null,
@@ -30,30 +54,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/937.htm",
       "published_at": "2027-01-02T13:00:04+08:00"
-    },
-    {
-      "id": "meizu-ai-cube-camera-0102",
-      "event_id": null,
-      "category": "phone",
-      "img": "gadget",
-      "title": "魅族 AI 小方块定档 1 月 6 日：5000 万像素手机级主摄、纯平背板无突起",
-      "title_en": "Meizu AI Cube lands January 6 with a 50MP phone-grade camera and a flush back",
-      "lead": "魅族宣布 AI 小方块将于 2027 年 1 月 6 日 14:30 发布，官方预热确认新品搭载 5000 万像素手机级主摄三星 JN1（1/2.76 英寸），采用纯平背板、镜头无突起，官方称其「不只拍照，更是 AI 视觉入口」。",
-      "lead_en": "Meizu has confirmed its AI Cube will launch at 14:30 on January 6, 2027, with a 50MP phone-grade Samsung JN1 sensor (1/2.76-inch) and a completely flush rear panel with no camera bump, pitched by the company as an AI vision gateway rather than just a camera.",
-      "points": [
-        "定位「手机之外的第二随身设备」：正面 4 英寸四边等宽小方屏、背面 Unibody 一体式设计；三星 JN1 是三星首款 0.64μm 像素传感器，支持 Tetrapixel 像素合并与 Double Super PD 对焦（IT之家 2027-01-02 10:13）",
-        "博主 @数码闲聊站 2026-12-30 曝光的工程版参数：聚碳酸酯机身、重 99g、4 英寸 1200×1080 120Hz OLED、紫光展锐 8 核 5G 处理器 + 8GB 内存、额定 2450mAh 电池、33W 充电头，最终规格仍待发布会确认",
-        "背景：2024 年 2 月星纪魅族宣布停止传统智能手机新项目、全面转向 All in AI；该概念机曾于 2026-09-02 腾讯 WorkBuddy 生态发布会亮相，2026 年 6 月亿咖通以 18 亿元收购魅族 Flyme 软件业务"
-      ],
-      "points_en": [
-        "Positioned as a second carry-along device beyond the phone: a 4-inch uniform-bezel square display up front and a unibody back; the Samsung JN1 is Samsung's first 0.64μm-pixel sensor, supporting Tetrapixel binning and Double Super PD autofocus (ITHome, 2027-01-02 10:13)",
-        "Tipster Digital Chat Station reported engineering-unit specs on 2026-12-30: polycarbonate body, 99g, 4-inch 1200x1080 120Hz OLED, 8-core Unisoc 5G chip with 8GB RAM, rated 2450mAh battery and a 33W charger; final specs await the event",
-        "Context: Xingji Meizu halted new traditional smartphone projects and went all-in on AI in February 2024; the concept device appeared at Tencent WorkBuddy's ecosystem event on 2026-09-02, and ECARX bought Meizu's Flyme software business for 1.8 billion yuan in June 2026"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/877.htm",
-      "published_at": "2027-01-02T10:13+08:00"
     },
     {
       "id": "samsung-origin-android-laptop-0102",
