@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 09:05",
+  "updated_at": "2027-01-02 11:06",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "meizu-ai-cube-camera-0102",
+      "event_id": null,
+      "category": "phone",
+      "img": "gadget",
+      "title": "魅族 AI 小方块定档 1 月 6 日：5000 万像素手机级主摄、纯平背板无突起",
+      "title_en": "Meizu AI Cube lands January 6 with a 50MP phone-grade camera and a flush back",
+      "lead": "魅族宣布 AI 小方块将于 2027 年 1 月 6 日 14:30 发布，官方预热确认新品搭载 5000 万像素手机级主摄三星 JN1（1/2.76 英寸），采用纯平背板、镜头无突起，官方称其「不只拍照，更是 AI 视觉入口」。",
+      "lead_en": "Meizu has confirmed its AI Cube will launch at 14:30 on January 6, 2027, with a 50MP phone-grade Samsung JN1 sensor (1/2.76-inch) and a completely flush rear panel with no camera bump, pitched by the company as an AI vision gateway rather than just a camera.",
+      "points": [
+        "定位「手机之外的第二随身设备」：正面 4 英寸四边等宽小方屏、背面 Unibody 一体式设计；三星 JN1 是三星首款 0.64μm 像素传感器，支持 Tetrapixel 像素合并与 Double Super PD 对焦（IT之家 2027-01-02 10:13）",
+        "博主 @数码闲聊站 2026-12-30 曝光的工程版参数：聚碳酸酯机身、重 99g、4 英寸 1200×1080 120Hz OLED、紫光展锐 8 核 5G 处理器 + 8GB 内存、额定 2450mAh 电池、33W 充电头，最终规格仍待发布会确认",
+        "背景：2024 年 2 月星纪魅族宣布停止传统智能手机新项目、全面转向 All in AI；该概念机曾于 2026-09-02 腾讯 WorkBuddy 生态发布会亮相，2026 年 6 月亿咖通以 18 亿元收购魅族 Flyme 软件业务"
+      ],
+      "points_en": [
+        "Positioned as a second carry-along device beyond the phone: a 4-inch uniform-bezel square display up front and a unibody back; the Samsung JN1 is Samsung's first 0.64μm-pixel sensor, supporting Tetrapixel binning and Double Super PD autofocus (ITHome, 2027-01-02 10:13)",
+        "Tipster Digital Chat Station reported engineering-unit specs on 2026-12-30: polycarbonate body, 99g, 4-inch 1200x1080 120Hz OLED, 8-core Unisoc 5G chip with 8GB RAM, rated 2450mAh battery and a 33W charger; final specs await the event",
+        "Context: Xingji Meizu halted new traditional smartphone projects and went all-in on AI in February 2024; the concept device appeared at Tencent WorkBuddy's ecosystem event on 2026-09-02, and ECARX bought Meizu's Flyme software business for 1.8 billion yuan in June 2026"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/877.htm",
+      "published_at": "2027-01-02T10:13+08:00"
+    },
     {
       "id": "ios274-camera-control-touch-0102",
       "event_id": null,
@@ -150,30 +174,6 @@
       "source_kind": "media",
       "url": "https://news.mydrivers.com/1/1177/1177510.htm",
       "published_at": "2027-01-01T19:17:00+08:00"
-    },
-    {
-      "id": "grok5-sf-racing-game-0101",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "Grok 5 造出旧金山整城赛道游戏，马斯克直呼“有潜力成爆款”",
-      "title_en": "Grok 5 turns all of San Francisco into a playable racing game; Musk calls it a potential hit",
-      "lead": "SpaceXAI 于 2026 年 12 月 31 日以测试版发布 Grok 5，官方演示直接把整座旧金山做成浏览器竞速游戏，可行驶道路超 1000 英里（约 1609 公里）。",
-      "lead_en": "SpaceXAI released Grok 5 in beta on Dec 31, 2026, and its official demo turns all of San Francisco into a browser racing game with over 1,000 miles (~1,609 km) of drivable roads.",
-      "points": [
-        "Grok 5 于 2026 年 12 月 31 日以测试版形式发布，马斯克 2027 年 1 月 1 日转发演示时评价这款游戏“很有潜力成为爆款”。",
-        "演示由 350 多个 AI 智能体协作生成，接入城市蓝图、NOAA 海底地形与潮汐数据以及 1.1 万家商户位置信息。",
-        "游戏含超 17.5 万幢建筑、150 多个任务，最长赛道“滨水冲刺”全长 4.9 英里（约 7.9 公里），可驾驶特斯拉新一代 Roadster 飞跃前车。"
-      ],
-      "points_en": [
-        "Grok 5 was released in beta on Dec 31, 2026; Musk reposted the demo on Jan 1, 2027 and called the game a work with real hit potential.",
-        "The demo was generated with more than 350 AI agents, using city blueprints, NOAA seabed and tide data and the locations of 11,000 merchants.",
-        "The game contains over 175,000 buildings and 150+ missions; the longest route, Waterfront Run, is 4.9 miles (~7.9 km) long, and players can jump a next-gen Tesla Roadster over traffic."
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/764.htm",
-      "published_at": "2027-01-01T14:32:41+08:00"
     },
     {
       "id": "zeekr-2026-delivery-0101",
