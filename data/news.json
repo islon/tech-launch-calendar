@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 17:02",
+  "updated_at": "2027-01-02 19:09",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "vivo-y700-pro-max-0105-0102",
+      "event_id": "vivo-y700-promax-2027",
+      "category": "phone",
+      "img": "phone",
+      "title": "vivo Y700 Pro Max 四款配色公布：自带“手电筒”、12300mAh，1 月 5 日 19:00 发布",
+      "title_en": "vivo Y700 Pro Max colors revealed: built-in flashlight, 12,300mAh, launching January 5 at 19:00",
+      "lead": "vivo Y700 Pro Max 1 月 2 日在京东上架开启预约，四款配色与四档内存公布；官方列出五大耐用科技，背部除环状闪光灯还有一个“手电筒”部件，1 月 5 日 19:00 与轻享版同场发布。",
+      "lead_en": "The vivo Y700 Pro Max opened reservations on JD.com on January 2 with four colors and four memory tiers, five official durability technologies, and a flashlight-style module next to the ring flash; it launches January 5 at 19:00 alongside the Lite model.",
+      "points": [
+        "配色为磐石黑、云岭白、大地脉动、天山红，内存分 8GB+128GB、8GB+256GB、8GB+512GB、12GB+256GB 四档",
+        "官方“5 大耐用科技”：超耐摔微晶玻璃 + 航空铝中框、潜航防水架构 + 声学防水透气膜、12300mAh 抗极寒蓝海电池（第二代半固态）、寰宇增强通信 5.0（行业首创信号雷达图）、6 年流畅 + 10 倍超亮远光灯",
+        "同场发布的 Y700 Pro 轻享版已于 1 月 2 日开启预约，天玑 7400 满血版、双 5000 万像素后摄、1.5K 屏、IP68+IP69，8GB+256GB 起步；处理器与屏幕等 Pro Max 核心规格官方仍未公布"
+      ],
+      "points_en": [
+        "Five official durability pillars: shatter-resistant microcrystalline glass with an aluminum frame, a diving-grade waterproof architecture with acoustic membranes, a 12,300mAh cold-resistant battery on second-gen semi-solid tech, Enhanced Communication 5.0 with an industry-first signal radar chart, and 6-year fluency with a 10x brighter flashlight",
+        "Colors are Rock Black, Cloud Ridge White, Earth Pulse and Tianshan Red, with 8GB+128GB, 8GB+256GB, 8GB+512GB and 12GB+256GB memory tiers",
+        "The Y700 Pro Lite also opened reservations on January 2 with a full Dimensity 7400, dual 50MP rear cameras, a 1.5K display and IP68 plus IP69 from 8GB+256GB, while vivo has not yet detailed the Pro Max's chipset or screen"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/980.htm",
+      "published_at": "2027-01-02T17:58:45+08:00"
+    },
     {
       "id": "grok5-bench-top-0102",
       "event_id": null,
@@ -30,30 +54,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/968.htm",
       "published_at": "2027-01-02T16:27:36+08:00"
-    },
-    {
-      "id": "vivo-y700-pro-0105-0102",
-      "event_id": "vivo-y700-promax-2027",
-      "category": "phone",
-      "img": "phone",
-      "title": "vivo Y700 Pro 轻享版开启预约：天玑 7400 满血版，1 月 5 日 19:00 与 Pro Max 同场发布",
-      "title_en": "vivo Y700 Pro Lite opens reservations: Dimensity 7400, launching January 5 at 19:00 alongside the Pro Max",
-      "lead": "vivo Y700 Pro 轻享版 1 月 2 日在京东等平台开启预约，定档 1 月 5 日 19:00，与 Y700 Pro Max 同场发布；轻享版搭天玑 7400 满血版、双 5000 万像素后摄。",
-      "lead_en": "The vivo Y700 Pro Lite opened reservations on JD.com and other platforms on January 2, set to launch January 5 at 19:00 alongside the Y700 Pro Max, with a full-fat Dimensity 7400 and dual 50MP rear cameras.",
-      "points": [
-        "轻享版提供丝绒黑、飞羽金两款配色和 8GB+256GB 一个存储版本，正面为 1.5K 悦目护眼屏，支持 IP68+IP69 防水",
-        "同场发布的 Y700 Pro Max 采用超耐摔微晶玻璃 + 航空铝金属中框，12300mAh 抗极寒蓝海电池用上第二代半固态技术",
-        "Pro Max 搭载寰宇增强通信 5.0 并行业首创信号雷达图；具体售价与完整规格官方尚未公布"
-      ],
-      "points_en": [
-        "The Lite comes in Velvet Black and Feather Gold in a single 8GB+256GB variant, with a 1.5K eye-care display and IP68 plus IP69 water resistance",
-        "The Y700 Pro Max launching the same night uses shatter-resistant microcrystalline glass with an aviation-grade aluminum frame and a 12,300mAh cold-resistant battery built on second-generation semi-solid tech",
-        "The Pro Max also debuts Enhanced Communication 5.0 with an industry-first signal radar chart; official pricing and full specs are not yet announced"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/965.htm",
-      "published_at": "2027-01-02T16:04:53+08:00"
     },
     {
       "id": "huawei-ascend960dt-0102",
