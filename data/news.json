@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 21:10",
+  "updated_at": "2027-01-03 03:02",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "netease-ananta-launch-show-0109",
+      "event_id": null,
+      "category": "internet",
+      "img": "internet",
+      "title": "网易《无限大》1 月 9 日 20:00 上线发布会，1 月 15 日全球免费公测",
+      "title_en": "NetEase's ANANTA sets Jan 9 launch show ahead of Jan 15 global free-to-play debut",
+      "lead": "网易雷火 Naked Rain 工作室的都市开放世界 RPG《无限大》（ANANTA）1 月 2 日宣布：上线发布会定档 2027 年 1 月 9 日 20:00 直播，游戏将于 1 月 15 日全球全平台免费上线 PS5、PC 与移动端。",
+      "lead_en": "NetEase's urban open-world RPG ANANTA, from Lei Huo's Naked Rain studio, said on Jan 2 that its launch showcase will stream at 20:00 on Jan 9, 2027, ahead of a free global release on PS5, PC and mobile on Jan 15.",
+      "points": [
+        "发布会 2027-01-09 20:00 开播，将讲解战斗系统、都市生活、多人联机等玩法，并公布开服福利与后续更新计划，直播期间掉落兑换码。",
+        "游戏 2027-01-15 全球全平台同步上线 PS5、PC 与移动端，免费游玩、不设角色卡池，纯外观付费。",
+        "由网易雷火 Naked Rain 工作室开发，2023 年 8 月首次公开；已公布城市包括新启、凌云，以及以杭州、上海为灵感的新都市“重霄”。"
+      ],
+      "points_en": [
+        "The showcase airs at 20:00 on Jan 9, 2027, covering combat, city life and multiplayer systems plus launch perks and the post-launch roadmap, with redeem codes dropping during the stream.",
+        "The game goes live worldwide on Jan 15, 2027 across PS5, PC and mobile as free-to-play, with no character gacha and cosmetic-only monetization.",
+        "Developed by NetEase Lei Huo's Naked Rain studio and first unveiled in August 2023; revealed cities include Xinqi, Lingyun and Chongxiao, inspired by Hangzhou and Shanghai."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/051/007.htm",
+      "published_at": "2027-01-02T23:36:40+08:00"
+    },
     {
       "id": "kr-export-semiconductor-0102",
       "event_id": null,
@@ -54,30 +78,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/980.htm",
       "published_at": "2027-01-02T17:58:45+08:00"
-    },
-    {
-      "id": "grok5-bench-top-0102",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "Grok 5 首批盲测登顶：3D 编程力压 Opus 5.6、GPT-6.3，马斯克把内测扩到 1 万人",
-      "title_en": "Grok 5 tops first public blind tests in 3D coding, Musk expands beta from 1,000 to 10,000 users",
-      "lead": "马斯克当地时间 1 月 1 日宣布 Grok 5 Beta 测试规模从 1000 人扩大到 1 万人，首批第三方榜单一并出炉：Three.js Eval 上 Grok 5 Max 以 2347 分登顶。",
-      "lead_en": "Musk said on January 1 that the Grok 5 beta is expanding from 1,000 to 10,000 testers as first third-party leaderboards landed, with Grok 5 Max topping Three.js Eval at 2,347 points.",
-      "points": [
-        "2027-01-01 马斯克宣布内测规模从 1000 人扩至 1 万人，团队每天多次修 Bug，本周晚些时候将提供更好的游戏画面与音效",
-        "Three.js Eval 2027-01-01 榜单：Grok 5 Max 2347 分登顶，16 道题全部进入前三、拿下 9 个单项第一，平均每场景成本 0.69 美元（Opus 5.6 High 1.90 美元、GPT-6.3 Astra High 0.98 美元）",
-        "FrontierRSI 公开榜 83.44 分居首（上一代 Grok 4.7 仅 27.52 分），Artificial Analysis 智能指数 60 与 Gemini 4 Neon 持平、幻觉率约 6%；Epic CEO 斯威尼称其速度约为 Opus 5.6 的 3 倍"
-      ],
-      "points_en": [
-        "On Jan 1, 2027 Musk raised the beta from 1,000 to 10,000 testers, with bugs fixed several times a day and better game visuals and audio promised later this week",
-        "Three.js Eval's Jan 1, 2027 board put Grok 5 Max first at 2,347 points, top-three on all 16 tasks with nine outright wins, at $0.69 per scene versus $1.90 for Opus 5.6 High and $0.98 for GPT-6.3 Astra High",
-        "It leads the FrontierRSI board at 83.44 versus 27.52 for Grok 4.7, matches Gemini 4 Neon at an AI index of 60 with a ~6% hallucination rate, and Epic CEO Sweeney says it is about 3x faster than Opus 5.6"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/968.htm",
-      "published_at": "2027-01-02T16:27:36+08:00"
     },
     {
       "id": "samsung-origin-android-laptop-0102",
