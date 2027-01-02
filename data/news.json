@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 07:17",
+  "updated_at": "2027-01-02 09:05",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,54 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "ios274-camera-control-touch-0102",
+      "event_id": null,
+      "category": "phone",
+      "img": "phone",
+      "title": "iOS 27.4 Beta 代码暗示 iPhone 18 / 18e 或砍掉相机控制按钮电容触控",
+      "title_en": "iOS 27.4 beta code hints iPhone 18 / 18e may drop capacitive Camera Control",
+      "lead": "消息源 @itspdfu 挖掘 iOS 27.4 Beta 首个测试版固件时发现，苹果悄悄为相机控制按钮新增一段检测代码，会在应用尝试为该按钮添加自定义控制前先判断它是否支持触控感应，而 iOS 27.3 仅检查设备是否装有相机控制按钮。",
+      "lead_en": "Tipster @itspdfu digging through the first iOS 27.4 beta found Apple quietly added a check that tests whether the Camera Control button supports capacitive touch before an app can add custom controls, while iOS 27.3 only checked whether the button exists.",
+      "points": [
+        "iOS 27.3 的实现只判断设备是否配备相机控制按钮，iOS 27.4 Beta 1 新增一步「按钮是否支持电容触控」，等于为同一外观按钮的两种硬件形态留出判断分支（IT之家 2027-01-02 08:58）",
+        "此前曾有消息称 iPhone 18 Pro 系列会取消该按钮的电容触控，最终并未砍掉；新代码走向暗示 2027 年上半年发布的 iPhone 18 标准版 / 18e 可能先取消该功能",
+        "取消电容触控传感器可简化按钮结构、降低制造成本，但目前暂无硬件层面爆料佐证，苹果也可能在后续系统更新中直接删除这段代码"
+      ],
+      "points_en": [
+        "iOS 27.3 only checked whether the device has a Camera Control button, while iOS 27.4 beta 1 adds a second branch for capacitive touch support (ITHome, 2027-01-02 08:58)",
+        "Earlier reports said the iPhone 18 Pro line would drop capacitive touch on the button, but it ultimately stayed; the new code hints the iPhone 18 and 18e launching in H1 2027 could lose it first",
+        "Removing the capacitive sensor would simplify the button and cut cost, but no hardware-level leak corroborates it yet and Apple may simply remove the code in a later beta"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/863.htm",
+      "published_at": "2027-01-02T08:58+08:00"
+    },
+    {
+      "id": "guangdian-xinshijie-stream-tv-0102",
+      "event_id": null,
+      "category": "internet",
+      "img": "internet",
+      "title": "中国广电「新视界」流媒体电视开播：9 地试点、首批 24 路频道免费看",
+      "title_en": "China Broadnet's New Vision streaming TV goes live with 24 free channels in 9 pilot regions",
+      "lead": "由国家广播电视总局指导、中国广电牵头建设运营的流媒体电视平台「新视界」正式上线，首批试点覆盖北京、上海、江苏、浙江、广东、重庆、四川、新疆、河北 9 个省级有线电视网络，试点地区智能双向终端用户在机顶盒首页点入口即可收看、无需额外付费。",
+      "lead_en": "China Broadnet's New Vision streaming TV platform, built under the guidance of the National Radio and Television Administration, is now live in nine pilot provinces and municipalities, free for smart two-way set-top box users via a home-screen entry.",
+      "points": [
+        "首批上线 24 路全国流媒体电视频道，覆盖电影、综艺、动画、美食、健康养生、文化艺术、教育等主题，含「养生堂」「东方综艺」「动画天地」「中国味道」「熊猫家园」「六公主·经典」「四海钓鱼」等（快科技 2027-01-02 08:53）",
+        "试点地区用户无需额外付费，在机顶盒首页「新视界」入口即可观看；上海用户另可收看「魔都眼」「新纪实」「嘎讪胡」三路本地频道",
+        "保留开机即看、轻松换台的习惯，同时提供全景式电子节目指南与部分频道全集观看，后续还将针对重大活动、体育赛事、节日推出「快闪式」直播频道"
+      ],
+      "points_en": [
+        "The first batch carries 24 nationwide streaming channels spanning film, variety, animation, food, health, culture and education, including Yangshengtang, Dongfang Variety, Animation World, Taste of China and Panda Homeland (MyDrivers, 2027-01-02 08:53)",
+        "No extra fee is required in the pilot regions: users open the New Vision entry on the set-top box home screen, and Shanghai viewers also get three local channels",
+        "It keeps instant-on viewing and easy channel switching while adding a full EPG and full-season playback for some channels, with pop-up live channels planned for major events and sports"
+      ],
+      "source": "快科技",
+      "source_kind": "media",
+      "url": "https://news.mydrivers.com/1/1177/1177537.htm",
+      "published_at": "2027-01-02T08:53+08:00"
+    },
     {
       "id": "samsung-origin-android-laptop-0102",
       "event_id": "samsung-first-look-2027",
@@ -126,54 +174,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/764.htm",
       "published_at": "2027-01-01T14:32:41+08:00"
-    },
-    {
-      "id": "us-icv-act-cn-response-0101",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto",
-      "title": "美《2026 年网联汽车安全法案》成法，商务部称将适时公布反制措施",
-      "title_en": "US connected-vehicle security act signed into law; China's Commerce Ministry to announce countermeasures",
-      "lead": "白宫 12 月 31 日确认美国总统已于 12 月 30 日签署《2026 年网联汽车安全法案》，中国商务部 2027 年 1 月 1 日回应称将“坚决采取反制措施，适时公布”，中汽协会同日声明坚决反对。",
-      "lead_en": "The White House confirmed on Dec 31 that the US president had signed the 2026 Connected Vehicle Security Act on Dec 30; China's Commerce Ministry said on Jan 1, 2027 it will take countermeasures and announce them in due course, and CAAM voiced firm opposition the same day.",
-      "points": [
-        "法案自 2027 年起禁止与中国相关的机动车及相关软件进入美国市场，2030 年起禁令延伸至车辆网联系统硬件，禁令期限 15 年且可延长，12 月 30 日签署成法。",
-        "商务部新闻发言人 2027 年 1 月 1 日表示，美方做法违反世贸组织最惠国待遇、国民待遇等基本原则，中方将适时公布反制措施。",
-        "中汽协会 2027 年 1 月 1 日发布声明，坚决反对美国《2026 年网联汽车安全法案》成法。"
-      ],
-      "points_en": [
-        "Signed on Dec 30, the act bars connected vehicles and related software tied to China from the US market from 2027, extends the ban to vehicle connectivity hardware from 2030, and runs 15 years with possible extension.",
-        "On Jan 1, 2027 the Commerce Ministry spokesperson said the move violates WTO most-favoured-nation and national-treatment principles, and that countermeasures will be published in due course.",
-        "CAAM issued a statement on Jan 1, 2027 firmly opposing the US act becoming law."
-      ],
-      "source": "IT之家（引央视新闻）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/744.htm",
-      "published_at": "2027-01-01T13:24:25+08:00"
-    },
-    {
-      "id": "tesla-optimus-gen3-0101",
-      "event_id": null,
-      "category": "ai",
-      "img": "ai",
-      "title": "特斯拉第三代擎天柱秀“拧螺栓”绝活，灵巧手动作刷屏",
-      "title_en": "Tesla Optimus Gen 3 shows off bolt-tightening as its dexterous hands go viral",
-      "lead": "特斯拉 12 月 31 日（美国时间）发布的 Optimus Gen 3 实机演示视频中，2 分 26 秒处出现拧螺栓操作，手部“肌腱式”动作被网友称为“最像人类的机械手”。",
-      "lead_en": "In Tesla's Optimus Gen 3 demo video released on Dec 31 (US time), a bolt-tightening sequence appears at 2:26, with the tendon-like hand motion dubbed the most human-like robotic hand yet.",
-      "points": [
-        "视频全长 2 分 39 秒，依次演示 1v1 踢足球、双机协作抬三人座沙发、分拣杂货、入座 Cybercab，2 分 26 秒处为拧螺栓（2026-12-31 美国时间发布，IT之家 2027-01-01 12:57 报道）",
-        "全部动作由机载摄像头 + 本地 AI 自主完成、无远程操控；投资人 Sawyer Merritt 称其“肌腱式”手部动作是目前最像人手的人形机器人手",
-        "弗里蒙特工厂 2026 年 10 月已启动早期生产，尚未开售与定价；马斯克预计 2027 年底向外部企业客户交付"
-      ],
-      "points_en": [
-        "The video runs 2 minutes 39 seconds and shows 1v1 football, two units lifting a three-seat sofa, grocery sorting and getting into a Cybercab, with bolt-tightening at 2:26 (released Dec 31, 2026 US time; ITHome report Jan 1, 2027, 12:57 Beijing time)",
-        "All motions are self-directed by onboard cameras and local AI with no teleoperation; investor Sawyer Merritt called the tendon-like hand motion the most human-like robotic hand so far",
-        "Early production began at the Fremont factory in October 2026; the robot is not yet on sale or priced, and Musk expects deliveries to external business customers by end-2027"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/713.htm",
-      "published_at": "2027-01-01T12:57:00+08:00"
     },
     {
       "id": "zeekr-2026-delivery-0101",
