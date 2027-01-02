@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 15:07",
+  "updated_at": "2027-01-02 17:02",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -8,52 +8,76 @@
   },
   "items": [
     {
-      "id": "grok5-220k-gpu-training-0102",
+      "id": "grok5-bench-top-0102",
       "event_id": null,
       "category": "ai",
       "img": "ai",
-      "title": "Grok 5 完成训练：22 万张英伟达 GPU、11 天，火箭制导测试得分 94.8%",
-      "title_en": "Grok 5 finishes training on 220,000 Nvidia GPUs in 11 days, scores 94.8% on rocket GNC test",
-      "lead": "SpaceX 推出 Grok 5 测试版：1.8 万亿参数，首款基于自研 C++ 软件栈训练的大模型，官方称动用 22 万张英伟达 GPU、仅 11 天完成训练。",
-      "lead_en": "SpaceX has released Grok 5 in beta: 1.8 trillion parameters, the first model trained on its in-house C++ stack, with the company citing 220,000 Nvidia GPUs and only 11 days of training.",
+      "title": "Grok 5 首批盲测登顶：3D 编程力压 Opus 5.6、GPT-6.3，马斯克把内测扩到 1 万人",
+      "title_en": "Grok 5 tops first public blind tests in 3D coding, Musk expands beta from 1,000 to 10,000 users",
+      "lead": "马斯克当地时间 1 月 1 日宣布 Grok 5 Beta 测试规模从 1000 人扩大到 1 万人，首批第三方榜单一并出炉：Three.js Eval 上 Grok 5 Max 以 2347 分登顶。",
+      "lead_en": "Musk said on January 1 that the Grok 5 beta is expanding from 1,000 to 10,000 testers as first third-party leaderboards landed, with Grok 5 Max topping Three.js Eval at 2,347 points.",
       "points": [
-        "训练跑在英伟达 GB300 NVL72 平台，单机柜额定功率 136kW，实际运行功率中位数达额定的 86%，下一代模型进一步提升至 91%",
-        "在可重复使用火箭制导、导航与控制（GNC）测试中得分 94.8%，上一代 Grok 4.7 仅 33.1%，平均输出 Token 从 19.1 万降至 12.2 万",
-        "自研推理引擎基于 CUDA 与 PTX 指令，不依赖第三方计算内核与通信库，单张 GPU 可服务 Token 数达 Grok 4.7 的 5 倍；目前仍是测试版，需申请资格"
+        "2027-01-01 马斯克宣布内测规模从 1000 人扩至 1 万人，团队每天多次修 Bug，本周晚些时候将提供更好的游戏画面与音效",
+        "Three.js Eval 2027-01-01 榜单：Grok 5 Max 2347 分登顶，16 道题全部进入前三、拿下 9 个单项第一，平均每场景成本 0.69 美元（Opus 5.6 High 1.90 美元、GPT-6.3 Astra High 0.98 美元）",
+        "FrontierRSI 公开榜 83.44 分居首（上一代 Grok 4.7 仅 27.52 分），Artificial Analysis 智能指数 60 与 Gemini 4 Neon 持平、幻觉率约 6%；Epic CEO 斯威尼称其速度约为 Opus 5.6 的 3 倍"
       ],
       "points_en": [
-        "Training ran on Nvidia GB300 NVL72 racks rated at 136kW each, with median actual draw at 86% of rating; the next-generation model is said to reach 91%",
-        "Scored 94.8% on SpaceX's reusable-rocket guidance, navigation and control (GNC) tests versus 33.1% for Grok 4.7, while average output tokens fell from 191,000 to 122,000",
-        "Its in-house inference engine uses CUDA and PTX directly without third-party kernels or comms libraries, serving 5x more tokens per GPU than Grok 4.7; still a gated beta"
-      ],
-      "source": "快科技",
-      "source_kind": "media",
-      "url": "https://news.mydrivers.com/1/1177/1177559.htm",
-      "published_at": "2027-01-02T14:49:01+08:00"
-    },
-    {
-      "id": "byd-2026-annual-4605k-0102",
-      "event_id": null,
-      "category": "auto",
-      "img": "auto",
-      "title": "比亚迪 2026 年销量 460.58 万辆创新高，王传福向经销商发近 10 亿元红包",
-      "title_en": "BYD sold 4.61 million vehicles in 2026, Wang Chuanfu hands dealers nearly 1 billion yuan in red envelopes",
-      "lead": "1 月 2 日 13:00 报道，比亚迪 2026 年全年销售 4,605,774 辆，官方称同时拿下中国车市车企/品牌销量冠军与全球新能源车销量冠军；集团品牌及公关处总经理李云飞称，王传福在开年首日首场线上会议向近 400 名经销商发放近 10 亿元红包。",
-      "lead_en": "BYD sold 4,605,774 vehicles in 2026 and claims both the China automaker/brand sales crown and the global NEV sales crown, reports said on January 2; PR head Li Yunfei said chairman Wang Chuanfu handed nearly 1 billion yuan in red envelopes to about 400 dealers at the first online meeting of the year.",
-      "points": [
-        "2026 全年销售 4,605,774 辆，官方口径为中国汽车市场车企销量与品牌销量双料冠军、全球新能源车销量冠军。",
-        "乘用车品牌全年拆分：王朝 1,827,936 辆、海洋 2,003,542 辆、腾势 172,927 辆、方程豹 432,194 辆、仰望 4,137 辆（引博主 @小迪快报）。",
-        "1 月 1 日开年首场线上会议有近 400 名主要经销商参会，王传福现场发放红包近 10 亿元。"
-      ],
-      "points_en": [
-        "Full-year 2026 sales reached 4,605,774 units; BYD says it ranks first among Chinese automakers and brands and remains the global NEV sales leader.",
-        "Brand breakdown for passenger vehicles: Dynasty 1,827,936, Ocean 2,003,542, Denza 172,927, Fang Cheng Bao 432,194 and Yangwang 4,137 units, per blogger @XiaoDiKuaiBao.",
-        "About 400 major dealers attended the first online meeting of the year on January 1, where Wang Chuanfu handed out nearly 1 billion yuan in red envelopes."
+        "On Jan 1, 2027 Musk raised the beta from 1,000 to 10,000 testers, with bugs fixed several times a day and better game visuals and audio promised later this week",
+        "Three.js Eval's Jan 1, 2027 board put Grok 5 Max first at 2,347 points, top-three on all 16 tasks with nine outright wins, at $0.69 per scene versus $1.90 for Opus 5.6 High and $0.98 for GPT-6.3 Astra High",
+        "It leads the FrontierRSI board at 83.44 versus 27.52 for Grok 4.7, matches Gemini 4 Neon at an AI index of 60 with a ~6% hallucination rate, and Epic CEO Sweeney says it is about 3x faster than Opus 5.6"
       ],
       "source": "IT之家",
       "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/937.htm",
-      "published_at": "2027-01-02T13:00:04+08:00"
+      "url": "https://www.ithome.com/1/050/968.htm",
+      "published_at": "2027-01-02T16:27:36+08:00"
+    },
+    {
+      "id": "vivo-y700-pro-0105-0102",
+      "event_id": "vivo-y700-promax-2027",
+      "category": "phone",
+      "img": "phone",
+      "title": "vivo Y700 Pro 轻享版开启预约：天玑 7400 满血版，1 月 5 日 19:00 与 Pro Max 同场发布",
+      "title_en": "vivo Y700 Pro Lite opens reservations: Dimensity 7400, launching January 5 at 19:00 alongside the Pro Max",
+      "lead": "vivo Y700 Pro 轻享版 1 月 2 日在京东等平台开启预约，定档 1 月 5 日 19:00，与 Y700 Pro Max 同场发布；轻享版搭天玑 7400 满血版、双 5000 万像素后摄。",
+      "lead_en": "The vivo Y700 Pro Lite opened reservations on JD.com and other platforms on January 2, set to launch January 5 at 19:00 alongside the Y700 Pro Max, with a full-fat Dimensity 7400 and dual 50MP rear cameras.",
+      "points": [
+        "轻享版提供丝绒黑、飞羽金两款配色和 8GB+256GB 一个存储版本，正面为 1.5K 悦目护眼屏，支持 IP68+IP69 防水",
+        "同场发布的 Y700 Pro Max 采用超耐摔微晶玻璃 + 航空铝金属中框，12300mAh 抗极寒蓝海电池用上第二代半固态技术",
+        "Pro Max 搭载寰宇增强通信 5.0 并行业首创信号雷达图；具体售价与完整规格官方尚未公布"
+      ],
+      "points_en": [
+        "The Lite comes in Velvet Black and Feather Gold in a single 8GB+256GB variant, with a 1.5K eye-care display and IP68 plus IP69 water resistance",
+        "The Y700 Pro Max launching the same night uses shatter-resistant microcrystalline glass with an aviation-grade aluminum frame and a 12,300mAh cold-resistant battery built on second-generation semi-solid tech",
+        "The Pro Max also debuts Enhanced Communication 5.0 with an industry-first signal radar chart; official pricing and full specs are not yet announced"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/965.htm",
+      "published_at": "2027-01-02T16:04:53+08:00"
+    },
+    {
+      "id": "huawei-ascend960dt-0102",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip-2",
+      "title": "华为昇腾 960DT 提前三个季度就绪：一季度出货，960 超节点 4096 卡 8 EFLOPS",
+      "title_en": "Huawei Ascend 960DT lands three quarters early, 960 supernode packs 4,096 cards at 8 EFLOPS",
+      "lead": "华为新一代 AI 芯片昇腾 960 研发进度超预期，昇腾 960DT 预计今年一季度就绪、比原计划提前三个季度，960PR 提前一个季度至三季度。",
+      "lead_en": "Huawei's next-gen Ascend 960 is ahead of schedule: the 960DT should be ready in the first quarter, three quarters early, with the 960PR pulled forward one quarter to Q3.",
+      "points": [
+        "昇腾 960 系列含 960DT 与 960PR 两款，后者预计 2027 年三季度就绪；华为维持一年一代节奏，2028、2029 年将推昇腾 970、980",
+        "全球首个采用 NPO 近封装光学技术的昇腾 960 超节点最多支持 4096 张算力卡、8 EFLOPS FP8 算力与 1PB HBM 显存，液冷版计划三季度推出",
+        "自研 Hi-ONE 光互联引擎单引擎 7.2Tbps，配灵衢总线；5500 个引擎即可替代 48000 个 800G 光模块，功耗降低超 550kW，可用度达 99.8%"
+      ],
+      "points_en": [
+        "The Ascend 960 family has two parts: the 960DT ready in Q1 2027 and the 960PR now pulled forward one quarter to Q3, with Ascend 970 and 980 due in 2028 and 2029 on a yearly cadence",
+        "The Ascend 960 supernode, the first to use NPO near-package optics, supports up to 4,096 compute cards, 8 EFLOPS of FP8 and 1PB of HBM, with a liquid-cooled version planned for Q3",
+        "Huawei's in-house Hi-ONE optical engine runs at 7.2Tbps each over the Lingqu bus, letting 5,500 engines replace 48,000 800G modules, cutting over 550kW and reaching 99.8% availability"
+      ],
+      "source": "快科技",
+      "source_kind": "media",
+      "url": "https://news.mydrivers.com/1/1177/1177566.htm",
+      "published_at": "2027-01-02T15:37:03+08:00"
     },
     {
       "id": "samsung-origin-android-laptop-0102",
@@ -318,30 +342,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/066.htm",
       "published_at": "2026-12-31T06:55+08:00"
-    },
-    {
-      "id": "vivo-y700-promax-durable-1230",
-      "event_id": "vivo-y700-promax-2027",
-      "category": "phone",
-      "img": "phone",
-      "title": "vivo Y700 Pro Max 定档 1 月 5 日：五大耐用科技，12300mAh 半固态电池",
-      "title_en": "vivo Y700 Pro Max lands Jan 5 with five durability techs and a 12,300mAh semi-solid battery",
-      "lead": "12 月 30 日上午 vivo 官微宣布，将于 2027 年 1 月 5 日发布的 Y700 Pro Max 主打“耐用科技旗舰”，集中亮出超耐摔微晶玻璃、潜航防水架构、12300mAh 第二代半固态电池、行业首创信号雷达图与 6 年持久流畅五项能力。",
-      "lead_en": "vivo said on the morning of Dec 30 that its Y700 Pro Max, launching Jan 5, 2027, is a “durability flagship” built on five technologies: shatter-resistant micro-crystal glass, a submersible waterproof structure, a 12,300mAh second-gen semi-solid battery, an industry-first signal radar chart and six-year smooth performance.",
-      "points": [
-        "12 月 30 日上午官微公布“五大耐用科技”：超耐摔微晶玻璃＋航空铝金属中框、潜航防水架构＋声学防水透气膜、12300mAh 抗极寒蓝海电池（第二代半固态）。",
-        "寰宇增强通信 5.0 行业首创“信号雷达图”，预告图显示该功能或将通过 OTA 推送；同时提供 6 年流畅与 10 倍超亮远光灯。",
-        "博主 @数码闲聊站 12 月 23 日曾爆料该万级电池新机“同档唯一金属中框”，暂定 1 月发布、可预订同档最强外围配置。"
-      ],
-      "points_en": [
-        "The Dec 30 teaser lists five durability techs: micro-crystal glass with an aviation-grade aluminum frame, a submersible waterproof architecture with acoustic membranes, and a 12,300mAh cold-resistant semi-solid battery.",
-        "The enhanced communications 5.0 stack introduces an industry-first “signal radar chart”, which the teaser suggests may arrive via OTA, alongside six-year smoothness and a 10x brighter fill light.",
-        "Tipster Digital Chat Station said on Dec 23 that the five-digit-battery phone would be the only metal-frame model in its tier, pencilled in for a January launch."
-      ],
-      "source": "IT之家（引 vivo 官微）",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/049/466.htm",
-      "published_at": "2026-12-30T09:17+08:00"
     },
     {
       "id": "honor-x90-promax-0104",
