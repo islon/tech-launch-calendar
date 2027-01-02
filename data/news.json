@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:06",
+  "updated_at": "2027-01-02 13:08",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "byd-2026-annual-4605k-0102",
+      "event_id": null,
+      "category": "auto",
+      "img": "auto",
+      "title": "比亚迪 2026 年销量 460.58 万辆创新高，王传福向经销商发近 10 亿元红包",
+      "title_en": "BYD sold 4.61 million vehicles in 2026, Wang Chuanfu hands dealers nearly 1 billion yuan in red envelopes",
+      "lead": "1 月 2 日 13:00 报道，比亚迪 2026 年全年销售 4,605,774 辆，官方称同时拿下中国车市车企/品牌销量冠军与全球新能源车销量冠军；集团品牌及公关处总经理李云飞称，王传福在开年首日首场线上会议向近 400 名经销商发放近 10 亿元红包。",
+      "lead_en": "BYD sold 4,605,774 vehicles in 2026 and claims both the China automaker/brand sales crown and the global NEV sales crown, reports said on January 2; PR head Li Yunfei said chairman Wang Chuanfu handed nearly 1 billion yuan in red envelopes to about 400 dealers at the first online meeting of the year.",
+      "points": [
+        "2026 全年销售 4,605,774 辆，官方口径为中国汽车市场车企销量与品牌销量双料冠军、全球新能源车销量冠军。",
+        "乘用车品牌全年拆分：王朝 1,827,936 辆、海洋 2,003,542 辆、腾势 172,927 辆、方程豹 432,194 辆、仰望 4,137 辆（引博主 @小迪快报）。",
+        "1 月 1 日开年首场线上会议有近 400 名主要经销商参会，王传福现场发放红包近 10 亿元。"
+      ],
+      "points_en": [
+        "Full-year 2026 sales reached 4,605,774 units; BYD says it ranks first among Chinese automakers and brands and remains the global NEV sales leader.",
+        "Brand breakdown for passenger vehicles: Dynasty 1,827,936, Ocean 2,003,542, Denza 172,927, Fang Cheng Bao 432,194 and Yangwang 4,137 units, per blogger @XiaoDiKuaiBao.",
+        "About 400 major dealers attended the first online meeting of the year on January 1, where Wang Chuanfu handed out nearly 1 billion yuan in red envelopes."
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/937.htm",
+      "published_at": "2027-01-02T13:00:04+08:00"
+    },
     {
       "id": "meizu-ai-cube-camera-0102",
       "event_id": null,
@@ -30,54 +54,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/877.htm",
       "published_at": "2027-01-02T10:13+08:00"
-    },
-    {
-      "id": "ios274-camera-control-touch-0102",
-      "event_id": null,
-      "category": "phone",
-      "img": "phone",
-      "title": "iOS 27.4 Beta 代码暗示 iPhone 18 / 18e 或砍掉相机控制按钮电容触控",
-      "title_en": "iOS 27.4 beta code hints iPhone 18 / 18e may drop capacitive Camera Control",
-      "lead": "消息源 @itspdfu 挖掘 iOS 27.4 Beta 首个测试版固件时发现，苹果悄悄为相机控制按钮新增一段检测代码，会在应用尝试为该按钮添加自定义控制前先判断它是否支持触控感应，而 iOS 27.3 仅检查设备是否装有相机控制按钮。",
-      "lead_en": "Tipster @itspdfu digging through the first iOS 27.4 beta found Apple quietly added a check that tests whether the Camera Control button supports capacitive touch before an app can add custom controls, while iOS 27.3 only checked whether the button exists.",
-      "points": [
-        "iOS 27.3 的实现只判断设备是否配备相机控制按钮，iOS 27.4 Beta 1 新增一步「按钮是否支持电容触控」，等于为同一外观按钮的两种硬件形态留出判断分支（IT之家 2027-01-02 08:58）",
-        "此前曾有消息称 iPhone 18 Pro 系列会取消该按钮的电容触控，最终并未砍掉；新代码走向暗示 2027 年上半年发布的 iPhone 18 标准版 / 18e 可能先取消该功能",
-        "取消电容触控传感器可简化按钮结构、降低制造成本，但目前暂无硬件层面爆料佐证，苹果也可能在后续系统更新中直接删除这段代码"
-      ],
-      "points_en": [
-        "iOS 27.3 only checked whether the device has a Camera Control button, while iOS 27.4 beta 1 adds a second branch for capacitive touch support (ITHome, 2027-01-02 08:58)",
-        "Earlier reports said the iPhone 18 Pro line would drop capacitive touch on the button, but it ultimately stayed; the new code hints the iPhone 18 and 18e launching in H1 2027 could lose it first",
-        "Removing the capacitive sensor would simplify the button and cut cost, but no hardware-level leak corroborates it yet and Apple may simply remove the code in a later beta"
-      ],
-      "source": "IT之家",
-      "source_kind": "media",
-      "url": "https://www.ithome.com/1/050/863.htm",
-      "published_at": "2027-01-02T08:58+08:00"
-    },
-    {
-      "id": "guangdian-xinshijie-stream-tv-0102",
-      "event_id": null,
-      "category": "internet",
-      "img": "internet",
-      "title": "中国广电「新视界」流媒体电视开播：9 地试点、首批 24 路频道免费看",
-      "title_en": "China Broadnet's New Vision streaming TV goes live with 24 free channels in 9 pilot regions",
-      "lead": "由国家广播电视总局指导、中国广电牵头建设运营的流媒体电视平台「新视界」正式上线，首批试点覆盖北京、上海、江苏、浙江、广东、重庆、四川、新疆、河北 9 个省级有线电视网络，试点地区智能双向终端用户在机顶盒首页点入口即可收看、无需额外付费。",
-      "lead_en": "China Broadnet's New Vision streaming TV platform, built under the guidance of the National Radio and Television Administration, is now live in nine pilot provinces and municipalities, free for smart two-way set-top box users via a home-screen entry.",
-      "points": [
-        "首批上线 24 路全国流媒体电视频道，覆盖电影、综艺、动画、美食、健康养生、文化艺术、教育等主题，含「养生堂」「东方综艺」「动画天地」「中国味道」「熊猫家园」「六公主·经典」「四海钓鱼」等（快科技 2027-01-02 08:53）",
-        "试点地区用户无需额外付费，在机顶盒首页「新视界」入口即可观看；上海用户另可收看「魔都眼」「新纪实」「嘎讪胡」三路本地频道",
-        "保留开机即看、轻松换台的习惯，同时提供全景式电子节目指南与部分频道全集观看，后续还将针对重大活动、体育赛事、节日推出「快闪式」直播频道"
-      ],
-      "points_en": [
-        "The first batch carries 24 nationwide streaming channels spanning film, variety, animation, food, health, culture and education, including Yangshengtang, Dongfang Variety, Animation World, Taste of China and Panda Homeland (MyDrivers, 2027-01-02 08:53)",
-        "No extra fee is required in the pilot regions: users open the New Vision entry on the set-top box home screen, and Shanghai viewers also get three local channels",
-        "It keeps instant-on viewing and easy channel switching while adding a full EPG and full-season playback for some channels, with pop-up live channels planned for major events and sports"
-      ],
-      "source": "快科技",
-      "source_kind": "media",
-      "url": "https://news.mydrivers.com/1/1177/1177537.htm",
-      "published_at": "2027-01-02T08:53+08:00"
     },
     {
       "id": "samsung-origin-android-laptop-0102",
@@ -222,6 +198,30 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/690.htm",
       "published_at": "2027-01-01T09:10:00+08:00"
+    },
+    {
+      "id": "khadas-vim5-block-ces27-1231",
+      "event_id": "ces-2027-opening",
+      "category": "ai",
+      "img": "ai",
+      "title": "Khadas VIM 5 Block 将在 CES 2027 首次公开展示：口述即可生成并试跑应用",
+      "title_en": "Khadas to debut VIM 5 Block at CES 2027: build and test apps by voice",
+      "lead": "12 月 31 日 Khadas 官方博客宣布，将在 CES 2027（1 月 6—9 日）首次公开展示便携 AI 创作终端 VIM 5 Block 与 96GB 版 Mind Pro 模块化主机，VIM 5 Block 目标 2027 年一季度上市。",
+      "lead_en": "Khadas said in a December 31 blog post that it will give the first public demo of its portable AI creation terminal VIM 5 Block, alongside a 96GB Mind Pro, at CES 2027 on January 6-9, targeting a Q1 2027 launch.",
+      "points": [
+        "官方称 VIM 5 Block 与 VIM 5 单板电脑均基于晶晨 A311Y3 平台，VIM 5 提供原生 4K60 HDMI 输入、MIPI CSI 摄像头接口、40 针 GPIO 与 8 TOPS NPU。",
+        "VIM 5 Block 配 4.7 英寸触控屏与前置摄像头，运行 Mudra OS，可语音描述需求后在设备上直接试跑并修改 AI 生成的应用，目标 2027 年一季度上市。",
+        "同台还将展出面向本地 AI 计算的紧凑模块化主机 Mind Pro 96GB，以及可扩展 I/O 与有线网口的 VIM Stand 支架；生态伙伴 OSKernel 计划把 ATLAS Work AI Hub 引入该设备。"
+      ],
+      "points_en": [
+        "Khadas says VIM 5 Block and the VIM 5 single-board computer are both built on the Amlogic A311Y3 platform; VIM 5 offers native 4K60 HDMI input, a MIPI CSI camera interface, 40-pin GPIO and an 8 TOPS NPU.",
+        "VIM 5 Block pairs a 4.7-inch touchscreen with a front camera and runs Mudra OS, letting users describe an app by voice, then try and refine the AI-generated app on the device; launch is targeted for Q1 2027.",
+        "The booth will also show Mind Pro 96GB, a compact modular PC for local AI computing, plus the VIM Stand with extra I/O and wired Ethernet; partner OSKernel plans to bring its ATLAS Work AI Hub to the device."
+      ],
+      "source": "Khadas 官方博客",
+      "source_kind": "official",
+      "url": "https://www.khadas.com/post/meet-vim-5-block-and-mind-pro-96gb-at-ces-2027",
+      "published_at": "2026-12-31T22:01+08:00"
     },
     {
       "id": "moto-buds-2-ultra-0107-1231",
