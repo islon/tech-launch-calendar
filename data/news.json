@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 19:09",
+  "updated_at": "2027-01-02 21:10",
   "refresh": {
     "day_minutes": 120,
     "night_minutes": 240,
@@ -7,6 +7,30 @@
     "night_to": 7
   },
   "items": [
+    {
+      "id": "kr-export-semiconductor-0102",
+      "event_id": null,
+      "category": "chip",
+      "img": "chip-2",
+      "title": "韩国 2026 出口首破万亿美元：半导体出口暴涨 208%，DDR5 一年涨到 6.4 倍",
+      "title_en": "South Korea's 2026 exports top $1 trillion as chip shipments jump 208%",
+      "lead": "韩国产业通商部 1 月 1 日数据：2026 年出口额 1.1931 万亿美元、同比增长 68.2%，其中半导体 5342 亿美元、同比暴涨 208%、占出口总额 44.8%，贡献了全年出口增量的 74.6%；16Gb DDR5 DRAM 合约价从 2025 年均 7.7 美元/颗涨至 2026 年第四季度的 49 美元，接近原来的 6.4 倍。AI 基建拉动的存储涨价，成了韩国出口的最大推手。",
+      "lead_en": "South Korea's exports hit a record $1.1931 trillion in 2026, up 68.2% year on year, with semiconductor shipments surging 208% to $534.2 billion and accounting for 44.8% of the total - 74.6% of the full-year export growth. The 16Gb DDR5 DRAM contract price rose from an average $7.7 per chip in 2025 to $49 in Q4 2026, roughly 6.4 times higher, as AI infrastructure demand drove memory prices up.",
+      "points": [
+        "韩国产业通商部 2027-01-01 公布：2026 年出口 1.1931 万亿美元（同比 +68.2%），较 2025 年的 7093 亿美元一年增加 4838 亿美元，其中约四分之三来自半导体",
+        "半导体出口从 1734 亿美元增至 5342 亿美元（+208%），占比由 24.4% 升至 44.8%；仅半导体一类即超过韩国 2020 年全年商品出口总额（5125 亿美元）",
+        "存储涨价是主因：16Gb DDR5 合约价 7.7 美元 → 49 美元（约 6.4 倍），计算机类产品出口 +358% 至 629 亿美元；韩方预计全年出口额反超荷兰升至全球第四，中国仍是最大市场（对华出口 2611 亿美元、翻倍）"
+      ],
+      "points_en": [
+        "Korea's Ministry of Trade, Industry and Energy said on 2027-01-01 that 2026 exports reached $1.1931 trillion (+68.2% YoY), up $483.8 billion from 2025's $709.3 billion, with about three quarters of the gain coming from semiconductors",
+        "Chip exports rose from $173.4 billion to $534.2 billion (+208%), lifting their share from 24.4% to 44.8%; chips alone exceeded Korea's entire 2020 merchandise exports of $512.5 billion",
+        "Memory prices were the main driver: 16Gb DDR5 contract prices went from $7.7 to $49 (about 6.4x), computer product exports jumped 358% to $62.9 billion; Korea expects to overtake the Netherlands as the world's fourth-largest exporter, with China still its top market at $261.1 billion, double a year earlier"
+      ],
+      "source": "IT之家",
+      "source_kind": "media",
+      "url": "https://www.ithome.com/1/050/996.htm",
+      "published_at": "2027-01-02T21:05:13+08:00"
+    },
     {
       "id": "vivo-y700-pro-max-0105-0102",
       "event_id": "vivo-y700-promax-2027",
@@ -54,30 +78,6 @@
       "source_kind": "media",
       "url": "https://www.ithome.com/1/050/968.htm",
       "published_at": "2027-01-02T16:27:36+08:00"
-    },
-    {
-      "id": "huawei-ascend960dt-0102",
-      "event_id": null,
-      "category": "chip",
-      "img": "chip-2",
-      "title": "华为昇腾 960DT 提前三个季度就绪：一季度出货，960 超节点 4096 卡 8 EFLOPS",
-      "title_en": "Huawei Ascend 960DT lands three quarters early, 960 supernode packs 4,096 cards at 8 EFLOPS",
-      "lead": "华为新一代 AI 芯片昇腾 960 研发进度超预期，昇腾 960DT 预计今年一季度就绪、比原计划提前三个季度，960PR 提前一个季度至三季度。",
-      "lead_en": "Huawei's next-gen Ascend 960 is ahead of schedule: the 960DT should be ready in the first quarter, three quarters early, with the 960PR pulled forward one quarter to Q3.",
-      "points": [
-        "昇腾 960 系列含 960DT 与 960PR 两款，后者预计 2027 年三季度就绪；华为维持一年一代节奏，2028、2029 年将推昇腾 970、980",
-        "全球首个采用 NPO 近封装光学技术的昇腾 960 超节点最多支持 4096 张算力卡、8 EFLOPS FP8 算力与 1PB HBM 显存，液冷版计划三季度推出",
-        "自研 Hi-ONE 光互联引擎单引擎 7.2Tbps，配灵衢总线；5500 个引擎即可替代 48000 个 800G 光模块，功耗降低超 550kW，可用度达 99.8%"
-      ],
-      "points_en": [
-        "The Ascend 960 family has two parts: the 960DT ready in Q1 2027 and the 960PR now pulled forward one quarter to Q3, with Ascend 970 and 980 due in 2028 and 2029 on a yearly cadence",
-        "The Ascend 960 supernode, the first to use NPO near-package optics, supports up to 4,096 compute cards, 8 EFLOPS of FP8 and 1PB of HBM, with a liquid-cooled version planned for Q3",
-        "Huawei's in-house Hi-ONE optical engine runs at 7.2Tbps each over the Lingqu bus, letting 5,500 engines replace 48,000 800G modules, cutting over 550kW and reaching 99.8% availability"
-      ],
-      "source": "快科技",
-      "source_kind": "media",
-      "url": "https://news.mydrivers.com/1/1177/1177566.htm",
-      "published_at": "2027-01-02T15:37:03+08:00"
     },
     {
       "id": "samsung-origin-android-laptop-0102",
